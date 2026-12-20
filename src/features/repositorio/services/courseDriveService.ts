@@ -51,11 +51,21 @@ export interface CourseMaterialRow {
   size_bytes?: number
 }
 
-// Memory cache to avoid re-fetching data of the same course in the same session
+// Bandera explícita opt-in para consultar el catálogo desde Supabase en lugar de los JSON estáticos
+const USE_SUPABASE_CATALOG = import.meta.env.VITE_USE_SUPABASE_CATALOG === 'true'
+
+// Memory cache keyed by faculty to avoid re-fetching or mixing faculties
+const catalogIndexCache: Record<string, DriveCatalogIndex> = {}
+const catalogInFlight: Record<string, Promise<DriveCatalogIndex | null>> = {}
 const courseCache: Record<string, DriveCourseData> = {}
 
+function normalizeFacultyKey(faculty?: string): string {
+  return !faculty || faculty === 'sistemas' ? 'sistemas' : faculty
+}
+
 function getFacultyDataBasePath(faculty: string = 'sistemas'): string {
-  return !faculty || faculty === 'sistemas' ? '/data/courses' : `/data/${encodeURIComponent(faculty)}`
+  const key = normalizeFacultyKey(faculty)
+  return key === 'sistemas' ? '/data/courses' : `/data/${encodeURIComponent(key)}`
 }
 
 /**
@@ -128,100 +138,107 @@ export function buildTreeFromMaterials(
 }
 
 /**
- * Consulta la lista de cursos disponibles priorizando la base de datos relacional de Supabase
- * para FIIS ('sistemas') y usando los JSON estáticos por facultad como fallback o para otras facultades.
+ * Consulta la lista de cursos disponibles desde JSON estático por facultad por defecto.
+ * Solo consulta Supabase (v_courses_with_materials) si VITE_USE_SUPABASE_CATALOG === 'true'.
  */
 export async function fetchDriveCourses(faculty: string = 'sistemas'): Promise<DriveCourseInfo[]> {
-  const basePath = getFacultyDataBasePath(faculty)
-
-  // 1. Intentar consulta a base de datos relacional en Supabase solo para 'sistemas' (FIIS)
-  if ((!faculty || faculty === 'sistemas') && isSupabaseConfigured() && supabase) {
-    try {
-      const { data, error } = await supabase
-        .from('v_courses_with_materials')
-        .select('course_id, course_code, course_name, total_materials')
-        .order('course_code', { ascending: true })
-
-      if (!error && Array.isArray(data) && data.length > 0) {
-        return data.map((row: any) => ({
-          course_id: row.course_code || row.course_id,
-          course_name: row.course_name,
-          id: row.course_id,
-          total_files: Number(row.total_materials) || 0,
-        }))
-      }
-    } catch (e) {
-      console.warn('[SACU Relational DB] Aviso al consultar v_courses_with_materials:', e)
-    }
-  }
-
-  // 2. Fallback a datos locales estáticos por facultad
-  try {
-    const res = await fetch(`${basePath}/index.json`)
-    if (res.ok) {
-      const data = await res.json()
-      if (Array.isArray(data)) {
-        return data
-      } else if (data && Array.isArray(data.courses)) {
-        return data.courses
-      }
-    }
-  } catch (e) {
-    console.warn(`[SACU Static Data] Error al cargar ${basePath}/index.json`, e)
-  }
-  return []
+  const indexData = await fetchDriveCatalogIndex(faculty)
+  return indexData?.courses || []
 }
 
 export async function fetchDriveCatalogIndex(faculty: string = 'sistemas'): Promise<DriveCatalogIndex | null> {
-  if (!faculty || faculty === 'sistemas') {
-    const courses = await fetchDriveCourses(faculty)
-    if (courses.length > 0) {
-      const totalFiles = courses.reduce((acc, c) => acc + (c.total_files || 0), 0)
-      return {
-        total_courses: courses.length,
-        total_files: totalFiles,
-        courses,
-      }
-    }
-    return null
+  const facultyKey = normalizeFacultyKey(faculty)
+
+  if (catalogIndexCache[facultyKey]) {
+    return catalogIndexCache[facultyKey]
   }
 
-  const basePath = getFacultyDataBasePath(faculty)
-  try {
-    const res = await fetch(`${basePath}/index.json`)
-    if (res.ok) {
-      const data = await res.json()
-      if (Array.isArray(data)) {
-        const totalFiles = data.reduce((acc: number, c: DriveCourseInfo) => acc + (c.total_files || 0), 0)
-        return {
-          total_courses: data.length,
-          total_files: totalFiles,
-          courses: data,
+  if (facultyKey in catalogInFlight) {
+    return catalogInFlight[facultyKey]
+  }
+
+  const basePath = getFacultyDataBasePath(facultyKey)
+
+  const loadPromise = (async (): Promise<DriveCatalogIndex | null> => {
+    // 1. Fuente relacional en Supabase solo bajo bandera explícita opt-in para FIIS ('sistemas')
+    if (USE_SUPABASE_CATALOG && facultyKey === 'sistemas' && isSupabaseConfigured() && supabase) {
+      try {
+        const { data, error } = await supabase
+          .from('v_courses_with_materials')
+          .select('course_id, course_code, course_name, total_materials')
+          .order('course_code', { ascending: true })
+
+        if (!error && Array.isArray(data) && data.length > 0) {
+          const courses: DriveCourseInfo[] = data.map((row: any) => ({
+            course_id: row.course_code || row.course_id,
+            course_name: row.course_name,
+            id: row.course_id,
+            total_files: Number(row.total_materials) || 0,
+          }))
+          const totalFiles = courses.reduce((acc, c) => acc + (c.total_files || 0), 0)
+          const indexObj: DriveCatalogIndex = {
+            total_courses: courses.length,
+            total_files: totalFiles,
+            courses,
+          }
+          catalogIndexCache[facultyKey] = indexObj
+          return indexObj
         }
-      } else if (data && Array.isArray(data.courses)) {
-        return data as DriveCatalogIndex
+      } catch (e) {
+        console.warn('[SACU Relational DB] Aviso al consultar v_courses_with_materials:', e)
       }
     }
-  } catch (e) {
-    console.warn(`[SACU Static Data] Error al cargar ${basePath}/index.json`, e)
+
+    // 2. Fuente principal por defecto: JSON estático por facultad
+    try {
+      const res = await fetch(`${basePath}/index.json`)
+      if (res.ok) {
+        const data = await res.json()
+        let indexObj: DriveCatalogIndex | null = null
+        if (Array.isArray(data)) {
+          const totalFiles = data.reduce((acc: number, c: DriveCourseInfo) => acc + (c.total_files || 0), 0)
+          indexObj = {
+            total_courses: data.length,
+            total_files: totalFiles,
+            courses: data,
+          }
+        } else if (data && Array.isArray(data.courses)) {
+          indexObj = data as DriveCatalogIndex
+        }
+        if (indexObj) {
+          catalogIndexCache[facultyKey] = indexObj
+        }
+        return indexObj
+      }
+    } catch (e) {
+      console.warn(`[SACU Static Data] Error al cargar ${basePath}/index.json`, e)
+    }
+    return null
+  })()
+
+  catalogInFlight[facultyKey] = loadPromise
+  try {
+    return await loadPromise
+  } finally {
+    delete catalogInFlight[facultyKey]
   }
-  return null
 }
 
 /**
- * Obtiene los materiales estructurados del curso específico desde Supabase relacional
- * (para 'sistemas') o recurre al JSON estático de la facultad correspondiente.
+ * Obtiene los materiales estructurados del curso específico desde JSON estático por facultad
+ * (o desde Supabase relacional solo si VITE_USE_SUPABASE_CATALOG === 'true').
  */
 export async function fetchCourseDriveData(courseId: string, faculty: string = 'sistemas'): Promise<DriveCourseData> {
-  const cacheKey = `${faculty}:${courseId}`
+  const facultyKey = normalizeFacultyKey(faculty)
+  const cacheKey = `${facultyKey}:${courseId}`
   if (courseCache[cacheKey]) {
     return courseCache[cacheKey]
   }
 
-  const basePath = getFacultyDataBasePath(faculty)
+  const basePath = getFacultyDataBasePath(facultyKey)
 
-  // 1. Intentar obtener desde base de datos relacional de Supabase solo para 'sistemas'
-  if ((!faculty || faculty === 'sistemas') && isSupabaseConfigured() && supabase) {
+  // 1. Fuente relacional en Supabase solo bajo bandera explícita opt-in para 'sistemas'
+  if (USE_SUPABASE_CATALOG && facultyKey === 'sistemas' && isSupabaseConfigured() && supabase) {
     try {
       const { data, error } = await supabase
         .from('v_courses_with_materials')
@@ -246,7 +263,7 @@ export async function fetchCourseDriveData(courseId: string, faculty: string = '
     }
   }
 
-  // 2. Fallback a archivo JSON estático local por facultad
+  // 2. Fuente principal por defecto: JSON estático local por facultad
   try {
     const res = await fetch(`${basePath}/${encodeURIComponent(courseId)}.json`)
     if (res.ok) {
