@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import argparse
 import urllib.request
+import urllib.error
 import urllib.parse
 import urllib.error
 from datetime import datetime, timezone
@@ -107,12 +108,19 @@ def collect_file_nodes(node: Dict[str, Any], current_path: str = "") -> List[Dic
     node_name = node.get("name", "")
 
     if node_type == "file":
+        # Extraer categoría a partir del primer nivel del árbol de directorios
+        category = "General"
+        if current_path:
+            parts = current_path.split("/")
+            category = parts[0] if parts else "General"
+
         files.append({
             "name": node_name,
-            "id": node.get("id", ""),
-            "path": f"{current_path}/{node_name}" if current_path else node_name,
-            "mimeType": node.get("mimeType", "application/pdf"),
-            "size": node.get("size", 0)
+            "drive_file_id": node.get("id", ""),
+            "file_path": f"{current_path}/{node_name}" if current_path else node_name,
+            "folder_category": category,
+            "mime_type": node.get("mimeType", "application/pdf"),
+            "size_bytes": node.get("size") or 0
         })
     elif node_type == "folder":
         new_path = f"{current_path}/{node_name}" if current_path else node_name
@@ -180,6 +188,14 @@ class SupabaseUploader:
                 if res_bytes:
                     return json.loads(res_bytes.decode('utf-8'))
                 return []
+        except urllib.error.HTTPError as e:
+            detail = ""
+            try:
+                detail = e.read().decode('utf-8')[:300]
+            except Exception:
+                pass
+            print(f"[SupabaseUploader] Error HTTP {e.code} {method} {endpoint.split('?')[0]}: {detail}")
+            return None
         except Exception as e:
             print(f"[SupabaseUploader] Aviso HTTP {method} {endpoint}: {e}")
             return None
@@ -212,56 +228,85 @@ class SupabaseUploader:
             return new_course[0]["id"]
         return ""
 
-    def sync_planchas(self, course_db_id: str, files: List[Dict[str, Any]]):
-        if not course_db_id:
-            return
-
-        for f in files:
-            file_name = f.get("name", "")
-            file_id = f.get("id", "")
-            pdf_url = f"https://drive.google.com/file/d/{file_id}/view" if file_id else ""
-
-            self._request(
-                "planchas",
-                method="POST",
-                data={
-                    "course_id": course_db_id,
-                    "tipo": "Material",
-                    "ciclo": "General",
-                    "profesor": file_name,
-                    "pdf_url": pdf_url,
-                    "es_premium": False,
-                    "costo_monedas": 0
-                },
-                prefer_headers="resolution=ignore-duplicates"
+    def fetch_existing_drive_ids(self, course_db_id: str, page_size: int = 1000) -> Any:
+        """
+        Obtiene el conjunto de drive_file_id ya registrados para el curso.
+        Pagina con limit/offset porque PostgREST limita las filas por respuesta (1000 por defecto en Supabase).
+        Retorna None si la consulta falla, para no asumir que el curso está vacío.
+        """
+        existing = set()
+        offset = 0
+        while True:
+            rows = self._request(
+                f"course_materials?select=drive_file_id&course_id=eq.{course_db_id}"
+                f"&order=id.asc&limit={page_size}&offset={offset}"
             )
+            if rows is None:
+                return None
+            existing.update(r["drive_file_id"] for r in rows if r.get("drive_file_id"))
+            if len(rows) < page_size:
+                return existing
+            offset += page_size
 
-    def sync_profesores_documentos(self, course_id: str, course_name: str, total_files: int, tree_data: Dict[str, Any]):
-        doc_id = f"course_{course_id}"
-        self._request(
-            "profesores_documentos",
-            method="POST",
-            data={
-                "doc_id": doc_id,
-                "file_name": f"{course_name} ({course_id})",
-                "periodo": "General",
-                "ciclo": "General",
-                "total_pages": total_files,
-                "metadata": {
-                    "course_id": course_id,
-                    "course_name": course_name,
-                    "total_files": total_files,
-                    "scanned_at": datetime.now(timezone.utc).isoformat(),
-                    "tree": tree_data
-                }
-            },
-            prefer_headers="resolution=merge-duplicates"
-        )
+    def sync_course_materials(self, course_db_id: str, materials: List[Dict[str, Any]]) -> Dict[str, int]:
+        """
+        Sincronización incremental de 'course_materials' usando el ID de Google Drive como llave:
+        consulta los materiales ya registrados del curso e inserta solo los nuevos.
+        No elimina ni reescribe registros existentes.
+        Retorna {"total", "existing", "new", "inserted", "failed"}; failed=1 indica error de consulta/inserción.
+        """
+        stats = {"total": len(materials), "existing": 0, "new": 0, "inserted": 0, "failed": 0}
+        if not course_db_id:
+            stats["failed"] = 1
+            return stats
+        if not materials:
+            return stats
+
+        # 1. Consultar qué materiales ya están en Supabase (por drive_file_id)
+        existing_ids = self.fetch_existing_drive_ids(course_db_id)
+        if existing_ids is None:
+            # Si no se pudo consultar, no insertamos para evitar duplicados
+            stats["failed"] = 1
+            return stats
+
+        # 2. Filtrar solo los nuevos (también deduplica IDs repetidos dentro del mismo escaneo)
+        payload = []
+        seen = set(existing_ids)
+        for m in materials:
+            drive_id = m.get("drive_file_id", "")
+            if not drive_id:
+                continue
+            if drive_id in seen:
+                if drive_id in existing_ids:
+                    stats["existing"] += 1
+                continue
+            seen.add(drive_id)
+            payload.append({
+                "course_id": course_db_id,
+                "name": m.get("name", ""),
+                "file_path": m.get("file_path", ""),
+                "drive_file_id": drive_id,
+                "folder_category": m.get("folder_category", "General"),
+                "mime_type": m.get("mime_type", "application/pdf"),
+                "size_bytes": m.get("size_bytes", 0)
+            })
+        stats["new"] = len(payload)
+
+        # 3. Insertar únicamente los materiales nuevos en lotes
+        batch_size = 100
+        for i in range(0, len(payload), batch_size):
+            batch = payload[i:i + batch_size]
+            res = self._request("course_materials", method="POST", data=batch, prefer_headers="return=minimal")
+            if res is not None:
+                stats["inserted"] += len(batch)
+            else:
+                stats["failed"] = 1
+        return stats
 
 class UnifiedCourseScanner:
     """
-    Proceso unificado de escaneo, anotación, persistencia local (SACU)
-    y sincronización a Supabase (aplicativos externos).
+    Proceso unificado de escaneo, anotación, persistencia local (opcional/debug)
+    y sincronización a Supabase en base de datos relacional.
     """
     def __init__(
         self,
@@ -274,6 +319,7 @@ class UnifiedCourseScanner:
         course_filter: Optional[List[str]] = None,
         prefix_filter: Optional[List[str]] = None,
         skip_existing: bool = False,
+        save_local: bool = True,
     ):
         self.storage_dir = storage_dir
         self.faculty = faculty
@@ -284,8 +330,9 @@ class UnifiedCourseScanner:
         self.course_filter = [c.strip().lower() for c in (course_filter or []) if c.strip()]
         self.prefix_filter = [p.strip().upper() for p in (prefix_filter or []) if p.strip()]
         self.skip_existing = skip_existing
+        self.save_local = save_local
         self.failed_folders: List[Dict[str, str]] = []
-        if not self.dry_run:
+        if self.save_local and not self.dry_run:
             os.makedirs(self.storage_dir, exist_ok=True)
         self.uploader = SupabaseUploader(SUPABASE_URL, SUPABASE_KEY, SUPABASE_USER_EMAIL, SUPABASE_USER_PASSWORD)
 
@@ -304,19 +351,21 @@ class UnifiedCourseScanner:
             print("[1/3 Escaneo] GOOGLE_DRIVE_FOLDER_ID no configurado. Procesando archivos locales...")
             results = self._process_local_courses()
 
-        # 2. Guardar archivos localmente para la plataforma SACU
+        # 2. Guardar archivos localmente (si está habilitado y no es dry-run)
         if self.dry_run:
             total_files = sum(c.get("tree", {}).get("total_files", 0) for c in results)
             print(f"\n[2/3 Almacenamiento Local] [DRY-RUN] Omitido. Cursos detectados: {len(results)}, archivos totales: {total_files}.")
-        else:
+        elif self.save_local:
             print(f"\n[2/3 Almacenamiento Local] Guardando JSONs anotados en '{self.storage_dir}'...")
             self._save_local_files_and_manifest(results)
-
-        # 3. Subir la misma información a Supabase para otros aplicativos
-        if self.dry_run or self.skip_supabase:
-            print("\n[3/3 Sincronización Supabase] Omitida (--skip-supabase / --dry-run).")
         else:
-            print("\n[3/3 Sincronización Supabase] Sincronizando con base de datos remota...")
+            print("\n[2/3 Almacenamiento Local] Omitido (Modo puramente relacional en base de datos).")
+
+        # 3. Subir información relacional a Supabase para SACU y otros aplicativos
+        if self.dry_run or self.skip_supabase:
+            print("\n[3/3 Sincronización Relacional Supabase] Omitida (--skip-supabase / --dry-run).")
+        else:
+            print("\n[3/3 Sincronización Relacional Supabase] Guardando cursos y materiales en base de datos...")
             self._sync_all_to_supabase(results)
 
         print("\n==================================================")
@@ -666,31 +715,39 @@ class UnifiedCourseScanner:
 
     def _sync_all_to_supabase(self, courses_data: List[Dict[str, Any]]):
         if not self.uploader.is_configured():
-            print("  [Supabase] Credenciales no configuradas. Se omitió la subida remota.")
+            print("  [Supabase] Credenciales no configuradas. Se omitió la sincronización remota.")
             return
 
         faculty_db_id = self.uploader.ensure_faculty("sistemas", "Facultad de Ingeniería Industrial y de Sistemas")
 
+        failed_courses = []
         for c in courses_data:
             course_id = c.get("course_id", "")
             course_name = c.get("course_name", "")
             tree = c.get("tree", {})
-            total_files = tree.get("total_files", 0)
 
-            # 1. Upsert en tabla 'courses'
+            # 1. Upsert en tabla relacional 'courses'
             course_db_id = self.uploader.upsert_course(faculty_db_id, course_id, course_name)
 
-            # 2. Sincronizar archivos en tabla 'planchas'
-            flat_files = collect_file_nodes(tree)
-            if course_db_id and flat_files:
-                self.uploader.sync_planchas(course_db_id, flat_files)
+            # 2. Sincronización incremental en 'course_materials' (solo materiales nuevos por drive_file_id)
+            flat_materials = collect_file_nodes(tree)
+            stats = self.uploader.sync_course_materials(course_db_id, flat_materials)
 
-            # 3. Sincronizar árbol completo en 'profesores_documentos'
-            self.uploader.sync_profesores_documentos(course_id, course_name, total_files, tree)
-            print(f"  ✓ Sincronizado en Supabase: {course_id} ({course_name}) -> {len(flat_files)} archivos")
+            if stats["failed"]:
+                failed_courses.append(course_id)
+                print(f"  ✗ Error en Supabase: {course_id} ({course_name}) -> "
+                      f"{stats['inserted']}/{stats['new']} nuevos insertados ({stats['existing']} ya existían)")
+            elif stats["new"] == 0:
+                print(f"  = Sin cambios: {course_id} ({course_name}) -> {stats['existing']} materiales ya registrados")
+            else:
+                print(f"  ✓ Sincronizado en Supabase: {course_id} ({course_name}) -> "
+                      f"+{stats['inserted']} nuevos ({stats['existing']} ya existían)")
+
+        if failed_courses:
+            raise RuntimeError(f"{len(failed_courses)} curso(s) no se sincronizaron completamente: {', '.join(failed_courses)}")
 
 def main():
-    parser = argparse.ArgumentParser(description="Escanea cursos de Google Drive y genera JSONs locales para SACU.")
+    parser = argparse.ArgumentParser(description="Escanea cursos de Google Drive y genera JSONs locales / sincroniza Supabase para SACU.")
     parser.add_argument("--faculty", default="sistemas", help="Código de facultad (ej. sistemas, ciencias)")
     parser.add_argument("--folder-id", default=GOOGLE_DRIVE_FOLDER_ID, help="ID de la carpeta raíz en Google Drive")
     parser.add_argument("--out-dir", default="", help="Directorio de salida para los JSONs")
@@ -700,6 +757,9 @@ def main():
     parser.add_argument("--course-filter", default="", help="Lista separada por comas para filtrar cursos (ej. IF471,BFI01)")
     parser.add_argument("--prefix-filter", default="", help="Prefijos de course_id separados por comas (ej. CM,CQ o OTHER)")
     parser.add_argument("--skip-existing", action="store_true", help="Omitir cursos cuyo JSON ya existe en el directorio de salida")
+    parser.add_argument("--debug-local", action="store_true", help="Habilita almacenamiento local (compatibilidad)")
+    parser.add_argument("--save-local", action="store_true", help="Habilita almacenamiento local (compatibilidad)")
+    parser.add_argument("--no-save-local", action="store_true", help="Omitir almacenamiento local (modo puramente relacional)")
     args = parser.parse_args()
 
     out_dir = args.out_dir
@@ -708,6 +768,13 @@ def main():
             out_dir = COURSES_DIR
         else:
             out_dir = os.path.join(BASE_DIR, "public", "data", args.faculty)
+
+    if args.no_save_local:
+        save_local = False
+    elif args.debug_local or args.save_local or args.out_dir or args.faculty != "sistemas":
+        save_local = True
+    else:
+        save_local = os.getenv("SAVE_LOCAL", "").lower() in ("true", "1", "yes", "")
 
     course_filter = [x.strip() for x in args.course_filter.split(",") if x.strip()] if args.course_filter else None
     prefix_filter = [x.strip() for x in args.prefix_filter.split(",") if x.strip()] if args.prefix_filter else None
@@ -722,6 +789,7 @@ def main():
         course_filter=course_filter,
         prefix_filter=prefix_filter,
         skip_existing=args.skip_existing,
+        save_local=save_local,
     )
     scanner.run()
 
