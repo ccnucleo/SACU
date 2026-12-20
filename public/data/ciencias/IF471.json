@@ -1,0 +1,885 @@
+{
+  "course_id": "IF471",
+  "course_name": "Sistemas_Digitales",
+  "id": "1vU5-3hSL9JsD3ZoeQsIOZPAD4lqZDuwB",
+  "scanned_at": "2026-12-19T23:21:30.508694+00:00",
+  "tree": {
+    "name": "Sistemas_Digitales",
+    "type": "folder",
+    "id": "1vU5-3hSL9JsD3ZoeQsIOZPAD4lqZDuwB",
+    "children": [
+      {
+        "name": "IF471_Sistemas_Digitales_(Física)",
+        "type": "folder",
+        "id": "13QYh6mv3v1YT2UMTJIBt-4b3jzVUluPQ",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1EZ5wSHSW_zRiNUy12w4DizVSGX4rWazN",
+            "children": [
+              {
+                "name": "SEMANA_1",
+                "type": "folder",
+                "id": "1LI7mi2rvvEqdEjZP-Z3v-3HjY-4cyte2",
+                "children": [
+                  {
+                    "name": "Formato_del_Informe.docx",
+                    "type": "file",
+                    "id": "1lDkDxIxFVJZrQvZJgbo8tEsx7wwOsUkd",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "147700"
+                  },
+                  {
+                    "name": "Presentación.pdf",
+                    "type": "file",
+                    "id": "1QgFBUJ3ZnlnEiqfDL8TswFqTfEfU7s2w",
+                    "mimeType": "application/pdf",
+                    "size": "120056"
+                  },
+                  {
+                    "name": "Sensores.pdf",
+                    "type": "file",
+                    "id": "13gw69H6cvmsHHHy98Eg-UKPvye-7wt8K",
+                    "mimeType": "application/pdf",
+                    "size": "185626"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_10",
+                "type": "folder",
+                "id": "1NYp539q_i-M1-j9HlpuNETGVSEM9cXP2",
+                "children": [
+                  {
+                    "name": "Arduino_UNO_Entrada_Analógica_-_Salida_PWM.pdf",
+                    "type": "file",
+                    "id": "1O-zSQ6qZKXNI_Kv8foEzipakGj0_2mzZ",
+                    "mimeType": "application/pdf",
+                    "size": "411244"
+                  },
+                  {
+                    "name": "Arduino_UNO_Entrada_y_Salida_Digital.pdf",
+                    "type": "file",
+                    "id": "12d7Fh_chVIp9ypwuwYr4zJ7Dpuuw9csW",
+                    "mimeType": "application/pdf",
+                    "size": "420796"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_11",
+                "type": "folder",
+                "id": "1DcBoagxbuJr68WmeRI2hz3d5QpLGQspt",
+                "children": [
+                  {
+                    "name": "Arduino_UNO_-_Bluetooth_HC06.pdf",
+                    "type": "file",
+                    "id": "1AM8Z_VaDNC4P-khhF2Ou4xx0JWIn-YLC",
+                    "mimeType": "application/pdf",
+                    "size": "328751"
+                  },
+                  {
+                    "name": "Arduino_UNO_Display_LCD_-_I2C.pdf",
+                    "type": "file",
+                    "id": "1Esy-HFZwkBwDhN0zCoOt5pD5z_N7XgU2",
+                    "mimeType": "application/pdf",
+                    "size": "394159"
+                  },
+                  {
+                    "name": "Arduino_UNO_Servo_-_Ultrasonic.pdf",
+                    "type": "file",
+                    "id": "1rm2YEpMLbnE3FR8nYkT1mHA1lkMAfxyO",
+                    "mimeType": "application/pdf",
+                    "size": "335657"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_12",
+                "type": "folder",
+                "id": "1hv7_xTaF34MnH7miP-3WaX5KMcsWTyoJ",
+                "children": [
+                  {
+                    "name": "Aplicaciones_Raspberry_Pi_Pico_W_-_Acelerómetro.pdf",
+                    "type": "file",
+                    "id": "1g4FgRj_i6me6GZ36usup3An_TVxuNL5s",
+                    "mimeType": "application/pdf",
+                    "size": "195322"
+                  },
+                  {
+                    "name": "Introducción_Raspberry_Pi_Pico_W.pdf",
+                    "type": "file",
+                    "id": "1IPENfoBZO3dic2qVirflLNlPtDNqlrwU",
+                    "mimeType": "application/pdf",
+                    "size": "413117"
+                  },
+                  {
+                    "name": "MPU6050.py",
+                    "type": "file",
+                    "id": "1T3iBtjfPo024Uh8CF_ta6fnXx0gO76y_",
+                    "mimeType": "text/x-python",
+                    "size": "2141"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_13",
+                "type": "folder",
+                "id": "1uApAHbI839wj1YH2JLoytKGXUAQ1EJds",
+                "children": [
+                  {
+                    "name": "Conectividad_WiFi_Raspberry_Pi_Pico_W.pdf",
+                    "type": "file",
+                    "id": "1EaK3lKgFn3iHSqxOLeuJSQfp2zfY6B5t",
+                    "mimeType": "application/pdf",
+                    "size": "255502"
+                  },
+                  {
+                    "name": "Gantt_Proyecto_Final.xlsx",
+                    "type": "file",
+                    "id": "1xpwhq3H9ANLYSKeVy0S65NslxXus7-ur",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "10697"
+                  },
+                  {
+                    "name": "PicoW_ServidorWeb.py",
+                    "type": "file",
+                    "id": "1o8MCRhpvV-ip89yfAE5cBZ484kINvuRQ",
+                    "mimeType": "text/x-python",
+                    "size": "2789"
+                  },
+                  {
+                    "name": "Proyecto_Final.pdf",
+                    "type": "file",
+                    "id": "1-aYr6RB-GZJL9qzydA32shgRkQ4Vy5Jy",
+                    "mimeType": "application/pdf",
+                    "size": "98621"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "SEMANA_2",
+                "type": "folder",
+                "id": "1zS5mQd2DTvFTt8xAWG9e-p1OT1FywuPB",
+                "children": [
+                  {
+                    "name": "Compuertas_Lógicas.pdf",
+                    "type": "file",
+                    "id": "1rMe0qIRmkMmBJYVlBIQKFDH-Qn8K7vKF",
+                    "mimeType": "application/pdf",
+                    "size": "354376"
+                  },
+                  {
+                    "name": "Problemas_Para_el_Informe_N°1.pdf",
+                    "type": "file",
+                    "id": "1WmVubRr_06kakKdJJqWYAUNKrhbMmkIZ",
+                    "mimeType": "application/pdf",
+                    "size": "65213"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_3",
+                "type": "folder",
+                "id": "138l_9NCG3pHIfgYVoncHwUS1uwYLuew-",
+                "children": [
+                  {
+                    "name": "Diseño_de_Circuitos_Lógicos.pdf",
+                    "type": "file",
+                    "id": "17wTwyeY5_4jfU9hcGC9uy-d1XDbwoWC9",
+                    "mimeType": "application/pdf",
+                    "size": "236277"
+                  },
+                  {
+                    "name": "El_Sumador.pdf",
+                    "type": "file",
+                    "id": "1U6YDNJjVl3ptBp5uAOftqjWUbvrvjeGY",
+                    "mimeType": "application/pdf",
+                    "size": "115718"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_4",
+                "type": "folder",
+                "id": "1lMLhyUJqBRvufhsLPMt9lRtjMi8-xapQ",
+                "children": [
+                  {
+                    "name": "El_Decodificador.pdf",
+                    "type": "file",
+                    "id": "1ttlABTEWeDsKWMs1EH2Xdwd5Fn8chX_C",
+                    "mimeType": "application/pdf",
+                    "size": "139694"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_5",
+                "type": "folder",
+                "id": "1yqM3GcmW2ksaIG2gGe8GHFltwmBIGW20",
+                "children": [
+                  {
+                    "name": "El_Flip_Flop.pdf",
+                    "type": "file",
+                    "id": "1keSmDKXPUiVUTg3XpGvHvV9C6zE1VwNr",
+                    "mimeType": "application/pdf",
+                    "size": "162327"
+                  },
+                  {
+                    "name": "El_Multiplexor.pdf",
+                    "type": "file",
+                    "id": "1lSnSPddlxkaWM-3MuxESdl3LgPIeZ2HP",
+                    "mimeType": "application/pdf",
+                    "size": "108160"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_6",
+                "type": "folder",
+                "id": "1GWXlvyn7zNOSru8cFumjbZzJuW_MMltP",
+                "children": [
+                  {
+                    "name": "El_Flip_Flop_JK.pdf",
+                    "type": "file",
+                    "id": "17f1cGU-pG-4Dng9KX8BY11q8cHI0eGPg",
+                    "mimeType": "application/pdf",
+                    "size": "189937"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_7",
+                "type": "folder",
+                "id": "1tnlSAt7rOch-2ozbaHMJ1LWM80jVftYw",
+                "children": [
+                  {
+                    "name": "Conversor_Digital_Analógico.pdf",
+                    "type": "file",
+                    "id": "1z3hgRHorxVCateYdtB9m_-bZPK35Z92v",
+                    "mimeType": "application/pdf",
+                    "size": "190216"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_9",
+                "type": "folder",
+                "id": "1HLyCsiuMvAXet8jrpokWIQdNj3OEJnq9",
+                "children": [
+                  {
+                    "name": "Conversor_Analógico_Digital.pdf",
+                    "type": "file",
+                    "id": "17oOKINTP0cUw-HfJeBvkiIXLgMLeqweO",
+                    "mimeType": "application/pdf",
+                    "size": "251684"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "1MRatZ2C7CBu0tHOs74sG4cKAML6A6B0r",
+            "children": [
+              {
+                "name": "2020-II",
+                "type": "folder",
+                "id": "1dnFEfzB09HiJJ6jNwm2nzSSACyLCA9_D",
+                "children": [
+                  {
+                    "name": "PC1_2020-2.pdf",
+                    "type": "file",
+                    "id": "1k3WLj2o6WWyRQPQqehlXXtPjzboPmYlA",
+                    "mimeType": "application/pdf",
+                    "size": "121730"
+                  },
+                  {
+                    "name": "PC2_2020-2.pdf",
+                    "type": "file",
+                    "id": "1HZ-ERpLGqznLP4aJyyxgQebShXMvsLK0",
+                    "mimeType": "application/pdf",
+                    "size": "177654"
+                  },
+                  {
+                    "name": "PC3_2020-2_B.pdf",
+                    "type": "file",
+                    "id": "17Xt6GY9LXatwTdFO3Espb5Sz-DXijqx6",
+                    "mimeType": "application/pdf",
+                    "size": "59128"
+                  },
+                  {
+                    "name": "PC4_2020-2_B.pdf",
+                    "type": "file",
+                    "id": "1i0yWbbvNV9sxcnIFJ939VGt1ISnENOEL",
+                    "mimeType": "application/pdf",
+                    "size": "138265"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "17qQhU6BJe0iP1IqsmmJOwaA55MJUbaD5",
+                "children": [
+                  {
+                    "name": "Práctica_Calificada_N°1_B.pdf",
+                    "type": "file",
+                    "id": "1PHr4Dw2_3wClDoPAIPdE8HHWEYPv_PGU",
+                    "mimeType": "application/pdf",
+                    "size": "125009"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°2_B.pdf",
+                    "type": "file",
+                    "id": "1nPy3zIK2FI2tqFzPK-0QyH7L8XTfWIoZ",
+                    "mimeType": "application/pdf",
+                    "size": "166881"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°3_B.pdf",
+                    "type": "file",
+                    "id": "19rlhRaqiAebun_h4scGBDlZz4XUrGCNW",
+                    "mimeType": "application/pdf",
+                    "size": "121943"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°4_B.pdf",
+                    "type": "file",
+                    "id": "1j96e5Mc4uHmW6K8DCrCKFRb2M0jQEpEm",
+                    "mimeType": "application/pdf",
+                    "size": "81170"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2023-I_(VACIO)",
+                "type": "folder",
+                "id": "1LXdEKRGTLH8uFmtuxlwTZNUWfWBhAaMM",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II_(VACIO)",
+                "type": "folder",
+                "id": "1DvwxvlT-i4HLZdt0LMwqKJN83xItsGUn",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1zoeVD-Ue5W5HeRWU-BP346mc8S5pZAaZ",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1hL8epRkbyWvKoGzerrkMmuyEYpl1CIsk",
+            "children": [
+              {
+                "name": "Floyd,_Buchla_-_Digital_Fundamentals_Tenth_Edition_Instructor_Solution_Manual-Prentice_Hall_(2009).pdf",
+                "type": "file",
+                "id": "1PotC1VUccvrxqgKZtGfX4yOABWN9-zYo",
+                "mimeType": "application/pdf",
+                "size": "12759517"
+              },
+              {
+                "name": "Ronald_Tocci,_Neal_Widmer,_Greg_Moss_-_Digital_Systems_(12th_Edition)-Pearson_(2016).pdf",
+                "type": "file",
+                "id": "1y5BqdfL56bp0wge0GPbrn2QEtgDnRDe8",
+                "mimeType": "application/pdf",
+                "size": "15375469"
+              },
+              {
+                "name": "Thomas_L._Floyd_-_Digital_Fundamentals,_Global_Edition-Pearson_Education_Limited_(2015).pdf",
+                "type": "file",
+                "id": "1ktgzaaxAws7H6H6xO52mgZwYgvqdTDIw",
+                "mimeType": "application/pdf",
+                "size": "58181887"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1z8BbsJYGT672WkyDXm0_ja1dNc3JoYRT",
+            "children": [
+              {
+                "name": "Cronograma_de_Actividades_IF471A.pdf",
+                "type": "file",
+                "id": "16iNjpRXsDGfpnz6ckx70ANLyzHlSls1S",
+                "mimeType": "application/pdf",
+                "size": "136194"
+              },
+              {
+                "name": "Sílabo_Sistemas_Digitales_(IF471).pdf",
+                "type": "file",
+                "id": "16GZHHI6Xv_r6t1y3P3O1F-0MNxXHdnNh",
+                "mimeType": "application/pdf",
+                "size": "89404"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 38
+      },
+      {
+        "name": "IF471_Sistemas_Digitales_(Ing._Física)",
+        "type": "folder",
+        "id": "1laMEoDre-BdHGrMLqzC2Lqax7sRM_Ar4",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1OkK1rM6oTlLjSOK11-rK7qY9GXOmlv-P",
+            "children": [
+              {
+                "name": "SEMANA_1",
+                "type": "folder",
+                "id": "1gQ0IUnDVg9w5yTqgi0io6ugPb6WZB4c_",
+                "children": [
+                  {
+                    "name": "Formato_del_Informe.docx",
+                    "type": "file",
+                    "id": "1-kHbbWcErU7Eb2UHdrcwjUwbEOb5iqSx",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "147700"
+                  },
+                  {
+                    "name": "Presentación.pdf",
+                    "type": "file",
+                    "id": "1m_dvWYYg6DND4zyMpNl4V5SInUrJWNye",
+                    "mimeType": "application/pdf",
+                    "size": "120056"
+                  },
+                  {
+                    "name": "Sensores.pdf",
+                    "type": "file",
+                    "id": "1fs0VSwoIaYTQoBKyFpk9ZQF65I8twTaC",
+                    "mimeType": "application/pdf",
+                    "size": "185626"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_10",
+                "type": "folder",
+                "id": "1DUfZMmCEVh8tWfWLOHrkE937P8mkwsW1",
+                "children": [
+                  {
+                    "name": "Arduino_UNO_Entrada_Analógica_-_Salida_PWM.pdf",
+                    "type": "file",
+                    "id": "1K4hZMH9CuOFcm2QtdiHsuT3y9_kVwpYN",
+                    "mimeType": "application/pdf",
+                    "size": "411244"
+                  },
+                  {
+                    "name": "Arduino_UNO_Entrada_y_Salida_Digital.pdf",
+                    "type": "file",
+                    "id": "19KCoY0FeWAfm8gJeZ3stIR5ITMff4drL",
+                    "mimeType": "application/pdf",
+                    "size": "420796"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_11",
+                "type": "folder",
+                "id": "1j9NoWMNk_e0WlwD3OGxuem_2C9ZZx7Tk",
+                "children": [
+                  {
+                    "name": "Arduino_UNO_-_Bluetooth_HC06.pdf",
+                    "type": "file",
+                    "id": "1i3sI_dkyVeT5j6V3DF696rQmCtol6oST",
+                    "mimeType": "application/pdf",
+                    "size": "328751"
+                  },
+                  {
+                    "name": "Arduino_UNO_Display_LCD_-_I2C.pdf",
+                    "type": "file",
+                    "id": "1vqgA1JynNOWIWgxbTv-tbQQi-ztp6sHh",
+                    "mimeType": "application/pdf",
+                    "size": "394159"
+                  },
+                  {
+                    "name": "Arduino_UNO_Servo_-_Ultrasonic.pdf",
+                    "type": "file",
+                    "id": "1Sz92x5veUF1B2Mc_SmI2-t9TgkZ0QD9B",
+                    "mimeType": "application/pdf",
+                    "size": "335657"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_12",
+                "type": "folder",
+                "id": "1sYIz0E-VUwd8o2CLeLnY3xWzSDyOzDUj",
+                "children": [
+                  {
+                    "name": "Aplicaciones_Raspberry_Pi_Pico_W_-_Acelerómetro.pdf",
+                    "type": "file",
+                    "id": "1lRsPjx2ghneMbBiMF2FcgdxwGXXAamy9",
+                    "mimeType": "application/pdf",
+                    "size": "195322"
+                  },
+                  {
+                    "name": "Introducción_Raspberry_Pi_Pico_W.pdf",
+                    "type": "file",
+                    "id": "1IwosxqiSc38CS7EQJCgn4yWAiaOD34qU",
+                    "mimeType": "application/pdf",
+                    "size": "413117"
+                  },
+                  {
+                    "name": "MPU6050.py",
+                    "type": "file",
+                    "id": "1_hTsAvay68a5iv3PqrMtpfiw64NdtLUf",
+                    "mimeType": "text/x-python",
+                    "size": "2141"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SEMANA_13",
+                "type": "folder",
+                "id": "12lAi8j6EyzX8IS_5_-mkXlu6DQQukzO5",
+                "children": [
+                  {
+                    "name": "Conectividad_WiFi_Raspberry_Pi_Pico_W.pdf",
+                    "type": "file",
+                    "id": "1af9tH_GLO2LljHCdQqSmotqUtJGMBiZf",
+                    "mimeType": "application/pdf",
+                    "size": "255502"
+                  },
+                  {
+                    "name": "Gantt_Proyecto_Final.xlsx",
+                    "type": "file",
+                    "id": "1MhcLMncB7_O6hXOC1aeOjYIASFI1fv6e",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "10697"
+                  },
+                  {
+                    "name": "PicoW_ServidorWeb.py",
+                    "type": "file",
+                    "id": "1tdYBLsgB0QCkC3dsrw-ibFLgOdMJS0mZ",
+                    "mimeType": "text/x-python",
+                    "size": "2789"
+                  },
+                  {
+                    "name": "Proyecto_Final.pdf",
+                    "type": "file",
+                    "id": "1jzFs2YDhYl_PCIoBvlxVU0ZAqGiBWYIs",
+                    "mimeType": "application/pdf",
+                    "size": "98621"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "SEMANA_2",
+                "type": "folder",
+                "id": "1V5i37yggPyysd91liaXeqMxyPT07m6m0",
+                "children": [
+                  {
+                    "name": "Compuertas_Lógicas.pdf",
+                    "type": "file",
+                    "id": "1XY1eM4NowN09jfNGmk9qhLr_2pPc7W0W",
+                    "mimeType": "application/pdf",
+                    "size": "354376"
+                  },
+                  {
+                    "name": "Problemas_Para_el_Informe_N°1.pdf",
+                    "type": "file",
+                    "id": "1TyJC6oDKxML1W6o08cfun8ORtxhwhn4c",
+                    "mimeType": "application/pdf",
+                    "size": "65213"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_3",
+                "type": "folder",
+                "id": "1oIzOa_T1uyOSKKodaTMXDxokUrgJHukU",
+                "children": [
+                  {
+                    "name": "Diseño_de_Circuitos_Lógicos.pdf",
+                    "type": "file",
+                    "id": "1ldTBBOdL0Bkj225XMrVg3lhXpsZB7TfL",
+                    "mimeType": "application/pdf",
+                    "size": "236277"
+                  },
+                  {
+                    "name": "El_Sumador.pdf",
+                    "type": "file",
+                    "id": "1SsfQGAAwylli0mDVPBUu1Ssx52hbRVvH",
+                    "mimeType": "application/pdf",
+                    "size": "115718"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_4",
+                "type": "folder",
+                "id": "14-WjdvmTol9_Hro9GaoRwwcedShtZf_F",
+                "children": [
+                  {
+                    "name": "El_Decodificador.pdf",
+                    "type": "file",
+                    "id": "1iAW42mSB3aoAWoAEcUE-i4Crpnv4V5yZ",
+                    "mimeType": "application/pdf",
+                    "size": "139694"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_5",
+                "type": "folder",
+                "id": "1zeJpS_b9IFLBRXUFyK210T-UaDY0_5YX",
+                "children": [
+                  {
+                    "name": "El_Flip_Flop.pdf",
+                    "type": "file",
+                    "id": "1Aj7_ixEnpt-7nQfCDt094sHuC5bHhmng",
+                    "mimeType": "application/pdf",
+                    "size": "162327"
+                  },
+                  {
+                    "name": "El_Multiplexor.pdf",
+                    "type": "file",
+                    "id": "13jHNyrJN5zceWVN2TnDGZB43G0bM-nY1",
+                    "mimeType": "application/pdf",
+                    "size": "108160"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_6",
+                "type": "folder",
+                "id": "1roOrZFuAj7zVatLvKlpdxMFJ3y6xQsur",
+                "children": [
+                  {
+                    "name": "El_Flip_Flop_JK.pdf",
+                    "type": "file",
+                    "id": "1DqqgpMUrHqf7fhnbIe5RPRagWS8ohkgd",
+                    "mimeType": "application/pdf",
+                    "size": "189937"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_7",
+                "type": "folder",
+                "id": "1-OtBYeUNzSPeE7pMk6ayRHIZ_gqUsWob",
+                "children": [
+                  {
+                    "name": "Conversor_Digital_Analógico.pdf",
+                    "type": "file",
+                    "id": "13XmtBbnwL9oAHFGPeujtR8xHGWuQU3FG",
+                    "mimeType": "application/pdf",
+                    "size": "190216"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SEMANA_9",
+                "type": "folder",
+                "id": "1M4Ef7dJ3tG9KJYyZOktSVC2mXzeY4XmD",
+                "children": [
+                  {
+                    "name": "Conversor_Analógico_Digital.pdf",
+                    "type": "file",
+                    "id": "1Beixs5kpjAUmmw6cIvjSH4ofFBdC3fNM",
+                    "mimeType": "application/pdf",
+                    "size": "251684"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "1wq7jO3SIDucTqQhIvfMReVwkpOSOFy8G",
+            "children": [
+              {
+                "name": "2020-II",
+                "type": "folder",
+                "id": "1t-Hvma6QLqTtuCLFF3pzM1PJL5aWqeOD",
+                "children": [
+                  {
+                    "name": "PC1_2020-2.pdf",
+                    "type": "file",
+                    "id": "1BILgNhNeD0cwjTZIExbzAt1B60e2UG6E",
+                    "mimeType": "application/pdf",
+                    "size": "121730"
+                  },
+                  {
+                    "name": "PC2_2020-2.pdf",
+                    "type": "file",
+                    "id": "1aYbLECd7XwKvIN1j50SL6vPWGpzelIB4",
+                    "mimeType": "application/pdf",
+                    "size": "177654"
+                  },
+                  {
+                    "name": "PC3_2020-2_B.pdf",
+                    "type": "file",
+                    "id": "1M38Q0qmXHUSjaLmYmEVUqj9I4LfW1TWa",
+                    "mimeType": "application/pdf",
+                    "size": "59128"
+                  },
+                  {
+                    "name": "PC4_2020-2_B.pdf",
+                    "type": "file",
+                    "id": "1AU9kGsUeLxqKA31N7P2kHiEC45yGGP42",
+                    "mimeType": "application/pdf",
+                    "size": "138265"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1Db_TGFkK_E2v_27D5QolTGzrmQdQNlXM",
+                "children": [
+                  {
+                    "name": "Práctica_Calificada_N°1_B.pdf",
+                    "type": "file",
+                    "id": "1k2DQ7eBnflfMNvfN6xflCPIA3QdFMyjO",
+                    "mimeType": "application/pdf",
+                    "size": "125009"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°2_B.pdf",
+                    "type": "file",
+                    "id": "1lN8GfXVl4ewrqei2dq5Vhiw1psjo926W",
+                    "mimeType": "application/pdf",
+                    "size": "166881"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°3_B.pdf",
+                    "type": "file",
+                    "id": "1l3SUwDiljjbhEVxbfnbhbxuZC1AJMFcB",
+                    "mimeType": "application/pdf",
+                    "size": "121943"
+                  },
+                  {
+                    "name": "Práctica_Calificada_N°4_B.pdf",
+                    "type": "file",
+                    "id": "1b_yxjcOwtXJSb3fFBjc6mXtrDQcDwIed",
+                    "mimeType": "application/pdf",
+                    "size": "81170"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2023-I_(VACIO)",
+                "type": "folder",
+                "id": "1X7bwMdC36UnpV83pXFvi9_s_u__f8IYJ",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II_(VACIO)",
+                "type": "folder",
+                "id": "1-s6LtXp1JIKw34YWCf104UkQ_h5a8Jku",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1F87pd7TSJTSosHIA_9Ip_TUUuSJ-_5As",
+            "children": [
+              {
+                "name": "Floyd,_Buchla_-_Digital_Fundamentals_Tenth_Edition_Instructor_Solution_Manual-Prentice_Hall_(2009).pdf",
+                "type": "file",
+                "id": "18wc1O1l8ISBoQDFwp54JtqP_-gp65uuk",
+                "mimeType": "application/pdf",
+                "size": "12759517"
+              },
+              {
+                "name": "Ronald_Tocci,_Neal_Widmer,_Greg_Moss_-_Digital_Systems_(12th_Edition)-Pearson_(2016).pdf",
+                "type": "file",
+                "id": "1cohJnKaUHT07vTu3cD8a2uWGXA2J1t1o",
+                "mimeType": "application/pdf",
+                "size": "15375469"
+              },
+              {
+                "name": "Thomas_L._Floyd_-_Digital_Fundamentals,_Global_Edition-Pearson_Education_Limited_(2015).pdf",
+                "type": "file",
+                "id": "1_QZGM8AThJM4LFjQTFuuwtiZUpCTz6nh",
+                "mimeType": "application/pdf",
+                "size": "58181887"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Wo6knWm2hpWgCuw41PH_wdUv_M-rP-ZH",
+            "children": [
+              {
+                "name": "Cronograma_de_Actividades_IF471A.pdf",
+                "type": "file",
+                "id": "1p3SyOTtRQafcuAawldBk66dDqPSfvNQl",
+                "mimeType": "application/pdf",
+                "size": "136194"
+              },
+              {
+                "name": "Sílabo_Sistemas_Digitales_(IF471).pdf",
+                "type": "file",
+                "id": "1_DDu9HirfN28JdWAd7QGR9Dp-Se3ftBX",
+                "mimeType": "application/pdf",
+                "size": "89404"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 38
+      }
+    ],
+    "total_files": 76
+  }
+}

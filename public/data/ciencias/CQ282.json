@@ -1,0 +1,188 @@
+{
+  "course_id": "CQ282",
+  "course_name": "Química_Analítica",
+  "id": "1No7vqbUf_rpwJ0pflmLTv6WSHyHkDsUa",
+  "scanned_at": "2026-12-19T23:45:45.553323+00:00",
+  "tree": {
+    "name": "Química_Analítica",
+    "type": "folder",
+    "id": "1No7vqbUf_rpwJ0pflmLTv6WSHyHkDsUa",
+    "children": [
+      {
+        "name": "CQ282_Química_Analítica",
+        "type": "folder",
+        "id": "1wL1JJ-_NU37TekQYTHbVw-EC1uN_8fiE",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1y3j7TehwHZWqJuP-4DXSGXkaDxjDdN3E",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "12xrnrFWRvBZQrUVLrq5_VNRlBxf7oZys",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1qPGOL7gRxhuuRuRccBHRBieqdoAtCJKm",
+                "children": [
+                  {
+                    "name": "CQ282-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "1ung_tCRtHvbCFXiyYwnd_9Mc4b3MgbCn",
+                    "mimeType": "application/pdf",
+                    "size": "83408"
+                  },
+                  {
+                    "name": "CQ282-PC2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1WIMVzKJN3byhe5gLWnHRy0bFdknpycZC",
+                    "mimeType": "application/pdf",
+                    "size": "103752"
+                  },
+                  {
+                    "name": "CQ282-PC3-2021-2.pdf",
+                    "type": "file",
+                    "id": "13f8WHkYemVDv58GC7K25-kCaUirGGc9N",
+                    "mimeType": "application/pdf",
+                    "size": "74727"
+                  },
+                  {
+                    "name": "CQ282-PC4-2021-2.pdf",
+                    "type": "file",
+                    "id": "1mtTS77v-iuukBO0aW7eGwZwXgFuZgGlS",
+                    "mimeType": "application/pdf",
+                    "size": "194506"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2022-2",
+                "type": "folder",
+                "id": "1qlBusihOSi6zcXxL1jKTQhJRDjMAbsPl",
+                "children": [
+                  {
+                    "name": "Quimica_Analitica_FINAL.pdf",
+                    "type": "file",
+                    "id": "1Kg9O8oSXvCGonSj5cW_attl7Q9Spc99F",
+                    "mimeType": "application/pdf",
+                    "size": "373189"
+                  },
+                  {
+                    "name": "Quimica_Analitica_PC1.pdf",
+                    "type": "file",
+                    "id": "1Jkbyb7khysOtHVZrQwXzq3Nady9dBwqb",
+                    "mimeType": "application/pdf",
+                    "size": "607133"
+                  },
+                  {
+                    "name": "Quimica_Analitica_PC2.pdf",
+                    "type": "file",
+                    "id": "1iZpGt4ypeXF_gZi5MiIGvF1t139YzW3i",
+                    "mimeType": "application/pdf",
+                    "size": "977861"
+                  },
+                  {
+                    "name": "Quimica_Analitica_PC4.pdf",
+                    "type": "file",
+                    "id": "16MFnT_fdKkyW-KV90pwm6Vx0mq64I8pU",
+                    "mimeType": "application/pdf",
+                    "size": "363707"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1BTH3mF6XHzUbzqs0T-KH1dvdyDJGpzXv",
+                "children": [
+                  {
+                    "name": "Ex_Final_CQ2E2_2023-1.docx",
+                    "type": "file",
+                    "id": "18tFHxAmnSEHDQBFBao-GyhgPE5CZoEZ4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "15914"
+                  },
+                  {
+                    "name": "Ex_Parcial_CQ2E2_2023-1.docx",
+                    "type": "file",
+                    "id": "1xix9jKqLcqUODhtfa6_eBcaQRVpygBiz",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "15360"
+                  },
+                  {
+                    "name": "PC_1.pdf",
+                    "type": "file",
+                    "id": "1u8LS0yVKE0RBxeffaMhkvb8rvYKUyRti",
+                    "mimeType": "application/pdf",
+                    "size": "883134"
+                  },
+                  {
+                    "name": "PC_2.pdf",
+                    "type": "file",
+                    "id": "1ao-fWiaAUt6-RuqZNbrUr9xp56nus0Tz",
+                    "mimeType": "application/pdf",
+                    "size": "968008"
+                  },
+                  {
+                    "name": "PC_3.pdf",
+                    "type": "file",
+                    "id": "1pxxIPn_nw49sVH77IJkfJ21uxZKttWlI",
+                    "mimeType": "application/pdf",
+                    "size": "922397"
+                  },
+                  {
+                    "name": "PC_4.pdf",
+                    "type": "file",
+                    "id": "1CyD7WyoCO4hHRfNHvXD0yxK8OLHF8y_z",
+                    "mimeType": "application/pdf",
+                    "size": "1361865"
+                  },
+                  {
+                    "name": "Solucionario_Ex_Final_CQ2E2.docx",
+                    "type": "file",
+                    "id": "1HzVQidZY0DQFGyJLSncCEhHyscL2XFu4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16917"
+                  },
+                  {
+                    "name": "Solucionario_Ex_Parcial_CQ2E2_2023-1_(2).docx",
+                    "type": "file",
+                    "id": "1luo3zbJAfTXbYv0eNt740fDyVw58U9st",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "195905"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1PKUKdDTUKy_XDte5e2rI_pEgEmHDJ6vy",
+            "children": [
+              {
+                "name": "QUÍMICA_ANALÍTICA.pdf",
+                "type": "file",
+                "id": "1MjISUvTZH_EWXJiyg3oFb08Tc8kUx6dl",
+                "mimeType": "application/pdf",
+                "size": "136539"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 17
+      }
+    ],
+    "total_files": 17
+  }
+}

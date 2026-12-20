@@ -1,0 +1,151 @@
+{
+  "course_id": "CC422",
+  "course_name": "Infraestructura_de_Computación",
+  "id": "1OI-AW4aM3Lz04oDMWnhTIvJ16QJR8Y2p",
+  "scanned_at": "2026-12-19T23:51:49.834651+00:00",
+  "tree": {
+    "name": "Infraestructura_de_Computación",
+    "type": "folder",
+    "id": "1OI-AW4aM3Lz04oDMWnhTIvJ16QJR8Y2p",
+    "children": [
+      {
+        "name": "CC422_Infraestructura_de_Computación",
+        "type": "folder",
+        "id": "1-BU49QivRgp6a0L1k82S6RBSOnwbVBrD",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1AlFA-lNH77OtYPZlCPlexYXUYEtFw1qA",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1titfbUUssB6shQPMskPPIe0EAxNepBiR",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1Eo8dZXY534hEJbP0YZof1mgnNkzTDvrP",
+                "children": [
+                  {
+                    "name": "ex2.pdf",
+                    "type": "file",
+                    "id": "1OClNZ2Cs_PTNeF8oauqtcfykf4AJntmd",
+                    "mimeType": "application/pdf",
+                    "size": "40702"
+                  },
+                  {
+                    "name": "ex2b.pdf",
+                    "type": "file",
+                    "id": "1c9-KmdKaNAoM6IBo0U1P3qfy4Clw77lD",
+                    "mimeType": "application/pdf",
+                    "size": "41170"
+                  },
+                  {
+                    "name": "pc1.pdf",
+                    "type": "file",
+                    "id": "1WfEI48TnbT10FhCavwUkbR216F4AvZ4l",
+                    "mimeType": "application/pdf",
+                    "size": "45493"
+                  },
+                  {
+                    "name": "pc1b.pdf",
+                    "type": "file",
+                    "id": "1gPSe7G-yyWfC0GKl3HYNKudGEpPylfnh",
+                    "mimeType": "application/pdf",
+                    "size": "47988"
+                  },
+                  {
+                    "name": "pc2.pdf",
+                    "type": "file",
+                    "id": "1Cg-A93kKSvCYh3KWmrpCumVFav7eVaQ0",
+                    "mimeType": "application/pdf",
+                    "size": "46889"
+                  },
+                  {
+                    "name": "pc2b.pdf",
+                    "type": "file",
+                    "id": "1x9i0VEvF941zQ2YRZQgtW0u92Wr7MRIL",
+                    "mimeType": "application/pdf",
+                    "size": "37971"
+                  },
+                  {
+                    "name": "pc3.pdf",
+                    "type": "file",
+                    "id": "1Z4an_5VxLDp9DQh3WY883PUqHEgi3o3U",
+                    "mimeType": "application/pdf",
+                    "size": "43935"
+                  },
+                  {
+                    "name": "pc3b.pdf",
+                    "type": "file",
+                    "id": "1cSrqJAMIBC16okE6DzNCYfEVpkG69qY3",
+                    "mimeType": "application/pdf",
+                    "size": "37265"
+                  },
+                  {
+                    "name": "pc4.pdf",
+                    "type": "file",
+                    "id": "1BOH4PlQxTqOj6_83c2ChRa1FYng2QHSU",
+                    "mimeType": "application/pdf",
+                    "size": "48196"
+                  },
+                  {
+                    "name": "pc4b.pdf",
+                    "type": "file",
+                    "id": "14v8MS3q1ZbDhbLmiG59bowo8cbzogybk",
+                    "mimeType": "application/pdf",
+                    "size": "110520"
+                  },
+                  {
+                    "name": "pc5.pdf",
+                    "type": "file",
+                    "id": "1BbT5Xjv7-uw7UcJxgB4QeBQ0s6enEcLM",
+                    "mimeType": "application/pdf",
+                    "size": "45320"
+                  },
+                  {
+                    "name": "pc5b.pdf",
+                    "type": "file",
+                    "id": "1cKZzvHRdbxb3iRyeJdKdJLa18KTydsJY",
+                    "mimeType": "application/pdf",
+                    "size": "44073"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1zivWPMGAHumgID80R6QWorbnqcvgkSuf",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1y0sttb-IJr4ZUEaf_4a5dDWfRANF0Bzz",
+            "children": [
+              {
+                "name": "CC422_Infraestructura_de_Computacion.pdf",
+                "type": "file",
+                "id": "1TWlyyTZGePX4SG6Ex4UoVoFcL5ULShPF",
+                "mimeType": "application/pdf",
+                "size": "146964"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 13
+      }
+    ],
+    "total_files": 13
+  }
+}

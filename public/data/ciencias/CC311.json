@@ -1,0 +1,241 @@
+{
+  "course_id": "CC311",
+  "course_name": "Computación_Centrada_en_Redes",
+  "id": "1bOKwPI2vu2RgmYvwCh0nq5xU8A4E4WRJ",
+  "scanned_at": "2026-12-19T23:49:13.643663+00:00",
+  "tree": {
+    "name": "Computación_Centrada_en_Redes",
+    "type": "folder",
+    "id": "1bOKwPI2vu2RgmYvwCh0nq5xU8A4E4WRJ",
+    "children": [
+      {
+        "name": "CC311_Computación_Centrada_en_Redes",
+        "type": "folder",
+        "id": "1-1hUoI1HqmO2erv8BkWxalPcL4CoUezQ",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1VZWb8ys1v3V8Tih6LIrA0kvHXLBzsz27",
+            "children": [
+              {
+                "name": "01-CC311_COMMUNICATION_AND_NETWORKING.pdf",
+                "type": "file",
+                "id": "1q6uS0FUyWv2XMK_2rAbjESNfyqu-8UdI",
+                "mimeType": "application/pdf",
+                "size": "3459018"
+              },
+              {
+                "name": "02-CC311_THE_WEB_AS_AN_EXAMPLE_OF_CLIENT-SERVER_COMPUTING.pdf",
+                "type": "file",
+                "id": "1w0CGesOXy5k9_ESBO_2BatyLvTCDZEpU",
+                "mimeType": "application/pdf",
+                "size": "1234172"
+              },
+              {
+                "name": "03-CC311_WEB_APPLICATION_CREATION.pdf",
+                "type": "file",
+                "id": "1VZdtMP5XweBDYUXcjHaVvET5ISbdWW05",
+                "mimeType": "application/pdf",
+                "size": "976388"
+              },
+              {
+                "name": "04-CC311_NETWORK_SECURITY_FUNDAMENTALS.pdf",
+                "type": "file",
+                "id": "110noow0JNSypROmn-zrBVVH2KWMQl7S5",
+                "mimeType": "application/pdf",
+                "size": "1186626"
+              },
+              {
+                "name": "05-CC311_PUBLIC_KEY_INFRASTRUCTURE.pdf",
+                "type": "file",
+                "id": "1l7vLxqKAShtugZdByHyB8Au-TlqnAHIs",
+                "mimeType": "application/pdf",
+                "size": "1123217"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "12qe2MGhJWFkIm2-aaB8IFZ03ApJNpkU6",
+            "children": [
+              {
+                "name": "2021-1",
+                "type": "folder",
+                "id": "12w1OrAZCrhvSS9kZjUjzktXGYOMGY9UK",
+                "children": [
+                  {
+                    "name": "Final.pdf",
+                    "type": "file",
+                    "id": "1ZDVv0Eir1Z_VCpLDomJulCxREU5r6xS-",
+                    "mimeType": "application/pdf",
+                    "size": "681734"
+                  },
+                  {
+                    "name": "PC4.pdf",
+                    "type": "file",
+                    "id": "1-EOBY2hDeK8eYDHn3L7MaDjHQE6lXKsa",
+                    "mimeType": "application/pdf",
+                    "size": "695949"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2022-1",
+                "type": "folder",
+                "id": "1ryEbshawumAk5Wk-61XzommkNMAC7DN9",
+                "children": [
+                  {
+                    "name": "PC4.pdf",
+                    "type": "file",
+                    "id": "1NyLPo5D3xIxznVgViFC6RPzLUgF22hYQ",
+                    "mimeType": "application/pdf",
+                    "size": "694194"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1d1CVhWQr-bCZm88JRsT3byOM13Qn9zk_",
+                "children": [
+                  {
+                    "name": "2022-II_EF.pdf",
+                    "type": "file",
+                    "id": "1ERP9MXXYklWeFM6y1ldGw6P2zPx14JAX",
+                    "mimeType": "application/pdf",
+                    "size": "75630"
+                  },
+                  {
+                    "name": "2022-II_EP.pdf",
+                    "type": "file",
+                    "id": "1IA7jhroTBEig89NN82MdEh23HDjngNey",
+                    "mimeType": "application/pdf",
+                    "size": "50385"
+                  },
+                  {
+                    "name": "2022-II_ES.pdf",
+                    "type": "file",
+                    "id": "1QNVAhqgJFoYPYFBVOZ7-k8IDGt1UnTQ2",
+                    "mimeType": "application/pdf",
+                    "size": "81395"
+                  },
+                  {
+                    "name": "PC4.pdf",
+                    "type": "file",
+                    "id": "1InlKmrybbvPUy_maxyqQeEWiuSN_GXsj",
+                    "mimeType": "application/pdf",
+                    "size": "695949"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2023-2",
+                "type": "folder",
+                "id": "1rceuIL5kXU37zKk938RjG831cz_8Jd0A",
+                "children": [
+                  {
+                    "name": "PC1.pdf",
+                    "type": "file",
+                    "id": "18Oyk1J3v1af1gzW36QOApSdmdP9Ct_Ae",
+                    "mimeType": "application/pdf",
+                    "size": "311738"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1svJ_PeRgH9DQGOXGjwM_YMBj0xIMoQ1z",
+                "children": [
+                  {
+                    "name": "2023-I_EF.pdf",
+                    "type": "file",
+                    "id": "12tmz7MSxhuiyuHCeJEvfG-PRvgFCKX4P",
+                    "mimeType": "application/pdf",
+                    "size": "62826"
+                  },
+                  {
+                    "name": "2023-I_EP.pdf",
+                    "type": "file",
+                    "id": "1Gow-TJFjHacLqMu1VmuY9LnstbYVu-Wj",
+                    "mimeType": "application/pdf",
+                    "size": "80299"
+                  },
+                  {
+                    "name": "PC3.pdf",
+                    "type": "file",
+                    "id": "1rv8qu_qygS6mGqIQwf_aFN9MC4kcbz1n",
+                    "mimeType": "application/pdf",
+                    "size": "524582"
+                  },
+                  {
+                    "name": "PC4_.pdf",
+                    "type": "file",
+                    "id": "1dKm-CtcLswrfy0nbrynJxyPpiyWAGifD",
+                    "mimeType": "application/pdf",
+                    "size": "831427"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2025-II",
+                "type": "folder",
+                "id": "17Fewyd_D9gfcch21FSTWhovvxh_KLo1I",
+                "children": [
+                  {
+                    "name": "CC311_EXAMEN_FINAL_252.pdf",
+                    "type": "file",
+                    "id": "1eZlkSGTv66oVJbxAAIXMSqzJvWj8qz4H",
+                    "mimeType": "application/pdf",
+                    "size": "49912"
+                  },
+                  {
+                    "name": "CC311_EXAMEN_PARCIAL_252.pdf",
+                    "type": "file",
+                    "id": "19u522rdNS1AevOchx6jHPBbv_uHrCmqc",
+                    "mimeType": "application/pdf",
+                    "size": "51019"
+                  },
+                  {
+                    "name": "CC311_EXAMEN_SUSTITUTORIO_252.pdf",
+                    "type": "file",
+                    "id": "16ul2Xbwxc_TiPb9f4nfsDWBZHROa1PDq",
+                    "mimeType": "application/pdf",
+                    "size": "53409"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 15
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1RU4i6XdE54G4IGJlwY5aWD6yJqD8wvji",
+            "children": [
+              {
+                "name": "CC311_Computación_Centrada_en_Redes.pdf",
+                "type": "file",
+                "id": "1PYJjP66Fa326sIMRdSIxQ4MykxUnGZmQ",
+                "mimeType": "application/pdf",
+                "size": "148966"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 21
+      }
+    ],
+    "total_files": 21
+  }
+}

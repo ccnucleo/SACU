@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ431",
+  "course_name": "Química_y_Gestión_Ambiental",
+  "id": "1psKPlXL5BrfUyJ1OCNZTAgD4cv7c8yqP",
+  "scanned_at": "2026-12-19T23:46:33.079851+00:00",
+  "tree": {
+    "name": "Química_y_Gestión_Ambiental",
+    "type": "folder",
+    "id": "1psKPlXL5BrfUyJ1OCNZTAgD4cv7c8yqP",
+    "children": [
+      {
+        "name": "CQ431_Química_y_Gestión_Ambiental",
+        "type": "folder",
+        "id": "1kUFzDB2HVrUKgw9OdYWZJ_bWslfvxmKM",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1zkbFccHhDGq53sB1lCGClnTqpbblgR4V",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1mJPeN4eAOdkKho43UEfZjyBrw0j47bbB",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1oBe8cxZkPbCYcwsR55m86KwuglcpLS0n",
+            "children": [
+              {
+                "name": "QUÍMICA_Y_GESTIÓN_AMBIENTAL.pdf",
+                "type": "file",
+                "id": "1Tar-ZRAgP5utULtZIA3a73_965mVROsJ",
+                "mimeType": "application/pdf",
+                "size": "333715"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

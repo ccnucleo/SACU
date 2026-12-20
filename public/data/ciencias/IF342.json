@@ -1,0 +1,66 @@
+{
+  "course_id": "IF342",
+  "course_name": "Procesamiento_de_Señales_y_Datos",
+  "id": "1z4JSTDBSSZXOONE1iX4Trknd38ShcpqX",
+  "scanned_at": "2026-12-20T00:17:39.662149+00:00",
+  "tree": {
+    "name": "Procesamiento_de_Señales_y_Datos",
+    "type": "folder",
+    "id": "1z4JSTDBSSZXOONE1iX4Trknd38ShcpqX",
+    "children": [
+      {
+        "name": "IF342_Procesamiento_de_Señales_y_Datos",
+        "type": "folder",
+        "id": "16Eulj2TE2H5iPZc5axlCubd8Fb7OnqNu",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "11IiMm6lJAkpXtwgtNhrH7FDIBXDIq0jn",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1CXV8iciQZSaTDz-9AKe88HhwuBCSNz3M",
+            "children": [
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1Bais_W0okWJeP8Cxjvwc3Icqzj41tMez",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1FlhPWzMWnVe2h4Q9TO0b2JwTYWkKxoD-",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1WgAkzMiZd1-HXFayYC379bTPTb6yfeMk",
+            "children": [
+              {
+                "name": "PROCESAMIENTO_DE_SEÑALES_Y_DATOS.pdf",
+                "type": "file",
+                "id": "1LAHqX5jtDXT3POvJqaEwyKWBJgCv8wpP",
+                "mimeType": "application/pdf",
+                "size": "287641"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "course_id": "CF4E2",
+  "course_name": "Laboratorio_de_Física_Avanzada",
+  "id": "1JEPxew7RI68RJJ7qTEhdf5v_VEhwKD9v",
+  "scanned_at": "2026-12-20T00:03:04.294461+00:00",
+  "tree": {
+    "name": "Laboratorio_de_Física_Avanzada",
+    "type": "folder",
+    "id": "1JEPxew7RI68RJJ7qTEhdf5v_VEhwKD9v",
+    "children": [
+      {
+        "name": "CF4E2_Laboratorio_de_Física_Avanzada",
+        "type": "folder",
+        "id": "1h4wOczmskToDLIHArZO173JYR0E0MI7g",
+        "children": [
+          {
+            "name": "Guías_de_Laboratorio",
+            "type": "folder",
+            "id": "1KCEPZ6cQm5LgOxgBYp1R4jUC4sqLmMSr",
+            "children": [
+              {
+                "name": "Difraccion_de_electrones_(3).pdf",
+                "type": "file",
+                "id": "1BCPrgmzvxSfGlvGRxLByZs3Brkdt3Qs5",
+                "mimeType": "application/pdf",
+                "size": "844509"
+              },
+              {
+                "name": "Efecto_Hall.pdf",
+                "type": "file",
+                "id": "1Lsr_EKioBG-c1jtFfvEvVqnpzUueuf0k",
+                "mimeType": "application/pdf",
+                "size": "1147653"
+              },
+              {
+                "name": "Estructura_Fina_(1).pdf",
+                "type": "file",
+                "id": "1gsW7x6QQjlr-wwpBJURc8E_syZlweUmE",
+                "mimeType": "application/pdf",
+                "size": "3231610"
+              },
+              {
+                "name": "EXPERIMENTO_DIFRACCIÓN_DE_RX(7)(1).pdf",
+                "type": "file",
+                "id": "1A6oZeW3zdj5XVAmbWCqaUzCrsz2Mkwzu",
+                "mimeType": "application/pdf",
+                "size": "62364"
+              },
+              {
+                "name": "EXPERIMENTO_ESPECTROSCOPIA_OPTICA_DE_TIERRAS_RARAS_(1).docx",
+                "type": "file",
+                "id": "12CXh8NXxmj7OEMBiFWaOOiOWh5gD3qbz",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "41820"
+              },
+              {
+                "name": "Guia_de_Lab_-_Efecto_Kerr-_18-09-24_(1).pdf",
+                "type": "file",
+                "id": "111jn0msJmf5fKhde0PiFJvUEPpmjnijz",
+                "mimeType": "application/pdf",
+                "size": "427726"
+              },
+              {
+                "name": "Guia_Lab._LASER_He-Ne_Alunnos_(1).pdf",
+                "type": "file",
+                "id": "14kOJ75RgsBTqpXUmhkrTWfxSr_GxEnwK",
+                "mimeType": "application/pdf",
+                "size": "66779558"
+              },
+              {
+                "name": "Guía_para_el_Profesor-_Efecto_Zeeman_V3_(1).pdf",
+                "type": "file",
+                "id": "1JAXAFu5e0EAQ-dTd8vaoJm95eo3MX7Mm",
+                "mimeType": "application/pdf",
+                "size": "508662"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "1zgbnyAU2-QNBKT-DMiqodRMa9EruR9pH",
+            "children": [
+              {
+                "name": "Laboratorio_de_Física_Avanzada.pdf",
+                "type": "file",
+                "id": "1vg4jOaerCAjzBX1UkIsOYyrlfaLdceAK",
+                "mimeType": "application/pdf",
+                "size": "164420"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 9
+      }
+    ],
+    "total_files": 9
+  }
+}

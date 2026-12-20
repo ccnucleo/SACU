@@ -1,0 +1,658 @@
+{
+  "course_id": "CM2F1",
+  "course_name": "Programación_Estructurada",
+  "id": "14B4d0zdRLv5GqRgXsiajjugs8b0Yawus",
+  "scanned_at": "2026-12-19T23:40:01.948941+00:00",
+  "tree": {
+    "name": "Programación_Estructurada",
+    "type": "folder",
+    "id": "14B4d0zdRLv5GqRgXsiajjugs8b0Yawus",
+    "children": [
+      {
+        "name": "CM2F1_Programación_Estructurada",
+        "type": "folder",
+        "id": "1ej3wqPjuSkEfmlQnH66mmRNXGjz_BQYG",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1fKxdAhOVAAuZPDOaZPJYd0lGgX2cL0-h",
+            "children": [
+              {
+                "name": "Semana1.pdf",
+                "type": "file",
+                "id": "1Ds_cLCrHhvViwQJ4k33I5d3E6Md6cSOt",
+                "mimeType": "application/pdf",
+                "size": "3537263"
+              },
+              {
+                "name": "Semana10.pdf",
+                "type": "file",
+                "id": "1SaT9mLtiaoA9r-y-xC9r_GNamumqYw1t",
+                "mimeType": "application/pdf",
+                "size": "3335779"
+              },
+              {
+                "name": "Semana11.pdf",
+                "type": "file",
+                "id": "1NOScCnfXFRO6DPIGouZdOup5c9swh9XG",
+                "mimeType": "application/pdf",
+                "size": "3402251"
+              },
+              {
+                "name": "Semana12.pdf",
+                "type": "file",
+                "id": "1lMU87qRIgym3xZtgFZZBudqgBMrlHWUl",
+                "mimeType": "application/pdf",
+                "size": "3789425"
+              },
+              {
+                "name": "Semana13.pdf",
+                "type": "file",
+                "id": "1tRv9tgbVawcpIwX4_I_Y7RkaG8LIcMOv",
+                "mimeType": "application/pdf",
+                "size": "3781950"
+              },
+              {
+                "name": "Semana14.pdf",
+                "type": "file",
+                "id": "16MZO_qsnhHV7RBCTcbEKtUipav6DAeOe",
+                "mimeType": "application/pdf",
+                "size": "3402027"
+              },
+              {
+                "name": "Semana15.pdf",
+                "type": "file",
+                "id": "19f5K3eRN0J4B_vUOjAkhZn9XMf21mIi9",
+                "mimeType": "application/pdf",
+                "size": "3557990"
+              },
+              {
+                "name": "Semana2.pdf",
+                "type": "file",
+                "id": "1ekj0Wnhcaghlx4woMajSM5EJHxbMAFt5",
+                "mimeType": "application/pdf",
+                "size": "3439493"
+              },
+              {
+                "name": "Semana3.pdf",
+                "type": "file",
+                "id": "15FfgN8aP4qRbG6BHhUWp9_RpxjYLuSV5",
+                "mimeType": "application/pdf",
+                "size": "3376020"
+              },
+              {
+                "name": "Semana4.pdf",
+                "type": "file",
+                "id": "1UMrzXj2h_p6A5UWsKKBdWiChN7QOwrCC",
+                "mimeType": "application/pdf",
+                "size": "3345946"
+              },
+              {
+                "name": "Semana5.pdf",
+                "type": "file",
+                "id": "1p_yYpZCaoxftw9CepdMsQ-G2D7-qSyHp",
+                "mimeType": "application/pdf",
+                "size": "3356545"
+              },
+              {
+                "name": "Semana6.pdf",
+                "type": "file",
+                "id": "1CSGV9xJBr_bXgySdLJ_JyUQqVi0ckGya",
+                "mimeType": "application/pdf",
+                "size": "3377974"
+              },
+              {
+                "name": "Semana7.pdf",
+                "type": "file",
+                "id": "1xQV2JAoc5PP_Z1mHelWGEisAHvdqbaJ4",
+                "mimeType": "application/pdf",
+                "size": "3425621"
+              },
+              {
+                "name": "Semana9.pdf",
+                "type": "file",
+                "id": "1NirLIdJMHYQUMRCqt2VrB7NcqoWCBPmq",
+                "mimeType": "application/pdf",
+                "size": "3418862"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1X1Z19WIUNsaMJwOEqrFCUjMm5yjYCYKs",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1EpoXvmZ2cUs6WJdCJD2Ajhc5G7sl2YdG",
+                "children": [
+                  {
+                    "name": "CM2F1-PC1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1yM3HifjzR39UN2B_JbKjBqlcP-zBSgmC",
+                    "mimeType": "application/pdf",
+                    "size": "99999"
+                  },
+                  {
+                    "name": "CM2F1-PC4-2021-2.pdf",
+                    "type": "file",
+                    "id": "1ns6TFnJRlk0ywRe4NmfLdYTEs0ZtaDfM",
+                    "mimeType": "application/pdf",
+                    "size": "67144"
+                  },
+                  {
+                    "name": "CM2F1-PC5-2021-2.pdf",
+                    "type": "file",
+                    "id": "1RXtegtm3ByIkxeSKJhFtcA4CjRdF8vTA",
+                    "mimeType": "application/pdf",
+                    "size": "63647"
+                  },
+                  {
+                    "name": "LISTA_DE_PROBLEMAS",
+                    "type": "folder",
+                    "id": "1250CiWDEolcmoKTVgSBk8z6waqmtBR7j",
+                    "children": [
+                      {
+                        "name": "CM2F1-1era_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1oucCNp6aKdI8sMjtIFrdIak5Jf6UJD-g",
+                        "mimeType": "application/pdf",
+                        "size": "120218"
+                      },
+                      {
+                        "name": "CM2F1-2da_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1m-zAUFmo7OIGzeC_iAQcDjwByYuKaogk",
+                        "mimeType": "application/pdf",
+                        "size": "115645"
+                      },
+                      {
+                        "name": "CM2F1-3era_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1layZYsxP0nOoY7fdG_i3b1r8eSzFiXvy",
+                        "mimeType": "application/pdf",
+                        "size": "95821"
+                      },
+                      {
+                        "name": "CM2F1-4ta_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1Nhxx0yxN_Zrf9yOjgGNq4hXs2711Izn6",
+                        "mimeType": "application/pdf",
+                        "size": "110849"
+                      },
+                      {
+                        "name": "CM2F1-5ta_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1Vu2hS_DiC8sL_fCUNARrtP34rKNL_St4",
+                        "mimeType": "application/pdf",
+                        "size": "86007"
+                      },
+                      {
+                        "name": "CM2F1-6ta_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1vMwvAhM2vCY_1slsDvLECTfOWD_tthho",
+                        "mimeType": "application/pdf",
+                        "size": "69280"
+                      },
+                      {
+                        "name": "CM2F1-7ma_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1CgLEX_4ARQwBQ14XG83y-m1fYiU2fR8W",
+                        "mimeType": "application/pdf",
+                        "size": "72904"
+                      },
+                      {
+                        "name": "CM2F1-8va_Lista-2021-2.pdf",
+                        "type": "file",
+                        "id": "1IMR37j9yur8CpN9xjlk5kZZzJTKarurV",
+                        "mimeType": "application/pdf",
+                        "size": "63761"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "SOLUCIONARIO",
+                    "type": "folder",
+                    "id": "1Pnbh698LJKYgPYvibC1F8zG3DHmluP7r",
+                    "children": [
+                      {
+                        "name": "CM2F1_EP_2021-2_SOLUCIONARIO.pdf",
+                        "type": "file",
+                        "id": "1X_0Kx3iprl2q_pbbs00mW3oixQFGCkYi",
+                        "mimeType": "application/pdf",
+                        "size": "444394"
+                      },
+                      {
+                        "name": "SOL-EF-CM2F1-2021-2.pdf",
+                        "type": "file",
+                        "id": "1Ue_vTGb3HX3_-bNJPNlKhd_lC29kfLKc",
+                        "mimeType": "application/pdf",
+                        "size": "151613"
+                      },
+                      {
+                        "name": "SOL-EP-CM2F1-2021-2.pdf",
+                        "type": "file",
+                        "id": "12M75vD2Z6y_w7Q647Gw8tW7_98eJ9_u7",
+                        "mimeType": "application/pdf",
+                        "size": "432613"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2022-I_✔",
+                "type": "folder",
+                "id": "1qnH5sE1agyQchO6A_fQmV4TdmqmPsCcf",
+                "children": [
+                  {
+                    "name": "1era_Práctica_de_laboratorio.pdf",
+                    "type": "file",
+                    "id": "1RHlD7u7Ho4nWqIiacVxA1-wUTDiwpUNb",
+                    "mimeType": "application/pdf",
+                    "size": "297227"
+                  },
+                  {
+                    "name": "2da_Práctica_de_laboratorio.pdf",
+                    "type": "file",
+                    "id": "1ivp7RYnj2BsCcLooYrvHNmTcOy-6ng-P",
+                    "mimeType": "application/pdf",
+                    "size": "276490"
+                  },
+                  {
+                    "name": "4ta_Práctica_de_laboratorio.pdf",
+                    "type": "file",
+                    "id": "1xgB_rk1j1URPKhaZcBkmKXp5M_5oFbwh",
+                    "mimeType": "application/pdf",
+                    "size": "488878"
+                  },
+                  {
+                    "name": "5ta_Práctica_de_laboratorio.pdf",
+                    "type": "file",
+                    "id": "1AwZ9cJyC7zm39yngvWe8KFOeSKJZJpV5",
+                    "mimeType": "application/pdf",
+                    "size": "374974"
+                  },
+                  {
+                    "name": "EF-Programacion_Estructurada-2022-I.pdf",
+                    "type": "file",
+                    "id": "1QVLAZ34Dn87M7Z7bUNmS4bGVH3TbFaio",
+                    "mimeType": "application/pdf",
+                    "size": "417970"
+                  },
+                  {
+                    "name": "Examen_parcial.pdf",
+                    "type": "file",
+                    "id": "1qTNGCJU3fCDNwcSphirCaGYcOfr2uKG3",
+                    "mimeType": "application/pdf",
+                    "size": "306409"
+                  },
+                  {
+                    "name": "PD",
+                    "type": "folder",
+                    "id": "1HWj9E8qx93p-I02fDjw2azn-YAw5ovSU",
+                    "children": [
+                      {
+                        "name": "3era_lista_de_ejercicios.pdf",
+                        "type": "file",
+                        "id": "1swj27Gch1FXb5LTIuYQ2pTemOGqOYZeQ",
+                        "mimeType": "application/pdf",
+                        "size": "712755"
+                      },
+                      {
+                        "name": "5ta_lista_de_ejercicios.pdf",
+                        "type": "file",
+                        "id": "1VLJ7Q5zTf_7y_6iUjMO0-RAPAEQtvynA",
+                        "mimeType": "application/pdf",
+                        "size": "395975"
+                      },
+                      {
+                        "name": "CuartaLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1wFGTVWL_ZZfweAmkQVnZz-NFmLxLI0KN",
+                        "mimeType": "application/pdf",
+                        "size": "100547"
+                      },
+                      {
+                        "name": "EF-Programacion_Estructurada-2022-I_SOLUCIONARIO(1).pdf",
+                        "type": "file",
+                        "id": "18RFuV5xzg3iZzG8Xn7azBaYXuQz5M-LZ",
+                        "mimeType": "application/pdf",
+                        "size": "443547"
+                      },
+                      {
+                        "name": "ep_programacion_estructurada_solucionario.pdf",
+                        "type": "file",
+                        "id": "1bNKgGdo5YizEnbEK-TlKI-FWkHukWAYm",
+                        "mimeType": "application/pdf",
+                        "size": "249429"
+                      },
+                      {
+                        "name": "OctavaLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1kEbuDoMs_GpBGAjPnZmMpzsV1kyMsXfY",
+                        "mimeType": "application/pdf",
+                        "size": "90010"
+                      },
+                      {
+                        "name": "PrimeraLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1yGu45xiwkJfloM_iXlN50dAUcbzVRXAc",
+                        "mimeType": "application/pdf",
+                        "size": "129810"
+                      },
+                      {
+                        "name": "QuintaLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1yoV0bKgmnq92OMblSTJmyU300kaUFmnJ",
+                        "mimeType": "application/pdf",
+                        "size": "69702"
+                      },
+                      {
+                        "name": "Segunda_Lista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1FGaZMQQm6hM0WIAAL6VUkaSqoivNWI1D",
+                        "mimeType": "application/pdf",
+                        "size": "127555"
+                      },
+                      {
+                        "name": "SeptimaLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1p0fxi9XNnVUU61rfEPKNJ0PZI65izbOh",
+                        "mimeType": "application/pdf",
+                        "size": "71109"
+                      },
+                      {
+                        "name": "TerceraLista_2022_1_.pdf",
+                        "type": "file",
+                        "id": "1AwxCHjK2Hi6_BZz4kWqXMLcbNZdpRzbA",
+                        "mimeType": "application/pdf",
+                        "size": "95821"
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "Solucionario",
+                    "type": "folder",
+                    "id": "1C0dDespMR1xIr0Lj6AG_57KAq0jijAtf",
+                    "children": [
+                      {
+                        "name": "EF-Programacion_Estructurada-2022-I_SOLUCIONARIO(1).pdf",
+                        "type": "file",
+                        "id": "1tHvwMs_XmTR_oQ5qYGtjn31CLio_4H1r",
+                        "mimeType": "application/pdf",
+                        "size": "443547"
+                      },
+                      {
+                        "name": "ep_programacion_estructurada_solucionario.pdf",
+                        "type": "file",
+                        "id": "1f4PzRs60FFmyGprCO8J48haoO_ayivKh",
+                        "mimeType": "application/pdf",
+                        "size": "249429"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 19
+              },
+              {
+                "name": "2022-II_✔",
+                "type": "folder",
+                "id": "1hVRSLTEb1i5NbSwL56E6HUrs0ZJUzUci",
+                "children": [
+                  {
+                    "name": "EP_2022-2.pdf",
+                    "type": "file",
+                    "id": "1xkCVfIzUOBvYvDZVm_jVtG6bkuzAql_9",
+                    "mimeType": "application/pdf",
+                    "size": "281832"
+                  },
+                  {
+                    "name": "PC1_2022-2.pdf",
+                    "type": "file",
+                    "id": "1Q3AmKJbtg6xpd7TZCEKCAcR4qHaX3XVK",
+                    "mimeType": "application/pdf",
+                    "size": "323196"
+                  },
+                  {
+                    "name": "PC2_2022-2.pdf",
+                    "type": "file",
+                    "id": "1N3aGpmLLZ0M3fTqWvBEOfNu6EmbrWOcg",
+                    "mimeType": "application/pdf",
+                    "size": "262611"
+                  },
+                  {
+                    "name": "PC3_2022-2.pdf",
+                    "type": "file",
+                    "id": "1aE2KsUka4Z54uve09OgEfrExwc-7QW5H",
+                    "mimeType": "application/pdf",
+                    "size": "279502"
+                  },
+                  {
+                    "name": "PC4_2022-2.pdf",
+                    "type": "file",
+                    "id": "13naWyG_2BRJKMxOhvDclIwmAa-6qbtlY",
+                    "mimeType": "application/pdf",
+                    "size": "269931"
+                  },
+                  {
+                    "name": "PC5_2022-2.pdf",
+                    "type": "file",
+                    "id": "1TmKNwqswJQB5JQ6aDWXwo7Vfxar3XSvU",
+                    "mimeType": "application/pdf",
+                    "size": "260168"
+                  },
+                  {
+                    "name": "PC6_2022-2.pdf",
+                    "type": "file",
+                    "id": "1gYMsgOD43l_0WZsmTJtYfoEx8xFwBA6D",
+                    "mimeType": "application/pdf",
+                    "size": "251240"
+                  },
+                  {
+                    "name": "Solucionarios",
+                    "type": "folder",
+                    "id": "1AblPw9M5fnEJQ5RJusPAP8b6fJbzs6wJ",
+                    "children": [
+                      {
+                        "name": "EF_solucionario.pdf",
+                        "type": "file",
+                        "id": "1W3GLouQKOA4hFT4Jf-ZcF-WFkfnGMOWy",
+                        "mimeType": "application/pdf",
+                        "size": "130054"
+                      },
+                      {
+                        "name": "EP_SOLUCIONARIO_PROGRAMACION_ESTRUCTURADA.pdf",
+                        "type": "file",
+                        "id": "1sqEmj74d9211Z2f92rKvwNc-W42oozuK",
+                        "mimeType": "application/pdf",
+                        "size": "110619"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1ZWnGrpNiGT34-1AOo5R93BV1NbnpmOAI",
+                "children": [
+                  {
+                    "name": "FINAL.pdf",
+                    "type": "file",
+                    "id": "1RihUwxVYdxB8Wh2X84IE0Qa2w-vaXXNr",
+                    "mimeType": "application/pdf",
+                    "size": "872952"
+                  },
+                  {
+                    "name": "PARCIAL.pdf",
+                    "type": "file",
+                    "id": "1KkanilR44ufRK9MfOiG9NUjb-zUKo9Oj",
+                    "mimeType": "application/pdf",
+                    "size": "2057198"
+                  },
+                  {
+                    "name": "PC_1_(1).pdf",
+                    "type": "file",
+                    "id": "1e38Ea20-pn0OWL7SuJNXr6ZIoH9WqO4q",
+                    "mimeType": "application/pdf",
+                    "size": "1946190"
+                  },
+                  {
+                    "name": "PC_3_(1).pdf",
+                    "type": "file",
+                    "id": "145YPVjrA4O3GUBMRFEbTvoIJOyd9AzPW",
+                    "mimeType": "application/pdf",
+                    "size": "950302"
+                  },
+                  {
+                    "name": "PC_4_(1).pdf",
+                    "type": "file",
+                    "id": "1dSVfWee6qiPEPW5wiWuvvy5rpoShamwS",
+                    "mimeType": "application/pdf",
+                    "size": "1806052"
+                  },
+                  {
+                    "name": "SextaPC_(1).pdf",
+                    "type": "file",
+                    "id": "1ctNqZsKBaRYdSe0cWYuyFqbQliXgQJU8",
+                    "mimeType": "application/pdf",
+                    "size": "99474"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "1S31FDZomKhS3QCpQ919JktIzU0F9V-Os",
+                "children": [
+                  {
+                    "name": "FINAL_2.jpg",
+                    "type": "file",
+                    "id": "13PSiHe4e2GW-I9cF-HviperVnMszShCR",
+                    "mimeType": "image/jpeg",
+                    "size": "112772"
+                  },
+                  {
+                    "name": "FINAL.jpg",
+                    "type": "file",
+                    "id": "1fD-SB1ejIYceTWWOaxMptKWCzzIL0MYu",
+                    "mimeType": "image/jpeg",
+                    "size": "138608"
+                  },
+                  {
+                    "name": "LABO_1.jpg",
+                    "type": "file",
+                    "id": "1wXT_0SJkJTMiuVW58NocfeuJ5aCvROdM",
+                    "mimeType": "image/jpeg",
+                    "size": "153999"
+                  },
+                  {
+                    "name": "LABO_2_PARTE_2.jpg",
+                    "type": "file",
+                    "id": "1gvH72XV1a9Ewkw4gp-2uua05Gp4qBRV7",
+                    "mimeType": "image/jpeg",
+                    "size": "123315"
+                  },
+                  {
+                    "name": "LABO_2.jpg",
+                    "type": "file",
+                    "id": "1PnVKYXKdk10THvRnYcRT3j2MWasOrAfB",
+                    "mimeType": "image/jpeg",
+                    "size": "152951"
+                  },
+                  {
+                    "name": "LABO_3_PARTE_2.jpg",
+                    "type": "file",
+                    "id": "1cV2JBAmJU2BhLJURG2h5RKIkNXfd8XJB",
+                    "mimeType": "image/jpeg",
+                    "size": "98481"
+                  },
+                  {
+                    "name": "LABO_3.jpg",
+                    "type": "file",
+                    "id": "1bFJzis6MSFBkg-OqygRpqN0rbHeE1taL",
+                    "mimeType": "image/jpeg",
+                    "size": "122457"
+                  },
+                  {
+                    "name": "LABO_4_PARTE_2.jpg",
+                    "type": "file",
+                    "id": "1Px6O7eM7h0CE7n0H5lFGYw4D0LcF_YVj",
+                    "mimeType": "image/jpeg",
+                    "size": "97846"
+                  },
+                  {
+                    "name": "LABO_4.jpg",
+                    "type": "file",
+                    "id": "1oSfsvQi4wduH7R-QM2lfnLz3UwkBSXSn",
+                    "mimeType": "image/jpeg",
+                    "size": "137561"
+                  },
+                  {
+                    "name": "LABO_5.jpg",
+                    "type": "file",
+                    "id": "1ha_cjxNC9bhtONJXwan6MHN3uVCHupCl",
+                    "mimeType": "image/jpeg",
+                    "size": "147006"
+                  },
+                  {
+                    "name": "LABO_6.jpg",
+                    "type": "file",
+                    "id": "1vGOylJKikLuSxnPCd-J53LXacZPgKdDo",
+                    "mimeType": "image/jpeg",
+                    "size": "146114"
+                  },
+                  {
+                    "name": "PARCIAL_PARTE_2.jpg",
+                    "type": "file",
+                    "id": "1pVB346Wrve6wlf_os9PF5sk-a53aw3Po",
+                    "mimeType": "image/jpeg",
+                    "size": "115087"
+                  },
+                  {
+                    "name": "PARCIAL.jpg",
+                    "type": "file",
+                    "id": "1bdGWPmWqNeWPdzrgjdWQkfrO3YVXpG-5",
+                    "mimeType": "image/jpeg",
+                    "size": "116370"
+                  }
+                ],
+                "total_files": 13
+              }
+            ],
+            "total_files": 61
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1P3YOgyCceamV2hKZZuIt3C4o9CuQByWZ",
+            "children": [
+              {
+                "name": "Programación_estructurada.pdf",
+                "type": "file",
+                "id": "1yO7iXKhFnVZ6b3EbumaioJn931nUg4VM",
+                "mimeType": "application/pdf",
+                "size": "148841"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 76
+      }
+    ],
+    "total_files": 76
+  }
+}

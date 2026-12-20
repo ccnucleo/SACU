@@ -1,0 +1,51 @@
+{
+  "course_id": "IF511",
+  "course_name": "Proyecto_de_Instrumentación_Electrónica",
+  "id": "1r4lnfPbSI5raZq0TaZjc5oy75swCbGAU",
+  "scanned_at": "2026-12-20T00:17:43.842445+00:00",
+  "tree": {
+    "name": "Proyecto_de_Instrumentación_Electrónica",
+    "type": "folder",
+    "id": "1r4lnfPbSI5raZq0TaZjc5oy75swCbGAU",
+    "children": [
+      {
+        "name": "IF511_Proyecto_de_Instrumentación_Electrónica",
+        "type": "folder",
+        "id": "14M3TT8a292QnwiNgWXL2kAJmwdaNFB3j",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "10w3A_wD_qjv-WqWFK6UlmG1Hhjq1uiqB",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1bPQy0yn40hPEUwGhfU3gNWZsiOVZrD1r",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "16hFjDu8M9uAr_dYze1TzadG6xpj-aZFB",
+            "children": [
+              {
+                "name": "PROYECTO_DE_INSTRUMENTACIÓN_ELECTRÓNICA.pdf",
+                "type": "file",
+                "id": "17e58PyUtZzKbB9A0p1nn8hwVeUg5A6tW",
+                "mimeType": "application/pdf",
+                "size": "157142"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

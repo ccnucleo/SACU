@@ -1,0 +1,3351 @@
+{
+  "course_id": "CC112",
+  "course_name": "Fundamentos_de_Programación",
+  "id": "1yP6iTdFNPit9-MeG1aXCL63TM5x5CXm2",
+  "scanned_at": "2026-12-19T23:51:42.324168+00:00",
+  "tree": {
+    "name": "Fundamentos_de_Programación",
+    "type": "folder",
+    "id": "1yP6iTdFNPit9-MeG1aXCL63TM5x5CXm2",
+    "children": [
+      {
+        "name": "CC112_Fundamentos_de_Programación",
+        "type": "folder",
+        "id": "1abyRqKNHnhEr9z7eBpeLClyHeKTAiE6h",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "19VDu_eu3MBMUi3CQOnt8CasJ9pw87wOz",
+            "children": [
+              {
+                "name": "Clase_01_FDP_UNI_2022-1.pdf",
+                "type": "file",
+                "id": "1GkVykYP3XFNPaloC7q_QUhc4WiZshkSf",
+                "mimeType": "application/pdf",
+                "size": "720837"
+              },
+              {
+                "name": "Clase_02_FDP_UNI_2022-1.pdf",
+                "type": "file",
+                "id": "11IJlamn5o0f4205o4oCCOn2ei-_9qOkc",
+                "mimeType": "application/pdf",
+                "size": "406565"
+              },
+              {
+                "name": "Clase_03_FDP_UNI_2022-1_Busqueda.pdf",
+                "type": "file",
+                "id": "15E2bze5haDQS4y6ys1UP2C6wegzmsMFO",
+                "mimeType": "application/pdf",
+                "size": "1302273"
+              },
+              {
+                "name": "Clase_04_FDP_UNI_2022-1_Ordenacion_Directa.pdf",
+                "type": "file",
+                "id": "1-hjLEIP95GzteZQRIUsRMMRL5VfdOyLQ",
+                "mimeType": "application/pdf",
+                "size": "709435"
+              },
+              {
+                "name": "Clase_05_FDP_UNI_2022-1_Ordenacion_Indirecta.pdf",
+                "type": "file",
+                "id": "1Bo5p2DmR5ki5yZynZKxiEmQlf66Db4CM",
+                "mimeType": "application/pdf",
+                "size": "465069"
+              },
+              {
+                "name": "Clase_06_FDP_UNI_2022-1_Punteros_I.pdf",
+                "type": "file",
+                "id": "14-QfdgPDQ6WfrUtBxOb40MeHScTvZgKb",
+                "mimeType": "application/pdf",
+                "size": "817891"
+              },
+              {
+                "name": "Clase_07_FDP_UNI_2022-1_Punteros_II.pdf",
+                "type": "file",
+                "id": "1AFefKS3pV2IOSvqJapzNSNvBa6-nxfEe",
+                "mimeType": "application/pdf",
+                "size": "1232380"
+              },
+              {
+                "name": "Clase_08_FDP_UNI_2022-1_Punteros_y_cadenas_(Parte_1).pdf",
+                "type": "file",
+                "id": "1sEsoRvENq01t0uvytvy19u4dYpSdhBbK",
+                "mimeType": "application/pdf",
+                "size": "618224"
+              },
+              {
+                "name": "Clase_10_FDP_UNI_2022-1_Estructuras.pdf",
+                "type": "file",
+                "id": "1VDCyuStbTw-NTZA1i_QnSuh1fMBUywWr",
+                "mimeType": "application/pdf",
+                "size": "433558"
+              },
+              {
+                "name": "Clase_11_FDP_UNI_2022-1_POO.pdf",
+                "type": "file",
+                "id": "104ypzsJErqclsmOZFGbDKlFy9iv5O7_0",
+                "mimeType": "application/pdf",
+                "size": "1861724"
+              },
+              {
+                "name": "Clase_12_FDP_UNI_2022-1_Archivos.pdf",
+                "type": "file",
+                "id": "1zDzScBByioIyvFpQmV2yu_RqD-PDx9RV",
+                "mimeType": "application/pdf",
+                "size": "431876"
+              },
+              {
+                "name": "Python",
+                "type": "folder",
+                "id": "1k_OddmQ7ZNlsJlm19NQ7RPZaf-Y8IPAy",
+                "children": [
+                  {
+                    "name": "Clase_01_Python_UNI_2022-1_Introduccion_a_Python.pdf",
+                    "type": "file",
+                    "id": "1snqhMKmBZPYqprN5iXecFxLPzTu7oYb_",
+                    "mimeType": "application/pdf",
+                    "size": "1482651"
+                  },
+                  {
+                    "name": "Clase_02_Python_UNI_2022-1_Funciones.pdf",
+                    "type": "file",
+                    "id": "1e9_05PU2MWeQ1nFRXTfRz6mUqMJo8vKi",
+                    "mimeType": "application/pdf",
+                    "size": "811202"
+                  },
+                  {
+                    "name": "Clase_03_Python_UNI_2022-1_Listas_(Parte_1).pdf",
+                    "type": "file",
+                    "id": "1WU1no-122O8no7xRheL1lTBkZFkknh-h",
+                    "mimeType": "application/pdf",
+                    "size": "295624"
+                  },
+                  {
+                    "name": "Clase_04_Python_UNI_2022-1_Listas_(Parte_2).pdf",
+                    "type": "file",
+                    "id": "1mWyddl_4LMqzBVATuf7hWmJA_OtNst9I",
+                    "mimeType": "application/pdf",
+                    "size": "322475"
+                  },
+                  {
+                    "name": "Clase_05_Python_UNI_2022-1_Tuplas,_Diccionarios_y_Numeros_aleatorios.pdf",
+                    "type": "file",
+                    "id": "13T6438aOKfAegVwXmaZsHCJBFGm4x73v",
+                    "mimeType": "application/pdf",
+                    "size": "327770"
+                  },
+                  {
+                    "name": "Clase_06_Python_UNI_2022-1_-_Conjuntos_y_Estructuras_condicionales.pdf",
+                    "type": "file",
+                    "id": "1IQQxR1V7LIGBt_F7HFoJNdrvwkNSqOGj",
+                    "mimeType": "application/pdf",
+                    "size": "431960"
+                  },
+                  {
+                    "name": "Clase_07_Python_UNI_2022-1_-_Estructuras_repetitivas.pdf",
+                    "type": "file",
+                    "id": "1LaK0oQkMIJcH0_W-OR1UURB_dpD-0T9n",
+                    "mimeType": "application/pdf",
+                    "size": "338112"
+                  },
+                  {
+                    "name": "Clase_08_Python_UNI_2022-1_-_Cadenas_y_Excepciones.pdf",
+                    "type": "file",
+                    "id": "1umGhmS_pGQiITMOgzKA2MGT_99tBl1Lp",
+                    "mimeType": "application/pdf",
+                    "size": "461864"
+                  },
+                  {
+                    "name": "Clase_09_Python_UNI_2022-1_-_Fecha_y_Hora.pdf",
+                    "type": "file",
+                    "id": "1EsbX1qiNn-8gOlG0SRUca97ca20yVAc-",
+                    "mimeType": "application/pdf",
+                    "size": "306513"
+                  },
+                  {
+                    "name": "Clase_10_Python_UNI_2022-1_-_Archivos.pdf",
+                    "type": "file",
+                    "id": "1FYqV7TNyCmBCCbqgtZJXi5Qvew7zC4he",
+                    "mimeType": "application/pdf",
+                    "size": "695204"
+                  }
+                ],
+                "total_files": 10
+              }
+            ],
+            "total_files": 21
+          },
+          {
+            "name": "Examenes_pasados",
+            "type": "folder",
+            "id": "1ZtYdIXPnJsj0IdxCjjv-jVAQ443yqfy6",
+            "children": [
+              {
+                "name": "2020-1",
+                "type": "folder",
+                "id": "1VOQPsLvngQyKOw_RGqoQjZquose73_Mp",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1i5koSxmQNU6eWT1OZI6J_v_VyXA47fDZ",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1o4ICyPZD-zlpCqfi0dwv05qNDGUzeXQJ",
+                        "children": [
+                          {
+                            "name": "1a.cpp",
+                            "type": "file",
+                            "id": "1kohsXMyPwtwt-lfPdT43fBxCE_cArL1k",
+                            "mimeType": "application/octet-stream",
+                            "size": "1701"
+                          },
+                          {
+                            "name": "2a.cpp",
+                            "type": "file",
+                            "id": "13Ft4IXvnJ9izBioT8xsCBqDuGYISSo9A",
+                            "mimeType": "application/octet-stream",
+                            "size": "1625"
+                          },
+                          {
+                            "name": "3a.c",
+                            "type": "file",
+                            "id": "12J3wS-sfF_GU868pvXMvsNYL28chezdX",
+                            "mimeType": "text/x-csrc",
+                            "size": "838"
+                          },
+                          {
+                            "name": "4a.cpp",
+                            "type": "file",
+                            "id": "1E1F-JRi4hHtvP4wzOPLNJRgSzr_u-WBA",
+                            "mimeType": "application/octet-stream",
+                            "size": "1473"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1_BIjAurPEOVFmM5asale8DH4G6Yl-022",
+                        "children": [
+                          {
+                            "name": "1b.cpp",
+                            "type": "file",
+                            "id": "1UlqJ0RkZhNAxnwsPkZnxvibV-xruNr5H",
+                            "mimeType": "application/octet-stream",
+                            "size": "1487"
+                          },
+                          {
+                            "name": "2b.cpp",
+                            "type": "file",
+                            "id": "1rs5tkHK6maVzVEGtxkNgUyBJ1cSK-jmn",
+                            "mimeType": "application/octet-stream",
+                            "size": "1636"
+                          },
+                          {
+                            "name": "3b.c",
+                            "type": "file",
+                            "id": "1jbv14ToZuIdzZSKaah1oT74AQpzRBJIp",
+                            "mimeType": "text/x-csrc",
+                            "size": "2448"
+                          },
+                          {
+                            "name": "4b.cpp",
+                            "type": "file",
+                            "id": "1wZU0oJte9E-2OpAsYSTZnZYSmsSmlLXe",
+                            "mimeType": "application/octet-stream",
+                            "size": "1014"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EF_A_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "14shCHTNLs4bL_O2M8v6pzYRf2ZpDsWyP",
+                        "mimeType": "application/pdf",
+                        "size": "167483"
+                      },
+                      {
+                        "name": "EF_B_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "124FlxA0YMw3h6ox4Tjs5GwHFB5NkQV97",
+                        "mimeType": "application/pdf",
+                        "size": "298819"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "1-lODYVKVJFJu9WtaTC6rP2SXI5llHiAP",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1wd0tP_277c4BfH5j4e8oIEjoU7Ha5tDh",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1Jye6eqevlSs_KOJc_rp9gW4glQqVps55",
+                            "children": [
+                              {
+                                "name": "1A.cpp",
+                                "type": "file",
+                                "id": "1BmNPKmCfL1F64wt5RpGbgAx8b7UuSDWG",
+                                "mimeType": "application/octet-stream",
+                                "size": "1303"
+                              },
+                              {
+                                "name": "2A.cpp",
+                                "type": "file",
+                                "id": "1I_O8gydIgLzivydCBWwJAHAXJ2tWOFRi",
+                                "mimeType": "application/octet-stream",
+                                "size": "1391"
+                              },
+                              {
+                                "name": "3A.cpp",
+                                "type": "file",
+                                "id": "1ppbxqpFi_IIUlG8hQG9yup4yKfyGDXDN",
+                                "mimeType": "application/octet-stream",
+                                "size": "913"
+                              },
+                              {
+                                "name": "4A.c",
+                                "type": "file",
+                                "id": "1Ua-Gl-uFcbLCjZxqoUsHtyq3En3EUgYE",
+                                "mimeType": "text/x-csrc",
+                                "size": "480"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC1_A_FC_UNI_2020-I.pdf",
+                            "type": "file",
+                            "id": "10n96mkwjfMJ-uloYmNN8MBlFhFVutHNh",
+                            "mimeType": "application/pdf",
+                            "size": "182392"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1NcDLKeA0qSHZ_p5uclJ7wCDdmgvu4iYT",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1MC6nn8F0Qgo0Gfr1YUHify-ihAAcM1L9",
+                            "children": [
+                              {
+                                "name": "1B.cpp",
+                                "type": "file",
+                                "id": "1j3h2mvuLGA8yAcccqU_MSINDXkPwAB03",
+                                "mimeType": "application/octet-stream",
+                                "size": "1303"
+                              },
+                              {
+                                "name": "2B.cpp",
+                                "type": "file",
+                                "id": "1NzxNcKp2-0iTCwMqFLGhb8Flnaa0k3pn",
+                                "mimeType": "application/octet-stream",
+                                "size": "1693"
+                              },
+                              {
+                                "name": "3B.cpp",
+                                "type": "file",
+                                "id": "1kGSsRVwDZjOS5cYrW2NEEbWtjbAmvAhH",
+                                "mimeType": "application/octet-stream",
+                                "size": "985"
+                              },
+                              {
+                                "name": "4B.cpp",
+                                "type": "file",
+                                "id": "1beHfDyPQbjfEFNh_-xvT6feLM17WLfKf",
+                                "mimeType": "application/octet-stream",
+                                "size": "1120"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC1_B_FC_UNI_2020-I.pdf",
+                            "type": "file",
+                            "id": "1hIfxvggKKdybGayCvG0H8QIp_Row81rV",
+                            "mimeType": "application/pdf",
+                            "size": "182712"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PC_2",
+                    "type": "folder",
+                    "id": "1HV7aE6DQODtX_AJZ_HBLM6u6lysseRqf",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1noRijfoaKE8GX85iMVVevKbPqNabAO17",
+                        "children": [
+                          {
+                            "name": "1a.cpp",
+                            "type": "file",
+                            "id": "1dm0MewgKtzZEc8ktBAdBixiXlEGyBpCl",
+                            "mimeType": "application/octet-stream",
+                            "size": "2414"
+                          },
+                          {
+                            "name": "2a.cpp",
+                            "type": "file",
+                            "id": "1KuSTBT_EKBoUaeOOsJ0-rvkxFIuWqN3b",
+                            "mimeType": "application/octet-stream",
+                            "size": "1379"
+                          },
+                          {
+                            "name": "3a.cpp",
+                            "type": "file",
+                            "id": "1r3-yovLTueM3hSgV4kkWmeoDPd--fyWz",
+                            "mimeType": "application/octet-stream",
+                            "size": "554"
+                          },
+                          {
+                            "name": "4a.cpp",
+                            "type": "file",
+                            "id": "1U3SQQox55KMQAeATeWRqYCPhu8SPPE7U",
+                            "mimeType": "application/octet-stream",
+                            "size": "1577"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "13d22Zt-npvbE4mtwn09aapz2FKwo9txL",
+                        "children": [
+                          {
+                            "name": "1b.cpp",
+                            "type": "file",
+                            "id": "1h5RegRdbAPxS7-APJu1ZI7Sfb9B3hIsH",
+                            "mimeType": "application/octet-stream",
+                            "size": "1680"
+                          },
+                          {
+                            "name": "2b.cpp",
+                            "type": "file",
+                            "id": "1Wk_wAoh5sdB19IsY4Hz69NTdTDMiZ5ip",
+                            "mimeType": "application/octet-stream",
+                            "size": "1379"
+                          },
+                          {
+                            "name": "3b.cpp",
+                            "type": "file",
+                            "id": "1nyJTBldoozmemIEb4r-U6P3k72AOi3pk",
+                            "mimeType": "application/octet-stream",
+                            "size": "507"
+                          },
+                          {
+                            "name": "4b.cpp",
+                            "type": "file",
+                            "id": "1avjdlxH6O1VEqAQcoYfXRoH89normgXf",
+                            "mimeType": "application/octet-stream",
+                            "size": "1602"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC2_A_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "1-EKGPWcWq41Ki6c3SRSS8PvtHqiKfS7d",
+                        "mimeType": "application/pdf",
+                        "size": "169735"
+                      },
+                      {
+                        "name": "PC2_B_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "1JxTAoE-t2mKsOLZwTYGIDQbPgQG_HHTO",
+                        "mimeType": "application/pdf",
+                        "size": "170347"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PC_4",
+                    "type": "folder",
+                    "id": "1F9345ZyND9WUrz6BvMPXXuoBQeKu4Zuc",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1zVb_F9dHxZMptFVR5t81ZUVZIPtIFXKD",
+                        "children": [
+                          {
+                            "name": "1a.cpp",
+                            "type": "file",
+                            "id": "1nhxmCDuIzhVzurtgrlYq3KXN69mFuMGr",
+                            "mimeType": "application/octet-stream",
+                            "size": "2107"
+                          },
+                          {
+                            "name": "2a.cpp",
+                            "type": "file",
+                            "id": "1j0nHelTY7a15iaDocVTQwqSkPT0lVPHg",
+                            "mimeType": "application/octet-stream",
+                            "size": "2091"
+                          },
+                          {
+                            "name": "3a.cpp",
+                            "type": "file",
+                            "id": "1-ilqbedwBQF_Pd2syaX6YEgwMP1Sukzv",
+                            "mimeType": "application/octet-stream",
+                            "size": "1746"
+                          },
+                          {
+                            "name": "4a.cpp",
+                            "type": "file",
+                            "id": "14qT_XYyht7685CJvMUn3h0-RntnlgmN9",
+                            "mimeType": "application/octet-stream",
+                            "size": "1153"
+                          },
+                          {
+                            "name": "5a.cpp",
+                            "type": "file",
+                            "id": "1H0PRl67rX3utFMBLGXFONPZdiCgx1_M8",
+                            "mimeType": "application/octet-stream",
+                            "size": "2050"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1of7ZCRr0k9iywVpu2VAGwijH101Wp4rf",
+                        "children": [
+                          {
+                            "name": "1b.cpp",
+                            "type": "file",
+                            "id": "1IUQxJwHirvDmDPf4TlziZmYXtdkOUr2B",
+                            "mimeType": "application/octet-stream",
+                            "size": "2228"
+                          },
+                          {
+                            "name": "2b.cpp",
+                            "type": "file",
+                            "id": "17wq_gKP4IqQ5KOJt2pjDcxNzINIVpv6W",
+                            "mimeType": "application/octet-stream",
+                            "size": "1973"
+                          },
+                          {
+                            "name": "3b.cpp",
+                            "type": "file",
+                            "id": "1lPD4M0w6hJof6788X72n1TrlDEEwviAC",
+                            "mimeType": "application/octet-stream",
+                            "size": "1555"
+                          },
+                          {
+                            "name": "4b.cpp",
+                            "type": "file",
+                            "id": "1btre00MZaJLjhzrWWGDJ7Clk5WSvDICk",
+                            "mimeType": "application/octet-stream",
+                            "size": "1153"
+                          },
+                          {
+                            "name": "5b.cpp",
+                            "type": "file",
+                            "id": "1s86IUSj6K3MBJxyljsurHCF7qUcJscUp",
+                            "mimeType": "application/octet-stream",
+                            "size": "2050"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "PC4_A_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "1gp3pw0pfD_gqJhcLb2GaJIcZ2-PL1otR",
+                        "mimeType": "application/pdf",
+                        "size": "160357"
+                      },
+                      {
+                        "name": "PC4_B_FC_UNI_2020-I.pdf",
+                        "type": "file",
+                        "id": "1ufJeqHs2zq00YyketVQPYUbYwXS1Dhgg",
+                        "mimeType": "application/pdf",
+                        "size": "274208"
+                      }
+                    ],
+                    "total_files": 12
+                  },
+                  {
+                    "name": "Susti",
+                    "type": "folder",
+                    "id": "1NsXyD5CS1-r322kpeQw6dNEa5YqHquyc",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1miGxnXknLc1ETG0AqnVl7WnW_yp0B-z-",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1qp41Xogoma9EtsLGH7b-UzcguqCJ0J1q",
+                            "children": [
+                              {
+                                "name": "1a.cpp",
+                                "type": "file",
+                                "id": "1kDxzQ2TgtQC4Pxg5VujJd3sNxtaksJrc",
+                                "mimeType": "application/octet-stream",
+                                "size": "882"
+                              },
+                              {
+                                "name": "2a.cpp",
+                                "type": "file",
+                                "id": "1uYbZ2ncFP0JOvcl5uYbs5e8egP_xyA9x",
+                                "mimeType": "application/octet-stream",
+                                "size": "734"
+                              },
+                              {
+                                "name": "3a.cpp",
+                                "type": "file",
+                                "id": "1HkTXnc8SZdhU7DRWp432-KRi9i-8EjDo",
+                                "mimeType": "application/octet-stream",
+                                "size": "685"
+                              },
+                              {
+                                "name": "4a.cpp",
+                                "type": "file",
+                                "id": "1hTf7Sxd3fm5mssEJqEKaePEVh7whhjMl",
+                                "mimeType": "application/octet-stream",
+                                "size": "1262"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "ES_A_FC_UNI_2020-I.pdf",
+                            "type": "file",
+                            "id": "1eK7KaiViHyuY5NvN6DpMBQxafSmm5Mu6",
+                            "mimeType": "application/pdf",
+                            "size": "251431"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1OKvQYaeixYa0oYTMdWUHf-L0kEO3fQh6",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1vkzrUmYTMJQ2ugAU0f_Ybf8mAc785kat",
+                            "children": [
+                              {
+                                "name": "1b.cpp",
+                                "type": "file",
+                                "id": "1EM8pYen6scZ55bwRsnJG1pLzee-gw10R",
+                                "mimeType": "application/octet-stream",
+                                "size": "709"
+                              },
+                              {
+                                "name": "2b.cpp",
+                                "type": "file",
+                                "id": "1w8ZUHRTYWbCWf2qug1S0HgfnwW9d2Ld6",
+                                "mimeType": "application/octet-stream",
+                                "size": "839"
+                              },
+                              {
+                                "name": "3b.cpp",
+                                "type": "file",
+                                "id": "1VyW_q-b-j2MUxnCin223dQRauFGOqFRU",
+                                "mimeType": "application/octet-stream",
+                                "size": "903"
+                              },
+                              {
+                                "name": "4b.cpp",
+                                "type": "file",
+                                "id": "1QqzcUS34GRgy2p8abwdXUQ93hR38730W",
+                                "mimeType": "application/octet-stream",
+                                "size": "1620"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "ES_B_FC_UNI_2020-I.pdf",
+                            "type": "file",
+                            "id": "1hK3fWkgm1KncAhEIcqUN8XAcPzi0BMyu",
+                            "mimeType": "application/pdf",
+                            "size": "307759"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 10
+                  }
+                ],
+                "total_files": 52
+              },
+              {
+                "name": "2020-2",
+                "type": "folder",
+                "id": "1b1SdH3k8zqH8x4gk-Ko5G51k0jYKAcvk",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1i3A0DH_uLmZmSgkIhBua2Yez5ZDgTaGf",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1c_j5hxRJFSGiBS_ZNdBq6iwnGsVb2r0j",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1assG3_lkWRZqrnkgWY3yblj8kr5ZSynI",
+                            "children": [
+                              {
+                                "name": "1a.cpp",
+                                "type": "file",
+                                "id": "1Ky2mMGzyM3d0_fsUYhjbRDiANbFmX0Gp",
+                                "mimeType": "application/octet-stream",
+                                "size": "1579"
+                              },
+                              {
+                                "name": "2a.cpp",
+                                "type": "file",
+                                "id": "1KZX8gbvc9liAJmuDWy3SRXrfYZTIDgdS",
+                                "mimeType": "application/octet-stream",
+                                "size": "890"
+                              },
+                              {
+                                "name": "3a.cpp",
+                                "type": "file",
+                                "id": "1rqRecB_-BxnSYzbBmLNKYhEom9J10Bud",
+                                "mimeType": "application/octet-stream",
+                                "size": "1093"
+                              },
+                              {
+                                "name": "4a.cpp",
+                                "type": "file",
+                                "id": "1Ao8ALrU-0V9pcF-O1xenvEa3m5Yy0FlU",
+                                "mimeType": "application/octet-stream",
+                                "size": "1104"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "FINAL_A_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "1UyMHQusj0b_PDrXsWB-QmDBz-CK5tU_v",
+                            "mimeType": "application/pdf",
+                            "size": "189987"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "18ZqJf7O2cH_o7rqF-Nbz7z79Q64A_CLe",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "11_rRJl-RkyGz_u10vZV4GwDnRrxJqlUG",
+                            "children": [
+                              {
+                                "name": "1b.cpp",
+                                "type": "file",
+                                "id": "10kDwWtcMTvTpbPx8CJcmbd9TQndmJFAF",
+                                "mimeType": "application/octet-stream",
+                                "size": "1227"
+                              },
+                              {
+                                "name": "2b.cpp",
+                                "type": "file",
+                                "id": "10pfk3OOlbrocEWWBlI-R1iZBO0HeQ_rg",
+                                "mimeType": "application/octet-stream",
+                                "size": "871"
+                              },
+                              {
+                                "name": "3b.cpp",
+                                "type": "file",
+                                "id": "125LRPrVW4BUlwojBZR0o_0bepf7tHTVl",
+                                "mimeType": "application/octet-stream",
+                                "size": "3530"
+                              },
+                              {
+                                "name": "4b.cpp",
+                                "type": "file",
+                                "id": "1m15x86ZQijaEkkmUFNCDVIfn2vI6-jvw",
+                                "mimeType": "application/octet-stream",
+                                "size": "451"
+                              },
+                              {
+                                "name": "data_ef_3b.rar",
+                                "type": "file",
+                                "id": "1OwazQPxFVcawiFDvHwUHa_7diyXyRfDy",
+                                "mimeType": "application/x-rar",
+                                "size": "1160"
+                              }
+                            ],
+                            "total_files": 5
+                          },
+                          {
+                            "name": "FINAL_B_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "1sAwJZsAlu9DKKUozmFntNrur1m3SLIpi",
+                            "mimeType": "application/pdf",
+                            "size": "383614"
+                          }
+                        ],
+                        "total_files": 6
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "1FDRKvwHfwzf3owdWFcNSXQSrXEw-8cLt",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1OdjhyDbGOa2giCfXOIAL_JtIFyzrltLe",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1m02_RZbpwtL4wnex3zl2KpaDBu_IxgCz",
+                            "children": [
+                              {
+                                "name": "1a.cpp",
+                                "type": "file",
+                                "id": "16SeHbIKf827zXvYT3PNVW_EVlW5M8jT2",
+                                "mimeType": "application/octet-stream",
+                                "size": "406"
+                              },
+                              {
+                                "name": "2a.cpp",
+                                "type": "file",
+                                "id": "1W60qVcw0qZxGpbhgk0sv7eon9k1Fjw7g",
+                                "mimeType": "application/octet-stream",
+                                "size": "467"
+                              },
+                              {
+                                "name": "3a.cpp",
+                                "type": "file",
+                                "id": "1FhncNuxge04T7ikOhG4IFvfQDHwRf5BD",
+                                "mimeType": "application/octet-stream",
+                                "size": "1310"
+                              },
+                              {
+                                "name": "4a.cpp",
+                                "type": "file",
+                                "id": "11YbW3DNX6LpdgZH09ZeQBrlelq2VZMa1",
+                                "mimeType": "application/octet-stream",
+                                "size": "2304"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC1_A_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "1jSW_Vi9v7Svz7iQxzk5xtgbmTbEjTy9M",
+                            "mimeType": "application/pdf",
+                            "size": "503562"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1OgYfSgkwJvn63K8ZG-Yi6XXyB_-YqbKN",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1b9D1HorGBQ6SUTFtHUZMDKD6w1XQnwrO",
+                            "children": [
+                              {
+                                "name": "1b.cpp",
+                                "type": "file",
+                                "id": "1UugvLiJ7Ayn5y77GigOW2u8n8qnI8eSD",
+                                "mimeType": "application/octet-stream",
+                                "size": "1468"
+                              },
+                              {
+                                "name": "2b.cpp",
+                                "type": "file",
+                                "id": "1rOipwKs3hfywpTfQswNUfKrr-lR8eK5I",
+                                "mimeType": "application/octet-stream",
+                                "size": "2599"
+                              },
+                              {
+                                "name": "3b.cpp",
+                                "type": "file",
+                                "id": "1Pa6Cv25GZFVE_xCjtrLrKUo7FXnLV42j",
+                                "mimeType": "application/octet-stream",
+                                "size": "1727"
+                              },
+                              {
+                                "name": "4b.cpp",
+                                "type": "file",
+                                "id": "1jJN7YxnN1aET61XIlrj7CkYw9EL_JxG7",
+                                "mimeType": "application/octet-stream",
+                                "size": "2637"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC1_B_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "1q1lU2bBloknwkYf8c3VVMWiAYFKGDU5F",
+                            "mimeType": "application/pdf",
+                            "size": "164251"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PC_2",
+                    "type": "folder",
+                    "id": "1yy1lMLERXv82eGgQNiI6cXpaRT0d1rVB",
+                    "children": [
+                      {
+                        "name": "code_A",
+                        "type": "folder",
+                        "id": "12juv1nd73oTjL69SqGYSVYA8cNYDlpMQ",
+                        "children": [
+                          {
+                            "name": "1a.cpp",
+                            "type": "file",
+                            "id": "1dYVOvBIrfC1F_S05IR6qhSBTo9tjJ4Rw",
+                            "mimeType": "application/octet-stream",
+                            "size": "581"
+                          },
+                          {
+                            "name": "2a.cpp",
+                            "type": "file",
+                            "id": "1BRQBp33odudXKyS4uLzDof0qY-NOgo5L",
+                            "mimeType": "application/octet-stream",
+                            "size": "481"
+                          },
+                          {
+                            "name": "3a.cpp",
+                            "type": "file",
+                            "id": "16i3FS8vSSrnI22MrmyOSD-Aswfb0QSRN",
+                            "mimeType": "application/octet-stream",
+                            "size": "756"
+                          },
+                          {
+                            "name": "4a.cpp",
+                            "type": "file",
+                            "id": "1Rg5oJxzy16esSyuAexWbRIfHOgvxQhYR",
+                            "mimeType": "application/octet-stream",
+                            "size": "1265"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "code_B",
+                        "type": "folder",
+                        "id": "1pQp1EmS2BnzcwdieAREdws6mqB5lhl9w",
+                        "children": [
+                          {
+                            "name": "1b.cpp",
+                            "type": "file",
+                            "id": "15BusC1vu7ifpLsMp33j3xmlqBMson3gg",
+                            "mimeType": "application/octet-stream",
+                            "size": "734"
+                          },
+                          {
+                            "name": "2b.cpp",
+                            "type": "file",
+                            "id": "1wRemBI017F92vVpaw7u1gxGWmpycJJm8",
+                            "mimeType": "application/octet-stream",
+                            "size": "691"
+                          },
+                          {
+                            "name": "3b.cpp",
+                            "type": "file",
+                            "id": "1jiMGRB3VN7ehY_sVe4_obFU6EImnbUT6",
+                            "mimeType": "application/octet-stream",
+                            "size": "1462"
+                          },
+                          {
+                            "name": "3b.exe",
+                            "type": "file",
+                            "id": "1DRLIbmq_gOui5YrK9TnM8xZ-lXr-IQ03",
+                            "mimeType": "application/x-dosexec",
+                            "size": "1946351"
+                          },
+                          {
+                            "name": "4b.cpp",
+                            "type": "file",
+                            "id": "1GGoB60N4eGsseH1M96HJ2j9YFgxAdO1y",
+                            "mimeType": "application/octet-stream",
+                            "size": "1159"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "PC2_A_FC_UNI_2020-II.pdf",
+                        "type": "file",
+                        "id": "1p6PiqoSEvxVYheYYJaX1gevfSa-sA_0b",
+                        "mimeType": "application/pdf",
+                        "size": "253727"
+                      },
+                      {
+                        "name": "PC2_B_FC_UNI_2020-II.pdf",
+                        "type": "file",
+                        "id": "1YRz-BE53q6IhSt-nQ4n5-yoGqCXsJ-bv",
+                        "mimeType": "application/pdf",
+                        "size": "306701"
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "PC_3",
+                    "type": "folder",
+                    "id": "18oJKW5HQig0l3cQ6oV-bVT1zzC3pPP-Q",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1FFMs9BaN2fF7bCo4rwWVyK3-e6QYf_7C",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1FBUn_4cYfGE97Iqriz76BYyJoi-ghEU1",
+                            "children": [
+                              {
+                                "name": "1a.cpp",
+                                "type": "file",
+                                "id": "1dhs706Rwuz9GnecfX2dRoQj4BnTrgbrE",
+                                "mimeType": "application/octet-stream",
+                                "size": "879"
+                              },
+                              {
+                                "name": "2a.cpp",
+                                "type": "file",
+                                "id": "1Dv1JGAvzG4BWqtmd3jSGM6s2VQeVXnND",
+                                "mimeType": "application/octet-stream",
+                                "size": "2263"
+                              },
+                              {
+                                "name": "3a.cpp",
+                                "type": "file",
+                                "id": "1YLuU7iycFTdRlqxXuKvnC93Jwvwn8S23",
+                                "mimeType": "application/octet-stream",
+                                "size": "1305"
+                              },
+                              {
+                                "name": "4a.cpp",
+                                "type": "file",
+                                "id": "1Efc0qOgIxCilyVOvu_60v0ai-j-JsBH7",
+                                "mimeType": "application/octet-stream",
+                                "size": "2505"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC3_A_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "14146fmItg8QDW6iamrXR7Z5Zf2XcHAPO",
+                            "mimeType": "application/pdf",
+                            "size": "439045"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1oBGx1skgNnNOZqMob54KD59_F1AaVciS",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1dWRqcPXuxz5ASmiUCaNsp6CwxQ3M2lXw",
+                            "children": [
+                              {
+                                "name": "1b.cpp",
+                                "type": "file",
+                                "id": "17GuwsknqU5MTTIrdlaVG7jtcEUeV1tTq",
+                                "mimeType": "application/octet-stream",
+                                "size": "772"
+                              },
+                              {
+                                "name": "2b.cpp",
+                                "type": "file",
+                                "id": "1ciIlI8nGuxlcBS-DkVfV1PNgoF7Bhb7w",
+                                "mimeType": "application/octet-stream",
+                                "size": "1151"
+                              },
+                              {
+                                "name": "3b.cpp",
+                                "type": "file",
+                                "id": "1xsHeEzIQxEPnMVhkvNLxTrvBsR7LsPO8",
+                                "mimeType": "application/octet-stream",
+                                "size": "1399"
+                              },
+                              {
+                                "name": "4b.cpp",
+                                "type": "file",
+                                "id": "1LbR7iFKHszG_uo5QCu9Vv3DaDaTus949",
+                                "mimeType": "application/octet-stream",
+                                "size": "2246"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "PC3_B_FC_UNI_2020-II.pdf",
+                            "type": "file",
+                            "id": "1D1UEbA5NvrlCkVe-Ty-gG4njWtxWV9id",
+                            "mimeType": "application/pdf",
+                            "size": "302671"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PC_4",
+                    "type": "folder",
+                    "id": "1ICDjDYcvoYg9rr6C0e8aJD7v3YwemUG3",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1HbTzqKY7A_Iub55Oxkw0xSFKe9k5JnYC",
+                        "children": [
+                          {
+                            "name": "1a.cpp",
+                            "type": "file",
+                            "id": "1y9w6QoTA0UemSIB3Tet853TLf-k0pcKx",
+                            "mimeType": "application/octet-stream",
+                            "size": "1354"
+                          },
+                          {
+                            "name": "2a.cpp",
+                            "type": "file",
+                            "id": "1ST4ijI-QkITae2yemDz05DRd6AzkzPih",
+                            "mimeType": "application/octet-stream",
+                            "size": "1102"
+                          },
+                          {
+                            "name": "3a.cpp",
+                            "type": "file",
+                            "id": "1hiFEyg02U6RZKGbbAYsrTNjGUyppsh_N",
+                            "mimeType": "application/octet-stream",
+                            "size": "1801"
+                          },
+                          {
+                            "name": "4a.cpp",
+                            "type": "file",
+                            "id": "1UnhGLjlQIQgENECq3Pqx7AFrm_f7GMs4",
+                            "mimeType": "application/octet-stream",
+                            "size": "1188"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1KQGGKsy--LlPrnqb5ZbQF9RD9D5AA763",
+                        "children": [
+                          {
+                            "name": "1b.cpp",
+                            "type": "file",
+                            "id": "1cWZHrIe6O79xdI3fG7IZV9iVfMLKV61H",
+                            "mimeType": "application/octet-stream",
+                            "size": "1230"
+                          },
+                          {
+                            "name": "2b.cpp",
+                            "type": "file",
+                            "id": "1mYjR4H_LqVKjRp49ewR4G6kmd__t_xa5",
+                            "mimeType": "application/octet-stream",
+                            "size": "2214"
+                          },
+                          {
+                            "name": "3b.cpp",
+                            "type": "file",
+                            "id": "1yNbciiGJm1tJhRya-taQri8jRxHHSpx9",
+                            "mimeType": "application/octet-stream",
+                            "size": "1759"
+                          },
+                          {
+                            "name": "4b.cpp",
+                            "type": "file",
+                            "id": "1uJ-IjYVGVny1HPcnOZLMjDfMndLx_i74",
+                            "mimeType": "application/octet-stream",
+                            "size": "3134"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC4_A_FC_UNI_2020-II.pdf",
+                        "type": "file",
+                        "id": "1y6EfCIHUhW__nr65Tmk7Fg5UntQ6tdC0",
+                        "mimeType": "application/pdf",
+                        "size": "389335"
+                      },
+                      {
+                        "name": "PC4_B_FC_UNI_2020-II.pdf",
+                        "type": "file",
+                        "id": "1Uas_Bh0m79g3HM2BQFhuGYq3I8cWx3Wh",
+                        "mimeType": "application/pdf",
+                        "size": "294691"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "Susti",
+                    "type": "folder",
+                    "id": "1hgXHAKVZcnyaumAcN1Blmi0RjzIsYm2e",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1IaHbGm3Vaa4NzjMBoarimoSTnCQ1ZY-c",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1DK1zz6uegJpa9pfIFBTPZ_klwZKCqOno",
+                            "mimeType": "application/octet-stream",
+                            "size": "1310"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1ePXYMUGEY0qA4KyzW49Vn46wOPlRmy0i",
+                            "mimeType": "application/octet-stream",
+                            "size": "721"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1VtGyFjB-gR0uTFwkhayYghQNA3yz2v55",
+                            "mimeType": "application/octet-stream",
+                            "size": "1442"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "15oUXkibBPvUnGXONvfeDY_kRPrUPVlwf",
+                            "mimeType": "application/octet-stream",
+                            "size": "1067"
+                          },
+                          {
+                            "name": "data",
+                            "type": "folder",
+                            "id": "1_aOvjizsuYAW0XFpLAb9-0jZV8k5Ceu0",
+                            "children": [
+                              {
+                                "name": "estudiantes.bin",
+                                "type": "file",
+                                "id": "1XYBg4aERv1vX0vqtkZ5sYejUgsmg9Smr",
+                                "mimeType": "application/octet-stream",
+                                "size": "80"
+                              }
+                            ],
+                            "total_files": 1
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "ES_FC_UNI_2020-II.pdf",
+                        "type": "file",
+                        "id": "15YnLBKQnKIzmySY4uTbAPUNpVUKybDzf",
+                        "mimeType": "application/pdf",
+                        "size": "469393"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 58
+              },
+              {
+                "name": "2021-1",
+                "type": "folder",
+                "id": "14a85XGHgGbZHaNc9MGI6ndjRRP6CDhce",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1WJoMejIgXhh0xtI-eZ2kQ3h09YpRPRdm",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1K1eoOYGi1ktoxiV7pQHtPfY3FSEyA57O",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1EbpbVMMmY2cqyPTFaH2VfPf_cmv3XWdC",
+                            "mimeType": "application/octet-stream",
+                            "size": "1087"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1mqLpFh6wuO8YEHNjzKCPOpQg-WbpAyeR",
+                            "mimeType": "application/octet-stream",
+                            "size": "485"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1cnQ9ZTvZb3CYjAHhz31c9J5REootpm1Y",
+                            "mimeType": "application/octet-stream",
+                            "size": "2062"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1FHXKrb0hazHhro1PzN_vuKBD1abAPJDp",
+                            "mimeType": "application/octet-stream",
+                            "size": "4275"
+                          },
+                          {
+                            "name": "LePetitPrince.txt",
+                            "type": "file",
+                            "id": "1H-n5IR8WJmf8jVLpD7ib6FmW32x5rSAJ",
+                            "mimeType": "text/plain",
+                            "size": "872"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "EF_FC_UNI_2021-I.pdf",
+                        "type": "file",
+                        "id": "1BvbX_iyTDp3cSQfXjOlpA8t65dVcaSJr",
+                        "mimeType": "application/pdf",
+                        "size": "79498"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1gLJUIClafBZaBZgBhKI3tLN52R8nQVgk",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1LU6xUIQYFywRWN1xV50-hvLsHIvIgohQ",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1ZwueBg7StQDft8AzLBj2qCSNtlOwoy0f",
+                            "mimeType": "application/octet-stream",
+                            "size": "1182"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1BfVW_-qaMNzYqQZ4YWe7wPIBLQGEm1Nk",
+                            "mimeType": "application/octet-stream",
+                            "size": "565"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1qji0MzpX-CTdnvzgJAO69NjRlQfBg1Mi",
+                            "mimeType": "application/octet-stream",
+                            "size": "1374"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1MzGrIY5GK1LGxPcmrMMrGcqyEpNbRRlu",
+                            "mimeType": "application/octet-stream",
+                            "size": "2791"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EP_FC_UNI_2021-I.pdf",
+                        "type": "file",
+                        "id": "1bbHTzSlnNmXm2_5BBQIkKaTzusnJ1K3E",
+                        "mimeType": "application/pdf",
+                        "size": "277498"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "1UJMDdwA7oSlLlmfsyMnIjzPOIAES7wYq",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1ZGWMlsVnrhqNL6Cd_qjEnL1rKmtD7Uvy",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1z-vIipLMWOFMibmlNrpwEsHxMVFx-rTy",
+                            "mimeType": "application/octet-stream",
+                            "size": "1171"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1d_nAyn-9y5nPzvLX3lJEUwHytv3KvXnM",
+                            "mimeType": "application/octet-stream",
+                            "size": "1322"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "17X1Do6SyIzutfzeuMZlP-y1Zja5ZjbdP",
+                            "mimeType": "application/octet-stream",
+                            "size": "2162"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1Sb1x7wn8KrcPZwTxb3mprv9deWXXdLBz",
+                            "mimeType": "application/octet-stream",
+                            "size": "1965"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC1_FC_UNI_2021-1.pdf",
+                        "type": "file",
+                        "id": "1jWwKbqW_z0klDa8Hwf09c79UjydpNGYT",
+                        "mimeType": "application/pdf",
+                        "size": "70860"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_2",
+                    "type": "folder",
+                    "id": "1e3h8rsxGMjNjSSKBSvvo10JjvPo130q_",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1l7gvMAmSnOKm-AksfijP3AYX3oludXfA",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1fu-u1-FnUbKfAwL4ACUHZr12T_hJTytE",
+                            "mimeType": "application/octet-stream",
+                            "size": "561"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1ePPk7prY1vN_js7pnN7prj6xJcyV8VQL",
+                            "mimeType": "application/octet-stream",
+                            "size": "814"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "19tht2124xxQ2Qn5LpMiBnpi2mjypmmef",
+                            "mimeType": "application/octet-stream",
+                            "size": "1828"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1ZtRzqmgxEL8ox1ePc6zV6CBXY__A9Yuk",
+                            "mimeType": "application/octet-stream",
+                            "size": "2229"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC2_FC_UNI_2021-1.pdf",
+                        "type": "file",
+                        "id": "1L_FwB0Kz6ulyMuns_5O1xUZanbSPuMQp",
+                        "mimeType": "application/pdf",
+                        "size": "211785"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_3",
+                    "type": "folder",
+                    "id": "1n0pYVQSkSfLZqRtm0QqGMYAF53YVyWtv",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1S6GLDO-8yFTXXYq-C7rqgwi8t6oGV1-G",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1LN6M35iHES-rCAZnYjIWrq4bd1LaJgMq",
+                            "mimeType": "application/octet-stream",
+                            "size": "1206"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "16zai0QRp_X5cjZebb4EaQbkeMQeeLZIt",
+                            "mimeType": "application/octet-stream",
+                            "size": "1423"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1tqPf_KaqD92VjYzP9bALa6etzllhrDIC",
+                            "mimeType": "application/octet-stream",
+                            "size": "1617"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1NW2yfi8XkH1wWproUWhY-SMMhYShhlOR",
+                            "mimeType": "application/octet-stream",
+                            "size": "2608"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC3_FC_UNI_2021-1.pdf",
+                        "type": "file",
+                        "id": "1LIidYYA1sEDIIR6R8J2oOmPpss49Fef-",
+                        "mimeType": "application/pdf",
+                        "size": "276276"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_4",
+                    "type": "folder",
+                    "id": "1rN27fHW9H0ZrC2YNzQor-Z1PuiNsoBHY",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "124RNHFck6p3203qrbQTEZlr0x34SWARJ",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1NL2G2FIjagG2T38tLTG7JsPG4x61P9VS",
+                            "mimeType": "application/octet-stream",
+                            "size": "1474"
+                          },
+                          {
+                            "name": "2-Cuenta.cpp",
+                            "type": "file",
+                            "id": "1QJiYl1qHUZ6HgSXHniANkvVD1y8G_CLr",
+                            "mimeType": "application/octet-stream",
+                            "size": "963"
+                          },
+                          {
+                            "name": "2-cuenta.h",
+                            "type": "file",
+                            "id": "1II5XU5jgQ6W7QjaGUv8ucyq-2xYzjaN4",
+                            "mimeType": "text/x-chdr",
+                            "size": "542"
+                          },
+                          {
+                            "name": "2-testCuenta.cpp",
+                            "type": "file",
+                            "id": "1wqB1WTxUqw1z9K7J472zQQVLHObQxBmn",
+                            "mimeType": "application/octet-stream",
+                            "size": "710"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1egvX9iqMH80_9ic90clywEUsBqzsZJm5",
+                            "mimeType": "application/octet-stream",
+                            "size": "1938"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1MTuBz7fNG3P1nvT9X8hIx4JB4HjWmmvs",
+                            "mimeType": "application/octet-stream",
+                            "size": "783"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "PC4_FC_UNI_2021-1.pdf",
+                        "type": "file",
+                        "id": "1KI1JZbNsdRMBRGbJ92OOGnRepds8kLXf",
+                        "mimeType": "application/pdf",
+                        "size": "67076"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Susti",
+                    "type": "folder",
+                    "id": "1iJBgvKBlv8zNPhLPT5NQTrKwhIaGHiVi",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1-2Mp2f3DQvHDooWn3A8YbJNT_4RRmdzA",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1VUSebGD8fsLJojYWb-_86o5s9Y7RnQKg",
+                            "mimeType": "application/octet-stream",
+                            "size": "1087"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1J-BoAD0vqbJYvo0Fn7RAb1Vdr-qgIJBN",
+                            "mimeType": "application/octet-stream",
+                            "size": "1157"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1sbfmK9HZGMRxK7512rC_JQF5ilCzmiUg",
+                            "mimeType": "application/octet-stream",
+                            "size": "1775"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1GNdNKhPJiDQUTfpIFrRKb_RfvW4wosqE",
+                            "mimeType": "application/octet-stream",
+                            "size": "1957"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "ES_FC_UNI_2021-I.pdf",
+                        "type": "file",
+                        "id": "18prF95X14kXPQ-SKg1FFFsHeFYLBGOoI",
+                        "mimeType": "application/pdf",
+                        "size": "76290"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 38
+              },
+              {
+                "name": "2021-2",
+                "type": "folder",
+                "id": "1u3cYuaVjxxlwXEQNGniaiOFcYbq3cDr8",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1_AvLfCz4UPQhWIZz8JDHuPlU-2KvgmHj",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1uvmFcQ0x6-iuyCBqbF8TYS6UNgh1uFSy",
+                        "mimeType": "application/octet-stream",
+                        "size": "2052"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1V_4hntbkvkgcRtI5EQrUR25hbu4cW6UB",
+                        "mimeType": "application/octet-stream",
+                        "size": "1763"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1Vi44-tMHL246RJDnfQf5566YktF-4o4c",
+                        "mimeType": "application/octet-stream",
+                        "size": "1916"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1jI4C5k9Q4lwhtzCrJ_eO52E72EjJTgnm",
+                        "mimeType": "application/octet-stream",
+                        "size": "1466"
+                      },
+                      {
+                        "name": "carta.txt",
+                        "type": "file",
+                        "id": "1eCGTiPrWusygHtMffwzlNDQWfJS6j_eL",
+                        "mimeType": "text/plain",
+                        "size": "269"
+                      },
+                      {
+                        "name": "EF_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "16-eeBefneL8V2W1PcWrDDfNpIWgnBIO1",
+                        "mimeType": "application/pdf",
+                        "size": "82408"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "10LFKE6vc2BZQIHNtN5hmU0lRJhtxaMQh",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1Qk8swR9zEXTV77vft_aUrUXAoX8n4bGK",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1TUSEx_gKGD2KB6wyEEOMBXMFXbRdZatP",
+                            "mimeType": "application/octet-stream",
+                            "size": "1203"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1lBZSO_jJ7QrKSMrDmkRvpSHnEAs7xloz",
+                            "mimeType": "application/octet-stream",
+                            "size": "1236"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1Rb363W8KkkR3Elk6AAQAKnhyFfq1QmUy",
+                            "mimeType": "application/octet-stream",
+                            "size": "1092"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "18qMWatyJNZwErxoNlv-IJfaqpPzEqHb7",
+                            "mimeType": "application/octet-stream",
+                            "size": "340"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EP_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "1LloxdMiwoBJ8jiZkfm0wg_scn11a9jqc",
+                        "mimeType": "application/pdf",
+                        "size": "361022"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "10qZL2fe7lycfpLh35Y7pQdKZPbekf2Hg",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1-Xu2J3C_Z2HgGmNu0dmL8wIBldIXF_Fh",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1KATzziGQwsKkvd8wxte0rtahEJhwN9VX",
+                            "mimeType": "application/octet-stream",
+                            "size": "995"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1Ej0WKv4jCWT5l5eaugAT9CNyhTQ9RAfY",
+                            "mimeType": "application/octet-stream",
+                            "size": "1515"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1Gh_EZ7JRwqZcS1jH6-TvaHiC5wFtJQut",
+                            "mimeType": "application/octet-stream",
+                            "size": "2638"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1a2LKDh-X8SfEINBKaPIYgE9XRQqTGsrT",
+                            "mimeType": "application/octet-stream",
+                            "size": "1462"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC1_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "19ic5VOMCyUpoMhXFME24ZZWgjSW32BTy",
+                        "mimeType": "application/pdf",
+                        "size": "69901"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_2",
+                    "type": "folder",
+                    "id": "1EJJU1K5Qf0SVT-WpQux5Syrub3JnDdTE",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1H3sOL8iF3nieeyteb-MQIhfPKyfaaYVv",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1tO5v18OcG8-QR_ezcFy76Fzr5GS2O6tc",
+                            "mimeType": "application/octet-stream",
+                            "size": "1202"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1N83Fjmlx9UnJo4kWsEFrrLBxZ41Ho_KT",
+                            "mimeType": "application/octet-stream",
+                            "size": "840"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1vwHWAf_cOPMStdtQnCIiIf4oHrhKTKAj",
+                            "mimeType": "application/octet-stream",
+                            "size": "1149"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "15-BnOBbqrMMi858V_MGtnZlRY257g46o",
+                            "mimeType": "application/octet-stream",
+                            "size": "1379"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC2_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "1XTSuXsNcrpvWG4oKomieM8kNIdPGTUbi",
+                        "mimeType": "application/pdf",
+                        "size": "187082"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_3",
+                    "type": "folder",
+                    "id": "1TOyDN91I6sT4_Fxx16HE1ab-0PHJADbs",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1R_88NApS5oLndVXCyobn0_ViylaqUbTN",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1P15nWZNPJfG5q1abQHXT6r_UROgrFap6",
+                            "mimeType": "application/octet-stream",
+                            "size": "1730"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1Yr35DefIrjaNyUdFuAyna8aw1LveoJ78",
+                            "mimeType": "application/octet-stream",
+                            "size": "1488"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1fuRWHkXSrqsB3qnk1ae-iDzBVRPySvaR",
+                            "mimeType": "application/octet-stream",
+                            "size": "2367"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1F9KenJ7hPhHynGqO2T2ENlB3v52u-D1Z",
+                            "mimeType": "application/octet-stream",
+                            "size": "1310"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC3_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "1JZFZ2S8sGF7iX9z8gVaQI9vlaSu2LuXO",
+                        "mimeType": "application/pdf",
+                        "size": "67349"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_4",
+                    "type": "folder",
+                    "id": "1rrCjY7TBSZGT3kubfnTGbcg6g9lBe3Gb",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1JdRJhtiPADG0hjvQiA7fNLewpK1EOz57",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1g-7f2Vwkdxvsbm8QxBYKJTmx3O44LJK4",
+                            "mimeType": "application/octet-stream",
+                            "size": "2993"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1-lzRmS-jyyo75N71pBpRGbSuTHwx3Jub",
+                            "mimeType": "application/octet-stream",
+                            "size": "1848"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1tVyhVXGoWMqfABM6tSmmmukOu0bNsui3",
+                            "mimeType": "application/octet-stream",
+                            "size": "5957"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1f0l4s_KCWtbsW6u7hANN1FcRzzPObZ6g",
+                            "mimeType": "application/octet-stream",
+                            "size": "1689"
+                          },
+                          {
+                            "name": "input.txt",
+                            "type": "file",
+                            "id": "1Avxs1L-3RJFvfuhXOW7Y3SMHqpAikV42",
+                            "mimeType": "text/plain",
+                            "size": "20"
+                          },
+                          {
+                            "name": "itemfile.txt",
+                            "type": "file",
+                            "id": "1x7dmPyK5qy9CMMDkYDfmeQUC-FVQpo7B",
+                            "mimeType": "text/plain",
+                            "size": "78"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "PC4_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "1BueQ-0KwdDhbMyAcWLFTO0wXJ8h-4u9y",
+                        "mimeType": "application/pdf",
+                        "size": "174604"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Susti",
+                    "type": "folder",
+                    "id": "17pnswdJh3PKHDk3Zbb6J4q8yC86ACSgP",
+                    "children": [
+                      {
+                        "name": "ES_FC_UNI_2021-II_SOL.pdf",
+                        "type": "file",
+                        "id": "1tJs_CV_UZbfREGQrpcUyytYZ52cHT2hy",
+                        "mimeType": "application/pdf",
+                        "size": "415024"
+                      },
+                      {
+                        "name": "ES_FC_UNI_2021-II.pdf",
+                        "type": "file",
+                        "id": "1GcxWLLPPIvcX5iw1i4TkysiUZISkxzWQ",
+                        "mimeType": "application/pdf",
+                        "size": "398764"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 35
+              },
+              {
+                "name": "2022-1",
+                "type": "folder",
+                "id": "1gPqdoVA-LYihmGc2CWeHvQXoyfip98F8",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1tuLRAcw2UMB04HnR0Bor7r-HIfDsqsy6",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1ki7fdCv4PhnmTZxnMU3evN_zjoJVrRU-",
+                        "mimeType": "application/octet-stream",
+                        "size": "1220"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1rtj-B7Sow9j-QJrkxMpyFtk0hjDRD7UU",
+                        "mimeType": "application/octet-stream",
+                        "size": "1091"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "114nfoxiXdoV_fcTw1d89xDD63XzTkF1q",
+                        "mimeType": "application/octet-stream",
+                        "size": "839"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "16lYAQxlW7kAktTsQaNYmtsdqhDDiMQt1",
+                        "mimeType": "application/octet-stream",
+                        "size": "1901"
+                      },
+                      {
+                        "name": "EF_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "1nhE7uvxVRlBr6WC6X9yUtB5RsV67znw8",
+                        "mimeType": "application/pdf",
+                        "size": "360771"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1KmK_ZZJ3ZBwYt3iChZCLbibzBsrbw4pC",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1GptPN44ljbRaIgPakiglCQixillkr-Vm",
+                        "mimeType": "application/octet-stream",
+                        "size": "1416"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "13fWtS_HuZFVu7PbRsL_lSCp_vae0QhuY",
+                        "mimeType": "application/octet-stream",
+                        "size": "1060"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1pqJm57JT7eaLncp29tLDIAxFvQdjgzqY",
+                        "mimeType": "application/octet-stream",
+                        "size": "1560"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1XwVzbGYOPIwv_3HCXlgP9CuiMF66dqMH",
+                        "mimeType": "application/octet-stream",
+                        "size": "1572"
+                      },
+                      {
+                        "name": "EP_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "1uzAZcIGVqKATneXedul_8UYcSVbcKUYC",
+                        "mimeType": "application/pdf",
+                        "size": "456527"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "18tXHdFzKYOFLqGTxID5PnvkntF4sn1fL",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1_2LhTWkElMfm7ImqtBULngbmWhpdRZi6",
+                        "mimeType": "application/octet-stream",
+                        "size": "1489"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1fC-IHOXfJka1zdnQIVaB2OtBqK6tfXt0",
+                        "mimeType": "application/octet-stream",
+                        "size": "1686"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1uQ6JnhKAngdB_vzcx7eHjkuN0BFRrp5d",
+                        "mimeType": "application/octet-stream",
+                        "size": "2065"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1A01Y30mZ9zoAmBi0eokbyltozdNF1Dp5",
+                        "mimeType": "application/octet-stream",
+                        "size": "1022"
+                      },
+                      {
+                        "name": "PC1_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "1nkk7g_rnt4gL6nRZR8uMBeS5h6zyXf3g",
+                        "mimeType": "application/pdf",
+                        "size": "205053"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_2",
+                    "type": "folder",
+                    "id": "1df8f_zTv2tOpn2YR6IIVhvD5zHkB_v-W",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1aVRCObg6__mmTXULS8saj1KCtyXbaX8T",
+                        "mimeType": "application/octet-stream",
+                        "size": "903"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1JOkGCxrZyt-XugVPIQW8ykcwaBPrNbuJ",
+                        "mimeType": "application/octet-stream",
+                        "size": "1431"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1k9lWzd52MWoHaCDEZiQAx1JELvoAEtDH",
+                        "mimeType": "application/octet-stream",
+                        "size": "2429"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "19-6hOFro4vOYvg5PclqZDVE7EZW29ADq",
+                        "mimeType": "application/octet-stream",
+                        "size": "959"
+                      },
+                      {
+                        "name": "PC2_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "1JuTfsnz-T5780Gcn1YfIp0Q3jy05PmE1",
+                        "mimeType": "application/pdf",
+                        "size": "395264"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_3",
+                    "type": "folder",
+                    "id": "1A5rh7V1nHew-rIUAMNv4acQP0EGfYIre",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1WIVfnwHYRzbQDHrmJ7_WGDFRTY1XJrS9",
+                        "mimeType": "application/octet-stream",
+                        "size": "1738"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "10GU3hI8CyH1naDM7PQ-e5nKdPHEJbC64",
+                        "mimeType": "application/octet-stream",
+                        "size": "2665"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1TwFCmyHTKwlUbCA9Gc-mt_T8gwjyoaso",
+                        "mimeType": "application/octet-stream",
+                        "size": "1770"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1G8DiHPmmapvBh8hbbWgjvR_KbA-V-jnw",
+                        "mimeType": "application/octet-stream",
+                        "size": "1227"
+                      },
+                      {
+                        "name": "PC3_FC_UNI_2022-I_luis.pdf",
+                        "type": "file",
+                        "id": "1OE8VO6wjgM5APr_LPM-kIDJGTRzatIwm",
+                        "mimeType": "application/pdf",
+                        "size": "215157"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_4",
+                    "type": "folder",
+                    "id": "11nywigsVBZY-ZQydcraIpQnyZXvc6EKe",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1j4JiKuyBlMhC-MH_eO2KPCzL1tHuw4kE",
+                        "mimeType": "application/octet-stream",
+                        "size": "1380"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1yeOIll5eQLhyEBK1sUbCR53nrodNFpB1",
+                        "mimeType": "application/octet-stream",
+                        "size": "1261"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1buxm1E5UvfHJBDSGeYhOZV7zDBWXsb4M",
+                        "mimeType": "application/octet-stream",
+                        "size": "1310"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1ZGwdnPkFOEG4fsT0MvvNnMVEsaQLTJks",
+                        "mimeType": "application/octet-stream",
+                        "size": "2907"
+                      },
+                      {
+                        "name": "PC4_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "1Uy-yIPbhL85QonQvW-kbzCqxuIRPk2lo",
+                        "mimeType": "application/pdf",
+                        "size": "400413"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Susti",
+                    "type": "folder",
+                    "id": "1LY8Cc2XEChGCCUpae9C9tVmvcQVmYpM-",
+                    "children": [
+                      {
+                        "name": "1.cpp",
+                        "type": "file",
+                        "id": "1VC58ljO2433eYkZtRnaobAxHCY_-lLcX",
+                        "mimeType": "application/octet-stream",
+                        "size": "1486"
+                      },
+                      {
+                        "name": "2.cpp",
+                        "type": "file",
+                        "id": "1A5lYPl5dUef6SaEiIoDpAZyOeU2mlqbH",
+                        "mimeType": "application/octet-stream",
+                        "size": "2043"
+                      },
+                      {
+                        "name": "3.cpp",
+                        "type": "file",
+                        "id": "1FvVpGb4fKSmkne1xL2vbvUfmFz2nzK6i",
+                        "mimeType": "application/octet-stream",
+                        "size": "884"
+                      },
+                      {
+                        "name": "4.cpp",
+                        "type": "file",
+                        "id": "1vEj8JltpyH7GH8LydCasl2wv_X9y-zpn",
+                        "mimeType": "application/octet-stream",
+                        "size": "1233"
+                      },
+                      {
+                        "name": "ES_FC_UNI_2022-I.pdf",
+                        "type": "file",
+                        "id": "16luzuRosMtgK1l0HhNiSazYqI-yW_olO",
+                        "mimeType": "application/pdf",
+                        "size": "120735"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 35
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "13eJsG-eiKA5kX6LN5CJIVJAr2msDrue_",
+                "children": [
+                  {
+                    "name": "CC112_Examen_Final_2022-II.pdf",
+                    "type": "file",
+                    "id": "1Qw29cnUaS0c7HHadbb7O9NhJiVtaML6J",
+                    "mimeType": "application/pdf",
+                    "size": "402495"
+                  },
+                  {
+                    "name": "CC112_Examen_Parcial_2022-II.pdf",
+                    "type": "file",
+                    "id": "17jkLBVILeoeuh7f2vb6HsgVmENGb8XnE",
+                    "mimeType": "application/pdf",
+                    "size": "307506"
+                  },
+                  {
+                    "name": "CC112_Práctica_Calificada_1_2022-II.pdf",
+                    "type": "file",
+                    "id": "1ObBDjYTdP4VJZckVAJ8mX5fC486YCm3y",
+                    "mimeType": "application/pdf",
+                    "size": "656962"
+                  },
+                  {
+                    "name": "CC112_Práctica_Calificada_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "1iYTqx9-rps6Il8-vQLY9vK6JAIZNb1od",
+                    "mimeType": "application/pdf",
+                    "size": "189803"
+                  },
+                  {
+                    "name": "CC112_Práctica_Calificada_3_2022-II.pdf",
+                    "type": "file",
+                    "id": "1XYDjCx9bEERWQJ-3sNtMOJEzBSm9Sdhp",
+                    "mimeType": "application/pdf",
+                    "size": "295463"
+                  },
+                  {
+                    "name": "CC112_Práctica_Calificada_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1Yb9LjAQDtDBZxWJYFzKX-3LtSEWV59Jt",
+                    "mimeType": "application/pdf",
+                    "size": "295031"
+                  },
+                  {
+                    "name": "EXAMEN_SUSTITUTORIO_FUNDAMENTOS_DE_LA_PROGRAMACIÓN.pdf",
+                    "type": "file",
+                    "id": "1B7GqNkB4TG8dvz6BIgvGTu1KU9a6yC0K",
+                    "mimeType": "application/pdf",
+                    "size": "519947"
+                  },
+                  {
+                    "name": "SOLUCIONARIO_EXAMEN_FINAL_FUNDAMENTOS_DE_LA_PROGRAMACIÓN.pdf",
+                    "type": "file",
+                    "id": "14Yeo4MbohNF6tG0gRdQB7vEFDvNequLI",
+                    "mimeType": "application/pdf",
+                    "size": "146387"
+                  },
+                  {
+                    "name": "SOLUCIONARIO_EXAMEN_SUSTITUTORIO_FUNDAMENTOS_DE_LA_PROGRAMACIÓN.pdf",
+                    "type": "file",
+                    "id": "1FNPly2WeXNqmJRIcvBwFtzNNgbGSRys3",
+                    "mimeType": "application/pdf",
+                    "size": "245532"
+                  },
+                  {
+                    "name": "Soluciones_Parcial",
+                    "type": "folder",
+                    "id": "1Yr2EuuU98Nruy_U8T2b5oAS406eyqJXF",
+                    "children": [
+                      {
+                        "name": "Ej1.cpp",
+                        "type": "file",
+                        "id": "1KF98meIoNKoxwSYAgyekYBctvQp6V3Er",
+                        "mimeType": "application/octet-stream",
+                        "size": "1633"
+                      },
+                      {
+                        "name": "Ej2.cpp",
+                        "type": "file",
+                        "id": "1GE7u-Nv6qb_PKV8tU2GsT4TdhDqS2yxE",
+                        "mimeType": "application/octet-stream",
+                        "size": "2413"
+                      },
+                      {
+                        "name": "Ej3.cpp",
+                        "type": "file",
+                        "id": "1iTCKtCRkjOPt15L1IvMaxT51WrOvJCiw",
+                        "mimeType": "application/octet-stream",
+                        "size": "2853"
+                      },
+                      {
+                        "name": "Ej4.cpp",
+                        "type": "file",
+                        "id": "1GRSmxs-FrkWTGY08rAfavyOUa5VrXhHZ",
+                        "mimeType": "application/octet-stream",
+                        "size": "2064"
+                      },
+                      {
+                        "name": "SOLUCIONARIO_FUNDAMENTOS_EXAMEN_PARCIAL_FC_UNI_2022-II.pdf",
+                        "type": "file",
+                        "id": "1EYwERkKMGKcEtbTyjOUzRR3YFgeRP5Xr",
+                        "mimeType": "application/pdf",
+                        "size": "322821"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1-Liz-aDbouAXsZBJMuEe_cWv6ANzkDMj",
+                "children": [
+                  {
+                    "name": "CC112_Examen_Final_2023-I",
+                    "type": "folder",
+                    "id": "1CzSQIPzFLwGC83KDSZqxlk5iAMY4DSh9",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "18-8jBn43VeKzMB9UQyAJbDx1rULyA5xd",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1BhAjTYFRFtpcmtWBkeX74ezort4Q1zni",
+                            "mimeType": "application/octet-stream",
+                            "size": "2552"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1l_zGpblEV9nAnlOWcxJCAiJVM0P0ZDmQ",
+                            "mimeType": "application/octet-stream",
+                            "size": "2394"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "14zIIjwzjxhhxy9UkQxw-KiI9rEZuoD1f",
+                            "mimeType": "application/octet-stream",
+                            "size": "2165"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1O5VwFyvSgd10BBx4ElurjbbVIiyG7uw4",
+                            "mimeType": "application/octet-stream",
+                            "size": "1466"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EF_FC_UNI_2023-I.pdf",
+                        "type": "file",
+                        "id": "15xRVMQuoCz7Xlzmq4oCNQRuYrb57MGyy",
+                        "mimeType": "application/pdf",
+                        "size": "189400"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_Examen_Parcial_2023-I",
+                    "type": "folder",
+                    "id": "1kV7rY4o0bwQwvRDAIrNYfwmx7sdx4Qug",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1RcVe9BRRCNVJsdzIjIwIv8QzYX_XZsqM",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1hcFA2Tkl3o3zZrLjmO1IU_ua-WzJgBzs",
+                            "mimeType": "application/octet-stream",
+                            "size": "1937"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1TaHaQ0YmLuWG-qA7F1drgtM6bCm9GmKI",
+                            "mimeType": "application/octet-stream",
+                            "size": "208"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1jZuxaoOen-swH37Cc6D7IZ-JGyj_lGSM",
+                            "mimeType": "application/octet-stream",
+                            "size": "856"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1K3J3icjO3KVCSj542PIoAXxqJvv0Czvi",
+                            "mimeType": "application/octet-stream",
+                            "size": "1091"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EP_FC_UNI_2023-I.pdf",
+                        "type": "file",
+                        "id": "1wnOrcKNCWCnKUpY6L0N6G8uBhaSsyAQ-",
+                        "mimeType": "application/pdf",
+                        "size": "186200"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_Examen_Sustitutorio",
+                    "type": "folder",
+                    "id": "15XYJP1Qct7njeoCmj751_vemc3ptQM4s",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_CC112-2023-1.pdf",
+                        "type": "file",
+                        "id": "13f4gxlywYXOMvNJbWX0rhpfIq2i0M9me",
+                        "mimeType": "application/pdf",
+                        "size": "353780"
+                      },
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_SOLUCIONARIO_CC112-2023-1.pdf",
+                        "type": "file",
+                        "id": "190E_drzMEks2pctHbeW8YV7FIWrTnPD_",
+                        "mimeType": "application/pdf",
+                        "size": "139198"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "CC112_PC1_2023-I",
+                    "type": "folder",
+                    "id": "1q7iuq2_PXGYvxcBtMntpErXuvlMEZLkg",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "16nAjbiO39rNF1gsYCizG2qqskNKRH3wY",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1HKg-Fx0jeNuwM50m8JviHuRbSNWXXvoW",
+                            "mimeType": "application/octet-stream",
+                            "size": "822"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1gv7XQJhEAC1rjKtMDUNzLJD-dpRyo5sf",
+                            "mimeType": "application/octet-stream",
+                            "size": "868"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "1IFfR1wei23SSwY11qc9RZCfI_qwljvNi",
+                            "mimeType": "application/octet-stream",
+                            "size": "1188"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1FN9eVdebjPrK0B9sqbYbYm7gsL_bBVgC",
+                            "mimeType": "application/octet-stream",
+                            "size": "2592"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC1_FC_UNI_2023-I.pdf",
+                        "type": "file",
+                        "id": "1FaMAIhCKf8iQwzSlPTfEQwAFi3ZuvqaL",
+                        "mimeType": "application/pdf",
+                        "size": "284023"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_PC2_2023-I",
+                    "type": "folder",
+                    "id": "1Lqql55DAz2GI-wM3NCU5s4p82SLKw-x8",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "106LfcSvi9GxdwQWur648j_DDRwQcf6VC",
+                        "children": [
+                          {
+                            "name": "1.cpp",
+                            "type": "file",
+                            "id": "1u0KA89jQ3ytjUV4C9alvtUbqNjwrk0Vu",
+                            "mimeType": "application/octet-stream",
+                            "size": "646"
+                          },
+                          {
+                            "name": "2.cpp",
+                            "type": "file",
+                            "id": "1VULLwAatYNad_Yqh1Hbbw2TdF9eJbXEn",
+                            "mimeType": "application/octet-stream",
+                            "size": "441"
+                          },
+                          {
+                            "name": "3.cpp",
+                            "type": "file",
+                            "id": "10dS-m2-xwhCHjynaM_Tm83ad_2hEsn3i",
+                            "mimeType": "application/octet-stream",
+                            "size": "702"
+                          },
+                          {
+                            "name": "4.cpp",
+                            "type": "file",
+                            "id": "1iWWenu03Rk-Cp6KiLII_gLGi1IhrOSxB",
+                            "mimeType": "application/octet-stream",
+                            "size": "1182"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PC2_FC_UNI_2023-I.pdf",
+                        "type": "file",
+                        "id": "1B9kdurixDTvTA0_TR32EsOF2qrW0VjJz",
+                        "mimeType": "application/pdf",
+                        "size": "196818"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_PC3_2023-I",
+                    "type": "folder",
+                    "id": "1kdWh_yvi9WesktYbZ81Qf47HN8Qujayb",
+                    "children": [
+                      {
+                        "name": "PC3.pdf",
+                        "type": "file",
+                        "id": "1-f2laVPgauX-qdkeRsT43pKw0o2mDY07",
+                        "mimeType": "application/pdf",
+                        "size": "110370"
+                      },
+                      {
+                        "name": "Problema01-PC3.txt",
+                        "type": "file",
+                        "id": "1H7DEzIhE5RCkZMFjBefdjEAUl6vmUR-i",
+                        "mimeType": "text/plain",
+                        "size": "1177"
+                      },
+                      {
+                        "name": "Problema02-PC3.txt",
+                        "type": "file",
+                        "id": "1yNF9Yl674Qesl189yJ1_jE_KrNrLvz1L",
+                        "mimeType": "text/plain",
+                        "size": "1148"
+                      },
+                      {
+                        "name": "Problema03-PC3.txt",
+                        "type": "file",
+                        "id": "1ZbDExVa8zRXsuROXOY4g0btJ1pKCxW7q",
+                        "mimeType": "text/plain",
+                        "size": "805"
+                      },
+                      {
+                        "name": "Problema04-PC3.txt",
+                        "type": "file",
+                        "id": "1eaNezVMjzMPmES7fc98QMiNzfJlU-JmN",
+                        "mimeType": "text/plain",
+                        "size": "1039"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_PC4_2023-I",
+                    "type": "folder",
+                    "id": "1Ys5ySt_rrsx_rex5l6FWTnkaVlG2O0bI",
+                    "children": [
+                      {
+                        "name": "code",
+                        "type": "folder",
+                        "id": "1adOwP7Bo0zygI3uCr81uG4rKKWVOrxrO",
+                        "children": [
+                          {
+                            "name": "code",
+                            "type": "folder",
+                            "id": "1BUpboaR8XFXHIRwicAnVFmixiocFiXcV",
+                            "children": [
+                              {
+                                "name": "1.cpp",
+                                "type": "file",
+                                "id": "1U-5ZQcXu1TDpMCOnloz4I3wrD4qnIxCN",
+                                "mimeType": "application/octet-stream",
+                                "size": "1109"
+                              },
+                              {
+                                "name": "2.cpp",
+                                "type": "file",
+                                "id": "1zqKe-6DfiWCVEjl8Cei38Wynxgw66Iw1",
+                                "mimeType": "application/octet-stream",
+                                "size": "1440"
+                              },
+                              {
+                                "name": "3.cpp",
+                                "type": "file",
+                                "id": "1Kma98xu62mX5EYHPu9p3wGaFHRlqywui",
+                                "mimeType": "application/octet-stream",
+                                "size": "1079"
+                              },
+                              {
+                                "name": "4.cpp",
+                                "type": "file",
+                                "id": "1Zv_iRn4JK_9CaffuDa9bQoF6u9dNlTFH",
+                                "mimeType": "application/octet-stream",
+                                "size": "3076"
+                              },
+                              {
+                                "name": "area.txt",
+                                "type": "file",
+                                "id": "1X-pt1KUIwrP3iEY7OheLNd7Y5CB4mpup",
+                                "mimeType": "text/plain",
+                                "size": "4"
+                              },
+                              {
+                                "name": "laguna.txt",
+                                "type": "file",
+                                "id": "1LFWQzo1DrQXxn0Wh_70X_8fTj36siTkh",
+                                "mimeType": "text/plain",
+                                "size": "103"
+                              }
+                            ],
+                            "total_files": 6
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "PC4.pdf",
+                        "type": "file",
+                        "id": "1ItOvR27A0qcfe1-vBv10quS_G0JNTd59",
+                        "mimeType": "application/pdf",
+                        "size": "257869"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "PDs_2023-I",
+                    "type": "folder",
+                    "id": "1yxQMpsfWKC4fJ6xHXvYKlHtjQ_uuleC_",
+                    "children": [
+                      {
+                        "name": "PracticaDirigida1-CC112.pdf",
+                        "type": "file",
+                        "id": "11SiPhhh8l5zQxrxAYMNMSIJb_dYlua2y",
+                        "mimeType": "application/pdf",
+                        "size": "221323"
+                      },
+                      {
+                        "name": "PracticaDirigida2-CC112.pdf",
+                        "type": "file",
+                        "id": "1Cm2VaNqJ-xCLwMN05FPNsQXpAnKFfuv1",
+                        "mimeType": "application/pdf",
+                        "size": "74555"
+                      },
+                      {
+                        "name": "PracticaDirigida3-CC112.pdf",
+                        "type": "file",
+                        "id": "16nAJT5VggweUqwLBosQWkuaH662sP0MQ",
+                        "mimeType": "application/pdf",
+                        "size": "89232"
+                      },
+                      {
+                        "name": "PracticaDirigida4-CC112.pdf",
+                        "type": "file",
+                        "id": "1ZRStrYe07DKTIdR2itc5lSPZiLOK_lg_",
+                        "mimeType": "application/pdf",
+                        "size": "44805"
+                      },
+                      {
+                        "name": "PracticaDirigida5-CC112.pdf",
+                        "type": "file",
+                        "id": "1ue_4Hw9t8S1BFnMFFSuUSpXzZktnGQj9",
+                        "mimeType": "application/pdf",
+                        "size": "56537"
+                      },
+                      {
+                        "name": "PracticaDirigida6-CC112.pdf",
+                        "type": "file",
+                        "id": "1lZ3BO-6lSVMN4tYNLlukQbu9dX1NfaA7",
+                        "mimeType": "application/pdf",
+                        "size": "66392"
+                      },
+                      {
+                        "name": "PracticaDirigida7-CC112.pdf",
+                        "type": "file",
+                        "id": "1JGaeEIbDTd84EUyj4m81M5gT4IGDQX0s",
+                        "mimeType": "application/pdf",
+                        "size": "181356"
+                      },
+                      {
+                        "name": "PracticaDirigida8-CC112.pdf",
+                        "type": "file",
+                        "id": "1IzPW7Yob2OIzbZ_vRsFEEQ-7vNIU5T4-",
+                        "mimeType": "application/pdf",
+                        "size": "61570"
+                      }
+                    ],
+                    "total_files": 8
+                  }
+                ],
+                "total_files": 42
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "13GldWmkfoA1bAr9aANEuPOZLUpSEwhJ3",
+                "children": [
+                  {
+                    "name": "CC112_Examen_Final_2023-II.pdf",
+                    "type": "file",
+                    "id": "1ZHZp6Fq5mgXaRKx499Snccy-nlfvSMQi",
+                    "mimeType": "application/pdf",
+                    "size": "350375"
+                  },
+                  {
+                    "name": "CC112_Examen_Parcial_2023-II.pdf",
+                    "type": "file",
+                    "id": "1ewfyz2U-WLDS-9fjD2NUjLpZLD4qlx1j",
+                    "mimeType": "application/pdf",
+                    "size": "194757"
+                  },
+                  {
+                    "name": "CC112_PC1_2023-II.pdf",
+                    "type": "file",
+                    "id": "1HQq8CyzTBLmiepy089Cbg6LoeIlxfOVy",
+                    "mimeType": "application/pdf",
+                    "size": "305977"
+                  },
+                  {
+                    "name": "CC112_PC2_2023-II.pdf",
+                    "type": "file",
+                    "id": "1uY6U13Rw8FTlw2zgAsZy5rST1gxMHhxx",
+                    "mimeType": "application/pdf",
+                    "size": "234816"
+                  },
+                  {
+                    "name": "CC112_PC3_2023-II.pdf",
+                    "type": "file",
+                    "id": "1oUDsYkstuQL6Za1MgVTCBXadJdteTv1j",
+                    "mimeType": "application/pdf",
+                    "size": "271201"
+                  },
+                  {
+                    "name": "CC112_PC4_2023-II.pdf",
+                    "type": "file",
+                    "id": "1_KhfCg8XZFlE0YL0kvihNmdsmVfISyIk",
+                    "mimeType": "application/pdf",
+                    "size": "441203"
+                  },
+                  {
+                    "name": "CC112_PC5_2023-II.pdf",
+                    "type": "file",
+                    "id": "1oY8w4aGumrO2IoMNhrp5nSMOzN3-wxNo",
+                    "mimeType": "application/pdf",
+                    "size": "253705"
+                  },
+                  {
+                    "name": "CC112_Prueba_de_entrada_2023-II.pdf",
+                    "type": "file",
+                    "id": "1GIuoaYy9vp1eIRwDj4Xjy8GHS0THpP4-",
+                    "mimeType": "application/pdf",
+                    "size": "64216"
+                  },
+                  {
+                    "name": "CC112_Solucionario_PC4_2023-II",
+                    "type": "folder",
+                    "id": "1-J6HAGh9QxantjXzblmQJuZnEZZQa87_",
+                    "children": [
+                      {
+                        "name": "poligono1.txt",
+                        "type": "file",
+                        "id": "1hv4Jh5yKX90QlLpktVsn7RFirrwk2pyW",
+                        "mimeType": "text/plain",
+                        "size": "59"
+                      },
+                      {
+                        "name": "Pregunta1.cpp",
+                        "type": "file",
+                        "id": "1d7haWlCVHYa7xRh_mjOJK-1PLNF1YfMR",
+                        "mimeType": "application/octet-stream",
+                        "size": "2687"
+                      },
+                      {
+                        "name": "Pregunta2.cpp",
+                        "type": "file",
+                        "id": "1__Sr0gEiK_-9ZpGx_1WRbxFSIju6n7ow",
+                        "mimeType": "application/octet-stream",
+                        "size": "1420"
+                      },
+                      {
+                        "name": "Pregunta3.cpp",
+                        "type": "file",
+                        "id": "12Y4heW7enbh2ZI7bzuc_25s9pzk8Eflu",
+                        "mimeType": "application/octet-stream",
+                        "size": "2076"
+                      },
+                      {
+                        "name": "Pregunta4.cpp",
+                        "type": "file",
+                        "id": "1khfnTGe8RdaoMhTFSQEB_vwcbhAYxBm_",
+                        "mimeType": "application/octet-stream",
+                        "size": "1625"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "CC112_Solucionario_PC5_2023-II",
+                    "type": "folder",
+                    "id": "1lJKpuq_cNmjlrhlSGORs_IjazrhUKl4e",
+                    "children": [
+                      {
+                        "name": "areas.txt",
+                        "type": "file",
+                        "id": "1znKkEfiCVGj6ZSVjwDQGYpZv_SqBhmMp",
+                        "mimeType": "text/plain",
+                        "size": "112"
+                      },
+                      {
+                        "name": "coordenadas.txt",
+                        "type": "file",
+                        "id": "1qyMH67Eq4WF7nrJv0tJBQR9x53hHXAwD",
+                        "mimeType": "text/plain",
+                        "size": "122"
+                      },
+                      {
+                        "name": "Pregunta1.cpp",
+                        "type": "file",
+                        "id": "1D4_-Kh5Mpu_5xTLHArA3gcrR00KQA5qK",
+                        "mimeType": "application/octet-stream",
+                        "size": "1996"
+                      },
+                      {
+                        "name": "Pregunta2.cpp",
+                        "type": "file",
+                        "id": "1MSzFwysNhTvkp93kjvgtVR4sJ_poc92-",
+                        "mimeType": "application/octet-stream",
+                        "size": "1784"
+                      },
+                      {
+                        "name": "Pregunta3.cpp",
+                        "type": "file",
+                        "id": "1OY4ctPXgNa2KVZhWhJeJCY7bZu93MBah",
+                        "mimeType": "application/octet-stream",
+                        "size": "2343"
+                      },
+                      {
+                        "name": "Pregunta4.cpp",
+                        "type": "file",
+                        "id": "1ufct3FFR9Kf3vV2KaA-HDWDxDmcrF8ts",
+                        "mimeType": "application/octet-stream",
+                        "size": "2476"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "PARCIAL_CC112_SOL.zip",
+                    "type": "file",
+                    "id": "1EnvnhOkLlKK63hJXNCriW5Y3XuUVz56N",
+                    "mimeType": "application/zip",
+                    "size": "2618"
+                  },
+                  {
+                    "name": "PC1_CC112_SOL.zip",
+                    "type": "file",
+                    "id": "111cP70kiD3EW1t01JK02nO5W1N-irdvn",
+                    "mimeType": "application/zip",
+                    "size": "2472"
+                  },
+                  {
+                    "name": "PC2_CC112_SOL.zip",
+                    "type": "file",
+                    "id": "1S21y7g5v0jgT3uV6vJqwVQyO1JF6Jyc6",
+                    "mimeType": "application/zip",
+                    "size": "2353"
+                  },
+                  {
+                    "name": "PC3_CC112_SOL.zip",
+                    "type": "file",
+                    "id": "1N1eLo8SXD4xVTDRXJn9u_wPb4XO4ulMm",
+                    "mimeType": "application/zip",
+                    "size": "2867"
+                  },
+                  {
+                    "name": "SUSTITUTORIO_CC112_SOL.pdf",
+                    "type": "file",
+                    "id": "1OH_QlnPTUplzIb-czv7naN6ghoOoTaxx",
+                    "mimeType": "application/pdf",
+                    "size": "102373"
+                  },
+                  {
+                    "name": "SUSTITUTORIO_CC112.pdf",
+                    "type": "file",
+                    "id": "1ZmAZtNfrAa8-pUJsvYZsGWnAqieXdyxb",
+                    "mimeType": "application/pdf",
+                    "size": "399636"
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "13xnUkDoCbJUjK9Iz17_4iwNfy3H3cxDR",
+                "children": [
+                  {
+                    "name": "archivo1.txt",
+                    "type": "file",
+                    "id": "1mbaAP5Y8lZJTQRD7xmFhtQys-TjAb8k5",
+                    "mimeType": "text/plain",
+                    "size": "52"
+                  },
+                  {
+                    "name": "archivo2.txt",
+                    "type": "file",
+                    "id": "1HaPekQWm3GXgwRtrH1JIbHqMW0hVmY6e",
+                    "mimeType": "text/plain",
+                    "size": "57"
+                  },
+                  {
+                    "name": "archivo_almacen1.txt",
+                    "type": "file",
+                    "id": "1kC7j7W4FsR4yIl40-NGl0y56MxZEm_X_",
+                    "mimeType": "text/plain",
+                    "size": "29"
+                  },
+                  {
+                    "name": "archivo_almacen2.txt",
+                    "type": "file",
+                    "id": "1Wh0mhCQcOMwmLWf3Floz3ggyhY1iOD9G",
+                    "mimeType": "text/plain",
+                    "size": "28"
+                  },
+                  {
+                    "name": "EF_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1VBRA2MTOP_wWMCv5AL1p5Hx2X6qPSdnX",
+                    "mimeType": "application/pdf",
+                    "size": "426408"
+                  },
+                  {
+                    "name": "EP_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1dKMeZrlj-1qzrAtggr26Rzwy14EjidEb",
+                    "mimeType": "application/pdf",
+                    "size": "203883"
+                  },
+                  {
+                    "name": "ES_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1K5QtUXfmBfZbF2RigD37D6PP1qkNFnAc",
+                    "mimeType": "application/pdf",
+                    "size": "416022"
+                  },
+                  {
+                    "name": "PC_2_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1SOt3tqzWBzhMPYSnQggOIWzzd8uXJULD",
+                    "mimeType": "application/pdf",
+                    "size": "308532"
+                  },
+                  {
+                    "name": "PC_3_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1makB-wKDFCyOqDe_RMcwXHWOVNil0iPj",
+                    "mimeType": "application/pdf",
+                    "size": "655806"
+                  },
+                  {
+                    "name": "PC_4_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1TZNWkGlAY5rFemZQ7vaJpKQB12KSV1uk",
+                    "mimeType": "application/pdf",
+                    "size": "324494"
+                  },
+                  {
+                    "name": "PC_5_CC112_2024_1",
+                    "type": "folder",
+                    "id": "1V0ydnw3i_bEGx22fYHx6BAgTl4vUmI51",
+                    "children": [
+                      {
+                        "name": "Aerodromo_Ar.csv",
+                        "type": "file",
+                        "id": "1zqa4vtxUkCaKARwgRQJ-OyBcArWIva8t",
+                        "mimeType": "text/csv",
+                        "size": "40971"
+                      },
+                      {
+                        "name": "Aeropuertos_2024.csv",
+                        "type": "file",
+                        "id": "166OKlzFEW7XaMmwuXeW5wydtfP6Tg5Yq",
+                        "mimeType": "text/csv",
+                        "size": "30510"
+                      },
+                      {
+                        "name": "archivo_filtrado.csv",
+                        "type": "file",
+                        "id": "1zmR59j2ZeqeM-hs7nFHRWQhIz8UFRHLS",
+                        "mimeType": "text/csv",
+                        "size": "7863"
+                      },
+                      {
+                        "name": "PC5FINAL.ipynb",
+                        "type": "file",
+                        "id": "1W-6ocSZttkmDvL6AHWI_CbyC-JAMK0tK",
+                        "mimeType": "application/octet-stream",
+                        "size": "936973"
+                      },
+                      {
+                        "name": "peru_departamental_simple.geojson",
+                        "type": "file",
+                        "id": "1KZoOjgpS6DFgfiorb_FRN_4tSLwWoTJE",
+                        "mimeType": "application/octet-stream",
+                        "size": "139681"
+                      },
+                      {
+                        "name": "uni-logo.png",
+                        "type": "file",
+                        "id": "1r7z2YZUcVFTvVmD3coOCw6B05wzwASsF",
+                        "mimeType": "image/png",
+                        "size": "380921"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Sol_EP_CC112_2024_1.pdf",
+                    "type": "file",
+                    "id": "1z0bJUlINBGGs8Le0iX975ZmM3J89kXUR",
+                    "mimeType": "application/pdf",
+                    "size": "255394"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "2024-II_(VACIO)",
+                "type": "folder",
+                "id": "1yltCKILJq-w_of0KCXopc1DaHDWZawrj",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1XNeaTOz8z-LYsd4oSCOxp7li4puiWmY6",
+                "children": [
+                  {
+                    "name": "CC112_Examen_Final_2025-I.pdf",
+                    "type": "file",
+                    "id": "1Yi_dJ5chGTA1HYHi-S95NEJABckCl1Q3",
+                    "mimeType": "application/pdf",
+                    "size": "351245"
+                  },
+                  {
+                    "name": "CC112_Examen_Parcial_2025-I.pdf",
+                    "type": "file",
+                    "id": "1K5QemtYJN_poL8fBJxa7RygM2O8bliCA",
+                    "mimeType": "application/pdf",
+                    "size": "263705"
+                  },
+                  {
+                    "name": "CC112_Examen_Sustitutorio_2025-I.pdf",
+                    "type": "file",
+                    "id": "1-04mEvTat3I1Y1xQFa9BnDuztZzXTdVx",
+                    "mimeType": "application/pdf",
+                    "size": "278124"
+                  },
+                  {
+                    "name": "CC112_PC_N°_1_2025-I.pdf",
+                    "type": "file",
+                    "id": "1vNZqKTNps3O9nIS_dFz43_O3EZ6JzqIS",
+                    "mimeType": "application/pdf",
+                    "size": "360121"
+                  },
+                  {
+                    "name": "CC112_PC_N°_2_2025-I.pdf",
+                    "type": "file",
+                    "id": "1O-DhTjq2wjgYa7AQ8SukMA3d5sVZ8V8c",
+                    "mimeType": "application/pdf",
+                    "size": "273809"
+                  },
+                  {
+                    "name": "CC112_PC_N°_3_2025-I.pdf",
+                    "type": "file",
+                    "id": "1J0cJZG-cOvUuex2GDNcYI-aNjKErReCu",
+                    "mimeType": "application/pdf",
+                    "size": "239500"
+                  },
+                  {
+                    "name": "CC112_PC_N°_4_2025-I.pdf",
+                    "type": "file",
+                    "id": "14sAL_pW3nhgU1ukhP6zzv-byII0vcxL1",
+                    "mimeType": "application/pdf",
+                    "size": "255998"
+                  },
+                  {
+                    "name": "CC112_PC_N°_5_2025-I.pdf",
+                    "type": "file",
+                    "id": "1Yaikl1wdjVPqt3oHp59ho5KaYBcQoGij",
+                    "mimeType": "application/pdf",
+                    "size": "236297"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 324
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "15JHXNlknrq4r6fGSAq9wTr94NlWIGAV8",
+            "children": [
+              {
+                "name": "Bjarne_Stroustrup_-_Programming_Principles_and_Practice_Using_C++-Addison-Wesley_Professional_(2014)_(1).pdf",
+                "type": "file",
+                "id": "1hJU053rc5Zai2KYnIbFkGHKMsdPLWqS0",
+                "mimeType": "application/pdf",
+                "size": "76268963"
+              },
+              {
+                "name": "Jesse_Liberty,_Bradley_L._Jones_-_Sams_Teach_Yourself_C++_in_21_Days_(5th_Edition)-Sams_(2004).pdf",
+                "type": "file",
+                "id": "1I4030nOytBwCspzFflMbLL-r89dwWB8P",
+                "mimeType": "application/pdf",
+                "size": "6989997"
+              },
+              {
+                "name": "Larry_R._Nyhoff_-_ADTs,_Data_Structures,_and_Problem_Solving_with_C++_(2nd_Edition)_(2004,_Prentice_Hall)_-_libgen.lc.pdf",
+                "type": "file",
+                "id": "1jpKrhaPLbN9XLp3R9kPum0vIgg9c3SqO",
+                "mimeType": "application/pdf",
+                "size": "30340831"
+              },
+              {
+                "name": "Nyhoff,_Larry_-_Programming_in_C++_for_Engineering_and_Science_(2012,_CRC_Press)_-_libgen.lc.pdf",
+                "type": "file",
+                "id": "18LiAnIacDbQQvjmfN3qstI78e0jcHr5s",
+                "mimeType": "application/pdf",
+                "size": "7462429"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1hVtjwENWIwppylQxIENlXpkTDBoB8IQB",
+            "children": [
+              {
+                "name": "FUNDAMENTOS_DE_LA_PROGRAMACIÓN.pdf",
+                "type": "file",
+                "id": "1QZZE_FOzkjnRjMs5iRGVa0y_Atxavebu",
+                "mimeType": "application/pdf",
+                "size": "568997"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 350
+      }
+    ],
+    "total_files": 350
+  }
+}

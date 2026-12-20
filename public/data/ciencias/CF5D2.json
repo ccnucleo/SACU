@@ -1,0 +1,37 @@
+{
+  "course_id": "CF5D2",
+  "course_name": "Proyecto_de_Tesis_III",
+  "id": "1KvMrz_jV2CtOZsgX_5u9YHSEhufzrkwB",
+  "scanned_at": "2026-12-20T00:06:48.869587+00:00",
+  "tree": {
+    "name": "Proyecto_de_Tesis_III",
+    "type": "folder",
+    "id": "1KvMrz_jV2CtOZsgX_5u9YHSEhufzrkwB",
+    "children": [
+      {
+        "name": "CF5D2_Proyecto_de_Tesis_III",
+        "type": "folder",
+        "id": "145RzgR9Z_Rmg0rm6OrJfXe9IY5qNH8ND",
+        "children": [
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1AcGofabKLJy7jfBuIa9sMiTZJUz8x_a_",
+            "children": [
+              {
+                "name": "Proyecto_de_Tesis_III.pdf",
+                "type": "file",
+                "id": "1YYgv8nPRXO2XcPbkP9DtOvBLZeLHMR9D",
+                "mimeType": "application/pdf",
+                "size": "280646"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

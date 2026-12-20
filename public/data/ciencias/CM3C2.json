@@ -1,0 +1,591 @@
+{
+  "course_id": "CM3C2",
+  "course_name": "Teoría_de_la_Medida",
+  "id": "1n9eeDMYBWUOt-lSckVvXLk-A72mB-2VE",
+  "scanned_at": "2026-12-19T23:40:36.123093+00:00",
+  "tree": {
+    "name": "Teoría_de_la_Medida",
+    "type": "folder",
+    "id": "1n9eeDMYBWUOt-lSckVvXLk-A72mB-2VE",
+    "children": [
+      {
+        "name": "CM3C2_Teoría_de_la_Medida",
+        "type": "folder",
+        "id": "1pd6JCx4eY89Oo6emBofP_n01MAh7mwt9",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1hrIeEPzCA9FHX1OdOh-Nj3U4jdSpBGjM",
+            "children": [
+              {
+                "name": "ACFrOgDURCLwso1VLuP7o0cX12tYZ2e6y_f6AHjS6gxvpL14-o8k6UvqoSzSTkGoauwrAarJzSjeMgjLLLN3oEEuL3hdZvoY80NNz6OjdV8M-P3se76DGjrUexSG4iu2dFOchjU_6YRmH8EW6QII_(1).pdf",
+                "type": "file",
+                "id": "1fzEdGQPHsx9J9SMm0NY6uobowPQH2uAl",
+                "mimeType": "application/pdf",
+                "size": "2793527"
+              },
+              {
+                "name": "Apuntes_4_medida_.pdf",
+                "type": "file",
+                "id": "179BcnB-uF3zLtHXwWAZDpqvn62Ohv36p",
+                "mimeType": "application/pdf",
+                "size": "1278473"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1tXWJ1AYIzyWdMkhTvr3SBKune2OC4MZT",
+            "children": [
+              {
+                "name": "2020-II_✔",
+                "type": "folder",
+                "id": "11VESGJZtziKtWsCXw8PrtowvxfDqgdT6",
+                "children": [
+                  {
+                    "name": "Calificada1.pdf",
+                    "type": "file",
+                    "id": "1NEIdpDfApbGUyit06JWOKAg5DWX_N96V",
+                    "mimeType": "application/pdf",
+                    "size": "96357"
+                  },
+                  {
+                    "name": "Calificada2.pdf",
+                    "type": "file",
+                    "id": "1BWjbc5gnmlSphYKgAnapBMqfQFvp5ORd",
+                    "mimeType": "application/pdf",
+                    "size": "99423"
+                  },
+                  {
+                    "name": "Calificada3.pdf",
+                    "type": "file",
+                    "id": "1dcgHgEZSzHZ3Itu3qhWP1PKiTaco5pOd",
+                    "mimeType": "application/pdf",
+                    "size": "94379"
+                  },
+                  {
+                    "name": "Calificada4_(1).pdf",
+                    "type": "file",
+                    "id": "1m1jbzLbuQ-7uq64g_dy7cxlacx6V0iYb",
+                    "mimeType": "application/pdf",
+                    "size": "105848"
+                  },
+                  {
+                    "name": "Calificada6.pdf",
+                    "type": "file",
+                    "id": "1tDc43Cj0mXs2n6T8vZcnZgdB6-dFym6n",
+                    "mimeType": "application/pdf",
+                    "size": "123073"
+                  },
+                  {
+                    "name": "Examen_final_2020_II.pdf",
+                    "type": "file",
+                    "id": "1rYiwG1MgS-LmXErjxXZYI9b-VLWQCO--",
+                    "mimeType": "application/pdf",
+                    "size": "122571"
+                  },
+                  {
+                    "name": "Examen_parcial_2020_II_(1).pdf",
+                    "type": "file",
+                    "id": "1TK5nI4x15S7vGwOkJnQjD5ONAXtmGKo3",
+                    "mimeType": "application/pdf",
+                    "size": "116882"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "2021-1_✔",
+                "type": "folder",
+                "id": "1pQGzKba0bA1G91nn_eGA4ROGpskcjyMH",
+                "children": [
+                  {
+                    "name": "Dirigidas",
+                    "type": "folder",
+                    "id": "1X5XgPxOtjMgLIMlmh3O7agInihzqkwsV",
+                    "children": [
+                      {
+                        "name": "PD_1_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1o65aTJHnnh9bNrWf9E56g6LCmPi6h09p",
+                        "mimeType": "application/pdf",
+                        "size": "223581"
+                      },
+                      {
+                        "name": "PD_2_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1DATFNMSBfgjg2xjqP27ITLMQfWe-Shbd",
+                        "mimeType": "application/pdf",
+                        "size": "124051"
+                      },
+                      {
+                        "name": "PD_3_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1N0zXCm-sI8fxeeWmFJWXqbf9CXRRLtY4",
+                        "mimeType": "application/pdf",
+                        "size": "170138"
+                      },
+                      {
+                        "name": "PD_4_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1NV0mT-uwZrUWfE-fLQe1uwPTIw5tZht1",
+                        "mimeType": "application/pdf",
+                        "size": "156939"
+                      },
+                      {
+                        "name": "PD_5_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1afroRtnaK1gV84OlCqybMs4UaU3Nhp6W",
+                        "mimeType": "application/pdf",
+                        "size": "154473"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Practicas",
+                    "type": "folder",
+                    "id": "1fc8-zbU3d7S9G3SsxzUz-GlBothuVIa8",
+                    "children": [
+                      {
+                        "name": "Examen_Final_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "19Lbxzr8Id99ZVY0LsUPBSqaqxDIebf68",
+                        "mimeType": "application/pdf",
+                        "size": "181165"
+                      },
+                      {
+                        "name": "Examen_Parcial_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1kkfC5bYxu1IUcJg8JstMwX6wb5NtGESQ",
+                        "mimeType": "application/pdf",
+                        "size": "177200"
+                      },
+                      {
+                        "name": "Examen_Sustitutorio_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1TGAONIuDsqNkWR0PYRNu2xfbYk58pYMi",
+                        "mimeType": "application/pdf",
+                        "size": "179183"
+                      },
+                      {
+                        "name": "PC_1_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "10lDUEoxxWCdy0ddCD_fifNgB7MzkyW2P",
+                        "mimeType": "application/pdf",
+                        "size": "101332"
+                      },
+                      {
+                        "name": "PC_2_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1u5aUraUPI9bu2HLTb2usHm7lEnw3rL5Q",
+                        "mimeType": "application/pdf",
+                        "size": "101031"
+                      },
+                      {
+                        "name": "PC_3_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "15IpfpUcF-Z7z12pRKSSgzq-Z-Nq1jQqO",
+                        "mimeType": "application/pdf",
+                        "size": "104952"
+                      },
+                      {
+                        "name": "PC_4_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "19aBmoi_D84kBfyY2tcFi1ZATiLAzSFbh",
+                        "mimeType": "application/pdf",
+                        "size": "106587"
+                      },
+                      {
+                        "name": "PC_5_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1sCVEH9w_Cg4YN0CHiqWjTsx7B3D3w67z",
+                        "mimeType": "application/pdf",
+                        "size": "95426"
+                      },
+                      {
+                        "name": "PC_6_-_Teoría_de_la_Medida_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1k0msRAAc8uQm-RQ12D-QtW0z38z0GDr_",
+                        "mimeType": "application/pdf",
+                        "size": "98816"
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2022-2_✔",
+                "type": "folder",
+                "id": "1AR2124iq612jDZwxOmLHriDjMsu26yxL",
+                "children": [
+                  {
+                    "name": "Dirigidas",
+                    "type": "folder",
+                    "id": "1qA2AV1ltAJiReA8wk-yGH8X-Ax1qXJzJ",
+                    "children": [
+                      {
+                        "name": "PD1-mejorado.pdf",
+                        "type": "file",
+                        "id": "1Yb3jw1h8zMSkJe0NyaP-nMnRrotMBKJc",
+                        "mimeType": "application/pdf",
+                        "size": "167866"
+                      },
+                      {
+                        "name": "PD2-mejorado.pdf",
+                        "type": "file",
+                        "id": "1IlfHWwLmlnwRy8vHD_S5pklfmniDH1Xh",
+                        "mimeType": "application/pdf",
+                        "size": "152814"
+                      },
+                      {
+                        "name": "PD3_2022.pdf",
+                        "type": "file",
+                        "id": "1QKf5reTxBj5n2_f8dEOqO82KN76XisXX",
+                        "mimeType": "application/pdf",
+                        "size": "185661"
+                      },
+                      {
+                        "name": "PD4_2022.pdf",
+                        "type": "file",
+                        "id": "1dq5hAB6s_ecN4byjM7JCdLuOMrBrmnYV",
+                        "mimeType": "application/pdf",
+                        "size": "168386"
+                      },
+                      {
+                        "name": "PD5_2022.pdf",
+                        "type": "file",
+                        "id": "1vLJdsS7_tdER1WMp7YrS-gr9YN06Sx9t",
+                        "mimeType": "application/pdf",
+                        "size": "164134"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Examenes-Pasados",
+                    "type": "folder",
+                    "id": "1fBWts1KatAGcctxsf7KLUwqAvTqpTU31",
+                    "children": [
+                      {
+                        "name": "EF.jpeg",
+                        "type": "file",
+                        "id": "1KMALObrlF50pRWJ_n43oEAbzqcGsWmxL",
+                        "mimeType": "image/jpeg",
+                        "size": "132676"
+                      },
+                      {
+                        "name": "EP.pdf",
+                        "type": "file",
+                        "id": "1WeCJvEpZaJ1KLkqZenVGFzM4zbVFAIfz",
+                        "mimeType": "application/pdf",
+                        "size": "158971"
+                      },
+                      {
+                        "name": "ES.pdf",
+                        "type": "file",
+                        "id": "1p2kKSt74bjwIyaLjhy1eshWt7a4Sk4CD",
+                        "mimeType": "application/pdf",
+                        "size": "166653"
+                      },
+                      {
+                        "name": "PC1.jpeg",
+                        "type": "file",
+                        "id": "1GExew2_Z13tJ24NjPANvBDKZgi6UibSX",
+                        "mimeType": "image/jpeg",
+                        "size": "120963"
+                      },
+                      {
+                        "name": "PC2.jpeg",
+                        "type": "file",
+                        "id": "1tf2HfTDZSC22sHg2y_ssvDuMJzYjdUej",
+                        "mimeType": "image/jpeg",
+                        "size": "95013"
+                      },
+                      {
+                        "name": "PC3.jpeg",
+                        "type": "file",
+                        "id": "1n7W4x1eq4ZyUb5-TT60PuRCHQvF1wnvu",
+                        "mimeType": "image/jpeg",
+                        "size": "119619"
+                      },
+                      {
+                        "name": "PC4.jpeg",
+                        "type": "file",
+                        "id": "1Pju4ThmSUXZpR7FVk-TsFKUZ5ldh55Q6",
+                        "mimeType": "image/jpeg",
+                        "size": "144236"
+                      },
+                      {
+                        "name": "PC5.pdf",
+                        "type": "file",
+                        "id": "1ljbi75WvoQGsPsaUq1BHfy5JIvYwQ5aQ",
+                        "mimeType": "application/pdf",
+                        "size": "178888"
+                      },
+                      {
+                        "name": "PE.jpeg",
+                        "type": "file",
+                        "id": "1CmHXykpSQ92-5ErUDsV3OS9rjx_rHF3r",
+                        "mimeType": "image/jpeg",
+                        "size": "90902"
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2023-I_✔",
+                "type": "folder",
+                "id": "1poabTq5B68u4S6S-M-8Yt_XTuElt1xo1",
+                "children": [
+                  {
+                    "name": "EF-R.jpg",
+                    "type": "file",
+                    "id": "17vS1cB0ThVJhi745g9yuZ7adYITZ6ywO",
+                    "mimeType": "image/jpeg",
+                    "size": "83761"
+                  },
+                  {
+                    "name": "EF.pdf",
+                    "type": "file",
+                    "id": "1Xzn4hGOwiwOy_2JAjF8mDmagBx6gwZrw",
+                    "mimeType": "application/pdf",
+                    "size": "166289"
+                  },
+                  {
+                    "name": "EP.jpg",
+                    "type": "file",
+                    "id": "1Jy1qF0RKrOQHgSBfRCzieYRqzL5Mm-U5",
+                    "mimeType": "image/jpeg",
+                    "size": "79343"
+                  },
+                  {
+                    "name": "PC1.jpg",
+                    "type": "file",
+                    "id": "1HvHAl3lxsxew6byKBS8yxGcCXGfrxl3F",
+                    "mimeType": "image/jpeg",
+                    "size": "58564"
+                  },
+                  {
+                    "name": "PC2.pdf",
+                    "type": "file",
+                    "id": "1VAZ3SzICZkIEypVWSH7RYJqwp6MEgssL",
+                    "mimeType": "application/pdf",
+                    "size": "159815"
+                  },
+                  {
+                    "name": "PC3.jpg",
+                    "type": "file",
+                    "id": "1ugqnrpkBEaQZMgLKxirfGh7EZXsN33nO",
+                    "mimeType": "image/jpeg",
+                    "size": "96748"
+                  },
+                  {
+                    "name": "PC4.jpg",
+                    "type": "file",
+                    "id": "1Za_jW0s6KoobfbMcfZccYbJMjr03B1io",
+                    "mimeType": "image/jpeg",
+                    "size": "87276"
+                  },
+                  {
+                    "name": "PC5.pdf",
+                    "type": "file",
+                    "id": "18j00sl8LVowSXJ3rowiqAShpk0ymOzl5",
+                    "mimeType": "application/pdf",
+                    "size": "177370"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2023-II_✔",
+                "type": "folder",
+                "id": "1r5gtF5cU3HwNmO8Pc_BOqeE5Dv080yxr",
+                "children": [
+                  {
+                    "name": "Examenes",
+                    "type": "folder",
+                    "id": "1JmddgiFempK1wZKM_KEwEBr8uGbu_iPN",
+                    "children": [
+                      {
+                        "name": "EF_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1zBviNqN5JjFgQQIYStgo2H4fV4e3kQaq",
+                        "mimeType": "application/pdf",
+                        "size": "127197"
+                      },
+                      {
+                        "name": "EF_(Sol)_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1jJAwiSkj72poB78CtKuMWz6lyt_1Ueq0",
+                        "mimeType": "application/pdf",
+                        "size": "196216"
+                      },
+                      {
+                        "name": "EP_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1xdK8aIP3BD_-53q8M7ftTEy6IMCNUq-T",
+                        "mimeType": "application/pdf",
+                        "size": "128364"
+                      },
+                      {
+                        "name": "Ex_Susti_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1jS_KrnqIxorgdvCopSCqbh0Qiy_PKWDv",
+                        "mimeType": "application/pdf",
+                        "size": "145158"
+                      },
+                      {
+                        "name": "Ex_Susti_(Solu)_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1IanT5Ctx6AxJ3ZU0OOhabvVHWH2gl5UZ",
+                        "mimeType": "application/pdf",
+                        "size": "183008"
+                      },
+                      {
+                        "name": "Solu_EP_(2023-II)_(Medida).pdf",
+                        "type": "file",
+                        "id": "1_7Oafbct-LvZG4hl3WQK3acUSgpmO4Zq",
+                        "mimeType": "application/pdf",
+                        "size": "193264"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1g1ksGkax2xuMRAttNOiNX3vTlqQQ2zaL",
+                "children": [
+                  {
+                    "name": "EXAMENES",
+                    "type": "folder",
+                    "id": "1RQzTMSkm6zs46UA-DASnFtgb4JzJYW1P",
+                    "children": [
+                      {
+                        "name": "EP_sol.pdf",
+                        "type": "file",
+                        "id": "1NzkQyj2E9rGYRQ6ZGF1OHiGmaDQrrwmM",
+                        "mimeType": "application/pdf",
+                        "size": "236643"
+                      },
+                      {
+                        "name": "FINAL.pdf",
+                        "type": "file",
+                        "id": "1poaXkqZv9YwLerF24JOM69ECD-zd1Qfl",
+                        "mimeType": "application/pdf",
+                        "size": "164145"
+                      },
+                      {
+                        "name": "PC_3.pdf",
+                        "type": "file",
+                        "id": "1JY2VvKQV5OOBKXGxTStR8FLgvN6VpYZ_",
+                        "mimeType": "application/pdf",
+                        "size": "317124"
+                      },
+                      {
+                        "name": "PC_4.pdf",
+                        "type": "file",
+                        "id": "1jI9hHC3LskCuLJR44f1TJ-nrF7_v1Rtx",
+                        "mimeType": "application/pdf",
+                        "size": "362650"
+                      },
+                      {
+                        "name": "PC_5.pdf",
+                        "type": "file",
+                        "id": "1--g2XsV3vZQQuYIdTgOT1rLyJeFx5YWV",
+                        "mimeType": "application/pdf",
+                        "size": "304734"
+                      },
+                      {
+                        "name": "PC_6.pdf",
+                        "type": "file",
+                        "id": "1yZ3alTu1MJoOzoGJFYZcbSjd4l9YsdjU",
+                        "mimeType": "application/pdf",
+                        "size": "270539"
+                      },
+                      {
+                        "name": "PC1.pdf",
+                        "type": "file",
+                        "id": "1zPHaZpQW7yNgLL_eDsoLhZerkBZ_7Xjz",
+                        "mimeType": "application/pdf",
+                        "size": "174955"
+                      },
+                      {
+                        "name": "SUSTI.pdf",
+                        "type": "file",
+                        "id": "1fWFywC0q5Hk1BelWmHuqWEMADib3p4E9",
+                        "mimeType": "application/pdf",
+                        "size": "162946"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "SOLUCIONARIO",
+                    "type": "folder",
+                    "id": "1EEaSsfFFP3W5Wx6xglQHz4QWiYil2-mf",
+                    "children": [
+                      {
+                        "name": "EP_sol_(1).pdf",
+                        "type": "file",
+                        "id": "1T_jQ8fJNICC0EfRoey9k2me-byzS0zUy",
+                        "mimeType": "application/pdf",
+                        "size": "236643"
+                      },
+                      {
+                        "name": "FINAL_solucionario.pdf",
+                        "type": "file",
+                        "id": "1LmYGsYLhNlMoQgs1sR-AD3WioXwbTCzg",
+                        "mimeType": "application/pdf",
+                        "size": "191176"
+                      },
+                      {
+                        "name": "SUSTI_(1).pdf",
+                        "type": "file",
+                        "id": "1-Sj7GRJbS1loUp_meNtPr2OeP_I2lFrZ",
+                        "mimeType": "application/pdf",
+                        "size": "162946"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 11
+              }
+            ],
+            "total_files": 60
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1l5lADxpAMtEAwn7eFgVjSplvJa-WR3d8",
+            "children": [
+              {
+                "name": "Teoría_de_la_Medida.pdf",
+                "type": "file",
+                "id": "1q2Hwj9v7n6bQsMqiPIilZDEvmIaBavtV",
+                "mimeType": "application/pdf",
+                "size": "191830"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 63
+      }
+    ],
+    "total_files": 63
+  }
+}

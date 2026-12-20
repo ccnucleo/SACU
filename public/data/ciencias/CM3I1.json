@@ -1,0 +1,377 @@
+{
+  "course_id": "CM3I1",
+  "course_name": "Teoría_Local_de_Superficies",
+  "id": "1Mjx3JQw998xVW-HoVOT03i03tyApAjJt",
+  "scanned_at": "2026-12-19T23:41:11.994027+00:00",
+  "tree": {
+    "name": "Teoría_Local_de_Superficies",
+    "type": "folder",
+    "id": "1Mjx3JQw998xVW-HoVOT03i03tyApAjJt",
+    "children": [
+      {
+        "name": "CM3I1_Teoría_Local_de_Superficies",
+        "type": "folder",
+        "id": "1gCxMExf4gvPf8z78hDSPBOiNzyZU6rD6",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1IuCiq9lx35FymH5OjPElPKEcr6kHRYpa",
+            "children": [
+              {
+                "name": "TLS_completo.pdf",
+                "type": "file",
+                "id": "1Kj3kVxhsH7Oeh7L13Xdm5wEaz5FRHfb8",
+                "mimeType": "application/pdf",
+                "size": "9582476"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "11XtouUa5CrQpYL2_duGrpKDIQQHieFW6",
+            "children": [
+              {
+                "name": "2022-1_✔",
+                "type": "folder",
+                "id": "1NCqczHsA-GH44y3vFqKkgzlgCVDM6pgP",
+                "children": [
+                  {
+                    "name": "Dirigidas",
+                    "type": "folder",
+                    "id": "1juj5gpZ4QbjuoEVcKhh14TKK4wG0JVUp",
+                    "children": [
+                      {
+                        "name": "PD1.pdf",
+                        "type": "file",
+                        "id": "19eH6HWUKAdc_4ZbJDmrPcQ1NpIN535tu",
+                        "mimeType": "application/pdf",
+                        "size": "183301"
+                      },
+                      {
+                        "name": "PD2.pdf",
+                        "type": "file",
+                        "id": "1Twj1uQV8LVBnyvyq1uFDwKD6RXtinE1n",
+                        "mimeType": "application/pdf",
+                        "size": "228051"
+                      },
+                      {
+                        "name": "PD3.pdf",
+                        "type": "file",
+                        "id": "1rBeC8i7JMn5FnpBky320U5a9pXLNRJVC",
+                        "mimeType": "application/pdf",
+                        "size": "229634"
+                      },
+                      {
+                        "name": "PD4.pdf",
+                        "type": "file",
+                        "id": "1vUrWBmSKc5Dfn1fZldM3R-emuuHeIoOD",
+                        "mimeType": "application/pdf",
+                        "size": "166959"
+                      },
+                      {
+                        "name": "PD5.pdf",
+                        "type": "file",
+                        "id": "1xkB6H4DA2LWHrK29gcd9fdwoDLH9PCs4",
+                        "mimeType": "application/pdf",
+                        "size": "171068"
+                      },
+                      {
+                        "name": "PD6.pdf",
+                        "type": "file",
+                        "id": "1Yru8ZHJcjiKHVRCU6XeTWkJBqOetZHjz",
+                        "mimeType": "application/pdf",
+                        "size": "181517"
+                      },
+                      {
+                        "name": "PD7.pdf",
+                        "type": "file",
+                        "id": "1gvDu72t-u2tn0-sJzkOm-zDvfYr6gZtN",
+                        "mimeType": "application/pdf",
+                        "size": "809986"
+                      },
+                      {
+                        "name": "PD8.pdf",
+                        "type": "file",
+                        "id": "1qROvlZANyuhzrweRs2lIJCMIkvV86H-F",
+                        "mimeType": "application/pdf",
+                        "size": "198366"
+                      },
+                      {
+                        "name": "sol_PD3.pdf",
+                        "type": "file",
+                        "id": "1F1XLimsge9WmlBWgDExEY6b_Ah6VIjpP",
+                        "mimeType": "application/pdf",
+                        "size": "153968"
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "Solucionarios",
+                    "type": "folder",
+                    "id": "1oYP-NTurl1YkThUx3R4ck9wptdWLiAJB",
+                    "children": [
+                      {
+                        "name": "sol_EF.pdf",
+                        "type": "file",
+                        "id": "1bWIrcsdFASFqDgyc0QTfvzTEb--3fILG",
+                        "mimeType": "application/pdf",
+                        "size": "217414"
+                      },
+                      {
+                        "name": "sol_EP.pdf",
+                        "type": "file",
+                        "id": "1koXp18OekMFFgud2cPsDnhD3Leaqo01O",
+                        "mimeType": "application/pdf",
+                        "size": "196959"
+                      },
+                      {
+                        "name": "sol_ES.pdf",
+                        "type": "file",
+                        "id": "1KRcNeHhDKkCaThW6HZ8ZlImKr3d57dhQ",
+                        "mimeType": "application/pdf",
+                        "size": "232388"
+                      },
+                      {
+                        "name": "sol_PC1.pdf",
+                        "type": "file",
+                        "id": "1BwVuaXO_cE9e7dEQlMQEeVaIlc21dGMB",
+                        "mimeType": "application/pdf",
+                        "size": "183789"
+                      },
+                      {
+                        "name": "sol_PC2.pdf",
+                        "type": "file",
+                        "id": "1nQiOThIA2FndbbfnxJdLXZaaY9SmYiKQ",
+                        "mimeType": "application/pdf",
+                        "size": "175988"
+                      },
+                      {
+                        "name": "sol_PC3.pdf",
+                        "type": "file",
+                        "id": "1Vft5tFPMm-gTqqYceX5Gk0Ww8PKeu_c4",
+                        "mimeType": "application/pdf",
+                        "size": "206779"
+                      },
+                      {
+                        "name": "sol_PC4.pdf",
+                        "type": "file",
+                        "id": "1sKpS1GNYGNSnfmX_7QnMu0Xb7ff8dJzv",
+                        "mimeType": "application/pdf",
+                        "size": "179369"
+                      },
+                      {
+                        "name": "sol_PC5.pdf",
+                        "type": "file",
+                        "id": "1otCmlDLwM35g00f3cUUy5bKFpRUJkaKh",
+                        "mimeType": "application/pdf",
+                        "size": "195667"
+                      },
+                      {
+                        "name": "sol_PC6.pdf",
+                        "type": "file",
+                        "id": "1vo3W8zCr6yBJOgfXs9fTe-O-K_ByxHNB",
+                        "mimeType": "application/pdf",
+                        "size": "213979"
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "2022-2_✔",
+                "type": "folder",
+                "id": "1zrJve8dchjwF0yhDpKeClBAhKep5DkST",
+                "children": [
+                  {
+                    "name": "Examenes-solucionadas",
+                    "type": "folder",
+                    "id": "1xv3cZiHGFoChulQsVQBU80_juPVTRVeZ",
+                    "children": [
+                      {
+                        "name": "Sol_ExaFinal_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1blqKA5OPSV6-IVakVkDGrwSo5ELaJNPm",
+                        "mimeType": "application/pdf",
+                        "size": "191462"
+                      },
+                      {
+                        "name": "Sol_ExaParcial_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1RTR7a3qPJAtxDbxsKz3l0322RFRqUR5g",
+                        "mimeType": "application/pdf",
+                        "size": "187321"
+                      },
+                      {
+                        "name": "Sol_ExaSustitutorio_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1Y2PT667NfzyLilVI9SnkSx952bQaQ_oO",
+                        "mimeType": "application/pdf",
+                        "size": "167202"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Practicas-solucionadas",
+                    "type": "folder",
+                    "id": "1v_dVuA-peXNdCLRSe5d5NSWP-PDhmKLH",
+                    "children": [
+                      {
+                        "name": "Sol_PC_1_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1gU83QU6eCp3yDXSGGBTM_jWpbbdbr0vs",
+                        "mimeType": "application/pdf",
+                        "size": "195796"
+                      },
+                      {
+                        "name": "Sol_PC_2_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1gogI67kGRfe3De6ZOTX0ci4jCYXwxkAs",
+                        "mimeType": "application/pdf",
+                        "size": "174492"
+                      },
+                      {
+                        "name": "Sol_PC_3_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "18mXCSK_OcCb26xb_ASpMflX-VAueBE22",
+                        "mimeType": "application/pdf",
+                        "size": "185907"
+                      },
+                      {
+                        "name": "Sol_PC_4_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "1qU9slmLTNuqGMANpj4p1dY_F5HWd0-Mh",
+                        "mimeType": "application/pdf",
+                        "size": "183374"
+                      },
+                      {
+                        "name": "Sol_PC_5_Teoria_de_superficies_2022_2.pdf",
+                        "type": "file",
+                        "id": "13RFAVShm7eg1U0prEbtQG8HDDuh2HKGo",
+                        "mimeType": "application/pdf",
+                        "size": "185690"
+                      },
+                      {
+                        "name": "Sol_PC_6_Teoria_local_de_superficies_2022_2_(1).pdf",
+                        "type": "file",
+                        "id": "1C0gg7ZxLxauAvc6a-AeCIZe2zaV--mwL",
+                        "mimeType": "application/pdf",
+                        "size": "178048"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2023-I_✔",
+                "type": "folder",
+                "id": "1O5W-ip17opD_aZ7OTlpt-n45HN_xAMC0",
+                "children": [
+                  {
+                    "name": "TODO_Quinto_separar_pendiente.pdf",
+                    "type": "file",
+                    "id": "1vnc7PsJdRXgXGsmQSPfRyaKwDxfIj3n3",
+                    "mimeType": "application/pdf",
+                    "size": "25063803"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2024-II",
+                "type": "folder",
+                "id": "18O6lF6YtKop7TyLuL9nXXjvFMWElAmGF",
+                "children": [
+                  {
+                    "name": "EXAMENES",
+                    "type": "folder",
+                    "id": "1pFSDm4L7QS5Eq3sMfK4uCFDoLO_FLSWS",
+                    "children": [
+                      {
+                        "name": "Sol_ExamenFinal_CM3I1_A_2024_2.pdf",
+                        "type": "file",
+                        "id": "1OsRs-OE3cU7kTJOmJQzg1bKLUcFn8XyE",
+                        "mimeType": "application/pdf",
+                        "size": "209269"
+                      },
+                      {
+                        "name": "Sol_ExamenParcial_CM3I1_A_2024_2.pdf",
+                        "type": "file",
+                        "id": "1lDVeFJoubt_uir33I9_WyjAFsd6Hgmx_",
+                        "mimeType": "application/pdf",
+                        "size": "181611"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PRACTICAS",
+                    "type": "folder",
+                    "id": "14JpHEjQXRyOCjHo9B_2_DlkSrBomf99B",
+                    "children": [
+                      {
+                        "name": "PC_1.pdf",
+                        "type": "file",
+                        "id": "1Ln9XhlMpAg44zbNChwuYQT8spOyfEUpr",
+                        "mimeType": "application/pdf",
+                        "size": "479123"
+                      },
+                      {
+                        "name": "PC_2.pdf",
+                        "type": "file",
+                        "id": "1VtAOKgb53Tf5zfI_ImvGL1aSYrl_2mcM",
+                        "mimeType": "application/pdf",
+                        "size": "456467"
+                      },
+                      {
+                        "name": "PC_3.pdf",
+                        "type": "file",
+                        "id": "1_PzTfeDI9Gg6e6GSV4PhNHwpt6lzaAji",
+                        "mimeType": "application/pdf",
+                        "size": "684767"
+                      },
+                      {
+                        "name": "PC_5.pdf",
+                        "type": "file",
+                        "id": "11NjCnos0LFfpLfWRIjLTuVMFLezx-ZVr",
+                        "mimeType": "application/pdf",
+                        "size": "389370"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 34
+          },
+          {
+            "name": "GMT20250407-205144_Recording_1648x928.mp4",
+            "type": "file",
+            "id": "1oYjIvABHuzZCCqoniyXZmO_U59BvNL2S",
+            "mimeType": "video/mp4",
+            "size": null
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "1_m5IvdJzQHD4yIiGEdikmwKmamxVpL9U",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 36
+      }
+    ],
+    "total_files": 36
+  }
+}

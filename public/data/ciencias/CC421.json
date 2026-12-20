@@ -1,0 +1,59 @@
+{
+  "course_id": "CC421",
+  "course_name": "Inteligencia_Artificial",
+  "id": "1RxiJIgn8u9htO9XyPLtfYuuezN5uf44j",
+  "scanned_at": "2026-12-19T23:53:26.598470+00:00",
+  "tree": {
+    "name": "Inteligencia_Artificial",
+    "type": "folder",
+    "id": "1RxiJIgn8u9htO9XyPLtfYuuezN5uf44j",
+    "children": [
+      {
+        "name": "CC421_Inteligencia_Artificial",
+        "type": "folder",
+        "id": "1bgViApsVqGxdbaHelxdb7r1NdI3zB4Ap",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1tkAnd_F1SP5_DY_hYu7vqAHrHJP7Nu_2",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1m3RehD_6mweQvelSIHVUinfMdtODzEnU",
+            "children": [
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1lZnnkT2WAlm1gqSjxIg9QXWInOqGxE4S",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1iOjGo9V5d-UrNaSNJxRcGpMVNu5QcIdz",
+            "children": [
+              {
+                "name": "CC421_Inteligencia_Artificial.pdf",
+                "type": "file",
+                "id": "1Mat02IEZ75dUb_cuzXfkEkYeoAKFb9PC",
+                "mimeType": "application/pdf",
+                "size": "149299"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

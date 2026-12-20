@@ -1,0 +1,870 @@
+{
+  "course_id": "CM3I2",
+  "course_name": "Topología",
+  "id": "1iN1fdGHHlG4KKX3qPWstc2YJP8u2Zieb",
+  "scanned_at": "2026-12-19T23:41:31.728247+00:00",
+  "tree": {
+    "name": "Topología",
+    "type": "folder",
+    "id": "1iN1fdGHHlG4KKX3qPWstc2YJP8u2Zieb",
+    "children": [
+      {
+        "name": "CM3I2_Topología",
+        "type": "folder",
+        "id": "1Hvkwfhsbo0flGEikMK2XMviLqxjInDWk",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1aSbd57xaSCDURWBm2bOkMepg_VuCEuwt",
+            "children": [
+              {
+                "name": "Clase_11_1.pptx",
+                "type": "file",
+                "id": "1VuL8gNRLsatSKmGpG-4EVnRvRZCnNQ7n",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "14265972"
+              },
+              {
+                "name": "Clase_11_2.pptx",
+                "type": "file",
+                "id": "1dLYOvKedcNCVPeFxLc5xT3O1C1DB_HDO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "8438828"
+              },
+              {
+                "name": "Clase_12_1.pptx",
+                "type": "file",
+                "id": "1Nmk-oeAJaYxHPAi5w7ZnON2fpnHh-hZu",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "14559677"
+              },
+              {
+                "name": "Clase_12_2.pptx",
+                "type": "file",
+                "id": "1U4oYNA9zQWxDaV9Z6OuMVIl9Zk-NQ3wJ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "13479443"
+              },
+              {
+                "name": "Clase_13_1.pptx",
+                "type": "file",
+                "id": "1QW5bSFgwmmsc8zmDyIvemDtu_OkqUD-_",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "12726795"
+              },
+              {
+                "name": "Clase_13_2.pptx",
+                "type": "file",
+                "id": "1gAloMiBQhZz0qgb12FOuaD1mcnKMBEEU",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "6560680"
+              },
+              {
+                "name": "Clase_14_1.pptx",
+                "type": "file",
+                "id": "1w0_TPTwC_x8iR38M_Uu0iupJCBOYR2CO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "8068433"
+              },
+              {
+                "name": "Clase_1_1.pptx",
+                "type": "file",
+                "id": "1Jcia-i1kb_rPxr9jVNl5hM1bs-2i8BOT",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "14790837"
+              },
+              {
+                "name": "Clase_1_2.pptx",
+                "type": "file",
+                "id": "1krflPfxei8SRiiYJQKo_6G6a2YzBJhkO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "14921001"
+              },
+              {
+                "name": "Clase_2_1.pptx",
+                "type": "file",
+                "id": "1Rom5Am63iJbdegp5rg139ZOU_4JPwQ75",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "14520969"
+              },
+              {
+                "name": "Clase_5_1.pptx",
+                "type": "file",
+                "id": "1rCKD6dCxw_scc8-_vR32PEe4koEApaA6",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "11435304"
+              },
+              {
+                "name": "Clase_6_2.pptx",
+                "type": "file",
+                "id": "1YtlKmKUvfo7GJTWjM0XBmHkb1d0cbL13",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "5579878"
+              },
+              {
+                "name": "Clase_7_1.pptx",
+                "type": "file",
+                "id": "1Cs8dVYPnNdCqxiOEqYwNvb5grZU8Vl0L",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "11628202"
+              },
+              {
+                "name": "Clase_7_2.pptx",
+                "type": "file",
+                "id": "1NrJ2UEChtPL5nxtd0EewV-i4StlQ1V1q",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "15323365"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1YvduPWJUy7LbSHzRQlrMbeA1iR-0_8x7",
+            "children": [
+              {
+                "name": "2013-I_✔",
+                "type": "folder",
+                "id": "1YVxF9U9WngozIx1lgvZKyvVIO0TKm1Kc",
+                "children": [
+                  {
+                    "name": "EXAMENES",
+                    "type": "folder",
+                    "id": "13rvBDI5nGTOasTl1JwNjiJ5ndPzHX5Rj",
+                    "children": [
+                      {
+                        "name": "Final.pdf",
+                        "type": "file",
+                        "id": "11qr1FxaS6zsz4ORjJ9Yi-K8lHx-U4-Bj",
+                        "mimeType": "application/pdf",
+                        "size": "167330"
+                      },
+                      {
+                        "name": "Parcial.pdf",
+                        "type": "file",
+                        "id": "1mepf8HLXYm9R_mcaFl82ypLgduE6x_wo",
+                        "mimeType": "application/pdf",
+                        "size": "176843"
+                      },
+                      {
+                        "name": "Susti.pdf",
+                        "type": "file",
+                        "id": "18ZAdr0MmIZWknjSCAAuJqEpv55ad3ydm",
+                        "mimeType": "application/pdf",
+                        "size": "183407"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2019-I_✔",
+                "type": "folder",
+                "id": "1kwmv3WwKuxF-8C2mSf8aHJsO9txZ7n6Q",
+                "children": [
+                  {
+                    "name": "Dirigidas",
+                    "type": "folder",
+                    "id": "18iy5sxktV8zlXGn5_TcP4sUu33mt7wtu",
+                    "children": [
+                      {
+                        "name": "PD1_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1kQ7Afj6vOhmPWyo1SrSARyU9AONILIDE",
+                        "mimeType": "application/pdf",
+                        "size": "3102288"
+                      },
+                      {
+                        "name": "PD1_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1cmvU3stUd2Kjp9p2hcU5fOKuqK9p_J_y",
+                        "mimeType": "application/pdf",
+                        "size": "1018930"
+                      },
+                      {
+                        "name": "PD2_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1z5A0Zo9HFOLfOUa6fJHePCZEjM3M7CaJ",
+                        "mimeType": "application/pdf",
+                        "size": "5744158"
+                      },
+                      {
+                        "name": "PD3_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1ljjY3yVed7EBRBMgWvYtx6yNxSoewFGb",
+                        "mimeType": "application/pdf",
+                        "size": "6505799"
+                      },
+                      {
+                        "name": "PD3_TOPOLOGÍA_CM314_(2).pdf",
+                        "type": "file",
+                        "id": "1cdsqrQMqHkAB2B9mT4cT6ZcssgNAym0s",
+                        "mimeType": "application/pdf",
+                        "size": "1682373"
+                      },
+                      {
+                        "name": "PD3_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1y3fwBWofcFK6PbsdwcQi0WBZngorVXvN",
+                        "mimeType": "application/pdf",
+                        "size": "2701238"
+                      },
+                      {
+                        "name": "PD4_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "11IKmuiOxBE0rnLIQIa_nQoMD-RruBXvf",
+                        "mimeType": "application/pdf",
+                        "size": "6089565"
+                      },
+                      {
+                        "name": "PD5_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "17wZa0KtFAMGUYyZ4y94z2PuOvGuuwDrQ",
+                        "mimeType": "application/pdf",
+                        "size": "2130730"
+                      },
+                      {
+                        "name": "PD6_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1_ZaE0a9i7bTl-iLEaaypmAwG3_caZtWy",
+                        "mimeType": "application/pdf",
+                        "size": "897891"
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "Examenes",
+                    "type": "folder",
+                    "id": "1HSxqUDzJmaJc03cEu0ZZjbogXimJ-rKV",
+                    "children": [
+                      {
+                        "name": "FINAL_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1OIpkZL6YIXgbjrkmNOPyNCPS6m9jLoZA",
+                        "mimeType": "application/pdf",
+                        "size": "1001837"
+                      },
+                      {
+                        "name": "PARCIAL_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1UDY-BCiyzsp4a4byN-p7g5gJhgPxvjOF",
+                        "mimeType": "application/pdf",
+                        "size": "500192"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC'S",
+                    "type": "folder",
+                    "id": "1yOz2yIKgQKAwqQ_PZZRuWvbBVnbF_dF1",
+                    "children": [
+                      {
+                        "name": "PC1_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1mcs80kVr8g6MG_8EcpP22RvvFP1qynds",
+                        "mimeType": "application/pdf",
+                        "size": "3922440"
+                      },
+                      {
+                        "name": "PC2_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "19ty2ncaKCymkQKyXO-mQ6LvA0zZGPTjp",
+                        "mimeType": "application/pdf",
+                        "size": "3115071"
+                      },
+                      {
+                        "name": "PC4_SOLUCIONARIO_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1uVxNu4T0dzuYs7oZkaavnGhmh9OH2aQw",
+                        "mimeType": "application/pdf",
+                        "size": "2529111"
+                      },
+                      {
+                        "name": "PC4_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1FTC8fRsdsbHHaCdpsUudm5dTLsBi4TDj",
+                        "mimeType": "application/pdf",
+                        "size": "556744"
+                      },
+                      {
+                        "name": "PC5_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1PV_YqaMKjYQ2Wqek6xTL9_E6jBwHAWFn",
+                        "mimeType": "application/pdf",
+                        "size": "512373"
+                      },
+                      {
+                        "name": "PruebaEntrada_TOPOLOGÍA_CM314.pdf",
+                        "type": "file",
+                        "id": "1akSb0hK64KMBSiEVZGjP5x2RuC_sy2Yl",
+                        "mimeType": "application/pdf",
+                        "size": "489517"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "2021-1_✔",
+                "type": "folder",
+                "id": "1GQ6bzmLekkiIiDNmZlxUSbGlJLtv0oiR",
+                "children": [
+                  {
+                    "name": "Dirgidas",
+                    "type": "folder",
+                    "id": "1dZ0pgwtOrlD_WddrY1dRa5dH8P0ZN3ck",
+                    "children": [
+                      {
+                        "name": "PD_1_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "15-qgr3ag6ZCKruwVATEQ0LDggAEBvUda",
+                        "mimeType": "application/pdf",
+                        "size": "155264"
+                      },
+                      {
+                        "name": "PD_2_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1s7sIAlQtQxHD7OgY-ihQKrTj6loR_Lfk",
+                        "mimeType": "application/pdf",
+                        "size": "126240"
+                      },
+                      {
+                        "name": "PD_3_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1L3SnTkttafuy8Lfhe-iKcwGwzGZhqEEM",
+                        "mimeType": "application/pdf",
+                        "size": "120650"
+                      },
+                      {
+                        "name": "PD_4_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1h5jBUtQdxOo7xSm9YAbfbNEjgwz1bMjl",
+                        "mimeType": "application/pdf",
+                        "size": "298607"
+                      },
+                      {
+                        "name": "PD_5_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1EvnMqb8nZpIAtWhdwFpFF7cDiUE0xfGn",
+                        "mimeType": "application/pdf",
+                        "size": "175165"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Practicas",
+                    "type": "folder",
+                    "id": "1X0-yQluCCWgIuEmd9lO9dGXGo-ToYbm7",
+                    "children": [
+                      {
+                        "name": "Examen_Final_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1BTVg51OE1w8R1U-f8cbNoJDUbWUzTaYr",
+                        "mimeType": "application/pdf",
+                        "size": "119135"
+                      },
+                      {
+                        "name": "Examen_Parcial_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1pRDISGXHLA_Fkp0Ng_Quo9UZacsEw1E6",
+                        "mimeType": "application/pdf",
+                        "size": "343069"
+                      },
+                      {
+                        "name": "Examen_Sustitutorio_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1J1oRnIEA5Z9u48-cBwMpT8Pps-4O2Zvs",
+                        "mimeType": "application/pdf",
+                        "size": "99882"
+                      },
+                      {
+                        "name": "PC_1_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1SyJFto1ixDa4fiqFjRGljNrm4uf9DMiS",
+                        "mimeType": "application/pdf",
+                        "size": "117953"
+                      },
+                      {
+                        "name": "PC_2_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "16ZHckqpXUYg_btPLGJVhsnrzwBDveskR",
+                        "mimeType": "application/pdf",
+                        "size": "124063"
+                      },
+                      {
+                        "name": "PC_3_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1W6cPcYK9otGoiwMv45r56OlVJ-CetfBd",
+                        "mimeType": "application/pdf",
+                        "size": "121721"
+                      },
+                      {
+                        "name": "PC_4_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1ojgnEPfShkUeUVYTah8HtAaEh-A80JeO",
+                        "mimeType": "application/pdf",
+                        "size": "114582"
+                      },
+                      {
+                        "name": "PC_5_-_Topología_2021_-_I.pdf",
+                        "type": "file",
+                        "id": "1XTduE9bP0Hqt88mJDbVCzszgZgkQYDas",
+                        "mimeType": "application/pdf",
+                        "size": "112901"
+                      }
+                    ],
+                    "total_files": 8
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "2022_-2_✔",
+                "type": "folder",
+                "id": "1qRRtU6Wpkty3eAKUH5mv8su_lA5BZfpt",
+                "children": [
+                  {
+                    "name": "Dirigidas",
+                    "type": "folder",
+                    "id": "1GJB_8yNgxRN0Ohi4EfbQk8WL6A7TJy5S",
+                    "children": [
+                      {
+                        "name": "PD1.pdf",
+                        "type": "file",
+                        "id": "1qpd9cQEKMDZSnp6RDx4DMGlaT_n_aI1j",
+                        "mimeType": "application/pdf",
+                        "size": "337337"
+                      },
+                      {
+                        "name": "PD2.pdf",
+                        "type": "file",
+                        "id": "1FRY9mU8P0Lgp7OHDrvNF50bNHngy81yX",
+                        "mimeType": "application/pdf",
+                        "size": "634640"
+                      },
+                      {
+                        "name": "PD3_VF.docx",
+                        "type": "file",
+                        "id": "1tOUVmDIJK7twlnDl2VeOlgf29dc4K7s2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "85532"
+                      },
+                      {
+                        "name": "PD4.pdf",
+                        "type": "file",
+                        "id": "15yvnP8-MHqOkwS9XUaxt-ilt9rTfCUPG",
+                        "mimeType": "application/pdf",
+                        "size": "551625"
+                      },
+                      {
+                        "name": "PD5.pdf",
+                        "type": "file",
+                        "id": "1COxzsWxJAX83-PKeC156QoQ322W6wC2T",
+                        "mimeType": "application/pdf",
+                        "size": "103650"
+                      },
+                      {
+                        "name": "PD6.pdf",
+                        "type": "file",
+                        "id": "1oqZIdHVBdxVrqD28EIX9J-SDQxtsyFVc",
+                        "mimeType": "application/pdf",
+                        "size": "4890460"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "EF.pdf",
+                    "type": "file",
+                    "id": "1bHOtoHszk6Gi8ly30tXtlCZz5Fcv8RuU",
+                    "mimeType": "application/pdf",
+                    "size": "162506"
+                  },
+                  {
+                    "name": "EP.pdf",
+                    "type": "file",
+                    "id": "1-uqaYSvCsVJv-wfYhByhOxOy3NmoDiRc",
+                    "mimeType": "application/pdf",
+                    "size": "158963"
+                  },
+                  {
+                    "name": "ES.pdf",
+                    "type": "file",
+                    "id": "1LDAcGVFbPRRJu5cAe2VqKr9USmElk4TM",
+                    "mimeType": "application/pdf",
+                    "size": "157024"
+                  },
+                  {
+                    "name": "PC1.pdf",
+                    "type": "file",
+                    "id": "1SbtiuK-C-d1B1IgGcMeBIFLOcXLTxFUx",
+                    "mimeType": "application/pdf",
+                    "size": "186838"
+                  },
+                  {
+                    "name": "PC2.png",
+                    "type": "file",
+                    "id": "1oCzDMq501DJwQlj4fzYK8sr4L86_odoQ",
+                    "mimeType": "image/png",
+                    "size": "4676870"
+                  },
+                  {
+                    "name": "PC3.png",
+                    "type": "file",
+                    "id": "1wyWGcKC-Yt4MxeLta44KtiPC1bwmk84u",
+                    "mimeType": "image/png",
+                    "size": "4419948"
+                  },
+                  {
+                    "name": "PC4.png",
+                    "type": "file",
+                    "id": "1S-ZoYiksHjRXL6yr3oBFZHlzpuCBg0lF",
+                    "mimeType": "image/png",
+                    "size": "4569651"
+                  },
+                  {
+                    "name": "PC5.pdf",
+                    "type": "file",
+                    "id": "13UZ04j0Pk7rN6LjoGgzEDdzxp_gVU4u_",
+                    "mimeType": "application/pdf",
+                    "size": "91658"
+                  },
+                  {
+                    "name": "PC6.pdf",
+                    "type": "file",
+                    "id": "1L8UKh4Y4W8nufPrR8RyEaFU59OqIISgw",
+                    "mimeType": "application/pdf",
+                    "size": "89902"
+                  },
+                  {
+                    "name": "PE.png",
+                    "type": "file",
+                    "id": "1LBIj-qXYlOVG6kluJCuKs0TjL-4gGaLI",
+                    "mimeType": "image/png",
+                    "size": "4246485"
+                  },
+                  {
+                    "name": "Resueltos",
+                    "type": "folder",
+                    "id": "10XVS-rwmOTOCi39JmiN2cKHd1W75iau-",
+                    "children": [
+                      {
+                        "name": "sol_EF.pdf",
+                        "type": "file",
+                        "id": "1BXJVU-7QpFcaeiKSjzT8no2ip9xMtacd",
+                        "mimeType": "application/pdf",
+                        "size": "228353"
+                      },
+                      {
+                        "name": "sol_EP.pdf",
+                        "type": "file",
+                        "id": "1WkVrE1gIrwAqNVCLl3hMMEw-j8BsC3xr",
+                        "mimeType": "application/pdf",
+                        "size": "229825"
+                      },
+                      {
+                        "name": "sol_ES.pdf",
+                        "type": "file",
+                        "id": "1duGQt7S7EtB8eLr43DKDPdGzUhIhh7uz",
+                        "mimeType": "application/pdf",
+                        "size": "174528"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 19
+              },
+              {
+                "name": "2023-I_✔",
+                "type": "folder",
+                "id": "1_yRC_syG8vTNN5-RjutBZwjcGsOtc7oG",
+                "children": [
+                  {
+                    "name": "EF.jpg",
+                    "type": "file",
+                    "id": "1-1CsO5uV7aF9D5Z46ftKGh31lVSw4BF0",
+                    "mimeType": "image/jpeg",
+                    "size": "83831"
+                  },
+                  {
+                    "name": "EP.jpg",
+                    "type": "file",
+                    "id": "1eCfhJnuBdfrFvSBnVDPpqFuYsLaU5YnK",
+                    "mimeType": "image/jpeg",
+                    "size": "95869"
+                  },
+                  {
+                    "name": "ES.jpg",
+                    "type": "file",
+                    "id": "1l2CuvWExq4IJ_PpCxA4SXEmbkRLwZrRM",
+                    "mimeType": "image/jpeg",
+                    "size": "88217"
+                  },
+                  {
+                    "name": "PC1.jpg",
+                    "type": "file",
+                    "id": "197wRZoHKY3OVLHYJ4gUarTThft0JhHJV",
+                    "mimeType": "image/jpeg",
+                    "size": "93978"
+                  },
+                  {
+                    "name": "PC2.jpg",
+                    "type": "file",
+                    "id": "1K-bEQpErmW6PwzYjBqwL1IxQP9vB8bAF",
+                    "mimeType": "image/jpeg",
+                    "size": "85960"
+                  },
+                  {
+                    "name": "PC3.jpg",
+                    "type": "file",
+                    "id": "1-t5sfYJx8h0LWamhMbjQWkl6APq-C5t5",
+                    "mimeType": "image/jpeg",
+                    "size": "131940"
+                  },
+                  {
+                    "name": "PC4.docx",
+                    "type": "file",
+                    "id": "1wj3YLxkAqaaq_cWXO-N5hcaEpVkMwU3m",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "57388"
+                  },
+                  {
+                    "name": "PC5.docx",
+                    "type": "file",
+                    "id": "1jiFvKlVtgtZvLF7T2h7TE3YqSzGWNqUO",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "57388"
+                  },
+                  {
+                    "name": "PC6.docx",
+                    "type": "file",
+                    "id": "1-j4r1EBPUX7qORTtKXDiqQX7BJeQrr_D",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "55475"
+                  },
+                  {
+                    "name": "PE.jpg",
+                    "type": "file",
+                    "id": "1N-YOjzm2RA84iQ9PjoYsBXypglTMhRnj",
+                    "mimeType": "image/jpeg",
+                    "size": "86718"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2023-II_✔",
+                "type": "folder",
+                "id": "1oMK6AvMxiUTsvhd6TqOqCTEZjNylT-vX",
+                "children": [
+                  {
+                    "name": "Examenes",
+                    "type": "folder",
+                    "id": "1i5cVajVUualJyjmuXBbJhHmbIKk7frJn",
+                    "children": [
+                      {
+                        "name": "2023_2_Examen_Sustitutorio.docx",
+                        "type": "file",
+                        "id": "1qfV2wh1GCjQEQPaA_v-nXXSeY95_Sms8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "46678"
+                      },
+                      {
+                        "name": "2023_2_Examen_Sustitutorio_Solucion(1).docx",
+                        "type": "file",
+                        "id": "1SPrqjQYZHoPm1nHIYQv6XNx8jV4c6II4",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "46775"
+                      },
+                      {
+                        "name": "2023_2_TOPOLOGIA_EF.pdf",
+                        "type": "file",
+                        "id": "1wYoPgcLJtzqVTBXki2CN7fiGVVGrVK4m",
+                        "mimeType": "application/pdf",
+                        "size": "276234"
+                      },
+                      {
+                        "name": "2023_2_TOPOLOGIA_EP.pdf",
+                        "type": "file",
+                        "id": "1Pq38gP8UeoDYJKWvktXsomK6GTmyQjjo",
+                        "mimeType": "application/pdf",
+                        "size": "204262"
+                      },
+                      {
+                        "name": "2023_2_TOPOLOGIA_EP_SOLUCIÓN.pdf",
+                        "type": "file",
+                        "id": "1EeOdoDgfZvoJ7wKlTmGixkcPMP0JMbgz",
+                        "mimeType": "application/pdf",
+                        "size": "246031"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC'S",
+                    "type": "folder",
+                    "id": "1LXFkeZUiFDkau_HUHkRtSToe6b3mbKmC",
+                    "children": [
+                      {
+                        "name": "2023_2_PD2_PC2.pdf",
+                        "type": "file",
+                        "id": "1fsyFS5BRWD7mB1HWrp42r2z32pLO-Szz",
+                        "mimeType": "application/pdf",
+                        "size": "92860"
+                      },
+                      {
+                        "name": "2023_2_PD2_PC2_Solucion.pdf",
+                        "type": "file",
+                        "id": "1Up5NqClljCPwYzs7EsaZpuWP_AOjW4hH",
+                        "mimeType": "application/pdf",
+                        "size": "145041"
+                      },
+                      {
+                        "name": "PC1.pdf",
+                        "type": "file",
+                        "id": "1IDjTVTWtssf1Z_YtPzE-nhWa6-4FdbC1",
+                        "mimeType": "application/pdf",
+                        "size": "159004"
+                      },
+                      {
+                        "name": "PC1_Solucion.pdf",
+                        "type": "file",
+                        "id": "1Q_E5EhWfmJ7mjSCeAlZBUkEcPewUq04s",
+                        "mimeType": "application/pdf",
+                        "size": "195639"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1tULkygEA7-SmAVqyA3m35M-VWgeT7CLt",
+                "children": [
+                  {
+                    "name": "Examenes",
+                    "type": "folder",
+                    "id": "1bGgcbbTXR9fJorwW8dOTKGW6H56I_IpA",
+                    "children": [
+                      {
+                        "name": "PC_3.pdf",
+                        "type": "file",
+                        "id": "1Pw2Byk4zHM6Pvv3sSCK6ZA2t9jFThxsP",
+                        "mimeType": "application/pdf",
+                        "size": "349089"
+                      },
+                      {
+                        "name": "PC_4.pdf",
+                        "type": "file",
+                        "id": "1TUvUnExbP2wZETVzKYCai1VP6aMK4Bdh",
+                        "mimeType": "application/pdf",
+                        "size": "331574"
+                      },
+                      {
+                        "name": "PC_5.pdf",
+                        "type": "file",
+                        "id": "1aE5e97ieMU1vqXP3zAslEmwibeQWbH9T",
+                        "mimeType": "application/pdf",
+                        "size": "219067"
+                      },
+                      {
+                        "name": "PC6.pdf",
+                        "type": "file",
+                        "id": "1n4rF2luu4SO6cW1fZ-98Sddq0F3iGKE1",
+                        "mimeType": "application/pdf",
+                        "size": "83577"
+                      },
+                      {
+                        "name": "Topologia_EF.pdf",
+                        "type": "file",
+                        "id": "1QF1AeEgcF8u1TcJI-Vz_JXEfC8z515Hg",
+                        "mimeType": "application/pdf",
+                        "size": "98443"
+                      },
+                      {
+                        "name": "Topologia_EP.pdf",
+                        "type": "file",
+                        "id": "1hs81977a5zm9XjNs8xLM5qHj73iYG2d9",
+                        "mimeType": "application/pdf",
+                        "size": "109344"
+                      },
+                      {
+                        "name": "Topologia_ES.pdf",
+                        "type": "file",
+                        "id": "1_VwPr91ovHHEAm4p-6b7823R3sUhrmdv",
+                        "mimeType": "application/pdf",
+                        "size": "91481"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "SOLUCIONARIOS",
+                    "type": "folder",
+                    "id": "1VKmfC1OlVDlc6Qnip6hwiicDSCWd2CXs",
+                    "children": [
+                      {
+                        "name": "Topologia_EF_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1q7bC19kMBqs5MN1glEoOQGe_kZXC1ba3",
+                        "mimeType": "application/pdf",
+                        "size": "148451"
+                      },
+                      {
+                        "name": "Topologia_EP_Solucionario_(1).pdf",
+                        "type": "file",
+                        "id": "1kW5NwU_HnXN_RAyFxf5ePw92k5UXzXM2",
+                        "mimeType": "application/pdf",
+                        "size": "158296"
+                      },
+                      {
+                        "name": "Topologia_ES_(1).pdf",
+                        "type": "file",
+                        "id": "1QlVNiEzxrBWut3b4Ole_jjqwQSMCbUes",
+                        "mimeType": "application/pdf",
+                        "size": "91481"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 10
+              }
+            ],
+            "total_files": 81
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Pke8Ax01n8p4nupxR0U65-MF-TzpNtH2",
+            "children": [
+              {
+                "name": "Topología.pdf",
+                "type": "file",
+                "id": "1CePAxRxJi630QP5uwBCXPbUhERTZ8pBH",
+                "mimeType": "application/pdf",
+                "size": "149891"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 96
+      }
+    ],
+    "total_files": 96
+  }
+}

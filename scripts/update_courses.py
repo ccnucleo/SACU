@@ -1,11 +1,16 @@
 import os
 import re
 import json
+import time
+import shutil
+import subprocess
+import argparse
 import urllib.request
 import urllib.error
 import urllib.parse
+import urllib.error
 from datetime import datetime, timezone
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional, Set
 
 # Rutas base del proyecto
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,12 +48,23 @@ def standardize_name(name: str) -> str:
     cleaned = re.sub(r'_+', '_', cleaned)
     return cleaned
 
+IGNORED_SYSTEM_FILES = {"desktop.ini", "thumbs.db", ".ds_store"}
+
+SPECIAL_FOLDER_CODES = {
+    "fc_general": "FC_GENERAL",
+    "fc_planes_de_estudio": "FC_PLANES",
+}
+
 def parse_course_folder_name(folder_name: str, fallback_counter: int) -> tuple[str, str]:
     """
     Analiza el nombre de la carpeta principal del curso.
     Formato esperado: "[Nombre del curso] - [Código del curso]"
     Retorna (course_id, course_name_standardized)
     """
+    normalized_key = folder_name.strip().lower()
+    if normalized_key in SPECIAL_FOLDER_CODES:
+        return SPECIAL_FOLDER_CODES[normalized_key], standardize_name(folder_name)
+
     parts = folder_name.split(" - ")
     if len(parts) >= 2:
         code_part = parts[-1].strip()
@@ -292,100 +308,260 @@ class UnifiedCourseScanner:
     Proceso unificado de escaneo, anotación, persistencia local (opcional/debug)
     y sincronización a Supabase en base de datos relacional.
     """
-    def __init__(self, storage_dir: str = COURSES_DIR, save_local: bool = True):
+    def __init__(
+        self,
+        storage_dir: str = COURSES_DIR,
+        faculty: str = "sistemas",
+        folder_id: str = GOOGLE_DRIVE_FOLDER_ID,
+        skip_supabase: bool = False,
+        dry_run: bool = False,
+        use_gdrive_cli: bool = False,
+        course_filter: Optional[List[str]] = None,
+        prefix_filter: Optional[List[str]] = None,
+        skip_existing: bool = False,
+        save_local: bool = True,
+    ):
         self.storage_dir = storage_dir
+        self.faculty = faculty
+        self.folder_id = folder_id
+        self.skip_supabase = skip_supabase
+        self.dry_run = dry_run
+        self.use_gdrive_cli = use_gdrive_cli or (not GOOGLE_DRIVE_API_KEY and bool(shutil.which("gdrive")))
+        self.course_filter = [c.strip().lower() for c in (course_filter or []) if c.strip()]
+        self.prefix_filter = [p.strip().upper() for p in (prefix_filter or []) if p.strip()]
+        self.skip_existing = skip_existing
         self.save_local = save_local
-        if self.save_local:
+        self.failed_folders: List[Dict[str, str]] = []
+        if self.save_local and not self.dry_run:
             os.makedirs(self.storage_dir, exist_ok=True)
         self.uploader = SupabaseUploader(SUPABASE_URL, SUPABASE_KEY, SUPABASE_USER_EMAIL, SUPABASE_USER_PASSWORD)
 
     def run(self) -> List[Dict[str, Any]]:
         print("==================================================")
-        print("SACU - Proceso Unificado de Cursos (Relacional Supabase)")
+        print(f"SACU - Proceso Unificado de Cursos ({self.faculty})")
+        if self.dry_run:
+            print("MODO DRY-RUN: no se escribirán archivos ni se tocará Supabase.")
         print("==================================================")
 
         # 1. Obtener cursos desde Google Drive o estructura local
-        if GOOGLE_DRIVE_FOLDER_ID:
-            print(f"[1/3 Escaneo] Conectando a Google Drive Folder ID: {GOOGLE_DRIVE_FOLDER_ID}")
+        if self.folder_id:
+            print(f"[1/3 Escaneo] Conectando a Google Drive Folder ID: {self.folder_id}")
             results = self._scan_google_drive()
         else:
             print("[1/3 Escaneo] GOOGLE_DRIVE_FOLDER_ID no configurado. Procesando archivos locales...")
             results = self._process_local_courses()
 
-        # 2. Guardar archivos localmente (modo debug / cache local si está habilitado)
-        if self.save_local:
+        # 2. Guardar archivos localmente (si está habilitado y no es dry-run)
+        if self.dry_run:
+            total_files = sum(c.get("tree", {}).get("total_files", 0) for c in results)
+            print(f"\n[2/3 Almacenamiento Local] [DRY-RUN] Omitido. Cursos detectados: {len(results)}, archivos totales: {total_files}.")
+        elif self.save_local:
             print(f"\n[2/3 Almacenamiento Local] Guardando JSONs anotados en '{self.storage_dir}'...")
             self._save_local_files_and_manifest(results)
         else:
             print("\n[2/3 Almacenamiento Local] Omitido (Modo puramente relacional en base de datos).")
 
         # 3. Subir información relacional a Supabase para SACU y otros aplicativos
-        print("\n[3/3 Sincronización Relacional Supabase] Guardando cursos y materiales en base de datos...")
-        self._sync_all_to_supabase(results)
+        if self.dry_run or self.skip_supabase:
+            print("\n[3/3 Sincronización Relacional Supabase] Omitida (--skip-supabase / --dry-run).")
+        else:
+            print("\n[3/3 Sincronización Relacional Supabase] Guardando cursos y materiales en base de datos...")
+            self._sync_all_to_supabase(results)
 
         print("\n==================================================")
-        print(f"¡Éxito! Se procesaron {len(results)} cursos sincronizados en base de datos relacional.")
+        print(f"¡Éxito! Se procesaron {len(results)} cursos.")
+        if self.failed_folders:
+            print(f"Carpetas con error/omitidas ({len(self.failed_folders)}):")
+            for ff in self.failed_folders:
+                print(f"  - {ff['id']}: {ff['error']}")
         print("==================================================")
         return results
 
-    def _fetch_drive_items(self, parent_id: str) -> List[Dict[str, Any]]:
-        query = f"'{parent_id}' in parents and trashed = false"
-        fields = "files(id, name, mimeType, size)"
-        url = f"https://www.googleapis.com/drive/v3/files?q={urllib.parse.quote(query)}&fields={urllib.parse.quote(fields)}"
-        if GOOGLE_DRIVE_API_KEY:
-            url += f"&key={GOOGLE_DRIVE_API_KEY}"
-
-        req = urllib.request.Request(url)
-        try:
-            with urllib.request.urlopen(req) as response:
-                data = json.loads(response.read().decode('utf-8'))
-                return data.get('files', [])
-        except Exception as e:
-            print(f"[DriveScanner] Error en carpeta {parent_id}: {e}")
+    def _fetch_drive_items_cli(self, parent_id: str) -> List[Dict[str, Any]]:
+        cmd = ["gdrive", "readonly", "ls", parent_id, "--max", "0", "--json"]
+        for attempt in range(5):
+            proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
+            if proc.returncode == 0:
+                stdout = proc.stdout.strip()
+                if not stdout:
+                    return []
+                try:
+                    data = json.loads(stdout)
+                    return data if isinstance(data, list) else []
+                except json.JSONDecodeError as e:
+                    print(f"[DriveScanner] Error parseando JSON de gdrive en {parent_id}: {e}")
+                    return []
+            err_text = (proc.stderr or proc.stdout or "").strip()
+            if ("RATE_LIMIT_EXCEEDED" in err_text or "rateLimitExceeded" in err_text or "429" in err_text) and attempt < 4:
+                wait_s = 2 ** (attempt + 1)
+                print(f"[DriveScanner] Rate limit en gdrive ({parent_id}), reintentando en {wait_s}s...")
+                time.sleep(wait_s)
+                continue
+            print(f"[DriveScanner] Error gdrive CLI en carpeta {parent_id}: {err_text}")
+            self.failed_folders.append({"id": parent_id, "error": err_text[:200]})
             return []
+        return []
 
-    def _build_tree_recursive(self, item: Dict[str, Any]) -> Dict[str, Any]:
-        is_folder = item.get('mimeType') == 'application/vnd.google-apps.folder'
-        std_name = standardize_name(item.get('name', ''))
+    def _fetch_drive_items(self, parent_id: str) -> List[Dict[str, Any]]:
+        if self.use_gdrive_cli:
+            return self._fetch_drive_items_cli(parent_id)
+
+        query = f"'{parent_id}' in parents and trashed = false"
+        fields = "nextPageToken, files(id, name, mimeType, size, shortcutDetails(targetId,targetMimeType))"
+        all_files: List[Dict[str, Any]] = []
+        page_token: Optional[str] = None
+
+        while True:
+            params = {
+                "q": query,
+                "fields": fields,
+                "pageSize": 1000,
+                "supportsAllDrives": "true",
+                "includeItemsFromAllDrives": "true",
+            }
+            if page_token:
+                params["pageToken"] = page_token
+            if GOOGLE_DRIVE_API_KEY:
+                params["key"] = GOOGLE_DRIVE_API_KEY
+
+            url = f"https://www.googleapis.com/drive/v3/files?{urllib.parse.urlencode(params)}"
+
+            data = None
+            for attempt in range(4):
+                req = urllib.request.Request(url)
+                try:
+                    with urllib.request.urlopen(req) as response:
+                        data = json.loads(response.read().decode('utf-8'))
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code in (403, 429) and attempt < 3:
+                        wait_s = 2 ** attempt
+                        print(f"[DriveScanner] Rate limit ({e.code}) en {parent_id}, reintentando en {wait_s}s...")
+                        time.sleep(wait_s)
+                        continue
+                    print(f"[DriveScanner] Error HTTP {e.code} en carpeta {parent_id}: {e}")
+                    return all_files
+                except Exception as e:
+                    print(f"[DriveScanner] Error en carpeta {parent_id}: {e}")
+                    return all_files
+
+            if not data:
+                break
+
+            all_files.extend(data.get("files", []))
+            page_token = data.get("nextPageToken")
+            if not page_token:
+                break
+
+        return all_files
+
+    def _resolve_item_target(self, item: Dict[str, Any]) -> tuple[str, str]:
+        mime_type = item.get("mimeType", "application/octet-stream")
+        item_id = item.get("id", "")
+        if mime_type == "application/vnd.google-apps.shortcut":
+            shortcut_details = item.get("shortcutDetails") or {}
+            target_id = shortcut_details.get("targetId")
+            target_mime = shortcut_details.get("targetMimeType")
+            if target_id and target_mime:
+                return target_id, target_mime
+        return item_id, mime_type
+
+    def _build_tree_recursive(self, item: Dict[str, Any], visited_ids: Optional[Set[str]] = None) -> Optional[Dict[str, Any]]:
+        if visited_ids is None:
+            visited_ids = set()
+
+        raw_name = item.get('name', '')
+        if raw_name.strip().lower() in IGNORED_SYSTEM_FILES:
+            return None
+
+        resolved_id, resolved_mime = self._resolve_item_target(item)
+        if not resolved_id:
+            return None
+
+        is_folder = resolved_mime == 'application/vnd.google-apps.folder'
+        std_name = standardize_name(raw_name)
 
         if is_folder:
-            children_items = self._fetch_drive_items(item['id'])
-            children_nodes = [self._build_tree_recursive(child) for child in children_items]
+            if resolved_id in visited_ids:
+                print(f"[DriveScanner] Ciclo detectado en carpeta {std_name} ({resolved_id}), omitiendo.")
+                return None
+            next_visited = visited_ids | {resolved_id}
+            children_items = self._fetch_drive_items(resolved_id)
+            children_nodes: List[Dict[str, Any]] = []
+            for child in children_items:
+                child_node = self._build_tree_recursive(child, next_visited)
+                if child_node is not None:
+                    children_nodes.append(child_node)
             return {
                 "name": std_name,
                 "type": "folder",
-                "id": item['id'],
+                "id": resolved_id,
                 "children": children_nodes
             }
         else:
+            if item.get('mimeType') == 'application/vnd.google-apps.shortcut' and resolved_mime == 'application/vnd.google-apps.shortcut':
+                return None
             return {
                 "name": std_name,
                 "type": "file",
-                "id": item['id'],
-                "mimeType": item.get('mimeType', 'application/octet-stream'),
+                "id": resolved_id,
+                "mimeType": resolved_mime,
                 "size": item.get('size')
             }
 
     def _scan_google_drive(self) -> List[Dict[str, Any]]:
-        top_items = self._fetch_drive_items(GOOGLE_DRIVE_FOLDER_ID)
-        course_folders = [item for item in top_items if item.get('mimeType') == 'application/vnd.google-apps.folder']
+        top_items = self._fetch_drive_items(self.folder_id)
+        course_folders = []
+        for item in top_items:
+            resolved_id, resolved_mime = self._resolve_item_target(item)
+            if resolved_mime == 'application/vnd.google-apps.folder' and resolved_id:
+                course_folders.append((item, resolved_id))
 
         results = []
         fallback_counter = 1
+        print(f"  ✓ Carpetas/atajos raíz detectados: {len(course_folders)}")
 
-        for folder in course_folders:
+        for folder, resolved_folder_id in course_folders:
             raw_name = folder.get('name', '')
             course_id, course_name = parse_course_folder_name(raw_name, fallback_counter)
             if course_id.startswith("AA"):
                 fallback_counter += 1
 
-            children_items = self._fetch_drive_items(folder['id'])
-            children_nodes = [self._build_tree_recursive(child) for child in children_items]
+            if self.course_filter:
+                if not any(f in course_id.lower() or f in raw_name.lower() for f in self.course_filter):
+                    continue
+
+            if self.prefix_filter:
+                cid_upper = course_id.upper()
+                if "OTHER" in self.prefix_filter:
+                    known_prefixes = ("CM", "CQ", "CC", "CF", "IF")
+                    matches_other = not cid_upper.startswith(known_prefixes)
+                    other_prefixes = [p for p in self.prefix_filter if p != "OTHER"]
+                    matches_explicit = any(cid_upper.startswith(p) for p in other_prefixes)
+                    if not (matches_other or matches_explicit):
+                        continue
+                else:
+                    if not any(cid_upper.startswith(p) for p in self.prefix_filter):
+                        continue
+
+            if self.skip_existing:
+                existing_path = os.path.join(self.storage_dir, f"{course_id}.json")
+                if os.path.isfile(existing_path):
+                    print(f"  ↷ Omitido (ya existe): {course_id} ({course_name})")
+                    continue
+
+            visited_ids = {self.folder_id, resolved_folder_id}
+            children_items = self._fetch_drive_items(resolved_folder_id)
+            children_nodes: List[Dict[str, Any]] = []
+            for child in children_items:
+                child_node = self._build_tree_recursive(child, visited_ids)
+                if child_node is not None:
+                    children_nodes.append(child_node)
 
             tree = {
                 "name": course_name,
                 "type": "folder",
-                "id": folder['id'],
+                "id": resolved_folder_id,
                 "children": children_nodes
             }
 
@@ -395,12 +571,14 @@ class UnifiedCourseScanner:
             course_data = {
                 "course_id": course_id,
                 "course_name": course_name,
-                "id": folder['id'],
+                "id": resolved_folder_id,
                 "scanned_at": datetime.now(timezone.utc).isoformat(),
                 "tree": tree
             }
             results.append(course_data)
             print(f"  ✓ Escaneado: {course_id} ({course_name}) - {tree.get('total_files', 0)} archivos")
+            if not self.dry_run:
+                self._save_single_course_and_rebuild_manifest(course_data)
 
         return results
 
@@ -475,45 +653,65 @@ class UnifiedCourseScanner:
             })
         return results
 
-    def _save_local_files_and_manifest(self, courses_data: List[Dict[str, Any]]):
+    def _save_single_course_and_rebuild_manifest(self, course_data: Dict[str, Any]):
+        course_id = course_data.get("course_id", "")
+        tree = course_data.get("tree", {})
+        annotate_node_total_files(tree)
+        output_path = os.path.join(self.storage_dir, f"{course_id}.json")
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(course_data, f, ensure_ascii=False, indent=2)
+        self._rebuild_manifest_from_dir()
+
+    def _rebuild_manifest_from_dir(self):
         courses_list = []
         total_scanned_files = 0
-
-        for c in courses_data:
-            course_id = c.get("course_id", "")
-            course_name = c.get("course_name", "")
-            scanned_at = c.get("scanned_at", datetime.now(timezone.utc).isoformat())
-            tree = c.get("tree", {})
-            total_files = annotate_node_total_files(tree)
-            total_scanned_files += total_files
-
-            # Guardar JSON individual del curso para SACU
-            output_path = os.path.join(self.storage_dir, f"{course_id}.json")
-            with open(output_path, "w", encoding="utf-8") as f:
-                json.dump(c, f, ensure_ascii=False, indent=2)
-
-            courses_list.append({
-                "course_id": course_id,
-                "course_name": course_name,
-                "id": c.get("id"),
-                "scanned_at": scanned_at,
-                "total_files": total_files
-            })
+        if os.path.exists(self.storage_dir):
+            for filename in sorted(os.listdir(self.storage_dir)):
+                if filename.endswith(".json") and filename != "index.json":
+                    filepath = os.path.join(self.storage_dir, filename)
+                    try:
+                        with open(filepath, "r", encoding="utf-8") as f:
+                            c = json.load(f)
+                        tree = c.get("tree", {})
+                        total_files = tree.get("total_files")
+                        if not isinstance(total_files, int):
+                            total_files = annotate_node_total_files(tree)
+                        total_scanned_files += total_files
+                        courses_list.append({
+                            "course_id": c.get("course_id", ""),
+                            "course_name": c.get("course_name", ""),
+                            "id": c.get("id"),
+                            "scanned_at": c.get("scanned_at", datetime.now(timezone.utc).isoformat()),
+                            "total_files": total_files
+                        })
+                    except Exception as e:
+                        print(f"  Aviso leyendo {filename} para index.json: {e}")
 
         courses_list.sort(key=lambda x: x["course_id"])
-
         manifest = {
             "total_courses": len(courses_list),
             "total_files": total_scanned_files,
             "scanned_at": datetime.now(timezone.utc).isoformat(),
             "courses": courses_list
         }
-
         manifest_path = os.path.join(self.storage_dir, "index.json")
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-        print(f"  ✓ Archivos locales guardados: {len(courses_list)} cursos y manifest 'index.json' ({total_scanned_files} archivos totales).")
+    def _save_local_files_and_manifest(self, courses_data: List[Dict[str, Any]]):
+        for c in courses_data:
+            course_id = c.get("course_id", "")
+            tree = c.get("tree", {})
+            annotate_node_total_files(tree)
+            output_path = os.path.join(self.storage_dir, f"{course_id}.json")
+            with open(output_path, "w", encoding="utf-8") as f:
+                json.dump(c, f, ensure_ascii=False, indent=2)
+
+        self._rebuild_manifest_from_dir()
+        manifest_path = os.path.join(self.storage_dir, "index.json")
+        with open(manifest_path, "r", encoding="utf-8") as f:
+            manifest = json.load(f)
+        print(f"  ✓ Archivos locales guardados: {manifest['total_courses']} cursos totales en manifest 'index.json' ({manifest['total_files']} archivos totales).")
 
     def _sync_all_to_supabase(self, courses_data: List[Dict[str, Any]]):
         if not self.uploader.is_configured():
@@ -549,14 +747,50 @@ class UnifiedCourseScanner:
             raise RuntimeError(f"{len(failed_courses)} curso(s) no se sincronizaron completamente: {', '.join(failed_courses)}")
 
 def main():
-    import sys
-    # Se habilita almacenamiento local si se pasa --debug-local, --save-local o SAVE_LOCAL=true
-    save_local = (
-        "--debug-local" in sys.argv or 
-        "--save-local" in sys.argv or 
-        os.getenv("SAVE_LOCAL", "").lower() in ("true", "1", "yes")
+    parser = argparse.ArgumentParser(description="Escanea cursos de Google Drive y genera JSONs locales / sincroniza Supabase para SACU.")
+    parser.add_argument("--faculty", default="sistemas", help="Código de facultad (ej. sistemas, ciencias)")
+    parser.add_argument("--folder-id", default=GOOGLE_DRIVE_FOLDER_ID, help="ID de la carpeta raíz en Google Drive")
+    parser.add_argument("--out-dir", default="", help="Directorio de salida para los JSONs")
+    parser.add_argument("--skip-supabase", action="store_true", help="Omitir sincronización con Supabase")
+    parser.add_argument("--dry-run", action="store_true", help="Escanear sin escribir archivos ni tocar Supabase")
+    parser.add_argument("--use-gdrive-cli", action="store_true", help="Usar gdrive CLI en lugar de API Key HTTP directa")
+    parser.add_argument("--course-filter", default="", help="Lista separada por comas para filtrar cursos (ej. IF471,BFI01)")
+    parser.add_argument("--prefix-filter", default="", help="Prefijos de course_id separados por comas (ej. CM,CQ o OTHER)")
+    parser.add_argument("--skip-existing", action="store_true", help="Omitir cursos cuyo JSON ya existe en el directorio de salida")
+    parser.add_argument("--debug-local", action="store_true", help="Habilita almacenamiento local (compatibilidad)")
+    parser.add_argument("--save-local", action="store_true", help="Habilita almacenamiento local (compatibilidad)")
+    parser.add_argument("--no-save-local", action="store_true", help="Omitir almacenamiento local (modo puramente relacional)")
+    args = parser.parse_args()
+
+    out_dir = args.out_dir
+    if not out_dir:
+        if args.faculty == "sistemas":
+            out_dir = COURSES_DIR
+        else:
+            out_dir = os.path.join(BASE_DIR, "public", "data", args.faculty)
+
+    if args.no_save_local:
+        save_local = False
+    elif args.debug_local or args.save_local or args.out_dir or args.faculty != "sistemas":
+        save_local = True
+    else:
+        save_local = os.getenv("SAVE_LOCAL", "").lower() in ("true", "1", "yes", "")
+
+    course_filter = [x.strip() for x in args.course_filter.split(",") if x.strip()] if args.course_filter else None
+    prefix_filter = [x.strip() for x in args.prefix_filter.split(",") if x.strip()] if args.prefix_filter else None
+
+    scanner = UnifiedCourseScanner(
+        storage_dir=out_dir,
+        faculty=args.faculty,
+        folder_id=args.folder_id,
+        skip_supabase=args.skip_supabase,
+        dry_run=args.dry_run,
+        use_gdrive_cli=args.use_gdrive_cli,
+        course_filter=course_filter,
+        prefix_filter=prefix_filter,
+        skip_existing=args.skip_existing,
+        save_local=save_local,
     )
-    scanner = UnifiedCourseScanner(save_local=save_local)
     scanner.run()
 
 if __name__ == "__main__":

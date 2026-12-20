@@ -1,0 +1,81 @@
+{
+  "course_id": "IF462",
+  "course_name": "Teoría_de_Control",
+  "id": "1MCxRMQHRK-KubOY47EaUkvcM-77vZwxs",
+  "scanned_at": "2026-12-20T00:18:38.288257+00:00",
+  "tree": {
+    "name": "Teoría_de_Control",
+    "type": "folder",
+    "id": "1MCxRMQHRK-KubOY47EaUkvcM-77vZwxs",
+    "children": [
+      {
+        "name": "IF462_Teoría_de_Control",
+        "type": "folder",
+        "id": "1B6_OsmvGjFveponVln-mcbhe_r8TXNEm",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1jDR3YVhczGJ_-h8D8WLxNeW_44pJX-1p",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1aD7qXvlSRikSZ0pEi5a5aKba_VCHGtnj",
+            "children": [
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "14JjNGQTNRAVAYFArganab9NlakGxzjIJ",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "11QMB94e7d0i2Q5YSsoV8nOyGn9ILeVOe",
+            "children": [
+              {
+                "name": "Katsuhiko_Ogata_-_Modern_Control_Engineering_(2010,_Prentice_Hal)_-_libgen.lc.pdf",
+                "type": "file",
+                "id": "1IPnijZJBxTCQ67HF6nvyj-gKtJ5WCrHv",
+                "mimeType": "application/pdf",
+                "size": "4758057"
+              },
+              {
+                "name": "Norman_S._Nise-Control_Systems_Engineering-Wiley_(2010)_(1).pdf",
+                "type": "file",
+                "id": "11lqt4AM9cYEvlqoP1n1s_BaJMkWysmSy",
+                "mimeType": "application/pdf",
+                "size": "12150498"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1WXYKnYTI0yARBtJWXgmvcD744k56k2yS",
+            "children": [
+              {
+                "name": "TEORÍA_DEL_CONTROL.pdf",
+                "type": "file",
+                "id": "1ojjY7YtRseqerlonoxwFabkWTMYILuGa",
+                "mimeType": "application/pdf",
+                "size": "170573"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 3
+      }
+    ],
+    "total_files": 3
+  }
+}

@@ -9,6 +9,13 @@ export const MOCK_FACULTIES: Faculty[] = [
     name: 'Facultad de Ingeniería Industrial y de Sistemas',
     courses: ['Algorítmica', 'Base de Datos I', 'Sistemas Operativos', 'Redes de Computadores', 'POO', 'Estructura de Datos'],
     description: 'Ingeniería Industrial, de Sistemas, Software y Ciencias de la Computación.'
+  },
+  {
+    id: 'ciencias',
+    abbr: 'FC',
+    name: 'Facultad de Ciencias',
+    courses: ['Física I', 'Sistemas Digitales', 'Análisis Complejo', 'Base de Datos', 'Cálculo Diferencial'],
+    description: 'Física, Ingeniería Física, Matemática, Química y Ciencia de la Computación.'
   }
 ]
 

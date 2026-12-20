@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ471",
+  "course_name": "Química_Cuántica",
+  "id": "1TQp4v60fRspesrG4cgbkmf2O8CjoSxYZ",
+  "scanned_at": "2026-12-19T23:45:52.435124+00:00",
+  "tree": {
+    "name": "Química_Cuántica",
+    "type": "folder",
+    "id": "1TQp4v60fRspesrG4cgbkmf2O8CjoSxYZ",
+    "children": [
+      {
+        "name": "CQ471_Química_Cuántica",
+        "type": "folder",
+        "id": "1ev98cQoSS8XvezqGjxJPkMBpB94h8R7j",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1AKmGbvGnMwqo1Sl9nWw8FgKxZn8xld9L",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1kIvfWaXu3_3XOPP4mBEcGtv6tRjRxKWI",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1NMwIJamYwoSp2tx4M30zWTJHMz9NXk6-",
+            "children": [
+              {
+                "name": "QUÍMICA_CUÁNTICA.pdf",
+                "type": "file",
+                "id": "1D_roaJbT4CGR944JWgzU1ENBBewSyWMp",
+                "mimeType": "application/pdf",
+                "size": "350016"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "course_id": "CQ381",
+  "course_name": "Tratamiento_Estadístico_en_Química_Analítica",
+  "id": "1lSi034a04CuHsuncJ5ShkWOulmhveTZr",
+  "scanned_at": "2026-12-19T23:46:43.327456+00:00",
+  "tree": {
+    "name": "Tratamiento_Estadístico_en_Química_Analítica",
+    "type": "folder",
+    "id": "1lSi034a04CuHsuncJ5ShkWOulmhveTZr",
+    "children": [
+      {
+        "name": "CQ381_Tratamiento_Estadístico_en_Química_Analítica",
+        "type": "folder",
+        "id": "1fDvJguu0FeRfZwfMl3zsvWKZ4wRwyJb1",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1CjfdjAix6vnYQNQ0O9nlG7Zs7DFMt44g",
+            "children": [
+              {
+                "name": "Mat_12_APUNTES.pdf",
+                "type": "file",
+                "id": "1PPqfAh3VESPvX5Ikoo7iFyCg2RBd6y7Z",
+                "mimeType": "application/pdf",
+                "size": "1461770"
+              },
+              {
+                "name": "TEORIA",
+                "type": "folder",
+                "id": "1d3b6YqzFK6lfKHsQG1aARC_eH14e9AfQ",
+                "children": [
+                  {
+                    "name": "Semana_01_-_Tipos_de_Errores_-_Exactitud.pdf",
+                    "type": "file",
+                    "id": "1FaAn728TPuRSgvapgmR4LoW6xIN3r6_9",
+                    "mimeType": "application/pdf",
+                    "size": "1399208"
+                  },
+                  {
+                    "name": "Semana_02_-_Prueba_de_Normalidad-Descriptores_del_Modelo_Normal.pdf",
+                    "type": "file",
+                    "id": "1yW7QuJ6OG2dHc4xhg7XxprxF8HoUeXTl",
+                    "mimeType": "application/pdf",
+                    "size": "950046"
+                  },
+                  {
+                    "name": "Semana_03_-_Propiedades_de_la_Varianza_-_Tipificación.pdf",
+                    "type": "file",
+                    "id": "1ATCkIOfaZ_X45mv4XKobO_23B0anzrcY",
+                    "mimeType": "application/pdf",
+                    "size": "813691"
+                  },
+                  {
+                    "name": "Semana_04_-_Diagrama_de_Cajas_-_Intervalo_de_Confianza.pdf",
+                    "type": "file",
+                    "id": "1KBzl8p0kKXiiYotDeSC4r5GzAMqQf4Tk",
+                    "mimeType": "application/pdf",
+                    "size": "482180"
+                  },
+                  {
+                    "name": "Semana_05_-_Prueba_de_Hipótesis_-_Datos_Anómalos.pdf",
+                    "type": "file",
+                    "id": "1aMU06LdLVcUuL4enqyZCY9DGAztwpAbg",
+                    "mimeType": "application/pdf",
+                    "size": "611222"
+                  },
+                  {
+                    "name": "Semana_06_-_Prueba_F_-_Chi2_-_t-Student.pdf",
+                    "type": "file",
+                    "id": "1rQSfWc1VnL5ifEjzw6TKJ9GSUPExrHHP",
+                    "mimeType": "application/pdf",
+                    "size": "1208744"
+                  },
+                  {
+                    "name": "Semana_07_-_Datos_Apareados_-_Homogeneidad_-_ANOVA.pdf",
+                    "type": "file",
+                    "id": "1qL2DQf9QzIKsEWiMS_w4UyRcvBVmaovp",
+                    "mimeType": "application/pdf",
+                    "size": "528914"
+                  },
+                  {
+                    "name": "Semana_09_-_ANOVA_-_DSM.pdf",
+                    "type": "file",
+                    "id": "1hRvmyJOmp9YeN_5RR56D-VmyhVwROX_m",
+                    "mimeType": "application/pdf",
+                    "size": "358167"
+                  },
+                  {
+                    "name": "Semana_10_-_ANOVA_de_dos_Factores.pdf",
+                    "type": "file",
+                    "id": "13RwdHpYqYJCZ9QN3HzOYjJ1Do4XwbWEj",
+                    "mimeType": "application/pdf",
+                    "size": "629043"
+                  },
+                  {
+                    "name": "Semana_11_-_Regresión_Lineal_Simple.pdf",
+                    "type": "file",
+                    "id": "1haRL19hdfkP0eeSUdB_Cy4cmtu1tvILA",
+                    "mimeType": "application/pdf",
+                    "size": "629672"
+                  },
+                  {
+                    "name": "Semana_12_-_Regresión_Lineal_-_LOF.pdf",
+                    "type": "file",
+                    "id": "1lHB8XlZkrdAssbx5pfOXrDjr-aMB4ETC",
+                    "mimeType": "application/pdf",
+                    "size": "568920"
+                  },
+                  {
+                    "name": "Semana_13_-_Regresión_Lineal_-_Regresión_Ponderada.pdf",
+                    "type": "file",
+                    "id": "1-BKva4Z3PgtPEb-CPF6Zr2esYHajSM_f",
+                    "mimeType": "application/pdf",
+                    "size": "376421"
+                  },
+                  {
+                    "name": "Semana_14_-_Curvas_de_Calibración_-_Adición_Estándar.pdf",
+                    "type": "file",
+                    "id": "1oAsneP12_vyBamnhYxzAaZWve5HcnOuX",
+                    "mimeType": "application/pdf",
+                    "size": "417027"
+                  }
+                ],
+                "total_files": 13
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1HfyZZT-XZ9KFY1M_spOh3o3ZXzRnaQOa",
+            "children": [
+              {
+                "name": "PRACTICAS",
+                "type": "folder",
+                "id": "1qb7xq4yaNAvCjNFtoRYekKWwM9m0Qzx_",
+                "children": [
+                  {
+                    "name": "Examen_Final_2021-2.pdf",
+                    "type": "file",
+                    "id": "1WZkeiXS95b54AHoUx0614xy_nkaJ97Yu",
+                    "mimeType": "application/pdf",
+                    "size": "85471"
+                  },
+                  {
+                    "name": "examen_final_2023-1_-solucion.pdf",
+                    "type": "file",
+                    "id": "1HhvLvyOJ5dDOsRQjNqbm39Jog6DxBlJM",
+                    "mimeType": "application/pdf",
+                    "size": "379364"
+                  },
+                  {
+                    "name": "Examen_Final_Tratamiento_Estadístico_2022-1.pdf",
+                    "type": "file",
+                    "id": "1qvqbDEvwrn9E8dopLG6VA5QLr2uxckzF",
+                    "mimeType": "application/pdf",
+                    "size": "279397"
+                  },
+                  {
+                    "name": "Examen_Final_Tratamiento_Estadístico_2022-2.pdf",
+                    "type": "file",
+                    "id": "1ef1N86fRQXXp2dUL8R-xrKAf6QQN9ICE",
+                    "mimeType": "application/pdf",
+                    "size": "80414"
+                  },
+                  {
+                    "name": "Examen_Parcial_2022-1_Solu..pdf",
+                    "type": "file",
+                    "id": "1QDuxh2gauSfYzlQVD5pEKsIhiT_kDDw0",
+                    "mimeType": "application/pdf",
+                    "size": "317730"
+                  },
+                  {
+                    "name": "Examen_Sustitutorio_2018-1.pdf",
+                    "type": "file",
+                    "id": "1_qh-tIapSGKplj79_GPVuy6oiqzKiliT",
+                    "mimeType": "application/pdf",
+                    "size": "138445"
+                  },
+                  {
+                    "name": "Solucionario_del_Examen_Sustitutorio_2018-1.pdf",
+                    "type": "file",
+                    "id": "1FE_2R_pd_kSHiqIKnxQ8XJeYKRVe9nBK",
+                    "mimeType": "application/pdf",
+                    "size": "604484"
+                  },
+                  {
+                    "name": "Solucionario_Examen_Final_2022-1.pdf",
+                    "type": "file",
+                    "id": "1-j1JdfzVLggukWZV7hJYFMZPmWrhC8qZ",
+                    "mimeType": "application/pdf",
+                    "size": "234136"
+                  },
+                  {
+                    "name": "Solucionario_Examen_Final_Tratamiento_Estadístico_2022-2.pdf",
+                    "type": "file",
+                    "id": "1c0S7L3fs4CITjpUlvXjdD2HtF1xQp_5J",
+                    "mimeType": "application/pdf",
+                    "size": "151391"
+                  },
+                  {
+                    "name": "Solucionario_examen_parcial_.pdf",
+                    "type": "file",
+                    "id": "1fPBfBMXq2cZy1_I6n0xpZtYO12n0vJUa",
+                    "mimeType": "application/pdf",
+                    "size": "789614"
+                  },
+                  {
+                    "name": "Solucionario_Examen_Sustitutorio.pdf",
+                    "type": "file",
+                    "id": "1sfRGcYuR_gZ7ylOJn1wUV_1kkDvuieUw",
+                    "mimeType": "application/pdf",
+                    "size": "145103"
+                  }
+                ],
+                "total_files": 11
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1BhdgZcgvlq_KggsINVydND0x0nge9Xrw",
+            "children": [
+              {
+                "name": "TRATEMIENTO_ESTADÍSTICO_EN_QUÍMICA_ANÁLITICA.pdf",
+                "type": "file",
+                "id": "1nSiRz-xYbDyU1ytbut1QeDuhjbwveALz",
+                "mimeType": "application/pdf",
+                "size": "330325"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 26
+      }
+    ],
+    "total_files": 26
+  }
+}

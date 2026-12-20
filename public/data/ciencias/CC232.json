@@ -1,0 +1,416 @@
+{
+  "course_id": "CC232",
+  "course_name": "Algoritmos_y_Estructuras_de_datos",
+  "id": "1eFFYkHWh33U4LQ4OFv5M2E4ya3OI-lQZ",
+  "scanned_at": "2026-12-19T23:47:39.537593+00:00",
+  "tree": {
+    "name": "Algoritmos_y_Estructuras_de_datos",
+    "type": "folder",
+    "id": "1eFFYkHWh33U4LQ4OFv5M2E4ya3OI-lQZ",
+    "children": [
+      {
+        "name": "CC232_Algoritmos_y_Estructuras_de_datos",
+        "type": "folder",
+        "id": "1Cs6hXxjsam-CKhv2sTDjgtkL0aw3pFOa",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1TGYkBxnjJeVS71GSlzjXN1HKZ2_RcOdn",
+            "children": [
+              {
+                "name": "Clase_01_AED_Estructura_de_datos_y_búsquedas_2022-1.pdf",
+                "type": "file",
+                "id": "1iCKJjhi1k7AkkU_prG3HCMCeSee02jMK",
+                "mimeType": "application/pdf",
+                "size": "512741"
+              },
+              {
+                "name": "Clase_02_AED_Métodos_de_Ordenación_Directos_2022-2.pdf",
+                "type": "file",
+                "id": "1mDQ3vPV6ykR9EHx4CGAWGslACxl7ZYnF",
+                "mimeType": "application/pdf",
+                "size": "839795"
+              },
+              {
+                "name": "Clase_03_AED_Métodos_de_Ordenación_Indirectos_(parte_1)_2021-2.pdf",
+                "type": "file",
+                "id": "1JNsYbtIeKiE2gvbjGj03VL_pmucamliK",
+                "mimeType": "application/pdf",
+                "size": "496880"
+              },
+              {
+                "name": "Clase_04_AED_Métodos_de_Ordenación_Indirectos_(parte_2)_2022-1_(1).pdf",
+                "type": "file",
+                "id": "1zNzKtqd9_t5TJsMpHk3U_p1WJu6I9jW2",
+                "mimeType": "application/pdf",
+                "size": "642561"
+              },
+              {
+                "name": "Clase_04_AED_Métodos_de_Ordenación_Indirectos_(parte_2)_2022-1.pdf",
+                "type": "file",
+                "id": "1AOHsRD6cZw_tkNMGOFMxO-jpuKFfw2LO",
+                "mimeType": "application/pdf",
+                "size": "642561"
+              },
+              {
+                "name": "Clase_05_AED_TAD_y_Listas_2022-1.pdf",
+                "type": "file",
+                "id": "1p8Ulnur8bbANgZQuTBto3tKq65Lul48r",
+                "mimeType": "application/pdf",
+                "size": "779691"
+              },
+              {
+                "name": "Clase_06_Listas_simplemente_enlazada_2022-1.pdf",
+                "type": "file",
+                "id": "1XJxFLVyLFw4yqpcmfT49NHGUXmSrtlV4",
+                "mimeType": "application/pdf",
+                "size": "363442"
+              },
+              {
+                "name": "Clase_07_AED_Listas_doblemente_enlazadas_2022-1.pdf",
+                "type": "file",
+                "id": "1D-kOtrt9Br6rPzmUmDQkIyGonPm9S8fp",
+                "mimeType": "application/pdf",
+                "size": "402933"
+              },
+              {
+                "name": "Clase_08_AED_Listas_circulares_2022-1.pdf",
+                "type": "file",
+                "id": "1d-ewjmCIHDG60TkpXiBY8emALrcurQHf",
+                "mimeType": "application/pdf",
+                "size": "366545"
+              },
+              {
+                "name": "Clase_09_AED_Pilas_(Array)_2022-1.pdf",
+                "type": "file",
+                "id": "12qMvX-yvCIbnWqdhzHxnONkyVOEutUHW",
+                "mimeType": "application/pdf",
+                "size": "579390"
+              },
+              {
+                "name": "Clase_10_AED_Pilas_(Listas)_2022-1.pdf",
+                "type": "file",
+                "id": "1D3aPbaLig5lmvjsvS-XcbFxvu8kiTm5_",
+                "mimeType": "application/pdf",
+                "size": "438649"
+              },
+              {
+                "name": "Clase_11_AED_Colas_-_2022-1.pdf",
+                "type": "file",
+                "id": "1-MQ0_Ol0Q1gqbudzxFfrZusHZG5f6KA6",
+                "mimeType": "application/pdf",
+                "size": "732255"
+              },
+              {
+                "name": "Clase_12_AED_arboles_parte_1.pdf",
+                "type": "file",
+                "id": "1R2RJOtoJ6o8PSzTHp8kb3sWBCpCE78Cx",
+                "mimeType": "application/pdf",
+                "size": "1786916"
+              },
+              {
+                "name": "Clase_13_AED_arboles_parte_2.pdf",
+                "type": "file",
+                "id": "12_z3pexH7IwZx1Lzg1IDyxgzJFUWteDD",
+                "mimeType": "application/pdf",
+                "size": "831649"
+              },
+              {
+                "name": "Clase_14_AED_arboles_parte_3.pdf",
+                "type": "file",
+                "id": "1vCn_9BWO7ya-z_GaI_SN8cmcT0Jf29_g",
+                "mimeType": "application/pdf",
+                "size": "1062371"
+              },
+              {
+                "name": "Clase_15_AED_grafos_parte_1_2022-1.pdf",
+                "type": "file",
+                "id": "1tGiHUAAuci0dZSMt5Ht9Qn5Y1EizZOF3",
+                "mimeType": "application/pdf",
+                "size": "1291528"
+              },
+              {
+                "name": "Clase_16_AED_grafos_parte_2_2022-1.pdf",
+                "type": "file",
+                "id": "1MIo3l9e6p9dDpwEuJxJRhxt5f_k28It4",
+                "mimeType": "application/pdf",
+                "size": "527144"
+              },
+              {
+                "name": "Clase_17_AED_grafos_parte_3_2022-1.pdf",
+                "type": "file",
+                "id": "1d-0bGaP79b0h3h3ZoXgooQBDQ4PJs6Zm",
+                "mimeType": "application/pdf",
+                "size": "1419246"
+              },
+              {
+                "name": "Silabo_dosificado_CC232_2021-2.pdf",
+                "type": "file",
+                "id": "1z0HykBVim_m6eWCkJ5hjBz5k0_wI99xh",
+                "mimeType": "application/pdf",
+                "size": "120906"
+              }
+            ],
+            "total_files": 19
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1vn20FC3WBi1gkyFs14PDcY68pUdJUSyb",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1mk4qTSTrzMGlpRUjOV5Fg0G1_5m1B-6F",
+                "children": [
+                  {
+                    "name": "CC232-PC1-2021-1.pdf",
+                    "type": "file",
+                    "id": "1XAADq8LjQ8eoWkmx9rgexSyr0YuS6gV4",
+                    "mimeType": "application/pdf",
+                    "size": "220891"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "12hlEnEhB4tLNSWxniVDpNXWPjEH60v8W",
+                "children": [
+                  {
+                    "name": "CC232-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "1nipRHOwPA18yNsI1qLSRzwpG1YaNAz-H",
+                    "mimeType": "application/pdf",
+                    "size": "255635"
+                  },
+                  {
+                    "name": "CC232-EP-2021-2.pdf",
+                    "type": "file",
+                    "id": "1PVxyRn1iVcBBLbKb1hgFb0KCnmbG2YUW",
+                    "mimeType": "application/pdf",
+                    "size": "229187"
+                  },
+                  {
+                    "name": "CC232-ES-2021-2.pdf",
+                    "type": "file",
+                    "id": "1ZIPNSANLxF2HefBIELGbcMfXyAmx4oat",
+                    "mimeType": "application/pdf",
+                    "size": "122750"
+                  },
+                  {
+                    "name": "CC232-PC1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1_v-eAL3yLm3KcIn07EIjGxDCpOD473rY",
+                    "mimeType": "application/pdf",
+                    "size": "189759"
+                  },
+                  {
+                    "name": "CC232-PC2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1UVivTWNG0VZN4NUe0ghWN569VKKkTgEl",
+                    "mimeType": "application/pdf",
+                    "size": "181488"
+                  },
+                  {
+                    "name": "CC232-PC3-2021-2.pdf",
+                    "type": "file",
+                    "id": "1LrHMdlH9NbcIh6zJDf-LIuP3BDeHcpJY",
+                    "mimeType": "application/pdf",
+                    "size": "203130"
+                  },
+                  {
+                    "name": "SOLUCIONARIOS",
+                    "type": "folder",
+                    "id": "1vqnFG8aKfugfn9c2U4vz87haVcFdtwgn",
+                    "children": [
+                      {
+                        "name": "CC232-EP-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1mUfhBNA1K8blBVs0ewoqhIGKlgFtu0Kx",
+                        "mimeType": "application/pdf",
+                        "size": "301246"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1QAqfMpsykV3wdhaUZHLuDHkCzsgXFfR0",
+                "children": [
+                  {
+                    "name": "CC232-EF-2022-1.pdf",
+                    "type": "file",
+                    "id": "1FUk_PlwBDozIRlbO6S4cZ6bVpAmdwhvo",
+                    "mimeType": "application/pdf",
+                    "size": "264313"
+                  },
+                  {
+                    "name": "CC232-EP-2022-1.pdf",
+                    "type": "file",
+                    "id": "1yxNwmWuFApeCYfgO6euUbdMxXNxZQfPi",
+                    "mimeType": "application/pdf",
+                    "size": "133271"
+                  },
+                  {
+                    "name": "CC232-PC1-2022-1.pdf",
+                    "type": "file",
+                    "id": "1ebbIFYVUbEYU2xAPQYNwCccHW5XwZe5y",
+                    "mimeType": "application/pdf",
+                    "size": "219115"
+                  },
+                  {
+                    "name": "CC232-PC2-2022-1.pdf",
+                    "type": "file",
+                    "id": "1qsuMBTU6ZhXetb0QCOYK-66Z4Q_tkDBx",
+                    "mimeType": "application/pdf",
+                    "size": "249149"
+                  },
+                  {
+                    "name": "CC232-PC3-2022-1.pdf",
+                    "type": "file",
+                    "id": "1UpLVqXFvs989eCW4uMkZy9NOl98gGL8K",
+                    "mimeType": "application/pdf",
+                    "size": "204364"
+                  },
+                  {
+                    "name": "CC232-PC4-2022-1.pdf",
+                    "type": "file",
+                    "id": "1_OUI-1WOGBRMfwYZqp_7ChQnAitfJxa8",
+                    "mimeType": "application/pdf",
+                    "size": "261941"
+                  },
+                  {
+                    "name": "CC232-PC5-2022-1.jpg",
+                    "type": "file",
+                    "id": "1ucteneUxPHhs2B9nukgq0uKUA1VNOY6z",
+                    "mimeType": "image/jpeg",
+                    "size": "333933"
+                  },
+                  {
+                    "name": "CC232-PE-2022-1.pdf",
+                    "type": "file",
+                    "id": "1kbNdg5I8QmM2Kzh15DWvs5qWdUwoAbRO",
+                    "mimeType": "application/pdf",
+                    "size": "274346"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1_wINT0iQIJ4Cb3FYmqfceDopZdNgLc1h",
+                "children": [
+                  {
+                    "name": "1practica-calificada.docx",
+                    "type": "file",
+                    "id": "1Z-qkqsXN0CsQKAgScQo7MHbRAD7OBUZh",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "128712"
+                  },
+                  {
+                    "name": "Examen_Final_AED(CC232)_-_Parte_I_-_Solucionario_.pdf",
+                    "type": "file",
+                    "id": "1CUzYuQcqcuzzCS3BZU3jZWQ3hVlqMsKU",
+                    "mimeType": "application/pdf",
+                    "size": "388423"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1re6jMzRYsZfI0uwhnUCOxsEOtgPiDtpt",
+                "children": [
+                  {
+                    "name": "251CC232EF-Sol.pdf.pdf",
+                    "type": "file",
+                    "id": "1Zq12prVwCY46nXq_ueSzoKWlgOQpvdwT",
+                    "mimeType": "application/pdf",
+                    "size": "898030"
+                  },
+                  {
+                    "name": "251CC232EP-Sol.pdf.pdf",
+                    "type": "file",
+                    "id": "1ez_JsuRHcNS1qn6Ua7liRcDpbmr5B8pR",
+                    "mimeType": "application/pdf",
+                    "size": "724878"
+                  },
+                  {
+                    "name": "251CC232ES-Sol.pdf",
+                    "type": "file",
+                    "id": "1Hws_-KfXVkJkTAKtVoP6uXfS-jMlDfBu",
+                    "mimeType": "application/pdf",
+                    "size": "773961"
+                  },
+                  {
+                    "name": "251CC232PC1-Sol.pdf",
+                    "type": "file",
+                    "id": "1w6tgWF9rWCEZym6ybzX-VwCdGJYlgX6D",
+                    "mimeType": "application/pdf",
+                    "size": "399207"
+                  },
+                  {
+                    "name": "251CC232PC2-Sol.pdf.pdf",
+                    "type": "file",
+                    "id": "1gP-pvmW83oasGiwOU59ARZmM_m7csjk0",
+                    "mimeType": "application/pdf",
+                    "size": "396809"
+                  },
+                  {
+                    "name": "251CC232PC3-Sol.pdf.pdf",
+                    "type": "file",
+                    "id": "15PztbdFTvhGzQlSCYBDR4Quq2Avgbu55",
+                    "mimeType": "application/pdf",
+                    "size": "455265"
+                  },
+                  {
+                    "name": "251CC232PC4-Sol.pdf.pdf",
+                    "type": "file",
+                    "id": "1NUPHOHD_8g2IWlJoDS05SNpurQlfBMtA",
+                    "mimeType": "application/pdf",
+                    "size": "569183"
+                  },
+                  {
+                    "name": "251CC232PC5-Sol.pdf.docx",
+                    "type": "file",
+                    "id": "1dcFVETaakU1HC-uwhEDMJDJTp2LB41d2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "19574"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 26
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1SOQABaW0xRoss6WbL1uqcs4ge1X7a081",
+            "children": [
+              {
+                "name": "CC232_Algoritmos_y_estructura_de_datos.pdf",
+                "type": "file",
+                "id": "1kwExUtsjku7V4ntrevQ-j1gkjNWmYUEM",
+                "mimeType": "application/pdf",
+                "size": "148423"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 46
+      }
+    ],
+    "total_files": 46
+  }
+}

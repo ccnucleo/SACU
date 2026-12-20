@@ -1,0 +1,942 @@
+{
+  "course_id": "CQ300",
+  "course_name": "Métodos_numéricos_aplicados_a_la_química",
+  "id": "1qZwxtaDt9dLCAVG3UTfvdwUhSZwaC3oI",
+  "scanned_at": "2026-12-19T23:45:20.052291+00:00",
+  "tree": {
+    "name": "Métodos_numéricos_aplicados_a_la_química",
+    "type": "folder",
+    "id": "1qZwxtaDt9dLCAVG3UTfvdwUhSZwaC3oI",
+    "children": [
+      {
+        "name": "CQ300_Métodos_numéricos_aplicados_a_la_química",
+        "type": "folder",
+        "id": "1Oq3UL4XOwLhD1PmOH4bYsAuFaFRPPWpY",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "12zCJFN1Xm6_JZQ5r7KBLxTpKauyPxcFa",
+            "children": [
+              {
+                "name": "Bibliografía_Extra",
+                "type": "folder",
+                "id": "13pEcldk9S7aHtptKUUEYbT8pNtpglCQk",
+                "children": [
+                  {
+                    "name": "5-6_valoresenlafrontera.pdf",
+                    "type": "file",
+                    "id": "1iv2lKceTFsFX9YHxOrA0StlxpvayQhkW",
+                    "mimeType": "application/pdf",
+                    "size": "362430"
+                  },
+                  {
+                    "name": "AM-Tema-4.pdf",
+                    "type": "file",
+                    "id": "1pz4tVWjXGrlsenr8W6rs6Jx9-MkIhVLv",
+                    "mimeType": "application/pdf",
+                    "size": "557681"
+                  },
+                  {
+                    "name": "Capitulo6.pdf",
+                    "type": "file",
+                    "id": "1EzhnBKBP13MFqeFnai6WdbmnQjZZUPI-",
+                    "mimeType": "application/pdf",
+                    "size": "1524841"
+                  },
+                  {
+                    "name": "Dialnet-EcuacionesDiferencialesYDiferenciasFinitas-8851698.pdf",
+                    "type": "file",
+                    "id": "11MKZnZXjXlbWVC-HTXTkH4MOqVVBqdlA",
+                    "mimeType": "application/pdf",
+                    "size": "399564"
+                  },
+                  {
+                    "name": "ejercicios_resueltos_2011.pdf",
+                    "type": "file",
+                    "id": "1Z2Osm3-FDWNnCQmCMKX_1IbX05Ew2_2W",
+                    "mimeType": "application/pdf",
+                    "size": "103141"
+                  },
+                  {
+                    "name": "el-mEtodo-de-diferencias-finitas.pdf",
+                    "type": "file",
+                    "id": "1U5ZVvAcsQcdXvhodf5RBeS-3JdDWmE2F",
+                    "mimeType": "application/pdf",
+                    "size": "12223126"
+                  },
+                  {
+                    "name": "ResoluciónNuméricaEDPs.pdf",
+                    "type": "file",
+                    "id": "1KyiRRv7qrlEIupYPl1t7F5C_Qh-r3Omc",
+                    "mimeType": "application/pdf",
+                    "size": "586047"
+                  },
+                  {
+                    "name": "solucionesfourier2018yextra.pdf",
+                    "type": "file",
+                    "id": "1kGaLjXfpXIH3aO8FMvF46uNWkFJNFwA4",
+                    "mimeType": "application/pdf",
+                    "size": "178651"
+                  },
+                  {
+                    "name": "tema4_aproximacion_resueltos.pdf",
+                    "type": "file",
+                    "id": "1DCR8HQUHU_rInRx7R7LrwNHNJUVKGGdU",
+                    "mimeType": "application/pdf",
+                    "size": "140764"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Clases_de_Acuña",
+                "type": "folder",
+                "id": "1YSRFmGCvPTIu4gLkDF9WVLgxBAwON3Fk",
+                "children": [
+                  {
+                    "name": "Clase1.1-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1vnrDCd0KmvprJWbm8lehFMzbrXfVvBvS",
+                    "mimeType": "application/pdf",
+                    "size": "164745"
+                  },
+                  {
+                    "name": "Clase1.10-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1x63_yVWdpIBF-heDkNKeNkAEOPUebazI",
+                    "mimeType": "application/pdf",
+                    "size": "323922"
+                  },
+                  {
+                    "name": "Clase1.11-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1vibLnq3jl5N6shDZ04-ZCGZOeFRQGPfq",
+                    "mimeType": "application/pdf",
+                    "size": "210496"
+                  },
+                  {
+                    "name": "Clase1.12-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "18JGe6VhVUpu4SEiERhAIqo8xubm2eS-g",
+                    "mimeType": "application/pdf",
+                    "size": "236999"
+                  },
+                  {
+                    "name": "Clase1.13-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "10dMRhRYv-EoR41cJKhl8uMxdjNClAW4M",
+                    "mimeType": "application/pdf",
+                    "size": "308315"
+                  },
+                  {
+                    "name": "Clase1.2(1)-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1-ebUrHoGyEMS6LiqPNkzSRLrgkp32xG9",
+                    "mimeType": "application/pdf",
+                    "size": "196974"
+                  },
+                  {
+                    "name": "Clase1.2(2)-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1zKOZTWH5oi958ggS0Clc2R2Vs0VADqzp",
+                    "mimeType": "application/pdf",
+                    "size": "205162"
+                  },
+                  {
+                    "name": "Clase1.3-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1pyKHCILERlWYobeJLB3bpy-a1Q0zLTHV",
+                    "mimeType": "application/pdf",
+                    "size": "220701"
+                  },
+                  {
+                    "name": "Clase1.4-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "15KrbYXs7YCFxvu9vSsGnTu8pZRymhRBW",
+                    "mimeType": "application/pdf",
+                    "size": "359433"
+                  },
+                  {
+                    "name": "Clase1.5-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1D_NRPShJJnEbGbFmp6lHkrXQQBrMZIJA",
+                    "mimeType": "application/pdf",
+                    "size": "357355"
+                  },
+                  {
+                    "name": "Clase1.6-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1UVjMANbX01AWy7wDVD8UrvYksGm5msIX",
+                    "mimeType": "application/pdf",
+                    "size": "254499"
+                  },
+                  {
+                    "name": "Clase1.7-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1vbYoOkpX8h18SNEY7RuCOqVQMtO6IWIN",
+                    "mimeType": "application/pdf",
+                    "size": "204119"
+                  },
+                  {
+                    "name": "Clase1.9-CQ300-22.2.pdf",
+                    "type": "file",
+                    "id": "1KTocBEDuXdRosiqVMHY8xhlG3i7Ho9Yg",
+                    "mimeType": "application/pdf",
+                    "size": "226657"
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "ClasesAcuña-Actualizado2024",
+                "type": "folder",
+                "id": "1TC3Y0H3_KAqXWFZcKvhkBubfI_SJBzdD",
+                "children": [
+                  {
+                    "name": "Clase1.1-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1DIUprA9V0M8aTx4wFAxj3XIcMPURroNG",
+                    "mimeType": "application/pdf",
+                    "size": "558740"
+                  },
+                  {
+                    "name": "Clase1.10-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1-SYewiMtBGH0DYVYotPBx_qvDoiOyEi4",
+                    "mimeType": "application/pdf",
+                    "size": "244642"
+                  },
+                  {
+                    "name": "Clase1.11-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1G27F9XZW_ExetlwCzG3NqSmhIIev3csI",
+                    "mimeType": "application/pdf",
+                    "size": "345708"
+                  },
+                  {
+                    "name": "Clase1.12-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1q87uKDLl4qLg00eYQ-v4o2LhP5FJMoxg",
+                    "mimeType": "application/pdf",
+                    "size": "419671"
+                  },
+                  {
+                    "name": "Clase1.13-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1n4fWrIIouI5a2la-UW13kaJZ_Uo5mIOu",
+                    "mimeType": "application/pdf",
+                    "size": "275156"
+                  },
+                  {
+                    "name": "Clase1.2-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1jq4BTBtIJg_h4KpVtbreB_KlPuA-lKAt",
+                    "mimeType": "application/pdf",
+                    "size": "561326"
+                  },
+                  {
+                    "name": "Clase1.3-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1b0Wpg2B7vV3MpLAlDLkXS6k9vzZv9aRl",
+                    "mimeType": "application/pdf",
+                    "size": "687382"
+                  },
+                  {
+                    "name": "Clase1.4-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1a5AFsae1q3LLAkoP7doAKTUfx4gThdh4",
+                    "mimeType": "application/pdf",
+                    "size": "722302"
+                  },
+                  {
+                    "name": "Clase1.5-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1eUEM80TSpsM9Zi-DHrX2rmSYAPuYfehH",
+                    "mimeType": "application/pdf",
+                    "size": "650260"
+                  },
+                  {
+                    "name": "Clase1.6-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1K4CeuNpQL8CmNCLp_QfmYhki73YP-5rH",
+                    "mimeType": "application/pdf",
+                    "size": "610284"
+                  },
+                  {
+                    "name": "Clase1.7-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1vwVgimM7wuBl2v1CZxu83yqjipkbSDl5",
+                    "mimeType": "application/pdf",
+                    "size": "599725"
+                  },
+                  {
+                    "name": "Clase1.8-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1zG58kzOrXVdF9GqYRfm7-sIkaZcZ35rZ",
+                    "mimeType": "application/pdf",
+                    "size": "237624"
+                  },
+                  {
+                    "name": "Clase1.9-CQ300-24.1.pdf",
+                    "type": "file",
+                    "id": "1Aph6EufaFzRMja2lAbSn8zP3xxYhcrJo",
+                    "mimeType": "application/pdf",
+                    "size": "289649"
+                  }
+                ],
+                "total_files": 13
+              }
+            ],
+            "total_files": 35
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1OXe5y2yHzIEtM4eAx1L8IOv4vdD0wkcC",
+            "children": [
+              {
+                "name": "Exámenes_y_PCs",
+                "type": "folder",
+                "id": "1UUpSR8RJkWtD7VF6P7nrud18ToLvkV8v",
+                "children": [
+                  {
+                    "name": "Parciales_y_finales",
+                    "type": "folder",
+                    "id": "1ENIDI65lel0qTtB-ozUkPEdX4YZ8ywUO",
+                    "children": [
+                      {
+                        "name": "Exámenes_finales",
+                        "type": "folder",
+                        "id": "16alOqkDrV6QbbV3fE5UfddcRvVidTrx7",
+                        "children": [
+                          {
+                            "name": "CQ300.EF.23.2-solu.pdf",
+                            "type": "file",
+                            "id": "1eBn42evgikGtcBTWcis2z3xajVYet0n6",
+                            "mimeType": "application/pdf",
+                            "size": "168797"
+                          },
+                          {
+                            "name": "CQ300.EF.24.1-solution.pdf",
+                            "type": "file",
+                            "id": "1Fn_ZsQ1CL4tyfJ8P0tyNkUr5wrnESrm3",
+                            "mimeType": "application/pdf",
+                            "size": "133736"
+                          },
+                          {
+                            "name": "EF-CQ300-21.2-solu.pdf",
+                            "type": "file",
+                            "id": "1OuLxrrnjDw_jqKo-UJt282ONeRte_stg",
+                            "mimeType": "application/pdf",
+                            "size": "166611"
+                          },
+                          {
+                            "name": "EF-CQ300-22.1-solu.pdf",
+                            "type": "file",
+                            "id": "1BQV9cphDZCzOA7TXZ_KzecZQrIw6Aaor",
+                            "mimeType": "application/pdf",
+                            "size": "159394"
+                          },
+                          {
+                            "name": "EF-CQ300-22.2-solu.pdf",
+                            "type": "file",
+                            "id": "1plFEPRDVvZd9tAUm_BS2GendM8Jt0ahw",
+                            "mimeType": "application/pdf",
+                            "size": "171381"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "Exámenes_parciales",
+                        "type": "folder",
+                        "id": "1Q_GLausVeTBWzfqEkSG3UsulnWgMjWB4",
+                        "children": [
+                          {
+                            "name": "CQ300.EP.23.2-solu.pdf",
+                            "type": "file",
+                            "id": "1qqqvEsFCdJ6qNPdXzISTQalbcTq8mF_X",
+                            "mimeType": "application/pdf",
+                            "size": "139053"
+                          },
+                          {
+                            "name": "CQ300.EP.24.1-solu.pdf",
+                            "type": "file",
+                            "id": "1GIntQCRRJwRZ3py67rN9C_I-tYdsA2tL",
+                            "mimeType": "application/pdf",
+                            "size": "156223"
+                          },
+                          {
+                            "name": "EP-CQ300-22.1-solu.pdf",
+                            "type": "file",
+                            "id": "1yIF7hKdPlRVJboo-TLtPPfMj9kjabBeV",
+                            "mimeType": "application/pdf",
+                            "size": "135341"
+                          },
+                          {
+                            "name": "EP-CQ300-22.2-_solu.pdf",
+                            "type": "file",
+                            "id": "1LgZqxHOYaM5fBq6iw7n8f58ZSRyCOD1j",
+                            "mimeType": "application/pdf",
+                            "size": "210172"
+                          },
+                          {
+                            "name": "EP-CQ300-23.1-_solu.pdf",
+                            "type": "file",
+                            "id": "1cNCs7O1p8RYDXKwHCvxWjbL_hkcfC37N",
+                            "mimeType": "application/pdf",
+                            "size": "139897"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "Sustitutorio_y_seminario",
+                        "type": "folder",
+                        "id": "190EACUysSwOfILPvMfZbASaU9HrCpVkD",
+                        "children": [
+                          {
+                            "name": "CQ300-Seminario-23.2.pdf",
+                            "type": "file",
+                            "id": "1r2SFRdYY7rycTxp0SgN2QWgEXK0UbRDa",
+                            "mimeType": "application/pdf",
+                            "size": "128645"
+                          },
+                          {
+                            "name": "CQ300.ES.23.2-solu_(1).pdf",
+                            "type": "file",
+                            "id": "1409e8bvDCu7CYNEvNoJm45tk6lxIXvLr",
+                            "mimeType": "application/pdf",
+                            "size": "167740"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 12
+                  },
+                  {
+                    "name": "Prueba_de_Entrada",
+                    "type": "folder",
+                    "id": "1H5Py8_Y5KGrDGxRMklMmPsDjsaiuH616",
+                    "children": [
+                      {
+                        "name": "Pru.ent.Mat.Químicos-24.1.pdf",
+                        "type": "file",
+                        "id": "1jUTJQQkpz9Wo4bGcKJ3IPzjBVKzpPlVg",
+                        "mimeType": "application/pdf",
+                        "size": "105476"
+                      },
+                      {
+                        "name": "Sol.Pru.ent.Mat.Químicos-24.1.pdf",
+                        "type": "file",
+                        "id": "14HQS7bDofrYZJGpmsvdsvSmXA8FvZxMk",
+                        "mimeType": "application/pdf",
+                        "size": "121573"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prácticas_Calificadas",
+                    "type": "folder",
+                    "id": "1urEXKGbzTsooASDGoIhx2ZseXP3kQktR",
+                    "children": [
+                      {
+                        "name": "PC1",
+                        "type": "folder",
+                        "id": "1OHmvH5fjBNl_Sb4s2QfLcm3fJJeG17rc",
+                        "children": [
+                          {
+                            "name": "CQ300.PC1.22-1-solu.pdf",
+                            "type": "file",
+                            "id": "1zyqlP1e7gWA5fNdd816faUtqmiUXAQHI",
+                            "mimeType": "application/pdf",
+                            "size": "158350"
+                          },
+                          {
+                            "name": "CQ300.PC1.22-2.pdf",
+                            "type": "file",
+                            "id": "1lzhWNNmsTpqNppUUJAQAAEXQVCbLfGMP",
+                            "mimeType": "application/pdf",
+                            "size": "122443"
+                          },
+                          {
+                            "name": "CQ300.PC1.22.2-solu_(2).pdf",
+                            "type": "file",
+                            "id": "1mrko5z4LenpGFe6vlhD0pIJQhTAezluP",
+                            "mimeType": "application/pdf",
+                            "size": "143365"
+                          },
+                          {
+                            "name": "CQ300.PC1.23.1-solu.pdf",
+                            "type": "file",
+                            "id": "1XUcVitGkTPHlkAm_hDi24T69iJ6xcOCs",
+                            "mimeType": "application/pdf",
+                            "size": "147098"
+                          },
+                          {
+                            "name": "CQ300.PC1.23.2-solu.pdf",
+                            "type": "file",
+                            "id": "1vjsBNhngnf2JofFjhuKarbqI-4YZLtB4",
+                            "mimeType": "application/pdf",
+                            "size": "141689"
+                          },
+                          {
+                            "name": "CQ300.PC1.24.1-solu.pdf",
+                            "type": "file",
+                            "id": "1jzAADC7_w6YMhQk4j1gOWlKx8ZDCJ-B-",
+                            "mimeType": "application/pdf",
+                            "size": "167609"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "PC2",
+                        "type": "folder",
+                        "id": "1jUwnNl7wvCmRjQ3YSslZV_9uCy2R8ACJ",
+                        "children": [
+                          {
+                            "name": "CQ300-PC2-23.2-solu.pdf",
+                            "type": "file",
+                            "id": "1Wo66i-EmP5XJKhlqysgo40U6XUtsiizL",
+                            "mimeType": "application/pdf",
+                            "size": "156461"
+                          },
+                          {
+                            "name": "CQ300.PC2.22.1-solu.pdf",
+                            "type": "file",
+                            "id": "18fvRQZ8SH4a_Sj-f4GCx_OvUg5frNAXx",
+                            "mimeType": "application/pdf",
+                            "size": "141108"
+                          },
+                          {
+                            "name": "CQ300.PC2.22.2-solu.pdf",
+                            "type": "file",
+                            "id": "1QZulDO5EsCInOpkf145Po3vAjftL0F3D",
+                            "mimeType": "application/pdf",
+                            "size": "174267"
+                          },
+                          {
+                            "name": "CQ300.PC2.23.1-solu.pdf",
+                            "type": "file",
+                            "id": "1jUHKGw4JAqPMtyQfFAM2goiubP6thb9s",
+                            "mimeType": "application/pdf",
+                            "size": "147104"
+                          },
+                          {
+                            "name": "CQ300.PC2.24.1-solu.pdf",
+                            "type": "file",
+                            "id": "1ofKbCsC4FNsWDnzeJP2imkBW40OLlVg2",
+                            "mimeType": "application/pdf",
+                            "size": "128910"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "PC3",
+                        "type": "folder",
+                        "id": "1cqFy5wcfor5OdHZOP2VDODsfbodQA_t0",
+                        "children": [
+                          {
+                            "name": "CQ300.PC3.22.1-solu.pdf",
+                            "type": "file",
+                            "id": "1VtU-lL0Ysi8YcZcuPS6tL8Qwp_IEZBwk",
+                            "mimeType": "application/pdf",
+                            "size": "131508"
+                          },
+                          {
+                            "name": "CQ300.PC3.22.2_-solu.pdf",
+                            "type": "file",
+                            "id": "1iHJlOmQAprIAE6_Bzw6OCq2WQXfL8Ywz",
+                            "mimeType": "application/pdf",
+                            "size": "156610"
+                          },
+                          {
+                            "name": "CQ300.PC3.23.1-solu.pdf",
+                            "type": "file",
+                            "id": "1haeKKQ4sSboCUeMh_8qqDbxR044pNkiq",
+                            "mimeType": "application/pdf",
+                            "size": "117736"
+                          },
+                          {
+                            "name": "CQ300.PC3.23.2-solu.pdf",
+                            "type": "file",
+                            "id": "16mu4RFoR-qqfiHk5KOteNC8jUpXv52lY",
+                            "mimeType": "application/pdf",
+                            "size": "167959"
+                          },
+                          {
+                            "name": "CQ300.PC3.24.1-solution.pdf",
+                            "type": "file",
+                            "id": "146v0FBiCFpCd2DBzHUpv3kCpdNcAEXH1",
+                            "mimeType": "application/pdf",
+                            "size": "126471"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "PC4",
+                        "type": "folder",
+                        "id": "1ZfbOb6ypxbXYXI-OBuwhAmaYb4v7byAi",
+                        "children": [
+                          {
+                            "name": "CQ300.PC4.22.1-solu.pdf",
+                            "type": "file",
+                            "id": "1QIcb252inVudCQboGy9VCYH98IFggvRA",
+                            "mimeType": "application/pdf",
+                            "size": "115893"
+                          },
+                          {
+                            "name": "CQ300.PC4.22.2-solu.pdf",
+                            "type": "file",
+                            "id": "1IGH2v_gX288npb8kWvv7XVJgLpgADHII",
+                            "mimeType": "application/pdf",
+                            "size": "137844"
+                          },
+                          {
+                            "name": "CQ300.PC4.23.1-solu_(1).pdf",
+                            "type": "file",
+                            "id": "1SESQIZGT-ZH0F0KxvBGzGmDuDPVux3jN",
+                            "mimeType": "application/pdf",
+                            "size": "113856"
+                          },
+                          {
+                            "name": "CQ300.PC4.23.2-solu.pdf",
+                            "type": "file",
+                            "id": "1eFBYYjKyY7fbLcjogB1boteOyYT9Trhb",
+                            "mimeType": "application/pdf",
+                            "size": "160338"
+                          },
+                          {
+                            "name": "CQ300.PC4.24.1-solu.pdf",
+                            "type": "file",
+                            "id": "14FOfy8rYo6VUn_xdsML_Z1b6U3-5DGWu",
+                            "mimeType": "application/pdf",
+                            "size": "154571"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 21
+                  },
+                  {
+                    "name": "Prácticas_de_Laboratorio",
+                    "type": "folder",
+                    "id": "1pW-ozAq7cVutLVusu5sa-1mU3DtTs9id",
+                    "children": [
+                      {
+                        "name": "PL1",
+                        "type": "folder",
+                        "id": "1v727R59PVb_z07FyEfn4rSN96q2u__hy",
+                        "children": [
+                          {
+                            "name": "CQ300-PL1-24.1.pdf",
+                            "type": "file",
+                            "id": "1GktCjOBiX1gZqwym2jSJGv_U90m4avVW",
+                            "mimeType": "application/pdf",
+                            "size": "115140"
+                          },
+                          {
+                            "name": "CQ300.PL1.22.2.pdf",
+                            "type": "file",
+                            "id": "1vOEFanY44-SHy6UbgYWd0hOIqcmyQcJ9",
+                            "mimeType": "application/pdf",
+                            "size": "121847"
+                          },
+                          {
+                            "name": "CQ300.PL1.23.1.pdf",
+                            "type": "file",
+                            "id": "1bpYo69Z6ZLEKVBPcxHJVDFTy2xgjJTn7",
+                            "mimeType": "application/pdf",
+                            "size": "98460"
+                          },
+                          {
+                            "name": "CQ300.PL1.23.2.pdf",
+                            "type": "file",
+                            "id": "1dyNBYMOWxlXwBU9sGVYq7rDnvJ2p_5Jz",
+                            "mimeType": "application/pdf",
+                            "size": "119695"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PL2",
+                        "type": "folder",
+                        "id": "1B1vGCkChtKu3-_v9wA68mydFSFAYbIQZ",
+                        "children": [
+                          {
+                            "name": "CQ300.PL2.22.2.pdf",
+                            "type": "file",
+                            "id": "1HQ2ccNh4uKaWUWi8o0Wg56sNW8SfmQem",
+                            "mimeType": "application/pdf",
+                            "size": "115575"
+                          },
+                          {
+                            "name": "CQ300.PL2.23.1.pdf",
+                            "type": "file",
+                            "id": "1yL5eGVpTXWkKbMoECVUOuhrvttB8RIVh",
+                            "mimeType": "application/pdf",
+                            "size": "109168"
+                          },
+                          {
+                            "name": "CQ300.PL2.23.2.pdf",
+                            "type": "file",
+                            "id": "1Dns1CF9BZosTLrLE2vlKvdSE2KuUuWzd",
+                            "mimeType": "application/pdf",
+                            "size": "99913"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "PL3",
+                        "type": "folder",
+                        "id": "1L8a6VwIRsSPjwTaPc7clR7n_Z-Xm3RG3",
+                        "children": [
+                          {
+                            "name": "CQ300.PL3.22.2.pdf",
+                            "type": "file",
+                            "id": "1JocnJiuH9SFwU-hPYfBJLEUiKdZsK7A6",
+                            "mimeType": "application/pdf",
+                            "size": "121009"
+                          },
+                          {
+                            "name": "CQ300.PL3.23.1.pdf",
+                            "type": "file",
+                            "id": "1UILtxWoanQsUrergQCg9lEDRHE9bwuKw",
+                            "mimeType": "application/pdf",
+                            "size": "103020"
+                          },
+                          {
+                            "name": "CQ300.PL3.23.2.pdf",
+                            "type": "file",
+                            "id": "1nq8h1IMR8cLjGuvXboALVPdUlcaGcLri",
+                            "mimeType": "application/pdf",
+                            "size": "106554"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "PL4",
+                        "type": "folder",
+                        "id": "196TEa0KqVyzlLZg0mNX55X8mI6j_WZ0z",
+                        "children": [
+                          {
+                            "name": "CQ300.PL4.22.1_(1).pdf",
+                            "type": "file",
+                            "id": "1wzrJUrTXatIoRAUw_EP82VCZmLbOfiOy",
+                            "mimeType": "application/pdf",
+                            "size": "96802"
+                          },
+                          {
+                            "name": "CQ300.PL4.23.1_(1).pdf",
+                            "type": "file",
+                            "id": "1lB82EC1U-5vCf7DbUDz_gEo_FjWofy_j",
+                            "mimeType": "application/pdf",
+                            "size": "97134"
+                          },
+                          {
+                            "name": "CQ300.PL4.23.2_(1).pdf",
+                            "type": "file",
+                            "id": "1BzBdN2QTeBwvMU--fdk0HTTzZRiXotIh",
+                            "mimeType": "application/pdf",
+                            "size": "106565"
+                          },
+                          {
+                            "name": "CQ300.PL4.24.1.pdf",
+                            "type": "file",
+                            "id": "1ONZQzuRQTEwFe4glPJGEvt0L0seM5jOq",
+                            "mimeType": "application/pdf",
+                            "size": "104503"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 14
+                  },
+                  {
+                    "name": "Prácticas_dirigidas",
+                    "type": "folder",
+                    "id": "111fzEYVfnxGMyvpy6LyPzcvw73_VFgpC",
+                    "children": [
+                      {
+                        "name": "PD_22-2",
+                        "type": "folder",
+                        "id": "1w_EIrwD4fl1xQyDkDKBHCiqZ2AbhZq47",
+                        "children": [
+                          {
+                            "name": "CQ300-PD1-22.2.pdf",
+                            "type": "file",
+                            "id": "19Eww8CSDYGl7lN1WllS5EjRuEDH6tool",
+                            "mimeType": "application/pdf",
+                            "size": "143966"
+                          },
+                          {
+                            "name": "CQ300-PD2-22.2.pdf",
+                            "type": "file",
+                            "id": "1PymawxdoRo1vZq8PjejqIPqCtP8FzLKq",
+                            "mimeType": "application/pdf",
+                            "size": "126823"
+                          },
+                          {
+                            "name": "CQ300-PD3-22.2.pdf",
+                            "type": "file",
+                            "id": "1J-ex1suZvVS9TOkqRCJChf2TormeHbAv",
+                            "mimeType": "application/pdf",
+                            "size": "173874"
+                          },
+                          {
+                            "name": "CQ300-PD4-22.2.pdf",
+                            "type": "file",
+                            "id": "1Uxe9XjTEISIwPjhAyfFVK0czvDwS9g7t",
+                            "mimeType": "application/pdf",
+                            "size": "121910"
+                          },
+                          {
+                            "name": "CQ300-PD5-22.2.pdf",
+                            "type": "file",
+                            "id": "1VLHB4stwkRQEyADjjx6NTMFtCY67ED-I",
+                            "mimeType": "application/pdf",
+                            "size": "146520"
+                          },
+                          {
+                            "name": "CQ300-PD6-22.2.pdf",
+                            "type": "file",
+                            "id": "1VU4qlOzBeypo1NG2SuDPjMaGE3VDQhl5",
+                            "mimeType": "application/pdf",
+                            "size": "138578"
+                          },
+                          {
+                            "name": "CQ300-PD7-22.2.pdf",
+                            "type": "file",
+                            "id": "1FWs8rWqeivHfbmf8islt9oFyLiaCsIqK",
+                            "mimeType": "application/pdf",
+                            "size": "132927"
+                          },
+                          {
+                            "name": "CQ300-PD8-22.2.pdf",
+                            "type": "file",
+                            "id": "1CVIkg8j09EJRIhHP-Xem9YjjQ96iWqp1",
+                            "mimeType": "application/pdf",
+                            "size": "130388"
+                          },
+                          {
+                            "name": "CQ300-PD9-22.2.pdf",
+                            "type": "file",
+                            "id": "1yUN0lpwgZ6_gf50v-FGE6tl9sdh77hV6",
+                            "mimeType": "application/pdf",
+                            "size": "142423"
+                          }
+                        ],
+                        "total_files": 9
+                      },
+                      {
+                        "name": "PD_23-2",
+                        "type": "folder",
+                        "id": "1Z_UWYTu6QRiNh6K0Ca5-Hi7jv-nN5nwt",
+                        "children": [
+                          {
+                            "name": "CQ300-PD1-23.2.pdf",
+                            "type": "file",
+                            "id": "1lz94R_1f6eFdiXr9r4sDIEQIrR29K5tc",
+                            "mimeType": "application/pdf",
+                            "size": "122627"
+                          },
+                          {
+                            "name": "CQ300-PD10-23.2.pdf",
+                            "type": "file",
+                            "id": "1AcbYDdFLu9oeneLI1jKtvSthGNehMycl",
+                            "mimeType": "application/pdf",
+                            "size": "175725"
+                          },
+                          {
+                            "name": "CQ300-PD2-23.2.pdf",
+                            "type": "file",
+                            "id": "1v8r4oLiaHLyg2LiklBnY0cGZlGOkM3P9",
+                            "mimeType": "application/pdf",
+                            "size": "152772"
+                          },
+                          {
+                            "name": "CQ300-PD3-23.2.pdf",
+                            "type": "file",
+                            "id": "13AVFZUeVfKfv7dT1bEKiTxMH_BQvZMdX",
+                            "mimeType": "application/pdf",
+                            "size": "120565"
+                          },
+                          {
+                            "name": "CQ300-PD4-23.2.pdf",
+                            "type": "file",
+                            "id": "1Jn2k3BGATZPS-BhHH_BH-8-QhTHInlEm",
+                            "mimeType": "application/pdf",
+                            "size": "180234"
+                          },
+                          {
+                            "name": "CQ300-PD5-23.2.pdf",
+                            "type": "file",
+                            "id": "1vsX2K7wzW903d0lDz6Zqp0y7mNBsysWs",
+                            "mimeType": "application/pdf",
+                            "size": "121558"
+                          },
+                          {
+                            "name": "CQ300-PD6-23.2.pdf",
+                            "type": "file",
+                            "id": "1DrRe1zMrmtBuS3d9qf57SaVBAazYxPfL",
+                            "mimeType": "application/pdf",
+                            "size": "170186"
+                          },
+                          {
+                            "name": "CQ300-PD7-23.2.pdf",
+                            "type": "file",
+                            "id": "1ZgZrj1257qShg4pvJlldkOHhgoMQK8RN",
+                            "mimeType": "application/pdf",
+                            "size": "115464"
+                          },
+                          {
+                            "name": "CQ300-PD8-23.2.pdf",
+                            "type": "file",
+                            "id": "1PfoF4l4JWWsvibzW9SqsAle9b19cc3Wv",
+                            "mimeType": "application/pdf",
+                            "size": "127660"
+                          },
+                          {
+                            "name": "CQ300-PD9-23.2.pdf",
+                            "type": "file",
+                            "id": "1Qubj7ypri-TrH9-WxOydjaU6WpqB-i5s",
+                            "mimeType": "application/pdf",
+                            "size": "130322"
+                          }
+                        ],
+                        "total_files": 10
+                      }
+                    ],
+                    "total_files": 19
+                  }
+                ],
+                "total_files": 68
+              }
+            ],
+            "total_files": 68
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1w9d6U2PSRPZlAdoq4HhQoc2leobqCtb8",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 103
+      }
+    ],
+    "total_files": 103
+  }
+}

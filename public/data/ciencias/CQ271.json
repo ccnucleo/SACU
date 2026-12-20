@@ -1,0 +1,774 @@
+{
+  "course_id": "CQ271",
+  "course_name": "Principios_de_Fisicoquímica",
+  "id": "18eSUnwkaEFLLoFwWYpfWYURgTVvCtbU9",
+  "scanned_at": "2026-12-19T23:45:36.059434+00:00",
+  "tree": {
+    "name": "Principios_de_Fisicoquímica",
+    "type": "folder",
+    "id": "18eSUnwkaEFLLoFwWYpfWYURgTVvCtbU9",
+    "children": [
+      {
+        "name": "CQ271_Principios_de_Fisicoquímica",
+        "type": "folder",
+        "id": "1QX-8FZN7y7tlsAu3sH9tUQBW5liZ9nR1",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1RikwnvMCmSsRnRazcDkgKXX10sjKfZVz",
+            "children": [
+              {
+                "name": "BIBLIOGRAFIA",
+                "type": "folder",
+                "id": "1ZdL6dpxRxDOx_Yuv6g9z-tNva5wHaLlF",
+                "children": [
+                  {
+                    "name": "PrincipFisicoquímicaIraN.Levine6ed.pdf",
+                    "type": "file",
+                    "id": "1lN2S6746OmjksV1nrSMvID4BnIybzIDY",
+                    "mimeType": "application/pdf",
+                    "size": "8102439"
+                  },
+                  {
+                    "name": "Tabla_de_factores_de_conversión.pdf",
+                    "type": "file",
+                    "id": "18_oDmtzloFEZ6lchn5nCztQy9C9GDbG8",
+                    "mimeType": "application/pdf",
+                    "size": "439537"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Equilibrio_de_Fases",
+                "type": "folder",
+                "id": "1CS4400EDgNQJjQlB-y3jL7kfdIs0C3pW",
+                "children": [
+                  {
+                    "name": "Tema_5-Equilibrio_de_fases-parte_1.pptx",
+                    "type": "file",
+                    "id": "1TX5ekVzZlBBCdw1GQ0-Dtb0Idyur2V4_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "6693387"
+                  },
+                  {
+                    "name": "Tema_5-Equilibrio_de_fases-parte_2.pptx",
+                    "type": "file",
+                    "id": "18a8JH5BIne7BdK-C3C89vDLoQBFwrIvt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "7186619"
+                  },
+                  {
+                    "name": "Tema_5-Equilibrio_de_fases-parte_3.pptx",
+                    "type": "file",
+                    "id": "1jDVbFhaTx2kQDYzSGSPckattr8nNUhnD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "635866"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Equilibrio_Quimico",
+                "type": "folder",
+                "id": "1sF4d7Am0Zln-DVy7HfWmwcYx-0PzZcvD",
+                "children": [
+                  {
+                    "name": "Equlibrio_Quimico_Parte_1.pptx",
+                    "type": "file",
+                    "id": "1XpdckCFbByehD9K56WVRCFmtLluTWFkG",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1135651"
+                  },
+                  {
+                    "name": "Equlibrio_Quimico_Parte_2.pptx",
+                    "type": "file",
+                    "id": "1-hGAKD9ZjBi6TUy4InJ6N1GgFWSnuyRJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "898577"
+                  },
+                  {
+                    "name": "Equlibrio_Quimico_Parte_3.pptx",
+                    "type": "file",
+                    "id": "1yWlE2ZUXKurmJ9JKVQsaiAQ59CLkWLLd",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1341691"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Fuerzas_intermoleculares_-_Parte_2.pptx",
+                "type": "file",
+                "id": "1kTsqNeWdIETUtttqyUPTHtdNdpgIRtLA",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "4645471"
+              },
+              {
+                "name": "Gases_Reales",
+                "type": "folder",
+                "id": "15dAAQtgXrRyPaH9_1tHvtC8TdKoyz2zN",
+                "children": [
+                  {
+                    "name": "1._GASES_REALES_-_PARTE_I.pptx",
+                    "type": "file",
+                    "id": "1cq2JJTd008YqceRB6-DQNLgsfdlTthX2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "759447"
+                  },
+                  {
+                    "name": "2._GASES_REALES_-_PARTE_2_(1).pptx",
+                    "type": "file",
+                    "id": "1x_gVPAHTugCK6vmDlLeg5hwO82UOtF-r",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "3014265"
+                  },
+                  {
+                    "name": "3._GASES_REALES_-_PARTE_3.pptx",
+                    "type": "file",
+                    "id": "1jIqjGi6qyGgpoBuikS1LhvAEu97tEji2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "5382853"
+                  },
+                  {
+                    "name": "Ejercicios_Gases_Ideales_y_Reales_(1).pdf",
+                    "type": "file",
+                    "id": "1N_qsn2B8tZLzkbIiFF6ZP3Bv53dIq2HY",
+                    "mimeType": "application/pdf",
+                    "size": "222722"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Magnitudes_Molares",
+                "type": "folder",
+                "id": "1C4RFQ5bFL0ywCDQ-Yq0-jveAZArjcsn6",
+                "children": [
+                  {
+                    "name": "Magnitudes_molares_Parte_1.pptx",
+                    "type": "file",
+                    "id": "13dQpXpEiAZK5iyPsDD9Q6GFI31QJpTgj",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1172358"
+                  },
+                  {
+                    "name": "Magnitudes_molares_Parte_3_(1).pptx",
+                    "type": "file",
+                    "id": "1poawRyyL1aUPctBQoBmp9hIfLw0cr781",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "4708200"
+                  },
+                  {
+                    "name": "Magnitudes_molares_Parte_3.pptx",
+                    "type": "file",
+                    "id": "1HUryyn3XRkhzVXLWrwrDVKTcA7LpDgb0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "4708200"
+                  },
+                  {
+                    "name": "Magnitudes_molares_Parte_4_(1).pptx",
+                    "type": "file",
+                    "id": "1ExHaGh9VMfTJAv3U_mhOvb0UMCUK7Ivd",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2997096"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Sustancias_puras",
+                "type": "folder",
+                "id": "1YYbVh2y95EQDWd-mk_GkWEQv61MrXO7X",
+                "children": [
+                  {
+                    "name": "Tema_6-Sustancias_Puras-parte_1-_06_de_agosto.pptx",
+                    "type": "file",
+                    "id": "1IFBWz9BkvbRuRpWnsdiy8CuqQT8FEDhV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "9090232"
+                  },
+                  {
+                    "name": "Tema_6-Sustancias_Puras-parte_2.pptx",
+                    "type": "file",
+                    "id": "1vPCG-7M5VPzGIu7_RXzdz779pQvGJK4J",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "11702202"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Termodinamica",
+                "type": "folder",
+                "id": "1tqb9raQcKysLWEkEv38z8rrhPslEOGa6",
+                "children": [
+                  {
+                    "name": "EJERCICIOS_PRIMERA_LEY.pdf",
+                    "type": "file",
+                    "id": "1Eomo3xwPqAary5ZYMkj5zZAfPO8wNgnA",
+                    "mimeType": "application/pdf",
+                    "size": "536805"
+                  },
+                  {
+                    "name": "Ejercicios_termodinámica.pdf",
+                    "type": "file",
+                    "id": "1S-Lv_dMciJrG3GR_heeZbEICLxOsO74W",
+                    "mimeType": "application/pdf",
+                    "size": "180787"
+                  },
+                  {
+                    "name": "Parte_I_-_Segunda_Ley.pptx",
+                    "type": "file",
+                    "id": "1xMDMnItGacgsUvw6mHjDSolcpyk5cdV2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "939435"
+                  },
+                  {
+                    "name": "Parte_I._PRIMER_PRINCIPIO.pptx",
+                    "type": "file",
+                    "id": "1jyfqJIY0HO_9IKCWMCWEPVLVNvz-XXnJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1921352"
+                  },
+                  {
+                    "name": "Parte_II_-_Segunda_Ley.pptx",
+                    "type": "file",
+                    "id": "1Km69ppfgTDoWa4ouo75jXr0F5jWOYB_V",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1735506"
+                  },
+                  {
+                    "name": "Parte_II._PRIMER_PRINCIPIO.pptx",
+                    "type": "file",
+                    "id": "1UStRK4qjh1xVzzytTboq1-CBqpJb5-uW",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1454478"
+                  },
+                  {
+                    "name": "Parte_III_-_Segunda_Ley.pptx",
+                    "type": "file",
+                    "id": "1PGk0Bf6OehY5qCxEPSc89iqeGUCJPcyT",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2814503"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 26
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1_3IxVBuzAUtGJrXaEPq9YP2Q_bnNHNUW",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1cbqHKXFIJENkAYnxnd5AAUtg9sQINDST",
+                "children": [
+                  {
+                    "name": "CQ261-EF-2021-1.pdf",
+                    "type": "file",
+                    "id": "1m0_EhnGwLvBEeMD0AOz1f5anE35uHrSG",
+                    "mimeType": "application/pdf",
+                    "size": "200857"
+                  },
+                  {
+                    "name": "CQ261-EP-2021-1.docx",
+                    "type": "file",
+                    "id": "1goyE5DpGZN8yZqtcG67Jt0CD8-V4DhmV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1137359"
+                  },
+                  {
+                    "name": "CQ261-EP-2021-1.pdf",
+                    "type": "file",
+                    "id": "13hNHGhPha-SCniFH4h9DtNhjZl8w29DB",
+                    "mimeType": "application/pdf",
+                    "size": "188516"
+                  },
+                  {
+                    "name": "CQ261-ES-2021-1.pdf",
+                    "type": "file",
+                    "id": "1LbZUB4480lkpv6SYLLEcvJkv26bzexJZ",
+                    "mimeType": "application/pdf",
+                    "size": "120166"
+                  },
+                  {
+                    "name": "CQ261-PC1-2021-1.pdf",
+                    "type": "file",
+                    "id": "1C91iVymYubtIbOh9anf-hi4oW5os_b50",
+                    "mimeType": "application/pdf",
+                    "size": "124397"
+                  },
+                  {
+                    "name": "CQ261-PC2-2021-1.pdf",
+                    "type": "file",
+                    "id": "1sORmgHD8VS1ptc_1uPrBWh0KZTATGYcU",
+                    "mimeType": "application/pdf",
+                    "size": "209481"
+                  },
+                  {
+                    "name": "CQ261-PC3-2021-1.pdf",
+                    "type": "file",
+                    "id": "1yMcEpwAHXVnYItoyc-BAwBqJbCdm_EQ-",
+                    "mimeType": "application/pdf",
+                    "size": "404181"
+                  },
+                  {
+                    "name": "CQ261-PC4-2021-1.pdf",
+                    "type": "file",
+                    "id": "1ySi9ZHNjQOc1ik4pBPBu3ZC1caGJOLbO",
+                    "mimeType": "application/pdf",
+                    "size": "226136"
+                  },
+                  {
+                    "name": "CQ261-PE-2021-1.pdf",
+                    "type": "file",
+                    "id": "1ApLLTMabILJgwUEUtf-remP7TbzVtDqj",
+                    "mimeType": "application/pdf",
+                    "size": "120074"
+                  },
+                  {
+                    "name": "LABORATORIOS",
+                    "type": "folder",
+                    "id": "1X2yLHIKgqorN7WCdJO3NIQit7uD9pU67",
+                    "children": [
+                      {
+                        "name": "Guia_de_P._Lab_N°_7.pdf",
+                        "type": "file",
+                        "id": "1SAg0wNjqyrZcMnN9G4s4wn7dbYhIt1s1",
+                        "mimeType": "application/pdf",
+                        "size": "770380"
+                      },
+                      {
+                        "name": "Laboratorio_3._Ley_de_Hess-_Guía_(1).docx",
+                        "type": "file",
+                        "id": "1WFfw7Ous8WBPpw8Qh0J0qQ5H-KTaZn5Y",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "167832"
+                      },
+                      {
+                        "name": "Laboratorio_3._Ley_de_Hess-_Guía.docx",
+                        "type": "file",
+                        "id": "1oaJd-eg8KApqAJgEP2ypQgcpd9cegkha",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "167832"
+                      },
+                      {
+                        "name": "Laboratorio_4._Equlibrio_químico-_Guía.pdf",
+                        "type": "file",
+                        "id": "1Sj31UF2vgzwFUJu-6ialhdhsDic1lf7w",
+                        "mimeType": "application/pdf",
+                        "size": "139299"
+                      },
+                      {
+                        "name": "LABORATORIO_8-Volumen_molar_parcial-_Guía.pdf",
+                        "type": "file",
+                        "id": "1nkEStryx-vwkqOikdhRFyA10V_ErEwcw",
+                        "mimeType": "application/pdf",
+                        "size": "150014"
+                      },
+                      {
+                        "name": "Laboratorio-_Taller_2b._Segunda_y_tercera_ley_de_la_termodinámica-Guía.pdf",
+                        "type": "file",
+                        "id": "1JzY0PXNZred84hF0yUzsC_MRHKCTOM-v",
+                        "mimeType": "application/pdf",
+                        "size": "126772"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_1b._Gases_reales-Guía_(1).pdf",
+                        "type": "file",
+                        "id": "1MmXImK2CAlpy3ir_ITQ43_vT6quREQ3e",
+                        "mimeType": "application/pdf",
+                        "size": "280255"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_1b._Gases_reales-Guía.pdf",
+                        "type": "file",
+                        "id": "1WjRK6rdsRpRVlNjVKocS-Ta4q9kI_nSR",
+                        "mimeType": "application/pdf",
+                        "size": "280255"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_2a._Primera_ley_de_la_termodinámica-Guía.pdf",
+                        "type": "file",
+                        "id": "1Y-wjT9KClIIPKqEtIWRfh0yGOtXRmzaQ",
+                        "mimeType": "application/pdf",
+                        "size": "115500"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_6a._Cambios_de_estado-Actividad.pdf",
+                        "type": "file",
+                        "id": "1EPFvDTUf3Ghfe5NjixMlXiIpu76Rw-Eh",
+                        "mimeType": "application/pdf",
+                        "size": "126228"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_6a._Cambios_de_estado-Guía.pdf",
+                        "type": "file",
+                        "id": "1Q09-sgArCam_-NGSSyO_d_UrBULrpO1v",
+                        "mimeType": "application/pdf",
+                        "size": "247909"
+                      },
+                      {
+                        "name": "Reporte_de_laboratorio_3._Ley_de_Hess.docx",
+                        "type": "file",
+                        "id": "1srcdUxpm2Q4VjMZQKEOXX-CaeQMUJhig",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "16717"
+                      },
+                      {
+                        "name": "Taller_2a.pdf",
+                        "type": "file",
+                        "id": "1W7kPRT72bfn5AS5oiXTL59jTfditQfrb",
+                        "mimeType": "application/pdf",
+                        "size": "225782"
+                      }
+                    ],
+                    "total_files": 13
+                  },
+                  {
+                    "name": "PC2.pdf",
+                    "type": "file",
+                    "id": "154B0s4jtPpMHiuQ8P5FlOlhIYIuBY8iY",
+                    "mimeType": "application/pdf",
+                    "size": "171537"
+                  },
+                  {
+                    "name": "SOLUCIONARIO_Y_EJERCICIOS_PREVIOS",
+                    "type": "folder",
+                    "id": "1oTAB71Q9e9J-M6tpJ6FYgyu3_sF_TERF",
+                    "children": [
+                      {
+                        "name": "Ejercicios_Gases_Ideales_y_Reales.pdf",
+                        "type": "file",
+                        "id": "1x3mriiQHGLQjuwjGUnyI9tJiNq6-p_YG",
+                        "mimeType": "application/pdf",
+                        "size": "222722"
+                      },
+                      {
+                        "name": "EJERCICIOS_PRIMERA_LEY_(1).pdf",
+                        "type": "file",
+                        "id": "1t6nuydBdCfm1bq3zsNGyoACZR4nMTGTq",
+                        "mimeType": "application/pdf",
+                        "size": "536805"
+                      },
+                      {
+                        "name": "EJERCICIOS_PRIMERA_LEY_(2).pdf",
+                        "type": "file",
+                        "id": "1Ay8VHGJKN8ZnMcIIqIMknjjnHDLPN9Xe",
+                        "mimeType": "application/pdf",
+                        "size": "536805"
+                      },
+                      {
+                        "name": "EJERCICIOS_PRIMERA_LEY.pdf",
+                        "type": "file",
+                        "id": "1Y_-me7DlmF8RH-cOnXBr0Khnbxj0AaQh",
+                        "mimeType": "application/pdf",
+                        "size": "536805"
+                      },
+                      {
+                        "name": "Ejercicios_termodinámica.pdf",
+                        "type": "file",
+                        "id": "1IBww9xGOiyNbradxglleRVL9FEC5LSpd",
+                        "mimeType": "application/pdf",
+                        "size": "180787"
+                      },
+                      {
+                        "name": "Solucón_PC_1-2021-1.pdf",
+                        "type": "file",
+                        "id": "1ov3qh7V9ly1_moCMJiW6-RczaDMdBojj",
+                        "mimeType": "application/pdf",
+                        "size": "791029"
+                      },
+                      {
+                        "name": "Tarea_previa_7.docx",
+                        "type": "file",
+                        "id": "1n3Jwb9R2r8ORt0jA68bmd2e0MqxPYM1p",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "13988"
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 30
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1zc4iCWbjXcK9xD6gBB67mct4tcVPTNLO",
+                "children": [
+                  {
+                    "name": "EF_2022-1.pdf",
+                    "type": "file",
+                    "id": "1wFBUyE7Vr2e4c49SFrFimSgwCg85PzHg",
+                    "mimeType": "application/pdf",
+                    "size": "200627"
+                  },
+                  {
+                    "name": "EP_-Solucionario.pdf",
+                    "type": "file",
+                    "id": "1rdSvxTyFmIsoS03O8JR8D6W6LzNgQCkZ",
+                    "mimeType": "application/pdf",
+                    "size": "10357137"
+                  },
+                  {
+                    "name": "Gases_Ideales_y_Reales_Ejercicios.pdf",
+                    "type": "file",
+                    "id": "1r9_qsyL5RbiLdjU3UL9tKmbydpoTz9x3",
+                    "mimeType": "application/pdf",
+                    "size": "235718"
+                  },
+                  {
+                    "name": "Laboratorios-Taller",
+                    "type": "folder",
+                    "id": "1OFdiQTewMJ0qrMLai5BryImNw2QCV9er",
+                    "children": [
+                      {
+                        "name": "Laboratorio_4._Equlibrio_químico-_Guía.pdf",
+                        "type": "file",
+                        "id": "1wFCm20w1dKBL_3WQNzPCK0BONVHQRiBG",
+                        "mimeType": "application/pdf",
+                        "size": "128872"
+                      },
+                      {
+                        "name": "LABORATORIO_5a._Taller-Equlibrio_químico-Actividad.pdf",
+                        "type": "file",
+                        "id": "1SoE8PsSsfT_i-dwljXQnRllyydZeHGgo",
+                        "mimeType": "application/pdf",
+                        "size": "76538"
+                      },
+                      {
+                        "name": "LABORATORIO_5a._Taller-Equlibrio_químico-Guía.pdf",
+                        "type": "file",
+                        "id": "1VymYWeR3WJElmQqi_K3_nr84D6oSs3op",
+                        "mimeType": "application/pdf",
+                        "size": "96459"
+                      },
+                      {
+                        "name": "Laboratorio-_Taller_2b._Segunda_y_tercera_ley_de_la_termodinámica-Guía.pdf",
+                        "type": "file",
+                        "id": "1r4mnsnjhV1n2WQ6xD709kmrWsO-FZbaq",
+                        "mimeType": "application/pdf",
+                        "size": "117590"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_1._Factores_de_conversión_y_Gases_reales-Actividad.pdf",
+                        "type": "file",
+                        "id": "12LtIInvr_zR0xRaAbIxDlV_lk5NQRxIo",
+                        "mimeType": "application/pdf",
+                        "size": "282251"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_1a._Factores_de_conversión-Guía.pdf",
+                        "type": "file",
+                        "id": "1D5NS9foQQDUE4BrUFVEcDBKrprYJlwwb",
+                        "mimeType": "application/pdf",
+                        "size": "753828"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_1b._Gases_reales-Guía.pdf",
+                        "type": "file",
+                        "id": "1esrgvJdiDdMLDUB93QTu6z1LZFSQohOK",
+                        "mimeType": "application/pdf",
+                        "size": "259385"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_2a._Primera_ley_de_la_termodinámica-Guía.pdf",
+                        "type": "file",
+                        "id": "1lzYCW_OTU5Yq9dOoP6FiBb8YO7761W5B",
+                        "mimeType": "application/pdf",
+                        "size": "109958"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_6a._Cambios_de_estado-Actividad.pdf",
+                        "type": "file",
+                        "id": "19jITiNc6B147wztfKY0WsS_bRd9Tqr6r",
+                        "mimeType": "application/pdf",
+                        "size": "130610"
+                      },
+                      {
+                        "name": "Laboratorio-Taller_6a._Cambios_de_estado-Guía.pdf",
+                        "type": "file",
+                        "id": "1ypp-lSIGaKpMd6FApJZlZ9w-ErUzTkAh",
+                        "mimeType": "application/pdf",
+                        "size": "230978"
+                      },
+                      {
+                        "name": "Tabla_de_factores_de_conversión.pdf",
+                        "type": "file",
+                        "id": "1nspMZPeZLeus3UQyx2jjeYX5gdoi2XeM",
+                        "mimeType": "application/pdf",
+                        "size": "439537"
+                      },
+                      {
+                        "name": "Taller_2a_-_Problemas.pdf",
+                        "type": "file",
+                        "id": "1PyOk64-sLnI-NiPgh8riClSJWNq1PcI_",
+                        "mimeType": "application/pdf",
+                        "size": "224739"
+                      }
+                    ],
+                    "total_files": 12
+                  },
+                  {
+                    "name": "P._Lab_N°_3_Ley_de_Hess.pdf",
+                    "type": "file",
+                    "id": "19crZ0lhLpSKavJ1UYN2jSkXEWqH6K_qu",
+                    "mimeType": "application/pdf",
+                    "size": "542828"
+                  },
+                  {
+                    "name": "PC1_-_CQ_271.pdf",
+                    "type": "file",
+                    "id": "1wDeiw-xfKDzDdFXwv_eR2nR1X1oqU4iT",
+                    "mimeType": "application/pdf",
+                    "size": "467613"
+                  },
+                  {
+                    "name": "PC2_-CQ272_-2022-1.pdf",
+                    "type": "file",
+                    "id": "1qsQuG3ag58A2a4GJ_EJgmVP3pvRLJq6W",
+                    "mimeType": "application/pdf",
+                    "size": "451000"
+                  },
+                  {
+                    "name": "PC3_-CQ271_-2022-1.pdf",
+                    "type": "file",
+                    "id": "1w2DKLmG8lokjAzbj-2VfhpURG9xWG109",
+                    "mimeType": "application/pdf",
+                    "size": "508619"
+                  },
+                  {
+                    "name": "PC4_-CQ271_-2022-1.pdf",
+                    "type": "file",
+                    "id": "1gVCYX4U1OeTS-u1TjH6E2D_DiqK0Qed3",
+                    "mimeType": "application/pdf",
+                    "size": "415827"
+                  }
+                ],
+                "total_files": 20
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1hr9WEzBJcZxpibyWz_vnDmMQ0PtWEM9m",
+                "children": [
+                  {
+                    "name": "CQ271_Ex._Final_2023-I.pdf",
+                    "type": "file",
+                    "id": "1HDhjrawoWZZNVY0dkiduH_KiOQRthXFH",
+                    "mimeType": "application/pdf",
+                    "size": "147750"
+                  },
+                  {
+                    "name": "CQ271_Ex._Parcial_2023-I.pdf",
+                    "type": "file",
+                    "id": "10WCzboL4LjGIyrqJCz7cKY2T-tKTwLZs",
+                    "mimeType": "application/pdf",
+                    "size": "209179"
+                  },
+                  {
+                    "name": "CQ271_Ex._Sustitutorio_2023-I.pdf",
+                    "type": "file",
+                    "id": "1PlgOPE-3LSoQ2NYB4cvv0QrvHvaD-fhI",
+                    "mimeType": "application/pdf",
+                    "size": "136604"
+                  },
+                  {
+                    "name": "CQ271_PC1_2023-I.pdf",
+                    "type": "file",
+                    "id": "1jSAnK0-_K_uEy7ihX6oXs5_uY5rwJa12",
+                    "mimeType": "application/pdf",
+                    "size": "212711"
+                  },
+                  {
+                    "name": "CQ271_PC2_2023-I.pdf",
+                    "type": "file",
+                    "id": "1GqzIdMeRhYFU7mXQSF9K4wqf5brfRDhw",
+                    "mimeType": "application/pdf",
+                    "size": "142306"
+                  },
+                  {
+                    "name": "CQ271_PC3_2023-I.pdf",
+                    "type": "file",
+                    "id": "1a2R8elHuMejKWRCS0eTDbpFOj9jME-TR",
+                    "mimeType": "application/pdf",
+                    "size": "163127"
+                  },
+                  {
+                    "name": "CQ271_PC4_2023-I.pdf",
+                    "type": "file",
+                    "id": "1BmVTRr00AtF1LPRqymLgU1le6wkNlgKk",
+                    "mimeType": "application/pdf",
+                    "size": "136568"
+                  },
+                  {
+                    "name": "CQ271_Sol_Ex._Final_2023-I.pdf",
+                    "type": "file",
+                    "id": "1bDkzsrTvQA10GMf9v34-VcLWoCyp1yXy",
+                    "mimeType": "application/pdf",
+                    "size": "470185"
+                  },
+                  {
+                    "name": "CQ271_Sol_Ex._Parcial_2023-I.pdf",
+                    "type": "file",
+                    "id": "1ZiKZtR0Xuou5qUbn0LiF2rozjr3LbHMV",
+                    "mimeType": "application/pdf",
+                    "size": "1013245"
+                  }
+                ],
+                "total_files": 9
+              }
+            ],
+            "total_files": 59
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1_Qpled9SkS2jTQQkmQWSKkxIuoiSC53C",
+            "children": [
+              {
+                "name": "Principios_de_Fisicoquímica_IraN.Levine_6ed.pdf",
+                "type": "file",
+                "id": "19Jp-InOdChHUWUqpkVptEjicUFaoARhD",
+                "mimeType": "application/pdf",
+                "size": "8102439"
+              },
+              {
+                "name": "Tabla_de_factores_de_conversión.pdf",
+                "type": "file",
+                "id": "1aqFF6hxOmXj3m7JCamjSKrN4YWf81gnF",
+                "mimeType": "application/pdf",
+                "size": "439537"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1GfDQhJ98mBc9_DZSVsiWev1g7ssF0fAd",
+            "children": [
+              {
+                "name": "PRINCIPIOS_DE_FÍSICOQUÍMICA.pdf",
+                "type": "file",
+                "id": "1mD42kg-OFCe4DT4Z1Zou7b5yTKcpZKZG",
+                "mimeType": "application/pdf",
+                "size": "340557"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 88
+      }
+    ],
+    "total_files": 88
+  }
+}

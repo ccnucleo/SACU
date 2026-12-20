@@ -1,0 +1,920 @@
+{
+  "course_id": "CC202",
+  "course_name": "Base_de_Datos",
+  "id": "1wzN1BSJGkWaLurEj7xIimYCUlJNcvKu0",
+  "scanned_at": "2026-12-19T23:49:04.417207+00:00",
+  "tree": {
+    "name": "Base_de_Datos",
+    "type": "folder",
+    "id": "1wzN1BSJGkWaLurEj7xIimYCUlJNcvKu0",
+    "children": [
+      {
+        "name": "CC202_Base_de_Datos",
+        "type": "folder",
+        "id": "1AxDTujEIk3KoUvjckLj8j7UgqbWYFzl7",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1stuMqZnfSrmvXGUW6d2Wdti279wnJZ23",
+            "children": [
+              {
+                "name": "Fase1-ProyectoIntegrador_PC5_BD22-2.pdf",
+                "type": "file",
+                "id": "1Rya16wtQbYygp5qyYwH-K37J8qT4ad37",
+                "mimeType": "application/pdf",
+                "size": "20515"
+              },
+              {
+                "name": "Fase2-ProyectoIntegrador_PC5_BD22-2.pdf",
+                "type": "file",
+                "id": "1AENnUluUgRIMxuLYLXGIUCvT3k9wmRXS",
+                "mimeType": "application/pdf",
+                "size": "72589"
+              },
+              {
+                "name": "InfoGeneral_BD.pdf",
+                "type": "file",
+                "id": "1HvcxgVN0y94mmAON0qK4xU5b0U-P5TTV",
+                "mimeType": "application/pdf",
+                "size": "127205"
+              },
+              {
+                "name": "Laboratorios",
+                "type": "folder",
+                "id": "1ZRo-mZbhJmnRMV9ofewt0NSiTK9D6c9H",
+                "children": [
+                  {
+                    "name": "GuiaLab01_-_Gestion_de_BD.pdf",
+                    "type": "file",
+                    "id": "1zusHnUiP2wwCrHVdyXAqGf8dLfA9Ho2o",
+                    "mimeType": "application/pdf",
+                    "size": "439531"
+                  },
+                  {
+                    "name": "GuiaLab02_-_Creación_de_usuarios_en_PostgreSQL.pdf",
+                    "type": "file",
+                    "id": "1hgR6luW0PsIFjqds-vROOqaY_4AkEhL7",
+                    "mimeType": "application/pdf",
+                    "size": "1811244"
+                  },
+                  {
+                    "name": "GuiaLab03_-_Creacion_de_Tablas.pdf",
+                    "type": "file",
+                    "id": "1d0RlfbEfgRR0DpBKWEnbZg6N9k8TSYoV",
+                    "mimeType": "application/pdf",
+                    "size": "1311650"
+                  },
+                  {
+                    "name": "GuiaLab04_-_Creacion_de_BBDD.pdf",
+                    "type": "file",
+                    "id": "16iEwQpFK_eWaEw5IWJh77ks8wd41KhjG",
+                    "mimeType": "application/pdf",
+                    "size": "2432857"
+                  },
+                  {
+                    "name": "GuiaLab05_-_Lenguaje_SQL.pdf",
+                    "type": "file",
+                    "id": "15NMg0M6GwCG28Ya33UAiuQ38wag4uTM3",
+                    "mimeType": "application/pdf",
+                    "size": "1713860"
+                  },
+                  {
+                    "name": "GuiaLab06_-_JOINS.pdf",
+                    "type": "file",
+                    "id": "1fi8TzTuzCbnPAmD65d7x_4_HDl4TnlZw",
+                    "mimeType": "application/pdf",
+                    "size": "1575104"
+                  },
+                  {
+                    "name": "GuiaLab07_-_Restricciones.pdf",
+                    "type": "file",
+                    "id": "1MnrevhNlpi1Vg0DldhPifQUggqD3HaO3",
+                    "mimeType": "application/pdf",
+                    "size": "925699"
+                  },
+                  {
+                    "name": "GuiaLab08_-_Secuencias.pdf",
+                    "type": "file",
+                    "id": "1tAXM1Bm7rDsV3n2kPUmyo18AhYY3ybfd",
+                    "mimeType": "application/pdf",
+                    "size": "477149"
+                  },
+                  {
+                    "name": "GuiaLab09_-_Índices.pdf",
+                    "type": "file",
+                    "id": "1HQI7GLxk4iFqxFJuYU2nTJU5nzjIOtr5",
+                    "mimeType": "application/pdf",
+                    "size": "72734"
+                  },
+                  {
+                    "name": "GuiaLab10_-_Vistas.pdf",
+                    "type": "file",
+                    "id": "1eDJF2x8gk_n_kmmpgTOqqEyMdfVCqr7f",
+                    "mimeType": "application/pdf",
+                    "size": "1028603"
+                  },
+                  {
+                    "name": "GuiaLab11_-_Funciones.pdf",
+                    "type": "file",
+                    "id": "1VCkwenlr5VxcqOwu2kps6eP7zf5b3KCb",
+                    "mimeType": "application/pdf",
+                    "size": "1018857"
+                  },
+                  {
+                    "name": "GuiaLab12_-_MongoDB.pdf",
+                    "type": "file",
+                    "id": "1XziOhM2CzQOvUyeNDBt9YujZaenwvJYS",
+                    "mimeType": "application/pdf",
+                    "size": "1423955"
+                  },
+                  {
+                    "name": "GuiaLab13_-_Cursores.pdf",
+                    "type": "file",
+                    "id": "1W4KcdmEjZ_dfmxtWs8FizPu-xlxjnnlk",
+                    "mimeType": "application/pdf",
+                    "size": "302357"
+                  },
+                  {
+                    "name": "scripts",
+                    "type": "folder",
+                    "id": "13BIDetoGvjrclTz9BTEnMAVv2GLLCLAo",
+                    "children": [
+                      {
+                        "name": "carga_bdcomercial.txt",
+                        "type": "file",
+                        "id": "1OQBIV4NOg0nqgX6i9qaWEHYWZgLBAx6D",
+                        "mimeType": "text/plain",
+                        "size": "5589"
+                      },
+                      {
+                        "name": "dbbanco.backup",
+                        "type": "file",
+                        "id": "1mBU24UVFpQ0_nrdk6qAIxbvvCAxkS82u",
+                        "mimeType": "application/octet-stream",
+                        "size": "7522"
+                      },
+                      {
+                        "name": "script_bdmundo.txt",
+                        "type": "file",
+                        "id": "1pIZU6n_tw_NsfhDXjH4O6VD1CmpbEr4V",
+                        "mimeType": "text/plain",
+                        "size": "12684"
+                      },
+                      {
+                        "name": "script_pearson.txt",
+                        "type": "file",
+                        "id": "15TxYjgKkgOE1JBU0I7egaIQ1_4nYMxty",
+                        "mimeType": "text/plain",
+                        "size": "7102"
+                      },
+                      {
+                        "name": "walmart.backup",
+                        "type": "file",
+                        "id": "1rrv7oHmjfXYi8pz9uzIV4WJUKkVm4B7n",
+                        "mimeType": "application/octet-stream",
+                        "size": "186115"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Taller_Consultas_a_BD_HOSPITAL",
+                    "type": "folder",
+                    "id": "1kymaqh17wXBlO2ENcPQGj985EZnLAhp8",
+                    "children": [
+                      {
+                        "name": "ScriptCarga_BDHospital.txt",
+                        "type": "file",
+                        "id": "1BxgvTIwj4mQWd1J6FQk-AwR7lOnszyQ0",
+                        "mimeType": "text/plain",
+                        "size": "1386"
+                      },
+                      {
+                        "name": "ScriptCrea_BDHospital.txt",
+                        "type": "file",
+                        "id": "1ibVZUmbDWr9poH3sTqHd3mdXSTqV_ob3",
+                        "mimeType": "text/plain",
+                        "size": "652"
+                      },
+                      {
+                        "name": "Taller_bdHospital.pdf",
+                        "type": "file",
+                        "id": "1SVkwxn05_l6LHKs3dwzKDlx5YdJTw06k",
+                        "mimeType": "application/pdf",
+                        "size": "213449"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Taller_Modelado_de_Diagramas_E-R",
+                    "type": "folder",
+                    "id": "13_ZUZ9VC-x9h4Dg170woCJ6Sx7umxxaz",
+                    "children": [
+                      {
+                        "name": "Ejercicios-Modelado_1a.pdf",
+                        "type": "file",
+                        "id": "1PCNvj2D0q5hzBefZCPlFG30DPVlv33nU",
+                        "mimeType": "application/pdf",
+                        "size": "474552"
+                      },
+                      {
+                        "name": "Ejercicios-Modelado_1b.pdf",
+                        "type": "file",
+                        "id": "1qFOF4x7upnX-gLdyJHloSuqIUqP1oMpx",
+                        "mimeType": "application/pdf",
+                        "size": "377778"
+                      },
+                      {
+                        "name": "Ejercicios-Modelado_2.pdf",
+                        "type": "file",
+                        "id": "1grLagRms1VQ7mmb-Q8XdEI1EgSoJk0NZ",
+                        "mimeType": "application/pdf",
+                        "size": "7494"
+                      },
+                      {
+                        "name": "Ejercicios-Modelado_3a.pdf",
+                        "type": "file",
+                        "id": "1D2uC_AnNJ8BsJqI4CAd-8nvQ5Uobfsgm",
+                        "mimeType": "application/pdf",
+                        "size": "181478"
+                      },
+                      {
+                        "name": "Ejercicios-Modelado_3b.pdf",
+                        "type": "file",
+                        "id": "1w11MJPXit3z8w5_EA8ewVfhmpCyZjmGX",
+                        "mimeType": "application/pdf",
+                        "size": "6533"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 26
+              },
+              {
+                "name": "Pauta_Trabajo_Investigación_PC4-BD_2022-2.pdf",
+                "type": "file",
+                "id": "10tV30V6ld4OZrqJFDDZs8-Xnf-G5ovxi",
+                "mimeType": "application/pdf",
+                "size": "76542"
+              },
+              {
+                "name": "Sesiones",
+                "type": "folder",
+                "id": "1MvVRK8IHcmolTXdQX8s3MT7QH1f_wEdL",
+                "children": [
+                  {
+                    "name": "scripts",
+                    "type": "folder",
+                    "id": "1YOHe-rzzNnuDp20chrYOHSNWwwpWSke5",
+                    "children": [
+                      {
+                        "name": "S15_script_clientes.txt",
+                        "type": "file",
+                        "id": "1UO1lj32JOygTPx1Ls2Fus2iYHezcSy4P",
+                        "mimeType": "text/plain",
+                        "size": "1927"
+                      },
+                      {
+                        "name": "S15_script_dbtest.txt",
+                        "type": "file",
+                        "id": "1_LKEQ5pUP4oxyewkLiL95s3XIHQHnVCW",
+                        "mimeType": "text/plain",
+                        "size": "489"
+                      },
+                      {
+                        "name": "S17_script_empleado.txt",
+                        "type": "file",
+                        "id": "1JeDBXsspCRQNG9Fa0yIQAuLS48AV_S2e",
+                        "mimeType": "text/plain",
+                        "size": "487"
+                      },
+                      {
+                        "name": "S18_script_estudiante.txt",
+                        "type": "file",
+                        "id": "1CMRpAGOa3dOrxp0hhO8uFV_hqAJNzLMf",
+                        "mimeType": "text/plain",
+                        "size": "1070"
+                      },
+                      {
+                        "name": "S19_script_bdcomercial.txt",
+                        "type": "file",
+                        "id": "1M8WiaT7j-u8cHwop5Nnl4HDM5bO9_PVs",
+                        "mimeType": "text/plain",
+                        "size": "3064"
+                      },
+                      {
+                        "name": "S19_script_bdfamilia.sql.txt",
+                        "type": "file",
+                        "id": "1QVMTc8SLJAvOAFbIZ_sLDavXYBlSPHxi",
+                        "mimeType": "text/plain",
+                        "size": "769"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Sesion_02_Instalacion_PostgreSql.pdf",
+                    "type": "file",
+                    "id": "15KSRg7R-nVOumjwL0bsuHT-7ITIkMx6I",
+                    "mimeType": "application/pdf",
+                    "size": "224167"
+                  },
+                  {
+                    "name": "Sesion_03_Introducción_a_PostgreSQL.pdf",
+                    "type": "file",
+                    "id": "1YR93yevaE5YajNonFTgvhbGdClsm1rru",
+                    "mimeType": "application/pdf",
+                    "size": "1365053"
+                  },
+                  {
+                    "name": "Sesion_04_Sistema_de_Base_de_Datos.pdf",
+                    "type": "file",
+                    "id": "1plJqrmkFCgoi_lXnAzH8u5rg94Yb1MW1",
+                    "mimeType": "application/pdf",
+                    "size": "359796"
+                  },
+                  {
+                    "name": "Sesion_05_Teoria_Modelo_ER.pdf",
+                    "type": "file",
+                    "id": "1kQmEngI2TuEp09miO9OC7aFySaJJ49ki",
+                    "mimeType": "application/pdf",
+                    "size": "125076"
+                  },
+                  {
+                    "name": "Sesion_06_Modelo_ER.pdf",
+                    "type": "file",
+                    "id": "1TY8P2Xu-OHfUPiT9cedJ4Bux31fMMauP",
+                    "mimeType": "application/pdf",
+                    "size": "2865838"
+                  },
+                  {
+                    "name": "Sesion_07_Tipos_de_Datos_-_DDL.pdf",
+                    "type": "file",
+                    "id": "1_tV_Hy6zKtH-GRtFUJxUCMIG8G-M3frC",
+                    "mimeType": "application/pdf",
+                    "size": "219672"
+                  },
+                  {
+                    "name": "Sesion_08_Modelo_Relacional.pdf",
+                    "type": "file",
+                    "id": "1e53vcKePfWnGnT5aZUvtTKehFAzXP8ac",
+                    "mimeType": "application/pdf",
+                    "size": "206718"
+                  },
+                  {
+                    "name": "Sesion_09_Conversion_de_ER_a_Tablas.pdf",
+                    "type": "file",
+                    "id": "1HgLbkvnumMlRB_r3_tu_szH-MuWGl4ti",
+                    "mimeType": "application/pdf",
+                    "size": "455560"
+                  },
+                  {
+                    "name": "Sesion_10_Algebra_Relacional.pdf",
+                    "type": "file",
+                    "id": "12N6rvJHC0SOgsk816xSC5ziV54bQyQRC",
+                    "mimeType": "application/pdf",
+                    "size": "3456179"
+                  },
+                  {
+                    "name": "Sesion_11_Algebra_Relacional_I.pdf",
+                    "type": "file",
+                    "id": "1i7UzBgHX-zunpOEbIYR53zxVorqWScs6",
+                    "mimeType": "application/pdf",
+                    "size": "853170"
+                  },
+                  {
+                    "name": "Sesion_12_Algebra_Relacional_II.pdf",
+                    "type": "file",
+                    "id": "1KThZc4_2bUKx6UZvZ4B5Gzrz7bDbm-4k",
+                    "mimeType": "application/pdf",
+                    "size": "797990"
+                  },
+                  {
+                    "name": "Sesion_13_Algebra_Relacional_III.pdf",
+                    "type": "file",
+                    "id": "1YXjqOKB6boBa1c-CgquVhJNKc3ffi412",
+                    "mimeType": "application/pdf",
+                    "size": "377086"
+                  },
+                  {
+                    "name": "Sesion_14_Cálculo_Relacional.pdf",
+                    "type": "file",
+                    "id": "1fLwaThvfa06kP9I_1Qyf_FWTpwPGGMTT",
+                    "mimeType": "application/pdf",
+                    "size": "281736"
+                  },
+                  {
+                    "name": "Sesion_15_Lenguaje_SQL.pdf",
+                    "type": "file",
+                    "id": "1O_3OM1gYD0dP2JsPlNoKTErrwakMC_2f",
+                    "mimeType": "application/pdf",
+                    "size": "1424733"
+                  },
+                  {
+                    "name": "Sesion_16_Sentencias_SELECT_-_FROM_-_WHERE.pdf",
+                    "type": "file",
+                    "id": "1nDkPQ_7scLefjRq1T1jZAuxgrhv_Le0b",
+                    "mimeType": "application/pdf",
+                    "size": "534052"
+                  },
+                  {
+                    "name": "Sesion_17_Operadores_de_Agregacion.pdf",
+                    "type": "file",
+                    "id": "1tSAw_yMRWbstk1-SuzlqSCEOcpjk7Rj9",
+                    "mimeType": "application/pdf",
+                    "size": "2749415"
+                  },
+                  {
+                    "name": "Sesion_18_Ejercicios_de_Agrupamiento.pdf",
+                    "type": "file",
+                    "id": "1Bm4FmmUkw8va34SQuvWoJM_S4vSw3gDP",
+                    "mimeType": "application/pdf",
+                    "size": "1454768"
+                  },
+                  {
+                    "name": "Sesion_19_Subconsultas_I.pdf",
+                    "type": "file",
+                    "id": "1xRXpyUrPWM8ORtIJB_fY5cS36GXEq5kl",
+                    "mimeType": "application/pdf",
+                    "size": "941701"
+                  },
+                  {
+                    "name": "Sesion_20_Normalizacion.pdf",
+                    "type": "file",
+                    "id": "1QBx0C1BEC8a_CQklf2m4ZtRPHScA8ncQ",
+                    "mimeType": "application/pdf",
+                    "size": "472368"
+                  },
+                  {
+                    "name": "Sesion_21_Restricciones_I.pdf",
+                    "type": "file",
+                    "id": "1mSgyA8M72Yf6bimjEx4WUAzQc2l455_i",
+                    "mimeType": "application/pdf",
+                    "size": "120970"
+                  },
+                  {
+                    "name": "Sesion_22_Restricciones_II.pdf",
+                    "type": "file",
+                    "id": "1GQibki6r4tFYFvMEU8JlQP2_emjxOB9r",
+                    "mimeType": "application/pdf",
+                    "size": "92532"
+                  },
+                  {
+                    "name": "Sesion_23_Secuencias.pdf",
+                    "type": "file",
+                    "id": "1XbOkqXhMPnh51Cp1hhiDa9pY6fgu2kPT",
+                    "mimeType": "application/pdf",
+                    "size": "232711"
+                  },
+                  {
+                    "name": "Sesion_24_Índices.pdf",
+                    "type": "file",
+                    "id": "1PVVYjAR4CaOYntM5mitf5eGl2xYJqNOY",
+                    "mimeType": "application/pdf",
+                    "size": "7667750"
+                  },
+                  {
+                    "name": "Sesion_25_Vistas_(creación_y_consultas).pdf",
+                    "type": "file",
+                    "id": "1-xFl-FrC-S37ERS3ayrrm7XVi3MK47-E",
+                    "mimeType": "application/pdf",
+                    "size": "279057"
+                  },
+                  {
+                    "name": "Sesion_26_Vistas_(syntaxis).pdf",
+                    "type": "file",
+                    "id": "1Co8W-JQyEJ8_cSORQg3a53oiYJ7iK-86",
+                    "mimeType": "application/pdf",
+                    "size": "393933"
+                  },
+                  {
+                    "name": "Sesion_27_Funciones.pdf",
+                    "type": "file",
+                    "id": "19EmFTXciwRhA1wl5ZJBkVpOPHcrSi3bN",
+                    "mimeType": "application/pdf",
+                    "size": "1905148"
+                  },
+                  {
+                    "name": "Sesion_28_Procedimientos_Almacenados.pdf",
+                    "type": "file",
+                    "id": "1mYxH2mxDMd-KLaVzFQaorH_Ys08V_AdD",
+                    "mimeType": "application/pdf",
+                    "size": "1726654"
+                  },
+                  {
+                    "name": "Sesion_29_MongoDB.pdf",
+                    "type": "file",
+                    "id": "1Qqw3lEuescwiW8iImDwIwfubMRqDyTRo",
+                    "mimeType": "application/pdf",
+                    "size": "961387"
+                  },
+                  {
+                    "name": "Sesion_30_Cursores.pdf",
+                    "type": "file",
+                    "id": "1DaGREaSOpozV7JGGkHUdwRRrn6tmvu8V",
+                    "mimeType": "application/pdf",
+                    "size": "452121"
+                  },
+                  {
+                    "name": "Sesión_01_Introducción_a_las_Bases_de_Datos.pdf",
+                    "type": "file",
+                    "id": "130Sxp7kKDDWi25WCYu-DbB6Kij3j03mO",
+                    "mimeType": "application/pdf",
+                    "size": "2113841"
+                  }
+                ],
+                "total_files": 36
+              },
+              {
+                "name": "Silabo_CC202A_2022-1.pdf",
+                "type": "file",
+                "id": "1_42-s-JZwZEIj6GBD8-s82470Jaz40Jp",
+                "mimeType": "application/pdf",
+                "size": "81154"
+              }
+            ],
+            "total_files": 67
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1VxtrBhuwm_c2r2YRZkqUtzAUa274HonJ",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "15jJm8tmCC8hbheeZUIXlOSdAVEDjAQ9k",
+                "children": [
+                  {
+                    "name": "CC202-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "1ToDFnqsjhCf6BukBzJzHMijMmUM8qXaJ",
+                    "mimeType": "application/pdf",
+                    "size": "336139"
+                  },
+                  {
+                    "name": "CC202-EP-2021-2.pdf",
+                    "type": "file",
+                    "id": "1egJ6WUTt4gS3L7H56hjHokdS-I2-Mhk2",
+                    "mimeType": "application/pdf",
+                    "size": "83948"
+                  },
+                  {
+                    "name": "CC202-ES-2021-2.pdf",
+                    "type": "file",
+                    "id": "1vl7utRgWJP6n24-9DPDzn12VPhBmas2t",
+                    "mimeType": "application/pdf",
+                    "size": "91294"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte_1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1Wbg8wbS7OUoeyiac9tPBp7ecnstF0KIq",
+                    "mimeType": "application/pdf",
+                    "size": "114949"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte_2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1ERFnPu3lnenP5KdYfT2lI4wI6Db3pL41",
+                    "mimeType": "application/pdf",
+                    "size": "216675"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte_1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1nuIDk8uyx6AjJ6VYm5_pqwiK9QZXGRL5",
+                    "mimeType": "application/pdf",
+                    "size": "257305"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte_2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1T4trH7kRtyiMHTZSr3JY3tsei7gf8K1t",
+                    "mimeType": "application/pdf",
+                    "size": "263434"
+                  },
+                  {
+                    "name": "CC202-PC4-Parte_1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1V_s5KWD3Xb_E4L9PXWarqgsh66FPofXb",
+                    "mimeType": "application/pdf",
+                    "size": "173764"
+                  },
+                  {
+                    "name": "CC202-PC4-Parte_2-2021-2.pdf",
+                    "type": "file",
+                    "id": "19Gjf_5k08TIFehcksalOcUkIL-xCCU4f",
+                    "mimeType": "application/pdf",
+                    "size": "576604"
+                  },
+                  {
+                    "name": "SOLUCIONARIOS",
+                    "type": "folder",
+                    "id": "1tg0V1BvNBUbVyAY6OXCZh8VwQYqpOdQ8",
+                    "children": [
+                      {
+                        "name": "CC202-EF-Parte_2-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1V0FdFO-HYuK88I4wF2ZS2JSum7WLifuS",
+                        "mimeType": "application/pdf",
+                        "size": "104347"
+                      },
+                      {
+                        "name": "CC202-EP-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1mTl4GcsL_pyrCvuiQ3VmoDCFcxZbkk8G",
+                        "mimeType": "application/pdf",
+                        "size": "400990"
+                      },
+                      {
+                        "name": "CC202-ES-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1q_I0TbboU3JlSvkm15T12TQQ88NVZ3zu",
+                        "mimeType": "application/pdf",
+                        "size": "877394"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1j_Mhjl3fcs0PwKwxhFOOHL06of-T-LSi",
+                "children": [
+                  {
+                    "name": "CC202-EF-2022-1.pdf",
+                    "type": "file",
+                    "id": "1fbmdg1zHkVLn_tkHYZ280GIGlWqZ-eS-",
+                    "mimeType": "application/pdf",
+                    "size": "105823"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte1-2022-1.pdf",
+                    "type": "file",
+                    "id": "1gdIy7zg026LR_Dfg8gC9PqSO5cKiaLA5",
+                    "mimeType": "application/pdf",
+                    "size": "355997"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte2-2022-1.pdf",
+                    "type": "file",
+                    "id": "1nPD_jqFF27kkSvQEQ96As-VRNh_S_DNk",
+                    "mimeType": "application/pdf",
+                    "size": "218924"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte3-2022-1.pdf",
+                    "type": "file",
+                    "id": "1jztRMHR-mYRv-f92tgvu52wmDhSbB58N",
+                    "mimeType": "application/pdf",
+                    "size": "7473"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte2-2022-1.pdf",
+                    "type": "file",
+                    "id": "16vAg8v1t7_0zxdnzzlZsUW8sH_DuL7He",
+                    "mimeType": "application/pdf",
+                    "size": "40866"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte3-2022-1.pdf",
+                    "type": "file",
+                    "id": "15d5DFPheev-vGY1x1E6LP03VmIgK7gL_",
+                    "mimeType": "application/pdf",
+                    "size": "114431"
+                  },
+                  {
+                    "name": "CC202-PC3-Parte1-2022-1.pdf",
+                    "type": "file",
+                    "id": "1XlThT0jY2b-jJxTUlpPaVOa34K09oYMS",
+                    "mimeType": "application/pdf",
+                    "size": "173312"
+                  },
+                  {
+                    "name": "CC202-PC3-Parte2-2022-1.pdf",
+                    "type": "file",
+                    "id": "1oBnYIdmPOKXA3vdLge7v5arvW7TYzSi7",
+                    "mimeType": "application/pdf",
+                    "size": "73321"
+                  },
+                  {
+                    "name": "CC202-PE-2022-1.pdf",
+                    "type": "file",
+                    "id": "1V8cpe2rubDTKnu_S1Jxx2mZAaZ3tI7k0",
+                    "mimeType": "application/pdf",
+                    "size": "358635"
+                  },
+                  {
+                    "name": "script_bdmarina.txt",
+                    "type": "file",
+                    "id": "1vYmr3Edeq7pVUbDkHZQddqADeGFuhNaZ",
+                    "mimeType": "text/plain",
+                    "size": "2270"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1tV5bF4g6IO1XsjmPf27WH6L2mMywv9o4",
+                "children": [
+                  {
+                    "name": "CC202-PC1-Parte1-2022-2.pdf",
+                    "type": "file",
+                    "id": "1pLumXvvdTu_LYMB1c1ZPkhzF_j0GHZ94",
+                    "mimeType": "application/pdf",
+                    "size": "355997"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1IAkO4IGs0ppmjYJGlB6jdkKwuO3Drihh",
+                    "mimeType": "application/pdf",
+                    "size": "487056"
+                  },
+                  {
+                    "name": "CC202-PC1-Parte3-2022-2.pdf",
+                    "type": "file",
+                    "id": "131IMFeU1QuU7A3Xx_eAugevksyUnIW-G",
+                    "mimeType": "application/pdf",
+                    "size": "767675"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1vTqlgUsZ4Avc8C4jAvLXyZD1mI5QDIeE",
+                    "mimeType": "application/pdf",
+                    "size": "144693"
+                  },
+                  {
+                    "name": "CC202-PC2-Parte3-2022-2.pdf",
+                    "type": "file",
+                    "id": "1O7s9Fj0GXwiWJkJJHkzPxyzkuOxsKtTg",
+                    "mimeType": "application/pdf",
+                    "size": "123174"
+                  },
+                  {
+                    "name": "CC202-PC3-Parte1-2022-2.pdf",
+                    "type": "file",
+                    "id": "1DfA35_0GMUwFDu2IjRtizuVCH5VpLd9l",
+                    "mimeType": "application/pdf",
+                    "size": "771541"
+                  },
+                  {
+                    "name": "CC202-PC3-Parte2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1s6BAmPdQvjN-uUMEy38tr_vVu-ocQcCq",
+                    "mimeType": "application/pdf",
+                    "size": "286333"
+                  },
+                  {
+                    "name": "CC202-PE-2022-2.pdf",
+                    "type": "file",
+                    "id": "1WnfSQEjkxFfldPZ2557axZl84ZIqJz6q",
+                    "mimeType": "application/pdf",
+                    "size": "358499"
+                  },
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "1MO0OjXbdaWAtSY7uey9NbVmN-IErXg0c",
+                    "children": [
+                      {
+                        "name": "CC202-EF-2022-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1hPg8GyGTc7C8ss9DMhvsqEd0YfUbuIAk",
+                        "mimeType": "application/pdf",
+                        "size": "215831"
+                      },
+                      {
+                        "name": "CC202-EF-2022-2.pdf",
+                        "type": "file",
+                        "id": "1zqs3QjOaV9_2o2QZjZy-UParJlvOdd04",
+                        "mimeType": "application/pdf",
+                        "size": "161618"
+                      },
+                      {
+                        "name": "CC202-EP-2022-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1ApGlVSYXoLlcxoe6wRUA3BTsTSp4waLA",
+                        "mimeType": "application/pdf",
+                        "size": "226291"
+                      },
+                      {
+                        "name": "CC202-EP-2022-2.pdf",
+                        "type": "file",
+                        "id": "1VouoTCh4c9z2A12LBLrxlq39nm6MAQne",
+                        "mimeType": "application/pdf",
+                        "size": "323256"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "script_bdmarina.txt",
+                    "type": "file",
+                    "id": "1P_4S1CTJ3pv3CdZ1Fv4jFhTKJ5KZ4pVi",
+                    "mimeType": "text/plain",
+                    "size": "2270"
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "15fcndbrQ6Mb8r2DYRHTUPePTIRuB1vmt",
+                "children": [
+                  {
+                    "name": "CC202-Final-2025-1.pdf",
+                    "type": "file",
+                    "id": "19pbLlgepRry0vbO7Av-CsOtwhv6Bx7sB",
+                    "mimeType": "application/pdf",
+                    "size": "122225"
+                  },
+                  {
+                    "name": "CC202-Parcial-2025-1.pdf",
+                    "type": "file",
+                    "id": "1RsUSb9J48MwAnOzZDQc2w7Dx_NYcR9xe",
+                    "mimeType": "application/pdf",
+                    "size": "481909"
+                  },
+                  {
+                    "name": "CC202-Sustitutorio_-2025-1.pdf",
+                    "type": "file",
+                    "id": "1vUuHuwp5UteolfwlqIq7nJgOXV_l3J1E",
+                    "mimeType": "application/pdf",
+                    "size": "172586"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2026-I",
+                "type": "folder",
+                "id": "1XhY3-bkwE0Oe3usd5QcXJTacQZu7q7vL",
+                "children": [
+                  {
+                    "name": "pc1.p1.jpg",
+                    "type": "file",
+                    "id": "16Om9CQaYWTH_a21cSTaO4roVzQlj5Hu0",
+                    "mimeType": "image/jpeg",
+                    "size": "119349"
+                  },
+                  {
+                    "name": "pc1.p2.jpg",
+                    "type": "file",
+                    "id": "14UTSqp3DDbW5HeCktEYUk3FEhTHDXcLq",
+                    "mimeType": "image/jpeg",
+                    "size": "127613"
+                  },
+                  {
+                    "name": "pc2.p1.jpg",
+                    "type": "file",
+                    "id": "1AERPL5lmVy5HIFW3fdXgl5XggwJa-x1P",
+                    "mimeType": "image/jpeg",
+                    "size": "112006"
+                  },
+                  {
+                    "name": "pc2.p2.jpg",
+                    "type": "file",
+                    "id": "1ZAJTDYsEslPUM2dV0nNIMPsyWckDr3A1",
+                    "mimeType": "image/jpeg",
+                    "size": "98376"
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 42
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "10e_MUF4UHIC3waW7Ke5gmmx-D_yXM3X3",
+            "children": [
+              {
+                "name": "CC202_Base_de_Datos.pdf",
+                "type": "file",
+                "id": "1GbpxfJCCFWrpUARaALN0E94WOVzo1uhU",
+                "mimeType": "application/pdf",
+                "size": "152975"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 110
+      }
+    ],
+    "total_files": 110
+  }
+}

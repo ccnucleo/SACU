@@ -1,0 +1,2537 @@
+{
+  "course_id": "CC221",
+  "course_name": "Arquitectura_de_Computadores",
+  "id": "1xkxjfFpzvpYFLC1K563kQg1LG7ov7mgZ",
+  "scanned_at": "2026-12-19T23:48:43.926159+00:00",
+  "tree": {
+    "name": "Arquitectura_de_Computadores",
+    "type": "folder",
+    "id": "1xkxjfFpzvpYFLC1K563kQg1LG7ov7mgZ",
+    "children": [
+      {
+        "name": "CC221_Arquitectura_de_Computadores",
+        "type": "folder",
+        "id": "1jwWinTrQE5sWQkX0Q87rI2N3zvsSk_Uk",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1K0ivf9qigL8Dq7qL1gLmRvMd8Of_mF9Z",
+            "children": [
+              {
+                "name": "Formato_TRABAJO_DE_INVESTIGACION_1era_Parte.docx",
+                "type": "file",
+                "id": "1nd9zTaQYzdCdC7SxLn9-1WeZAIWACWh5",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "15097"
+              },
+              {
+                "name": "Laboratorios",
+                "type": "folder",
+                "id": "1xrFPePmXUjjdNC2kItFAKxpDcbI1psYD",
+                "children": [
+                  {
+                    "name": "LAB_01",
+                    "type": "folder",
+                    "id": "1_2GowisFXOfaG1xl3Qn2y49bHEnVO4eT",
+                    "children": [
+                      {
+                        "name": "LAB_01_Dirigida.pdf",
+                        "type": "file",
+                        "id": "1AEW0NAyZZN3-B6QPXlHLM40KO4bkalat",
+                        "mimeType": "application/pdf",
+                        "size": "148726"
+                      },
+                      {
+                        "name": "Labo1ParaSimulador",
+                        "type": "folder",
+                        "id": "1TYndJoAKklMYKlJNKJUCUmfqdQFCmXu5",
+                        "children": [
+                          {
+                            "name": "p12.asm",
+                            "type": "file",
+                            "id": "1CQflUjU0jn8Uo-o2EqJx6jzEaIRzMu_m",
+                            "mimeType": "application/octet-stream",
+                            "size": "643"
+                          },
+                          {
+                            "name": "p15.asm",
+                            "type": "file",
+                            "id": "1wrwQrN4RvWqXJ0k0edbFGGcdZ4X3mvma",
+                            "mimeType": "application/octet-stream",
+                            "size": "351"
+                          },
+                          {
+                            "name": "p18.asm",
+                            "type": "file",
+                            "id": "1kmKKBZ8JByizaMmtQNZUFH95QzvI0Sz9",
+                            "mimeType": "application/octet-stream",
+                            "size": "408"
+                          },
+                          {
+                            "name": "p19.asm",
+                            "type": "file",
+                            "id": "1rTgBp5YfBc0805J2rS0FkDWF6jZJXVjw",
+                            "mimeType": "application/octet-stream",
+                            "size": "322"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "194vqvkUoISp1M0nx3TXDbMaH7jlKPSgC",
+                            "mimeType": "application/octet-stream",
+                            "size": "422"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "14wjUNGyxRnztnjYV_Uv8-w2S6jUO6mJi",
+                            "mimeType": "application/octet-stream",
+                            "size": "633"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1lCXhoJwjzPbyMYdHKNEPKnxFAMGjhqtt",
+                            "mimeType": "application/octet-stream",
+                            "size": "5948"
+                          }
+                        ],
+                        "total_files": 7
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "LAB_02",
+                    "type": "folder",
+                    "id": "1spMhWO8HDbh9H0jOM4bcexmMvPix21sN",
+                    "children": [
+                      {
+                        "name": "Calculos_de_K.pdf",
+                        "type": "file",
+                        "id": "1KMhkJnqgigqkEnPR9UYKIMZ6GHcvaIw4",
+                        "mimeType": "application/pdf",
+                        "size": "9151"
+                      },
+                      {
+                        "name": "LAB_02_CLASE",
+                        "type": "folder",
+                        "id": "1rUkyKQwAc0eurmyf_1f6MSISoEgYq761",
+                        "children": [
+                          {
+                            "name": "contador_retroceso_display.asm",
+                            "type": "file",
+                            "id": "10kIPCZam-hbMEMcbd-aqN-pzEw63Z5kw",
+                            "mimeType": "application/octet-stream",
+                            "size": "702"
+                          },
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "1XHU9qxif6D7F-KBSJw2ER1NuHvvkk5Ar",
+                            "mimeType": "application/octet-stream",
+                            "size": "676"
+                          },
+                          {
+                            "name": "p1_usando_subrutina_del_profe.asm",
+                            "type": "file",
+                            "id": "1LdAWJevRexw2Xy_d3jBo566kxggxFyFm",
+                            "mimeType": "application/octet-stream",
+                            "size": "381"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "1smDhNnd8mMKJHeS9ORpvK4iYFwv22EGr",
+                            "mimeType": "application/octet-stream",
+                            "size": "1036"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1x3lKW9Ur9RCMRAEn_Vmmyem2iteiONn2",
+                            "mimeType": "application/octet-stream",
+                            "size": "478"
+                          },
+                          {
+                            "name": "p4_profe.asm",
+                            "type": "file",
+                            "id": "1NqmDRJisrLnH-ud9vuzrNLVvg6qkN7Nk",
+                            "mimeType": "application/octet-stream",
+                            "size": "638"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1jmGN0KQ-UZUPxsIVsAK4kUN3PRdqqzE6",
+                            "mimeType": "application/octet-stream",
+                            "size": "275"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1usDEvphUpSAulN_7uNpJ989OL_8m2pFU",
+                            "mimeType": "application/octet-stream",
+                            "size": "5948"
+                          },
+                          {
+                            "name": "test.asm",
+                            "type": "file",
+                            "id": "1X0sgkzN67KNnjibrAe4FCovx7wQ3d0t1",
+                            "mimeType": "application/octet-stream",
+                            "size": "116"
+                          },
+                          {
+                            "name": "test1.asm",
+                            "type": "file",
+                            "id": "1e0kgR20LdZWcoFQmsWHsuYpnJC2SkOX3",
+                            "mimeType": "application/octet-stream",
+                            "size": "231"
+                          },
+                          {
+                            "name": "test2.asm",
+                            "type": "file",
+                            "id": "10Aio78Wf0JKlsfUAEFaVsz9MGw8rjYNe",
+                            "mimeType": "application/octet-stream",
+                            "size": "381"
+                          }
+                        ],
+                        "total_files": 11
+                      },
+                      {
+                        "name": "LAB_02_Dirigida.pdf",
+                        "type": "file",
+                        "id": "16iVMhqnpRBPeeVWNe_AFIfEszyGNQ0SM",
+                        "mimeType": "application/pdf",
+                        "size": "385477"
+                      },
+                      {
+                        "name": "Lab2DirigidoSimulador",
+                        "type": "folder",
+                        "id": "1BdwxIrfGdBURN7JxoG4TJTeeNhMUk-pT",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "1aAkZq7SXkYrQNTf2bqU8ZaXdhNiZdfaE",
+                            "mimeType": "application/octet-stream",
+                            "size": "572"
+                          },
+                          {
+                            "name": "p11.asm",
+                            "type": "file",
+                            "id": "1JufEmRntxrylo4ZCHcDPH7SBwvONTPBU",
+                            "mimeType": "application/octet-stream",
+                            "size": "1142"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "13GZuC3xy6-7q9R0cRNwaF6Q-CwRpMMcE",
+                            "mimeType": "application/octet-stream",
+                            "size": "785"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1HlwFHbrwN1d0jOFJG7Sx0MavgdSpKTI8",
+                            "mimeType": "application/octet-stream",
+                            "size": "766"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1KxK01OrEUQtlseNdjGAm-12sdrak8OBr",
+                            "mimeType": "application/octet-stream",
+                            "size": "617"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1ehMONun4dhAmUWQsPj_0qTYdP8IyKPbx",
+                            "mimeType": "application/octet-stream",
+                            "size": "390"
+                          },
+                          {
+                            "name": "p7.asm",
+                            "type": "file",
+                            "id": "1Jd9ai7esvuxhyCCi1ecs0iIJ2GTPt2v_",
+                            "mimeType": "application/octet-stream",
+                            "size": "629"
+                          },
+                          {
+                            "name": "p9.asm",
+                            "type": "file",
+                            "id": "13LDH79u2A-LudcQgPiQODewBd8YRlz8I",
+                            "mimeType": "application/octet-stream",
+                            "size": "545"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1MAwwEYm_TM5jxZXmG42b0jDL9vr7OwCw",
+                            "mimeType": "application/octet-stream",
+                            "size": "5966"
+                          }
+                        ],
+                        "total_files": 9
+                      }
+                    ],
+                    "total_files": 22
+                  },
+                  {
+                    "name": "LAB_03",
+                    "type": "folder",
+                    "id": "1kovO7VjQXJgwCqD4QwRa2zjNjueJTnlx",
+                    "children": [
+                      {
+                        "name": "LAB_03_-_CLASE",
+                        "type": "folder",
+                        "id": "1mEXBeEfiBL8MKY9cht0Oum5n0rRkbAlo",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "1vWejF7MSuxnIJnW-flh3L-zmM2x7XG8e",
+                            "mimeType": "application/octet-stream",
+                            "size": "520"
+                          },
+                          {
+                            "name": "p1.dev",
+                            "type": "file",
+                            "id": "1El6luvVSTy431SZWINcWL91pgogf6UTe",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p1.hex",
+                            "type": "file",
+                            "id": "1dQd7GXEzq0mU3nOXHaJk4LMXg2qzUgoM",
+                            "mimeType": "application/octet-stream",
+                            "size": "1398"
+                          },
+                          {
+                            "name": "p1.lst",
+                            "type": "file",
+                            "id": "1gvMNiEdDa4y_Ea4FQCoDX4WOdcGkXqL5",
+                            "mimeType": "application/octet-stream",
+                            "size": "19838"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "17-YywubxetMR3VlMBfkZwxpkl1KY3_5K",
+                            "mimeType": "application/octet-stream",
+                            "size": "3154"
+                          },
+                          {
+                            "name": "p2.dev",
+                            "type": "file",
+                            "id": "1UGsuuzYaaqvqzGg_X_cF-nyfRdXuE3F7",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p2.hex",
+                            "type": "file",
+                            "id": "19Qtbq_ABqtC5IXxVqIJa6fkfW1CeV2KR",
+                            "mimeType": "application/octet-stream",
+                            "size": "2609"
+                          },
+                          {
+                            "name": "p2.lst",
+                            "type": "file",
+                            "id": "1B1eCg4Fs6fEiZX-jwKPfTezWR8A1QLOe",
+                            "mimeType": "application/octet-stream",
+                            "size": "26924"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1ckYH-usibgZYQgwU4LYOTdGh8fZqKaVf",
+                            "mimeType": "application/octet-stream",
+                            "size": "612"
+                          },
+                          {
+                            "name": "p3.dev",
+                            "type": "file",
+                            "id": "1czVvcnVhHVoPibrTjFnHl4mC3WNhd5jz",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p3.hex",
+                            "type": "file",
+                            "id": "15OgUXIIjqHMR-P8mnAiNkbhcFpZFOnOa",
+                            "mimeType": "application/octet-stream",
+                            "size": "1537"
+                          },
+                          {
+                            "name": "p3.lst",
+                            "type": "file",
+                            "id": "1Vn4NbxSXiLNKQOzx60_MKBYAIniwTIRf",
+                            "mimeType": "application/octet-stream",
+                            "size": "20550"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "142kvKf0z_iLqOJbjqob06jsYup-LyVMC",
+                            "mimeType": "application/octet-stream",
+                            "size": "439"
+                          },
+                          {
+                            "name": "p4.dev",
+                            "type": "file",
+                            "id": "1lmENsy59MgaXzqrmUOOExQpDF_q5Kj1G",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p4.hex",
+                            "type": "file",
+                            "id": "1DhqAWVLvfg02JUXtweqg4XxwDQomfnxJ",
+                            "mimeType": "application/octet-stream",
+                            "size": "1337"
+                          },
+                          {
+                            "name": "p4.lst",
+                            "type": "file",
+                            "id": "1LVPyHzcZRZILuXyL03bEC6xaZB2sMcuG",
+                            "mimeType": "application/octet-stream",
+                            "size": "19756"
+                          },
+                          {
+                            "name": "p4v2.asm",
+                            "type": "file",
+                            "id": "1lUTI1S_lYq8Ae8EfAwqB2mcj2BOW7Zhm",
+                            "mimeType": "application/octet-stream",
+                            "size": "637"
+                          },
+                          {
+                            "name": "p4v2.dev",
+                            "type": "file",
+                            "id": "1-3T_aqm6WEiDKutwx0lWYctRrrQ6OQRP",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p4v2.hex",
+                            "type": "file",
+                            "id": "10ZmTHZnBRkEE5pYRRuHZ2Vc4yT8GhUlv",
+                            "mimeType": "application/octet-stream",
+                            "size": "1402"
+                          },
+                          {
+                            "name": "p4v2.lst",
+                            "type": "file",
+                            "id": "1p-AeeWL2glY0YjVYKHXvVXKmTDsiHmGT",
+                            "mimeType": "application/octet-stream",
+                            "size": "20239"
+                          },
+                          {
+                            "name": "p5.asm",
+                            "type": "file",
+                            "id": "1WwFvBzk__xrTzRX86UHLbPXazPvlaIAi",
+                            "mimeType": "application/octet-stream",
+                            "size": "549"
+                          },
+                          {
+                            "name": "p5.dev",
+                            "type": "file",
+                            "id": "1aSHzK8nAYXTeexkosLP1evqBAAHYow19",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p5.hex",
+                            "type": "file",
+                            "id": "1zFbfFMLJujKThZRgycfLKkTn4R1VMYs2",
+                            "mimeType": "application/octet-stream",
+                            "size": "1605"
+                          },
+                          {
+                            "name": "p5.lst",
+                            "type": "file",
+                            "id": "16MHaK7djdBZrF6yI9RmkpAE0GFNCr61r",
+                            "mimeType": "application/octet-stream",
+                            "size": "20566"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1kq6AJANcvjvoC0QK54Fn4NZZemcX_gG0",
+                            "mimeType": "application/octet-stream",
+                            "size": "7213"
+                          },
+                          {
+                            "name": "test.asm",
+                            "type": "file",
+                            "id": "1VD55mloxIduW-21praHHoEKjJ8q2-Bfk",
+                            "mimeType": "application/octet-stream",
+                            "size": "849"
+                          },
+                          {
+                            "name": "test.dev",
+                            "type": "file",
+                            "id": "1mIDWoHSuSpzPFx7MtYnYEJIahw8daays",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "test2.asm",
+                            "type": "file",
+                            "id": "1M79NVebol-pV3p_IzmTjx6qSF8GUzgvP",
+                            "mimeType": "application/octet-stream",
+                            "size": "527"
+                          },
+                          {
+                            "name": "test2.dev",
+                            "type": "file",
+                            "id": "1iQvKL7tQvT6UREG_H4j0XFl5XQ-khmIv",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          }
+                        ],
+                        "total_files": 29
+                      },
+                      {
+                        "name": "LAB_03_Dirigida.pdf",
+                        "type": "file",
+                        "id": "1bzK7XX377YDAVA56D1W25QmNdkxuufSa",
+                        "mimeType": "application/pdf",
+                        "size": "205691"
+                      },
+                      {
+                        "name": "Labo3Dirigido_simulador",
+                        "type": "folder",
+                        "id": "1iH8QepokwvNCAawYtEtjNG3ZpWPnQ6TL",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "1JmHmdqBiVeFNOapBb0L6_1eQgZsqyVMb",
+                            "mimeType": "application/octet-stream",
+                            "size": "894"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "1ZgkaFa_8iMdTwiez8d558oKN3Z9n_hRA",
+                            "mimeType": "application/octet-stream",
+                            "size": "2948"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1z2KJyvZ_vbWo_YswK3iA3-qqy8xTQgsX",
+                            "mimeType": "application/octet-stream",
+                            "size": "973"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1wGixyx_ZXQnkF9-dqIdD00LjB9dchKFn",
+                            "mimeType": "application/octet-stream",
+                            "size": "774"
+                          },
+                          {
+                            "name": "p5.asm",
+                            "type": "file",
+                            "id": "1LEP8T9FiDcn73BkIfgXOy-bfvIRHKcIv",
+                            "mimeType": "application/octet-stream",
+                            "size": "1103"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1MVRAMnwdfzhw6h_5sujsU9pLtVXmy9TV",
+                            "mimeType": "application/octet-stream",
+                            "size": "1367"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1StH8qewI3BOBujxFxElyOuHLVX87XPTp",
+                            "mimeType": "application/octet-stream",
+                            "size": "5982"
+                          }
+                        ],
+                        "total_files": 7
+                      }
+                    ],
+                    "total_files": 37
+                  },
+                  {
+                    "name": "LAB_04",
+                    "type": "folder",
+                    "id": "1eIlPACd_25ShXmojBF8z_w7hVvXyW1OT",
+                    "children": [
+                      {
+                        "name": "LAB_04_-_CLASE",
+                        "type": "folder",
+                        "id": "1Mx3X0BhqNCUOd3QpRbNTUE1QsOL8GFgI",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "15qp5JKBGFOENuWa98GAaEeggjFRgE_ZK",
+                            "mimeType": "application/octet-stream",
+                            "size": "526"
+                          },
+                          {
+                            "name": "p1.dev",
+                            "type": "file",
+                            "id": "1sl6Rfork86K3YgamSd_cmsli0jbmpmTA",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p1.hex",
+                            "type": "file",
+                            "id": "1tiR4Jx6hAXFAmdyZiBYuXYWqhzs4dAhN",
+                            "mimeType": "application/octet-stream",
+                            "size": "2601"
+                          },
+                          {
+                            "name": "p1.lst",
+                            "type": "file",
+                            "id": "1e0_cuFw-uexIy2ZOD2gqnpE4kscQdllU",
+                            "mimeType": "application/octet-stream",
+                            "size": "38728"
+                          },
+                          {
+                            "name": "p1_mejorado.asm",
+                            "type": "file",
+                            "id": "1rFPd4ctymduDUsLKaR28mMkOh-wMCvMG",
+                            "mimeType": "application/octet-stream",
+                            "size": "825"
+                          },
+                          {
+                            "name": "p1_mejorado.dev",
+                            "type": "file",
+                            "id": "11wE3fWob_B7mxk28hBzj-XMOki5l40A8",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p1_mejorado.hex",
+                            "type": "file",
+                            "id": "1rnAIbtS1GMp_7vs5wMY4WVpAEPGH34iE",
+                            "mimeType": "application/octet-stream",
+                            "size": "2748"
+                          },
+                          {
+                            "name": "p1_mejorado.lst",
+                            "type": "file",
+                            "id": "1veWhFFdRZ4XRAt_viqFKBKJbbfA9OPvu",
+                            "mimeType": "application/octet-stream",
+                            "size": "39661"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "1EjhrbiAUEjudhzKmeLLMGGD53fy1eb01",
+                            "mimeType": "application/octet-stream",
+                            "size": "580"
+                          },
+                          {
+                            "name": "p2.dev",
+                            "type": "file",
+                            "id": "1N8lg1clLi0aLwBPuGcTKgJvNyyrapKn8",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p2.hex",
+                            "type": "file",
+                            "id": "1eMYhHsEVb5KqOGjm6FlSJ0hy9ZI3P9M2",
+                            "mimeType": "application/octet-stream",
+                            "size": "2441"
+                          },
+                          {
+                            "name": "p2.lst",
+                            "type": "file",
+                            "id": "1xKFcCNFb5S4XL8IKJBSKHs_PTF-Vu1uP",
+                            "mimeType": "application/octet-stream",
+                            "size": "38950"
+                          },
+                          {
+                            "name": "p2_mejorado.asm",
+                            "type": "file",
+                            "id": "1EDYugN6nL3qVaysqm9YQ_aKLPtzgVuAg",
+                            "mimeType": "application/octet-stream",
+                            "size": "543"
+                          },
+                          {
+                            "name": "p2_mejorado.dev",
+                            "type": "file",
+                            "id": "1VQDSxIsHkREehqMHqG8Q3aJwFWYNq1jZ",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1EE0t6r_sDRsHJ_GXAaKiguMSs3Fdi8rx",
+                            "mimeType": "application/octet-stream",
+                            "size": "693"
+                          },
+                          {
+                            "name": "p3.dev",
+                            "type": "file",
+                            "id": "1W4XPtmPTJ3C2o494olIyxYLkXi5T2vMC",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p3.hex",
+                            "type": "file",
+                            "id": "1IFoutL3N64Ofv0ba867pWCPu73qkEs_q",
+                            "mimeType": "application/octet-stream",
+                            "size": "2519"
+                          },
+                          {
+                            "name": "p3.lst",
+                            "type": "file",
+                            "id": "1NIhpgFXJ-np0hchvXrQfirlGBZlVCGVJ",
+                            "mimeType": "application/octet-stream",
+                            "size": "39453"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1WJSO6D9Y6jesMw4PRQuAQaZxkYmseLAp",
+                            "mimeType": "application/octet-stream",
+                            "size": "763"
+                          },
+                          {
+                            "name": "p4.dev",
+                            "type": "file",
+                            "id": "1Fe9wleOixiJuujyQLlM2JFHHKxAmPaks",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p4.hex",
+                            "type": "file",
+                            "id": "1DtdtAQNhfqkV9DVctF0rD2okaCT5UDne",
+                            "mimeType": "application/octet-stream",
+                            "size": "2599"
+                          },
+                          {
+                            "name": "p4.lst",
+                            "type": "file",
+                            "id": "1d0yLFscl46JW2pCgNU8bCOy2qT4EmLNY",
+                            "mimeType": "application/octet-stream",
+                            "size": "39701"
+                          },
+                          {
+                            "name": "p5.asm",
+                            "type": "file",
+                            "id": "1zTzF2eVtzEtgg4MFIBh9Xrd1wjHF6nvo",
+                            "mimeType": "application/octet-stream",
+                            "size": "512"
+                          },
+                          {
+                            "name": "p5.dev",
+                            "type": "file",
+                            "id": "1ad-p23NXFGuTTrERdihJgAS6W8-iMEyw",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p5.hex",
+                            "type": "file",
+                            "id": "1bM7bQBjPJCFI7QqWzSpFet915Kwn2eyu",
+                            "mimeType": "application/octet-stream",
+                            "size": "2468"
+                          },
+                          {
+                            "name": "p5.lst",
+                            "type": "file",
+                            "id": "1PkLOwFocUCfayXYrZAGKPgQ-mE9B0KzZ",
+                            "mimeType": "application/octet-stream",
+                            "size": "38952"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1mDrKbC61oB6wzhBdwpb4pvzjgquQ2lni",
+                            "mimeType": "application/octet-stream",
+                            "size": "1779"
+                          },
+                          {
+                            "name": "p6.dev",
+                            "type": "file",
+                            "id": "1tz0zd7_xr8qqWJr7XMvTRA7a7NXhShkI",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p6.hex",
+                            "type": "file",
+                            "id": "1J-M0Rhl7G1dlZDcGjmqXXBxaKukaVaQ8",
+                            "mimeType": "application/octet-stream",
+                            "size": "2644"
+                          },
+                          {
+                            "name": "p6.lst",
+                            "type": "file",
+                            "id": "1HstBhL4WR2xGYUghJUDt7LTJy1XyRdC9",
+                            "mimeType": "application/octet-stream",
+                            "size": "40875"
+                          },
+                          {
+                            "name": "p8.asm",
+                            "type": "file",
+                            "id": "1dHrwneJ-dsfcoaNK0ITcPs2G4HY9beVY",
+                            "mimeType": "application/octet-stream",
+                            "size": "354"
+                          },
+                          {
+                            "name": "p8.dev",
+                            "type": "file",
+                            "id": "1BFRIXb46xf8__vdJfklVTJOTA7O2Ihk6",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "p8.hex",
+                            "type": "file",
+                            "id": "1WwLlr6ZDmsy727DBu3MmBWCgANMzVx5d",
+                            "mimeType": "application/octet-stream",
+                            "size": "2472"
+                          },
+                          {
+                            "name": "p8.lst",
+                            "type": "file",
+                            "id": "152Fss_IZm1EpCxIYMhpQwUwx9DEIM26I",
+                            "mimeType": "application/octet-stream",
+                            "size": "38699"
+                          },
+                          {
+                            "name": "subrutinas_LCD_P1.inc",
+                            "type": "file",
+                            "id": "1TCtrzrX7Rhe-ZNJEr_HU3fa2VoOrY6VH",
+                            "mimeType": "application/octet-stream",
+                            "size": "10351"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1rES7yHHudrK5jdOJJrgoJYngLGrdqYno",
+                            "mimeType": "application/octet-stream",
+                            "size": "7323"
+                          },
+                          {
+                            "name": "test.asm",
+                            "type": "file",
+                            "id": "1Yr2Xsu3VjztZDvjhXYln86HgPUj7JIUB",
+                            "mimeType": "application/octet-stream",
+                            "size": "798"
+                          },
+                          {
+                            "name": "test.dev",
+                            "type": "file",
+                            "id": "1n_MRnLT--biBHkv413aS3fmK-2JPuW_T",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "test.hex",
+                            "type": "file",
+                            "id": "1J13TSs-Kys0HPUfIpcUi769J00nJF6-9",
+                            "mimeType": "application/octet-stream",
+                            "size": "2758"
+                          },
+                          {
+                            "name": "test.lst",
+                            "type": "file",
+                            "id": "1CJUsDtnNlyx5Y62gVM4uyJF7EuZYhegd",
+                            "mimeType": "application/octet-stream",
+                            "size": "40002"
+                          }
+                        ],
+                        "total_files": 40
+                      },
+                      {
+                        "name": "LAB_04_Dirigida.pdf",
+                        "type": "file",
+                        "id": "1TQvlxaKbXz7x1zwaHltV1wxmegR4Ry5K",
+                        "mimeType": "application/pdf",
+                        "size": "81678"
+                      },
+                      {
+                        "name": "SolucionLabo4Dirigido",
+                        "type": "folder",
+                        "id": "1gMPAGVV4aPQ4fieaMRu-5cEoS6ueBelK",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "16FAnqEGt-XZmmTj-_5jANBP7YbAAslid",
+                            "mimeType": "application/octet-stream",
+                            "size": "596"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "1kxF8SoCfeyjRivKY5LjNmf7ueTsemUO1",
+                            "mimeType": "application/octet-stream",
+                            "size": "684"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1fml-ZBnzfOjSC9HfDK8o5N6_3hLuC-LX",
+                            "mimeType": "application/octet-stream",
+                            "size": "802"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1gGKnooRbKlIN7kNxKtBoFI5UNPqVfD66",
+                            "mimeType": "application/octet-stream",
+                            "size": "839"
+                          },
+                          {
+                            "name": "p5.asm",
+                            "type": "file",
+                            "id": "1RuVAszDby5cnjtRP0DhxEIgjTfg-AOrz",
+                            "mimeType": "application/octet-stream",
+                            "size": "607"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1EvXlPOMn4XEODWj3kB5e-33ivim4Gh-C",
+                            "mimeType": "application/octet-stream",
+                            "size": "1347"
+                          },
+                          {
+                            "name": "p7.asm",
+                            "type": "file",
+                            "id": "1p2jaoS7XsrCF-MLL1OP2Plzf-Vpx2uAZ",
+                            "mimeType": "application/octet-stream",
+                            "size": "1126"
+                          },
+                          {
+                            "name": "p8.asm",
+                            "type": "file",
+                            "id": "1-oeOnUB96jr3DyMerfN_Anr5b47WYiHA",
+                            "mimeType": "application/octet-stream",
+                            "size": "519"
+                          },
+                          {
+                            "name": "p9.asm",
+                            "type": "file",
+                            "id": "1BC-_mRo09nzExh6it0tiwNFzMdeKRKNL",
+                            "mimeType": "application/octet-stream",
+                            "size": "1016"
+                          },
+                          {
+                            "name": "subrutinas_LCD_Sim.inc",
+                            "type": "file",
+                            "id": "1zsg2-Ipgj1jcyLLAOu1q00PJxWoVqSkp",
+                            "mimeType": "application/octet-stream",
+                            "size": "11874"
+                          },
+                          {
+                            "name": "subrutinasDeUsoFreq.inc",
+                            "type": "file",
+                            "id": "1WOCvsECcoept_V3gyCnyeNr7S5qYeSHR",
+                            "mimeType": "application/octet-stream",
+                            "size": "7088"
+                          }
+                        ],
+                        "total_files": 11
+                      },
+                      {
+                        "name": "subrutinas_LCD_P1.inc",
+                        "type": "file",
+                        "id": "1yMnlNboILqF9uuqLAhxhxjSDxkRMwOa1",
+                        "mimeType": "application/octet-stream",
+                        "size": "10351"
+                      },
+                      {
+                        "name": "subrutinas_LCD_P2.inc",
+                        "type": "file",
+                        "id": "1Qv9Fw5c2Dj8z7OvgebMN6qa2bNo5o1vQ",
+                        "mimeType": "application/octet-stream",
+                        "size": "11294"
+                      },
+                      {
+                        "name": "subrutinas_LCD_Sim.inc",
+                        "type": "file",
+                        "id": "1kLPYsDxuoAOkNJbZHksxcr_CSFZZG7ob",
+                        "mimeType": "application/octet-stream",
+                        "size": "11874"
+                      },
+                      {
+                        "name": "subrutinasDeUsoFreq.inc",
+                        "type": "file",
+                        "id": "13cE-jkfKKSK-FeOxlCrRqmXRW97W6B1-",
+                        "mimeType": "application/octet-stream",
+                        "size": "7323"
+                      },
+                      {
+                        "name": "variosMensajes.asm",
+                        "type": "file",
+                        "id": "1HNlueXxLMJ7wXdckGaUFGPJxI0MNY4rB",
+                        "mimeType": "application/octet-stream",
+                        "size": "1471"
+                      }
+                    ],
+                    "total_files": 57
+                  },
+                  {
+                    "name": "LAB_05",
+                    "type": "folder",
+                    "id": "1Nxy-cAtIwGDGdRRLcc_QVjLuvqM7sbl6",
+                    "children": [
+                      {
+                        "name": "LAB_05_Dirigido.pdf",
+                        "type": "file",
+                        "id": "1JG2TbRs74V_68tPc6C8GtC8LjePgt1ko",
+                        "mimeType": "application/pdf",
+                        "size": "370897"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "LAB_06",
+                    "type": "folder",
+                    "id": "1w_SThfBZWl8cWWS5CtBtU9O5Wc5cdBOL",
+                    "children": [
+                      {
+                        "name": "LAB_06_-_CLASE",
+                        "type": "folder",
+                        "id": "1FXMA086wi-akfR4h_aaKGZj7vcMzMFQv",
+                        "children": [
+                          {
+                            "name": "p1.asm",
+                            "type": "file",
+                            "id": "1HnV7HLOFhJOwKokwNsg6pSwknrRq4_ud",
+                            "mimeType": "application/octet-stream",
+                            "size": "509"
+                          },
+                          {
+                            "name": "p2.asm",
+                            "type": "file",
+                            "id": "1egJna2ITg69tKP65oVv243E18piBOgvq",
+                            "mimeType": "application/octet-stream",
+                            "size": "958"
+                          },
+                          {
+                            "name": "p3.asm",
+                            "type": "file",
+                            "id": "1_L5zCat1ceVMgEYXhGqMt8HHmJdyL1Tq",
+                            "mimeType": "application/octet-stream",
+                            "size": "279"
+                          },
+                          {
+                            "name": "p4.asm",
+                            "type": "file",
+                            "id": "1ZJ0RSB848-aY8yyP69Qtw1dzwyidNt2D",
+                            "mimeType": "application/octet-stream",
+                            "size": "289"
+                          },
+                          {
+                            "name": "p5.asm",
+                            "type": "file",
+                            "id": "1Z_-NEOqXwf7ehocm4bhpfCgkpUTSifiF",
+                            "mimeType": "application/octet-stream",
+                            "size": "493"
+                          },
+                          {
+                            "name": "p6.asm",
+                            "type": "file",
+                            "id": "1GOzrKyCrxcR7yfLgR9lb2vH4OxrF7B7E",
+                            "mimeType": "application/octet-stream",
+                            "size": "602"
+                          },
+                          {
+                            "name": "p7.asm",
+                            "type": "file",
+                            "id": "1zxV_uq16EP4s1ZTh4o3C2yaRpP4TUZla",
+                            "mimeType": "application/octet-stream",
+                            "size": "545"
+                          },
+                          {
+                            "name": "p8.asm",
+                            "type": "file",
+                            "id": "1nkM1jty_JN6B546m7HZd3kyU20iK83Fx",
+                            "mimeType": "application/octet-stream",
+                            "size": "639"
+                          },
+                          {
+                            "name": "pruebas.asm",
+                            "type": "file",
+                            "id": "1EiDSUtfNrt6p9zMGGA78Aj3qkz0pqObV",
+                            "mimeType": "application/octet-stream",
+                            "size": "68"
+                          }
+                        ],
+                        "total_files": 9
+                      },
+                      {
+                        "name": "LAB_06_Dirigido.pdf",
+                        "type": "file",
+                        "id": "1dGAnjWzybOnznymTL5SXb97Zo10FQrkU",
+                        "mimeType": "application/pdf",
+                        "size": "384723"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "LAB_07",
+                    "type": "folder",
+                    "id": "1QZ2J-keivs9m6-CJR30zptsRuY8bXRsK",
+                    "children": [
+                      {
+                        "name": "LAB_07_Dirigido.pdf",
+                        "type": "file",
+                        "id": "1ZHcFEeF2Fzn7ezSSgu7IJXyzB_Dz1Ank",
+                        "mimeType": "application/pdf",
+                        "size": "245191"
+                      },
+                      {
+                        "name": "p1.asm",
+                        "type": "file",
+                        "id": "1eSW7G4KRu9wvfgF28TV8oT6YsGhXKG8h",
+                        "mimeType": "application/octet-stream",
+                        "size": "382"
+                      },
+                      {
+                        "name": "p2.asm",
+                        "type": "file",
+                        "id": "1vhv3rdWHhMHbPJ7sUP6sZx3GtClXxX9p",
+                        "mimeType": "application/octet-stream",
+                        "size": "499"
+                      },
+                      {
+                        "name": "p3.asm",
+                        "type": "file",
+                        "id": "1vxFZRXMidesgSjAv1r7F5idG2E-Ohrpj",
+                        "mimeType": "application/octet-stream",
+                        "size": "382"
+                      },
+                      {
+                        "name": "p4.asm",
+                        "type": "file",
+                        "id": "1OOqhKwYBOePn6mAfQGSZwAYNlYOx1y3Q",
+                        "mimeType": "application/octet-stream",
+                        "size": "448"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 140
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1RuoIod8JdLmsfqLyiqNvJBfD6C6aGgHI",
+                "children": [
+                  {
+                    "name": "Programando_el_Microcontrolador_8051_en_el_simulador_EDSIM51_y_el_Módulo_TMC51_-_Cesar_Martin_Cruz_Salzar.gdoc",
+                    "type": "file",
+                    "id": "1X7R86KmtDNWlFDVKfHdXp1w4Ufl0xrmW",
+                    "mimeType": "application/octet-stream",
+                    "size": "270"
+                  },
+                  {
+                    "name": "Programando_el_Microcontrolador_8051_en_el_simulador_EDSIM51_y_el_Módulo_TMC51_-_Cesar_Martin_Cruz_Salzar.pdf",
+                    "type": "file",
+                    "id": "1u9ZYPkrYzifkf42abN9FAGGw6rk7VxXU",
+                    "mimeType": "application/pdf",
+                    "size": "2844892"
+                  },
+                  {
+                    "name": "The_8051_Microcontroller_and_Embedded_Systems.pdf",
+                    "type": "file",
+                    "id": "1qQxAAhdsjcMDuq3-6DXcVan8ihxAwpZP",
+                    "mimeType": "application/pdf",
+                    "size": "3621727"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Placa_TMC51_(Software)",
+                "type": "folder",
+                "id": "1-ZCh8OhF1adk-kqYFtPaIT_P0-er7YKo",
+                "children": [
+                  {
+                    "name": "driver_232",
+                    "type": "folder",
+                    "id": "1IUMhybWvI8hg9_EkcdnJkdh0FEG1Yinw",
+                    "children": [
+                      {
+                        "name": "PL2303_Prolific_DriverInstaller_v1210.exe",
+                        "type": "file",
+                        "id": "1heloySPeByTv-bYesRQDAuH-4PM11ucE",
+                        "mimeType": "application/x-dosexec",
+                        "size": "3172060"
+                      },
+                      {
+                        "name": "releasenote.txt",
+                        "type": "file",
+                        "id": "1Qpnq9x7VVoyPNx3tHzvyjBhQEYat5222",
+                        "mimeType": "text/plain",
+                        "size": "1530"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Drivers_FTDI_2",
+                    "type": "folder",
+                    "id": "1PTPxsZuxxXZnSiPZvcoGwo5bKXfnNlyY",
+                    "children": [
+                      {
+                        "name": "CDM20814_WHQL_Certified.zip",
+                        "type": "file",
+                        "id": "1UUO7KoI63w3JlKrUkzui7AjVhaEIAM6r",
+                        "mimeType": "application/zip",
+                        "size": "1256512"
+                      },
+                      {
+                        "name": "driver_version_0814",
+                        "type": "folder",
+                        "id": "1vt8EBpAB2rBvjJryOx1HhWATHKC4mgir",
+                        "children": [
+                          {
+                            "name": "amd64",
+                            "type": "folder",
+                            "id": "1jna9w3dWLIbVgLfind6ZursJm8z3lUN0",
+                            "children": [
+                              {
+                                "name": "ftbusui.dll",
+                                "type": "file",
+                                "id": "1uqrx5qWiYwIZdsi2cGS4Whfqfq_mL45_",
+                                "mimeType": "application/x-dosexec",
+                                "size": "108936"
+                              },
+                              {
+                                "name": "ftcserco.dll",
+                                "type": "file",
+                                "id": "1tCqE8d9iP-YNv7l9Xtm9aNZqbUiWDi1S",
+                                "mimeType": "application/x-dosexec",
+                                "size": "65416"
+                              },
+                              {
+                                "name": "ftd2xx.lib",
+                                "type": "file",
+                                "id": "1PuPlSlq49Uwo9oJL8_f2G4XK_w98IURE",
+                                "mimeType": "application/octet-stream",
+                                "size": "18248"
+                              },
+                              {
+                                "name": "ftd2xx64.dll",
+                                "type": "file",
+                                "id": "1ILzSI8zxsglmYKBAp3DZYhxcpvuB3C5y",
+                                "mimeType": "application/x-dosexec",
+                                "size": "237960"
+                              },
+                              {
+                                "name": "ftdibus.sys",
+                                "type": "file",
+                                "id": "1KBC2unRgpfQwLN1lfqrtH4GlkZ5rfIlL",
+                                "mimeType": "application/x-dosexec",
+                                "size": "74376"
+                              },
+                              {
+                                "name": "ftlang.dll",
+                                "type": "file",
+                                "id": "1sBPkslpEEvYpdw7l-B5NLYQnQU9yfOTj",
+                                "mimeType": "application/x-dosexec",
+                                "size": "214920"
+                              },
+                              {
+                                "name": "ftser2k.sys",
+                                "type": "file",
+                                "id": "1zK-FqPTaSlao7tx8jubjBFSk8Y-dqpM1",
+                                "mimeType": "application/x-dosexec",
+                                "size": "85384"
+                              },
+                              {
+                                "name": "ftserui2.dll",
+                                "type": "file",
+                                "id": "1YT1Ms0nfZ6h4YenI1osMXHgc-UenIsTn",
+                                "mimeType": "application/x-dosexec",
+                                "size": "55176"
+                              }
+                            ],
+                            "total_files": 8
+                          },
+                          {
+                            "name": "ftd2xx.h",
+                            "type": "file",
+                            "id": "1xnzpn-ByGUXXD_9PE3nbS7qYYa3XOAvi",
+                            "mimeType": "text/x-chdr",
+                            "size": "27161"
+                          },
+                          {
+                            "name": "ftdibus.cat",
+                            "type": "file",
+                            "id": "1YT1plXR31CR6mqTzhW7W-lRf8clFOcNR",
+                            "mimeType": "application/vnd.ms-pki.seccat",
+                            "size": "12114"
+                          },
+                          {
+                            "name": "ftdibus.inf",
+                            "type": "file",
+                            "id": "18Qlisayu51VS0PaKoFCkDtLaSnw_9jIF",
+                            "mimeType": "application/octet-stream",
+                            "size": "5477"
+                          },
+                          {
+                            "name": "ftdiport.cat",
+                            "type": "file",
+                            "id": "12QVMFeBHRHtUwNaBnWUdD9iThYp-A_8E",
+                            "mimeType": "application/vnd.ms-pki.seccat",
+                            "size": "11210"
+                          },
+                          {
+                            "name": "ftdiport.inf",
+                            "type": "file",
+                            "id": "1daCI7T-0U-YcQmi6vG57MR_e3whXSh5q",
+                            "mimeType": "application/octet-stream",
+                            "size": "5382"
+                          },
+                          {
+                            "name": "i386",
+                            "type": "folder",
+                            "id": "1vsi91Dnp1wIJ5s40eNy8vgTiMenjHaoG",
+                            "children": [
+                              {
+                                "name": "ftbusui.dll",
+                                "type": "file",
+                                "id": "1D2EsGYl8bU5fyHbw9u9_G3_lnfwXlkEq",
+                                "mimeType": "application/x-dosexec",
+                                "size": "105352"
+                              },
+                              {
+                                "name": "ftcserco.dll",
+                                "type": "file",
+                                "id": "1MXriwPOOVZCtoIrQlUvx_I52yvW9e0Fu",
+                                "mimeType": "application/x-dosexec",
+                                "size": "69000"
+                              },
+                              {
+                                "name": "ftd2xx.dll",
+                                "type": "file",
+                                "id": "13kLClYZHWp_FE8p76Ax_3ycBStc-UCDV",
+                                "mimeType": "application/x-dosexec",
+                                "size": "203144"
+                              },
+                              {
+                                "name": "ftd2xx.lib",
+                                "type": "file",
+                                "id": "1rQQek5fxzoVGoCrpB3Pw_2K2YvXk7RcN",
+                                "mimeType": "application/octet-stream",
+                                "size": "19966"
+                              },
+                              {
+                                "name": "ftdibus.sys",
+                                "type": "file",
+                                "id": "1UpEDAX1RDETbDteX2xlJlqwdRmYldwUt",
+                                "mimeType": "application/x-dosexec",
+                                "size": "61704"
+                              },
+                              {
+                                "name": "ftlang.dll",
+                                "type": "file",
+                                "id": "1napIYjHHNprstB3D1hkYFLRo1foj00XW",
+                                "mimeType": "application/x-dosexec",
+                                "size": "201096"
+                              },
+                              {
+                                "name": "ftser2k.sys",
+                                "type": "file",
+                                "id": "1UMGuZWpoIeYOFKM8T6iqS2e1WONcAp71",
+                                "mimeType": "application/x-dosexec",
+                                "size": "73096"
+                              },
+                              {
+                                "name": "ftserui2.dll",
+                                "type": "file",
+                                "id": "1qia-uCfcTjciG37-W5I-jGfIxG-lNDR3",
+                                "mimeType": "application/x-dosexec",
+                                "size": "52616"
+                              }
+                            ],
+                            "total_files": 8
+                          },
+                          {
+                            "name": "LogoVerificationReport.pdf",
+                            "type": "file",
+                            "id": "1ew6vZOQzaszxI_Rr6oug92M9KJju0Iih",
+                            "mimeType": "application/pdf",
+                            "size": "42808"
+                          },
+                          {
+                            "name": "Static",
+                            "type": "folder",
+                            "id": "1FjZDcbc113pNW1Ea6lHCIy6oH6dBAhbG",
+                            "children": [
+                              {
+                                "name": "amd64",
+                                "type": "folder",
+                                "id": "1Ys1CoQ9m7Fjewia0mPYrNC4UTb4MKxfD",
+                                "children": [
+                                  {
+                                    "name": "ftd2xx.lib",
+                                    "type": "file",
+                                    "id": "1-frqOCYM_OAdNfG1SSk9ioPSsJtaKBX9",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "850102"
+                                  }
+                                ],
+                                "total_files": 1
+                              },
+                              {
+                                "name": "i386",
+                                "type": "folder",
+                                "id": "103CPS1hTl2YyBqA29xEDzUXqBIMD3Bh_",
+                                "children": [
+                                  {
+                                    "name": "ftd2xx.lib",
+                                    "type": "file",
+                                    "id": "1_tFYfgCzXonm8JXOWRnS74l97ZlE6m0T",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "763418"
+                                  }
+                                ],
+                                "total_files": 1
+                              }
+                            ],
+                            "total_files": 2
+                          }
+                        ],
+                        "total_files": 24
+                      }
+                    ],
+                    "total_files": 25
+                  },
+                  {
+                    "name": "Editor",
+                    "type": "folder",
+                    "id": "1b5YUxRHiQOrLseO66lGglZhkW7iZiDDt",
+                    "children": [
+                      {
+                        "name": "midepack02518.exe",
+                        "type": "file",
+                        "id": "17q7u82_pSVJhq-A2JwwwvvUhjngY21Hb",
+                        "mimeType": "application/x-dosexec",
+                        "size": "4116849"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "hyperterminal",
+                    "type": "folder",
+                    "id": "1PLNvW4P6iKQG1rXT7ljUt9pyK14ByOS0",
+                    "children": [
+                      {
+                        "name": "hticons.dll",
+                        "type": "file",
+                        "id": "1JCnLVFJIvTosoPO_3-909BZJsJDrqx3R",
+                        "mimeType": "application/x-dosexec",
+                        "size": "44544"
+                      },
+                      {
+                        "name": "htrn_jis.dll",
+                        "type": "file",
+                        "id": "1IuPNFAUovcgFzEQdOmbqKbHuUVQ9zjGo",
+                        "mimeType": "application/x-dosexec",
+                        "size": "13312"
+                      },
+                      {
+                        "name": "hypertrm.dll",
+                        "type": "file",
+                        "id": "15xWel0cl8BxkGJQeQXhCSt-I0SNHL7TW",
+                        "mimeType": "application/x-dosexec",
+                        "size": "353280"
+                      },
+                      {
+                        "name": "hypertrm.exe",
+                        "type": "file",
+                        "id": "19kDHxQRZoTc8m_ArOm-R7ATsz8hwqATE",
+                        "mimeType": "application/x-dosexec",
+                        "size": "28160"
+                      },
+                      {
+                        "name": "TMC51.ht",
+                        "type": "file",
+                        "id": "1-8CWOcB32SF2-mev4L4aE9mngMyzO-aZ",
+                        "mimeType": "application/octet-stream",
+                        "size": "43197"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "LedParpadeante.asm",
+                    "type": "file",
+                    "id": "15k3HqL65DfStuvCCsbW1lLT2Mx_tpgMB",
+                    "mimeType": "application/octet-stream",
+                    "size": "164"
+                  },
+                  {
+                    "name": "LedParpadeante.dev",
+                    "type": "file",
+                    "id": "1Kq4ly3_OUnfBcDi10jzFMDWY7eyJfyja",
+                    "mimeType": "application/octet-stream",
+                    "size": "6"
+                  },
+                  {
+                    "name": "LedParpadeante.hex",
+                    "type": "file",
+                    "id": "1zLw1W22Lda4wutTqGAhpNDgo4Gb-vnbn",
+                    "mimeType": "application/octet-stream",
+                    "size": "81"
+                  },
+                  {
+                    "name": "LedParpadeante.lst",
+                    "type": "file",
+                    "id": "1nGcHHqTI-NbM5h5fSzD9hRsH8d2LX7t8",
+                    "mimeType": "application/octet-stream",
+                    "size": "3354"
+                  }
+                ],
+                "total_files": 37
+              },
+              {
+                "name": "Sesiones",
+                "type": "folder",
+                "id": "1jLeIrQkL94mZNKcttjceS10ITetdecjh",
+                "children": [
+                  {
+                    "name": "Sesion_1.1_Historia_y_Tecnologia_De_Computadores.pdf",
+                    "type": "file",
+                    "id": "1D4fDsXW7zAGAVqOK02ttbF6G6uofj66j",
+                    "mimeType": "application/pdf",
+                    "size": "2506854"
+                  },
+                  {
+                    "name": "Sesion_1.2_Microcontrolador8051.pdf",
+                    "type": "file",
+                    "id": "1o1ZJffcYaIdmi4ObxfGZyhN_skaaNFOf",
+                    "mimeType": "application/pdf",
+                    "size": "1703829"
+                  },
+                  {
+                    "name": "Sesion_15_Seguridad_Informática.pdf",
+                    "type": "file",
+                    "id": "1BAKVtAM3yckxvxV6-aUl_bp1zngbcT08",
+                    "mimeType": "application/pdf",
+                    "size": "216236"
+                  },
+                  {
+                    "name": "Sesion_2.1_PuertoSerie.pdf",
+                    "type": "file",
+                    "id": "1EAOjvVBIjl8NqcMaqzcQbHGt_nYHQw7C",
+                    "mimeType": "application/pdf",
+                    "size": "503616"
+                  },
+                  {
+                    "name": "Sesion_2.2_Timers-Contadores.pdf",
+                    "type": "file",
+                    "id": "1FUQphpzhxPK3QcjMI4DfBIDOObwlF6ki",
+                    "mimeType": "application/pdf",
+                    "size": "282870"
+                  },
+                  {
+                    "name": "Sesión_10_Programación_en_MIPS.pdf",
+                    "type": "file",
+                    "id": "1_BQRIYRWk1tf9KSo_KqXS1PpTyxF2TTm",
+                    "mimeType": "application/pdf",
+                    "size": "893023"
+                  },
+                  {
+                    "name": "Sesión_11_Instrucciones_Punto_Flotante_en_MIPS.pdf",
+                    "type": "file",
+                    "id": "1SmD1Mp239IrpyUlK8IxcsekHFQAm_1vJ",
+                    "mimeType": "application/pdf",
+                    "size": "525007"
+                  },
+                  {
+                    "name": "Sesión_12_La_Memoria.pdf",
+                    "type": "file",
+                    "id": "1lm-w6sm7rOoKxlnwrPaT_dtGj7Nr5Qkh",
+                    "mimeType": "application/pdf",
+                    "size": "2686584"
+                  },
+                  {
+                    "name": "Sesión_13_Almacenamiento_y_otros_temas_de_E-S.pdf",
+                    "type": "file",
+                    "id": "1n_2LMuDb20NFcterLw8WjLLxqx8XrB0J",
+                    "mimeType": "application/pdf",
+                    "size": "1561969"
+                  },
+                  {
+                    "name": "Sesión_14_Multinúcleos,_Multiprocesadores_y_Clústeres.pdf",
+                    "type": "file",
+                    "id": "1q60KZ6j_ruGBJp65jZyaJIDc7GpJqWx6",
+                    "mimeType": "application/pdf",
+                    "size": "1237544"
+                  },
+                  {
+                    "name": "Sesión_3_Interrupciones_en_el_8051.pdf",
+                    "type": "file",
+                    "id": "1-784UX19wURe4f-yLM10-mPnIZhikgSN",
+                    "mimeType": "application/pdf",
+                    "size": "508058"
+                  },
+                  {
+                    "name": "Sesión_4.1_Convertidor_Analogico_Digital_del_Simulador_Edsim51.pdf",
+                    "type": "file",
+                    "id": "1ZTtIN2Xi4k4ysqpnZcr4NIZ1hqE4GS02",
+                    "mimeType": "application/pdf",
+                    "size": "255763"
+                  },
+                  {
+                    "name": "Sesión_4.2_Convertidor_Análogo-Digital_con_el_8051.pdf",
+                    "type": "file",
+                    "id": "1eEMqIBhNdS8_NfgX6s0lMIuhKhVsfKd1",
+                    "mimeType": "application/pdf",
+                    "size": "313936"
+                  },
+                  {
+                    "name": "Sesión_5_Display_LCD.pdf",
+                    "type": "file",
+                    "id": "1MKDp6ADgBFvsEPBJrpG8HELrvMfVjM6I",
+                    "mimeType": "application/pdf",
+                    "size": "925719"
+                  },
+                  {
+                    "name": "Sesión_6_Introd._al_MSP430_de_Texas_Instruments.pdf",
+                    "type": "file",
+                    "id": "1C_4yUoiWDuxWLO9txBygmNPNJOvUnOJY",
+                    "mimeType": "application/pdf",
+                    "size": "1783164"
+                  },
+                  {
+                    "name": "Sesión_9.1_El_Procesador.pdf",
+                    "type": "file",
+                    "id": "19czCLwgVhbZHt29AeacmOjhsuhoEcv8K",
+                    "mimeType": "application/pdf",
+                    "size": "1896940"
+                  },
+                  {
+                    "name": "Sesión_9.2_Introducción_a_MIPS.pdf",
+                    "type": "file",
+                    "id": "1oVdXHWpItvGp3d1GKVTJOyan4Pzb7Dgq",
+                    "mimeType": "application/pdf",
+                    "size": "698185"
+                  },
+                  {
+                    "name": "Sesión_9.3_Instrucciones_MIPS.pdf",
+                    "type": "file",
+                    "id": "16YJFwNhxT5pRufhdsvXBEOKxp_7Oa2Ls",
+                    "mimeType": "application/pdf",
+                    "size": "1577591"
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "SilaboCalendarizado_ArquiDeComputadores2022-1.pdf",
+                "type": "file",
+                "id": "1YGJQ9XPlGq4Kz6PEWI6-sOySEoVyL4L-",
+                "mimeType": "application/pdf",
+                "size": "197356"
+              },
+              {
+                "name": "Simuladores",
+                "type": "folder",
+                "id": "1RFP8QWicGXKpYLfVd2yxfCI9TpO4m0sc",
+                "children": [
+                  {
+                    "name": "edsim51di",
+                    "type": "folder",
+                    "id": "1Ao4MzBa0jfEt09hGC2xkR9hgKWrsjdfR",
+                    "children": [
+                      {
+                        "name": "edsim51di.jar",
+                        "type": "file",
+                        "id": "1y-90iBYsiIa4TsrhdbCi6U8TdmeZpmsr",
+                        "mimeType": "application/java-archive",
+                        "size": "5029339"
+                      },
+                      {
+                        "name": "edsim51diHardwareSettings.ser",
+                        "type": "file",
+                        "id": "1JqRu5aGScIVUXqOFLnAwiDq6EDSSy32y",
+                        "mimeType": "application/java-serialized-object",
+                        "size": "1211"
+                      },
+                      {
+                        "name": "edsim51diSettings.ser",
+                        "type": "file",
+                        "id": "1yrK8ijawjz8aq8Tr33oUWMS2fv_1z5-q",
+                        "mimeType": "application/java-serialized-object",
+                        "size": "332"
+                      },
+                      {
+                        "name": "lib",
+                        "type": "folder",
+                        "id": "1Yjj_coWNpo8mADXjSfJ45ycDTb7JM7iw",
+                        "children": [
+                          {
+                            "name": "edsim51sh.jar",
+                            "type": "file",
+                            "id": "1bApDMuX3MzS_xDn6PvKwsvFqe7wQ2_Fx",
+                            "mimeType": "application/java-archive",
+                            "size": "669778"
+                          }
+                        ],
+                        "total_files": 1
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Mars4_5.jar",
+                    "type": "file",
+                    "id": "1t4CFyNbWoYsnqGWXBvEw5N-wpGn0ii9_",
+                    "mimeType": "application/java-archive",
+                    "size": "4169142"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "subrutinas_LCD_P1.inc",
+                "type": "file",
+                "id": "1m6DMWe8MNkJZs2o7OnK6Zbmbf90ZcdOh",
+                "mimeType": "application/octet-stream",
+                "size": "10351"
+              },
+              {
+                "name": "subrutinas_LCD_P2.inc",
+                "type": "file",
+                "id": "1QV4njXoE_GueLNzu8D16OOPUv9dcnoMp",
+                "mimeType": "application/octet-stream",
+                "size": "11294"
+              },
+              {
+                "name": "subrutinas_LCD_Sim.inc",
+                "type": "file",
+                "id": "1rpzn30_ZAxp2wkzGKJnMAspQKc8nkcaD",
+                "mimeType": "application/octet-stream",
+                "size": "11874"
+              },
+              {
+                "name": "subrutinasDeUsoFreq.inc",
+                "type": "file",
+                "id": "1HO6QEFGydbaDAbupx3WULbBDlq3Wqm5Q",
+                "mimeType": "application/octet-stream",
+                "size": "7323"
+              }
+            ],
+            "total_files": 209
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1Qp3cAlBUlp9lOEQelLj8021qS6jSZ5TP",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1Lly_BCJYtcK11Jagb0SGYIpffbEmuuRi",
+                "children": [
+                  {
+                    "name": "CC221-EP-2021-2-SOL.pdf",
+                    "type": "file",
+                    "id": "1Qkhsec8MflMWPARMJQ2-1ojdmxH2eA0A",
+                    "mimeType": "application/pdf",
+                    "size": "100901"
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "18OoAAywhVOcwjPiwp4q8My9-TvHkJc8t",
+                    "children": [
+                      {
+                        "name": "LCDRutinas.inc",
+                        "type": "file",
+                        "id": "10N5_vAD9sKRBP7IpK_zohNvcKhK30vAG",
+                        "mimeType": "application/octet-stream",
+                        "size": "13361"
+                      },
+                      {
+                        "name": "P1.pdf",
+                        "type": "file",
+                        "id": "1TV-Su4S8DVDBSlToUzLzBHSo0_sBGG4L",
+                        "mimeType": "application/pdf",
+                        "size": "74717"
+                      },
+                      {
+                        "name": "P2.pdf",
+                        "type": "file",
+                        "id": "18cHIge95qXA8AmllyrnVIZj8IBXR86E7",
+                        "mimeType": "application/pdf",
+                        "size": "99426"
+                      },
+                      {
+                        "name": "P3.asm",
+                        "type": "file",
+                        "id": "1rC-TJcsNK30155uZ9VqaAmJubjDWB7P8",
+                        "mimeType": "application/octet-stream",
+                        "size": "796"
+                      },
+                      {
+                        "name": "P3.dev",
+                        "type": "file",
+                        "id": "1OCkey35yqgbnTxymQ91GzXYjh3fohej6",
+                        "mimeType": "application/octet-stream",
+                        "size": "6"
+                      },
+                      {
+                        "name": "P3.hex",
+                        "type": "file",
+                        "id": "1eT-bPwm1zv-txQqjkY07TlJbfJHpe2Rc",
+                        "mimeType": "application/octet-stream",
+                        "size": "2648"
+                      },
+                      {
+                        "name": "P3.lst",
+                        "type": "file",
+                        "id": "1grhOTeCJGIaYVe6_Y8Xts5YKckJ6vkm3",
+                        "mimeType": "application/octet-stream",
+                        "size": "42014"
+                      },
+                      {
+                        "name": "P4.asm",
+                        "type": "file",
+                        "id": "1w39SkEZYomVLALcHj3umPYZAllkKjI-R",
+                        "mimeType": "application/octet-stream",
+                        "size": "1741"
+                      },
+                      {
+                        "name": "P4.dev",
+                        "type": "file",
+                        "id": "1jWbSVQQuG9L7Qk3k-e7e1s65WW7kQylF",
+                        "mimeType": "application/octet-stream",
+                        "size": "6"
+                      },
+                      {
+                        "name": "P4.hex",
+                        "type": "file",
+                        "id": "19aCDun85m-NmbAirQ-3E9SPEXtkPJqkQ",
+                        "mimeType": "application/octet-stream",
+                        "size": "3275"
+                      },
+                      {
+                        "name": "P4.lst",
+                        "type": "file",
+                        "id": "1utlXWLC4rgzR4GuVf7POg94HNQRk9gae",
+                        "mimeType": "application/octet-stream",
+                        "size": "44946"
+                      },
+                      {
+                        "name": "SubFrecuentes.inc",
+                        "type": "file",
+                        "id": "1DW1pLVScEnFR-TE8t9l_-xEOd_zUsj-4",
+                        "mimeType": "application/octet-stream",
+                        "size": "5464"
+                      }
+                    ],
+                    "total_files": 12
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "18JSrDk_ONIvHLsSRwvVZ6xw4rS4w4UDI",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "149VkSYIeBgNRCaZ5TNUgraPk_PVO0c_2",
+                        "children": [
+                          {
+                            "name": "P2.asm",
+                            "type": "file",
+                            "id": "1xRRVcSFkAxsepDS8XWxJmCWrCRUaYUMV",
+                            "mimeType": "application/octet-stream",
+                            "size": "671"
+                          },
+                          {
+                            "name": "P2.dev",
+                            "type": "file",
+                            "id": "1G4udP_kV949q6c2h1fs7LEBnmL8vpCqy",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P2.hex",
+                            "type": "file",
+                            "id": "1eP5cctd6TMG8ilJbxTSjjCAGcrzmoq2J",
+                            "mimeType": "application/octet-stream",
+                            "size": "1210"
+                          },
+                          {
+                            "name": "P2.lst",
+                            "type": "file",
+                            "id": "1IeWt677Gh1oafwKuqY0EKKeLmKuqq3UX",
+                            "mimeType": "application/octet-stream",
+                            "size": "21571"
+                          },
+                          {
+                            "name": "P3.asm",
+                            "type": "file",
+                            "id": "18IjpJQVYAP9DQ8f8tznI67pmepHTKtYl",
+                            "mimeType": "application/octet-stream",
+                            "size": "622"
+                          },
+                          {
+                            "name": "P3.dev",
+                            "type": "file",
+                            "id": "1nvcj4Mi4sY0YSs8Me_AqhnBBQSbieLLY",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P3.hex",
+                            "type": "file",
+                            "id": "1RLLg3HvD5XaHEqZaHYIwsRbrCK00K_M0",
+                            "mimeType": "application/octet-stream",
+                            "size": "1333"
+                          },
+                          {
+                            "name": "P3.lst",
+                            "type": "file",
+                            "id": "1QJ_yj8JpQip1NMsNlwctFpn9B3PYJFg4",
+                            "mimeType": "application/octet-stream",
+                            "size": "21996"
+                          },
+                          {
+                            "name": "SubFrecuentes.inc",
+                            "type": "file",
+                            "id": "1hkNxQjjAaSgp1FLc13Wi1EMEbixoeMX2",
+                            "mimeType": "application/octet-stream",
+                            "size": "8784"
+                          }
+                        ],
+                        "total_files": 9
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1r__1yLJM7Rz87rwynQ9zdLd6KDOFzqlb",
+                        "children": [
+                          {
+                            "name": "P1.asm",
+                            "type": "file",
+                            "id": "1Hod2Hi3Ux0CNsGs3vfAtWPBcmmDYL3zt",
+                            "mimeType": "application/octet-stream",
+                            "size": "467"
+                          },
+                          {
+                            "name": "P1.dev",
+                            "type": "file",
+                            "id": "1_Ogt6n8bxHjmpFbIC6kFicJ5CwSjrXiL",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P2.asm",
+                            "type": "file",
+                            "id": "1tNsXIR2fvoU2lF7r9BAfmh7NtD0nga-3",
+                            "mimeType": "application/octet-stream",
+                            "size": "435"
+                          },
+                          {
+                            "name": "P2.dev",
+                            "type": "file",
+                            "id": "1BmpbIpiv8YdVdNsVWIc27THZChLTP_Ii",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P2.hex",
+                            "type": "file",
+                            "id": "1k1N_R3SKR9Lk-Yfao2HfS-j3OrwY9mvy",
+                            "mimeType": "application/octet-stream",
+                            "size": "1120"
+                          },
+                          {
+                            "name": "P2.lst",
+                            "type": "file",
+                            "id": "1XiA56_dWDlmiE6rZ30uAPW5eHp0DUTpG",
+                            "mimeType": "application/octet-stream",
+                            "size": "21197"
+                          },
+                          {
+                            "name": "P3.asm",
+                            "type": "file",
+                            "id": "1YpJV3PPyx5mbC8bV8uot0ZmRrXctd1yH",
+                            "mimeType": "application/octet-stream",
+                            "size": "568"
+                          },
+                          {
+                            "name": "P3.dev",
+                            "type": "file",
+                            "id": "1j4ra69QRxToBGiHRs2NopPmy8xMImLjU",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P3.hex",
+                            "type": "file",
+                            "id": "1yreFKFQQkc1XfAbn318J5GgwwIrR3vE6",
+                            "mimeType": "application/octet-stream",
+                            "size": "1308"
+                          },
+                          {
+                            "name": "P3.lst",
+                            "type": "file",
+                            "id": "1kwwWQbwQYjPMFbLw0wl5wyJGCRb4sWn5",
+                            "mimeType": "application/octet-stream",
+                            "size": "21892"
+                          },
+                          {
+                            "name": "PC1-B.pdf",
+                            "type": "file",
+                            "id": "1JuWbcbmdmR8u6hn82O1NDX1N5bIJ46ck",
+                            "mimeType": "application/pdf",
+                            "size": "108105"
+                          },
+                          {
+                            "name": "SubFrecuentes.inc",
+                            "type": "file",
+                            "id": "1cRJjpt3uen86B952CbrJhpBS9N8ZJpxB",
+                            "mimeType": "application/octet-stream",
+                            "size": "8784"
+                          }
+                        ],
+                        "total_files": 12
+                      }
+                    ],
+                    "total_files": 21
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1hhWTD_7BekhvMxowh1rl1xBpaU1-F4vl",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1EybxnaxD84jkQtngbHHYi1vXdyVyhZ7x",
+                        "children": [
+                          {
+                            "name": "LCDRutinas.inc",
+                            "type": "file",
+                            "id": "1gkJPVD32nVkMLmf1dCR4CD9nLCIGOyW-",
+                            "mimeType": "application/octet-stream",
+                            "size": "13361"
+                          },
+                          {
+                            "name": "P1.asm",
+                            "type": "file",
+                            "id": "1gHUgd2SNHrsrxrHEIpd9O6hbMtgIjJBI",
+                            "mimeType": "application/octet-stream",
+                            "size": "1779"
+                          },
+                          {
+                            "name": "P1.dev",
+                            "type": "file",
+                            "id": "1AsnYDZ0BX4Lc6IGz6ZwEFDxJDVyM1g9H",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P1.hex",
+                            "type": "file",
+                            "id": "1MscusAK0E2EHkgcf2tn2Xnq_E39X4WhK",
+                            "mimeType": "application/octet-stream",
+                            "size": "3185"
+                          },
+                          {
+                            "name": "P1.lst",
+                            "type": "file",
+                            "id": "1ao4DwZzksrCLvCbZZqmXS1ZcD4JdwSEf",
+                            "mimeType": "application/octet-stream",
+                            "size": "44743"
+                          },
+                          {
+                            "name": "P2.asm",
+                            "type": "file",
+                            "id": "1DUCzZO74iZXZTIKPiFPQgWtA2ufAXSBQ",
+                            "mimeType": "application/octet-stream",
+                            "size": "1278"
+                          },
+                          {
+                            "name": "P2.dev",
+                            "type": "file",
+                            "id": "1hjXDiiysmsTxo8zpcxgrUzLiSNqt8yjJ",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P2.hex",
+                            "type": "file",
+                            "id": "1paNjoWOShp0ms7E6BwrlYwcTxaUbJkUa",
+                            "mimeType": "application/octet-stream",
+                            "size": "3146"
+                          },
+                          {
+                            "name": "P2.lst",
+                            "type": "file",
+                            "id": "1x455bxmg70sW5JhqsBO-FycEuPaLD5HM",
+                            "mimeType": "application/octet-stream",
+                            "size": "44624"
+                          },
+                          {
+                            "name": "P3.asm",
+                            "type": "file",
+                            "id": "199bs-BLDFVp3ZKK7OoYF3RyrdR6uZJry",
+                            "mimeType": "application/octet-stream",
+                            "size": "2046"
+                          },
+                          {
+                            "name": "P3.dev",
+                            "type": "file",
+                            "id": "1UVLvcOBKtJpZb0y9K0wGBd12j8R7AZCk",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P3.hex",
+                            "type": "file",
+                            "id": "13lBclqfpIyeBQqUJb0dnkVXGP-8MypBH",
+                            "mimeType": "application/octet-stream",
+                            "size": "3535"
+                          },
+                          {
+                            "name": "P3.lst",
+                            "type": "file",
+                            "id": "1xWswcIRwgXCRCvdhUw6H4TSE30ioCvIy",
+                            "mimeType": "application/octet-stream",
+                            "size": "46736"
+                          },
+                          {
+                            "name": "PC2.pdf",
+                            "type": "file",
+                            "id": "1EWa2l32H6F4AaOWWh-q--SFBigMid48X",
+                            "mimeType": "application/pdf",
+                            "size": "108975"
+                          },
+                          {
+                            "name": "SubFrecuentes.inc",
+                            "type": "file",
+                            "id": "1R6twEK6zyhfSdzBA9LcpIc2q4no6QBC8",
+                            "mimeType": "application/octet-stream",
+                            "size": "5464"
+                          }
+                        ],
+                        "total_files": 15
+                      },
+                      {
+                        "name": "B",
+                        "type": "folder",
+                        "id": "1AouIYVsMRnt3ccaKPvbzM42XwpfC9hOk",
+                        "children": [
+                          {
+                            "name": "39d21d30-98bb-422c-a25e-5a42d69a7358.png",
+                            "type": "file",
+                            "id": "1SHnmpn37Y5jpPgYkvqS7hrf2HVIkR0ZN",
+                            "mimeType": "image/png",
+                            "size": "583614"
+                          },
+                          {
+                            "name": "LCDRutinas.inc",
+                            "type": "file",
+                            "id": "1EKbsQYOpwn3KsWJufxh9GSvNxpqh-4do",
+                            "mimeType": "application/octet-stream",
+                            "size": "13361"
+                          },
+                          {
+                            "name": "P1.dev",
+                            "type": "file",
+                            "id": "1lpREUuzkxnEzJPt7DH7d21xMXGZurIjb",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P1.hex",
+                            "type": "file",
+                            "id": "1-xEJrIdPgpuzTscNeUcJ88bj0mNXs8Zc",
+                            "mimeType": "application/octet-stream",
+                            "size": "3185"
+                          },
+                          {
+                            "name": "P1.lst",
+                            "type": "file",
+                            "id": "1f_pqEUX-u6TVpBnde3hXVTAGBL8V993z",
+                            "mimeType": "application/octet-stream",
+                            "size": "44611"
+                          },
+                          {
+                            "name": "P3.asm",
+                            "type": "file",
+                            "id": "1LtWRXEhF10pJiDqTvgtFsELEZeydkJ77",
+                            "mimeType": "application/octet-stream",
+                            "size": "2276"
+                          },
+                          {
+                            "name": "P3.dev",
+                            "type": "file",
+                            "id": "1cf5I0UGWe0AFXJtx6BTWEgZ9yHQZ-frh",
+                            "mimeType": "application/octet-stream",
+                            "size": "6"
+                          },
+                          {
+                            "name": "P3.hex",
+                            "type": "file",
+                            "id": "1s7hKpOHg5k9OJAkzTrUzPOQpY9MhbUBM",
+                            "mimeType": "application/octet-stream",
+                            "size": "3355"
+                          },
+                          {
+                            "name": "P3.lst",
+                            "type": "file",
+                            "id": "10uaZQ6xIK4UInmfGt-rSSZkJ8E4huiDc",
+                            "mimeType": "application/octet-stream",
+                            "size": "45851"
+                          },
+                          {
+                            "name": "SubFrecuentes.inc",
+                            "type": "file",
+                            "id": "1N4mn82q4ibvjNfn6g6usPRwkseahaz1I",
+                            "mimeType": "application/octet-stream",
+                            "size": "5464"
+                          }
+                        ],
+                        "total_files": 10
+                      }
+                    ],
+                    "total_files": 25
+                  },
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "1HpfQeque-Q052JEy44cMd-ERXUhudGlA",
+                    "children": [
+                      {
+                        "name": "A",
+                        "type": "folder",
+                        "id": "1DKh4G8SpZ2HuAMav5H_Qy6Y7RlyfvmdV",
+                        "children": [
+                          {
+                            "name": "Lab4_calificado_Ciclo2021-II_GrupoA.pdf",
+                            "type": "file",
+                            "id": "1P55YRSZPz58TGbvSDP7tE2bkNZj03r5p",
+                            "mimeType": "application/pdf",
+                            "size": "91192"
+                          },
+                          {
+                            "name": "P1.asm",
+                            "type": "file",
+                            "id": "1-_VN4M-KmKO30KbxI6aNeiMSOesmwXhv",
+                            "mimeType": "application/octet-stream",
+                            "size": "556"
+                          },
+                          {
+                            "name": "P2.asm",
+                            "type": "file",
+                            "id": "1hU2_IXSS7GGCeJPZCQ_SiotwKkfQNpVk",
+                            "mimeType": "application/octet-stream",
+                            "size": "1009"
+                          },
+                          {
+                            "name": "P3.asm",
+                            "type": "file",
+                            "id": "12r1Dcy1r_MbyaMY8V0kWjWOfOP0_X0kG",
+                            "mimeType": "application/octet-stream",
+                            "size": "1249"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 63
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1PskHbpjnf1V3YjTpDdnX2k_A2CgvNXzQ",
+                "children": [
+                  {
+                    "name": "CC221-PC01-2022-1",
+                    "type": "folder",
+                    "id": "1iNJ2OM3qZkE7iyT0OuaeJPtELuDRdMpF",
+                    "children": [
+                      {
+                        "name": "Lab1_calificado_CC221_Ciclo2022-I_SeccionA.pdf",
+                        "type": "file",
+                        "id": "1AzEiRMFzc7CkxyYSsaeTPIAeA8_X4CXB",
+                        "mimeType": "application/pdf",
+                        "size": "105492"
+                      },
+                      {
+                        "name": "Lab1_calificado_CC221_Ciclo2022-I_SeccionB.pdf",
+                        "type": "file",
+                        "id": "1_F8ZoUcLHBtRV9mXIUKFPG5vxiuDkqy8",
+                        "mimeType": "application/pdf",
+                        "size": "104976"
+                      },
+                      {
+                        "name": "Sol_Lab1_calificado_CC221_Ciclo2022-I_SeccionA_Simulador.pdf",
+                        "type": "file",
+                        "id": "16FmgQA_oE_ob5aI0Witb1W7AAlbjArqB",
+                        "mimeType": "application/pdf",
+                        "size": "115741"
+                      },
+                      {
+                        "name": "Sol_Lab1_calificado_CC221_Ciclo2022-I_SeccionA_TMC51.pdf",
+                        "type": "file",
+                        "id": "1YSQh-eix471Ay8X1AjYg5jFYdWZqqhA5",
+                        "mimeType": "application/pdf",
+                        "size": "117181"
+                      },
+                      {
+                        "name": "Sol_Lab1_calificado_CC221_Ciclo2022-I_SeccionB_Simulador.pdf",
+                        "type": "file",
+                        "id": "1yQCU_rZGbGv-2LGOA5BQj4Y7uD0gm27w",
+                        "mimeType": "application/pdf",
+                        "size": "116911"
+                      },
+                      {
+                        "name": "Sol_Lab1_calificado_CC221_Ciclo2022-I_SeccionB_TMC51.pdf",
+                        "type": "file",
+                        "id": "1ZPoBAXlB-n2HE-enpUUz4OY5gMmoXLkg",
+                        "mimeType": "application/pdf",
+                        "size": "117990"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "CC221-PC02-2022-1",
+                    "type": "folder",
+                    "id": "1See8vyf7Bjj5oepILCoYENcxO3EJNWZh",
+                    "children": [
+                      {
+                        "name": "Lab2_calificado_CC221_Ciclo2022-I_SeccionA.pdf",
+                        "type": "file",
+                        "id": "1iA2cTuNEMcFi0xwCIkCbHd2Yp4TSpOzc",
+                        "mimeType": "application/pdf",
+                        "size": "135348"
+                      },
+                      {
+                        "name": "Lab2_calificado_CC221_Ciclo2022-I_SeccionB.pdf",
+                        "type": "file",
+                        "id": "1_uPyZI8NUNZEITqk0rZzLg21AHX_chqd",
+                        "mimeType": "application/pdf",
+                        "size": "134213"
+                      },
+                      {
+                        "name": "Sol_Lab2_calificado_CC221_Ciclo2022-I_SeccionA.pdf",
+                        "type": "file",
+                        "id": "1NHdH8cbfWGfH7Vwlrnl0n37P--glTVkV",
+                        "mimeType": "application/pdf",
+                        "size": "159445"
+                      },
+                      {
+                        "name": "Sol_Lab2_calificado_CC221_Ciclo2022-I_SeccionB.pdf",
+                        "type": "file",
+                        "id": "1J1OH95Wjnx_ZYfpuOX3TKdJSgs2pPOOb",
+                        "mimeType": "application/pdf",
+                        "size": "161881"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "CC221-PC04-2022-1",
+                    "type": "folder",
+                    "id": "1Rj7skHorCUmeocOYI81NdShrvy7Y3eWf",
+                    "children": [
+                      {
+                        "name": "Lab4_calificado_Ciclo2022-I_SeccionA.pdf",
+                        "type": "file",
+                        "id": "1hBs-KjYONsnN5g2LmFZ00Z6W1tO_guPN",
+                        "mimeType": "application/pdf",
+                        "size": "91018"
+                      },
+                      {
+                        "name": "Lab4_calificado_Ciclo2022-I_SeccionB.pdf",
+                        "type": "file",
+                        "id": "14PpbDI4eI6YSkLJxQGKgEuUkImrkG5kk",
+                        "mimeType": "application/pdf",
+                        "size": "90509"
+                      },
+                      {
+                        "name": "p1-B.asm",
+                        "type": "file",
+                        "id": "1AmHgTY-k9Jnon8D83KiCgfdpqgmyO4oV",
+                        "mimeType": "application/octet-stream",
+                        "size": "524"
+                      },
+                      {
+                        "name": "p2-B.asm",
+                        "type": "file",
+                        "id": "1dI5g2VfljwM_FxYHNXE-8ZbiJccDEOZz",
+                        "mimeType": "application/octet-stream",
+                        "size": "498"
+                      },
+                      {
+                        "name": "p3-B.asm",
+                        "type": "file",
+                        "id": "1Gy5yX78bOrrTpW3uby1I4mD6LsW8k50U",
+                        "mimeType": "application/octet-stream",
+                        "size": "410"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "SOL-CC221-EF-2022-1.pdf",
+                    "type": "file",
+                    "id": "1wL4Oq1mp3amwZu6R-YykHG1eWqwIsaQu",
+                    "mimeType": "application/pdf",
+                    "size": "71895"
+                  },
+                  {
+                    "name": "SOL-CC221-EP-2022-1.pdf",
+                    "type": "file",
+                    "id": "1qItKVuEuBLZiqRfLdmD6gddPZC-7ZrAH",
+                    "mimeType": "application/pdf",
+                    "size": "103510"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "18PnWMdDDymVBq15ZBj4nepKeS4Q9naiA",
+                "children": [
+                  {
+                    "name": "Sol_exfinal-cc221-2023-I.pdf",
+                    "type": "file",
+                    "id": "16difYmnV29UtdXZ-MPWP4PQQXIZ2lngZ",
+                    "mimeType": "application/pdf",
+                    "size": "94810"
+                  },
+                  {
+                    "name": "Sol_exparcial-cc221-2023-1.pdf",
+                    "type": "file",
+                    "id": "1h_DxeL9foazPnJHXtnbDfcuUbe41a2Hm",
+                    "mimeType": "application/pdf",
+                    "size": "23491"
+                  },
+                  {
+                    "name": "Sol_Lab1_calificado_CC221_Ciclo2023-I.pdf",
+                    "type": "file",
+                    "id": "1EXOwwc4JL5XfP4cR-fezvea6dFL1Fcjl",
+                    "mimeType": "application/pdf",
+                    "size": "118734"
+                  },
+                  {
+                    "name": "Sol_Lab2_calificado_Ciclo2023-I",
+                    "type": "file",
+                    "id": "1-JOn-vgWjzIfDyVjPCHVJ64LKe5i_PSXM95FgF85m1U",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "15855"
+                  },
+                  {
+                    "name": "Sol_Lab2_calificado_Ciclo2023-I",
+                    "type": "file",
+                    "id": "1mbiTuMctw6Rai-qdhPd9oEOzBYn_twfN2CzxMPZuHik",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "15856"
+                  },
+                  {
+                    "name": "Sol_Lab2_calificado_Ciclo2023-I.pdf",
+                    "type": "file",
+                    "id": "1ZXgMJDQ78DvPWddku_cLQ9tp0qu67AEf",
+                    "mimeType": "application/pdf",
+                    "size": "134139"
+                  },
+                  {
+                    "name": "Sol_Lab4_calificado_CC221_Ciclo2023_I.pdf",
+                    "type": "file",
+                    "id": "1hR7XK72s2Y3-fiwk_A36Y72BlAyKHBDd",
+                    "mimeType": "application/pdf",
+                    "size": "120412"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "CC221-ES-2021-1.pdf",
+                "type": "file",
+                "id": "15T7q63VxfNH4FAXv3QB94dGLr8b9tyK6",
+                "mimeType": "application/pdf",
+                "size": "11692"
+              },
+              {
+                "name": "Exámenes_Parciales_(ciclos_anteriores)",
+                "type": "folder",
+                "id": "1SK80MR7Q0iWxCKwq5glJX3jI8z6shf-s",
+                "children": [
+                  {
+                    "name": "CC221-EP-2019-1.pdf",
+                    "type": "file",
+                    "id": "13pwcSJoVPpSpZiO7FRDkq0gMHhUk-2Yl",
+                    "mimeType": "application/pdf",
+                    "size": "6974973"
+                  },
+                  {
+                    "name": "CC221-EP-2020-2-SOL.pdf",
+                    "type": "file",
+                    "id": "13wZ8olZMLEVmSAf08vfDggYD9e2we_HF",
+                    "mimeType": "application/pdf",
+                    "size": "117278"
+                  },
+                  {
+                    "name": "CC221-EP-2021-1-SOL.pdf",
+                    "type": "file",
+                    "id": "1VRMZr4-1DqWrg5juQa9iuOMDS1RUpUbr",
+                    "mimeType": "application/pdf",
+                    "size": "156864"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 91
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1RG1EA3IS2AcIYTBBLQrOU7amrkvyqrPq",
+            "children": [
+              {
+                "name": "CC221_Arquitectura_de_Computadoras.pdf",
+                "type": "file",
+                "id": "1njjuVav3KV0zAVDWa3KvO-DW8KTLYYbt",
+                "mimeType": "application/pdf",
+                "size": "171767"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 301
+      }
+    ],
+    "total_files": 301
+  }
+}

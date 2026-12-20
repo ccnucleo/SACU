@@ -1,0 +1,280 @@
+{
+  "course_id": "BRC01",
+  "course_name": "Redacción_y_Comunicación",
+  "id": "1fNBjxwdY4tvtu1iFLlWYCWTO04uv2Sk_",
+  "scanned_at": "2026-12-20T00:18:32.292776+00:00",
+  "tree": {
+    "name": "Redacción_y_Comunicación",
+    "type": "folder",
+    "id": "1fNBjxwdY4tvtu1iFLlWYCWTO04uv2Sk_",
+    "children": [
+      {
+        "name": "BRC01_Redacción_y_Comunicación",
+        "type": "folder",
+        "id": "1eusASPZhWAgE8zyeS-TmkODJabiFEBy6",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1fZI0GPxUMrmK7tHcxaq254wRPZ1HymcJ",
+            "children": [
+              {
+                "name": "CLASE_01_La_Comunicación.pdf",
+                "type": "file",
+                "id": "1pJyei-8dmTaVKW2iwmewukBf46Mmvgko",
+                "mimeType": "application/pdf",
+                "size": "5645444"
+              },
+              {
+                "name": "CLASE_02_La_Expresión_Oral_I.pdf",
+                "type": "file",
+                "id": "1wwnZ3RY36IwyZqt7zJs30HsmPAbjyWev",
+                "mimeType": "application/pdf",
+                "size": "3674491"
+              },
+              {
+                "name": "CLASE_03_La_Expresión_Oral_II.pdf",
+                "type": "file",
+                "id": "1V3TXitcK8EXWoMA2CGtgDe9Gsebdu6iA",
+                "mimeType": "application/pdf",
+                "size": "5349981"
+              },
+              {
+                "name": "CLASE_04_Ortografía_y_Textos_Académicos.pdf",
+                "type": "file",
+                "id": "1SKi69CqIYecB2E_9LCBXue74sKwiIAFa",
+                "mimeType": "application/pdf",
+                "size": "3851938"
+              },
+              {
+                "name": "CLASE_05_Composición_del_Texto_Académico.pdf",
+                "type": "file",
+                "id": "1XwNUDuCYuQyCgitTag4p_6mWn9e0zHsI",
+                "mimeType": "application/pdf",
+                "size": "2557752"
+              },
+              {
+                "name": "CLASE_06_Textos_Académicos_y_Científicos.pdf",
+                "type": "file",
+                "id": "1buS59G0eshF5_0u0ckPykN3DhjfPpm6A",
+                "mimeType": "application/pdf",
+                "size": "4238058"
+              },
+              {
+                "name": "CLASE_07_Texto_Expositivo_y_Estructura.pdf",
+                "type": "file",
+                "id": "1FGFpCK36jZbvW_DUN51JGWJ_4qfFT16i",
+                "mimeType": "application/pdf",
+                "size": "4662710"
+              },
+              {
+                "name": "CLASE_08_El_párrafo_(Introducción_y_desarrollo).pdf",
+                "type": "file",
+                "id": "1fF_mdGaXBV-1FzMuOl_LlvgFWS20c2FS",
+                "mimeType": "application/pdf",
+                "size": "2300822"
+              },
+              {
+                "name": "CLASE_09_Párrafo_de_desarrollo_y_progresión_temática.pdf",
+                "type": "file",
+                "id": "1S9kwHDJUgTEro8jB677gUjh4d9yf9h_I",
+                "mimeType": "application/pdf",
+                "size": "2621248"
+              },
+              {
+                "name": "CLASE_10_Mecanismos_de_cohesión_textual_y_el_texto_argumentativo.pdf",
+                "type": "file",
+                "id": "1Hyj5-jE9eZ0Bhi5FSXIZ6OpZSkNtlKl_",
+                "mimeType": "application/pdf",
+                "size": "1908623"
+              },
+              {
+                "name": "Teoría",
+                "type": "folder",
+                "id": "12-BFZHiCm-PIzP9kJHiblTp_Hy1ABbbQ",
+                "children": [
+                  {
+                    "name": "SEMANA_N°_10.docx",
+                    "type": "file",
+                    "id": "1HSy8eHqVveDPX2RLD7JtFEiMXA3l5jIr",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "30496"
+                  },
+                  {
+                    "name": "SEMANA_N°_11.docx",
+                    "type": "file",
+                    "id": "1rTPmxEMxRCux0jDhWtZwJn4i6_xb2JAx",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "29005"
+                  },
+                  {
+                    "name": "SEMANA_N°_12.docx",
+                    "type": "file",
+                    "id": "1x-YPexvMx1eB2F43K4GEh96sSUotTJd-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "33789"
+                  },
+                  {
+                    "name": "SEMANA_N°_13.docx",
+                    "type": "file",
+                    "id": "1FHNHzD4MBjfz757YUO6j2DIw6UkdsFWC",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "33870"
+                  },
+                  {
+                    "name": "SEMANA_N°_14.doc",
+                    "type": "file",
+                    "id": "11C7S_mtGzgNA8wImwDgL1_-gSRJxymS6",
+                    "mimeType": "application/msword",
+                    "size": "161280"
+                  },
+                  {
+                    "name": "SEMANA_N°_15.docx",
+                    "type": "file",
+                    "id": "19-_3nGnSo7ygIIxUz9-hs0PeNQ9G__7B",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25999"
+                  },
+                  {
+                    "name": "SEMANA_N°_2.doc",
+                    "type": "file",
+                    "id": "1zpqyhWerXgb1mGvXYRND9U7w66GQC4sW",
+                    "mimeType": "application/msword",
+                    "size": "178176"
+                  },
+                  {
+                    "name": "SEMANA_N°_3.docx",
+                    "type": "file",
+                    "id": "1V9q70Ll0oNnGBCnmgU07IAu4KIsL7QJB",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "79915"
+                  },
+                  {
+                    "name": "SEMANA_N°_4.docx",
+                    "type": "file",
+                    "id": "1NTAmrJ_p3sj_wBWl184CMh-1qNmNliJB",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "31010"
+                  },
+                  {
+                    "name": "SEMANA_N°_5.docx",
+                    "type": "file",
+                    "id": "1zgP_Q6rSukDg-ZoUOSjq8hzp9Yc1rGtO",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "120916"
+                  },
+                  {
+                    "name": "SEMANA_N°_6.docx",
+                    "type": "file",
+                    "id": "1JBI0J_wUzqzZEg0ZJa-hKx3GHMte2nz3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "124844"
+                  },
+                  {
+                    "name": "SEMANA_N°_7.docx",
+                    "type": "file",
+                    "id": "19Bwx3lGY76g3wKj4D612gtkFZ6TaR0Pt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "126048"
+                  },
+                  {
+                    "name": "SEMANA_N°_9.docx",
+                    "type": "file",
+                    "id": "1tzuy25-IdO5Td282bwBsjLkVQySlG8R5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "31124"
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "Técnicas_básicas_para_hablar_en_público_autor_G-talent.pdf",
+                "type": "file",
+                "id": "1VKDK2wKsBYgVvOiN7JA3_7MboyzqNkdi",
+                "mimeType": "application/pdf",
+                "size": "530506"
+              }
+            ],
+            "total_files": 24
+          },
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "1hZhlWP-mBszg79oFHV6H9c3ngyHv1BZU",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1zjwZ-ziDaBlyXrsKnxgi9BPVe6MGY7Ku",
+                "children": [
+                  {
+                    "name": "BRC01-PC1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1mLme16Z5RRv90tz0jrpe--IqCe-fOv8G",
+                    "mimeType": "application/pdf",
+                    "size": "85756"
+                  },
+                  {
+                    "name": "BRC01-PC2-2021-2.pdf",
+                    "type": "file",
+                    "id": "15fxPoaV4kJpBoUE4moIbk679N7IPwJhY",
+                    "mimeType": "application/pdf",
+                    "size": "98374"
+                  },
+                  {
+                    "name": "BRC01-PC3-2021-2.pdf",
+                    "type": "file",
+                    "id": "14UNxHiC4eomHotRfOr7lCwBIYdMbuwKs",
+                    "mimeType": "application/pdf",
+                    "size": "230764"
+                  },
+                  {
+                    "name": "SOLUCIONARIO",
+                    "type": "folder",
+                    "id": "1DnZUzJRqzTKSWoKWoGaVZnRfBaRmgEwr",
+                    "children": [
+                      {
+                        "name": "SOL-PC1-BRC01-2021-2.pdf",
+                        "type": "file",
+                        "id": "1WTu9gpcav-MYDhwyjF8pWUNQ5EA9F3Id",
+                        "mimeType": "application/pdf",
+                        "size": "137173"
+                      },
+                      {
+                        "name": "SOL-PC2-BRC01-2021-2.pdf",
+                        "type": "file",
+                        "id": "1jXOG1yOPnvfRGNQgOzppV7L-iIQ2u6fP",
+                        "mimeType": "application/pdf",
+                        "size": "456981"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1JZCZcm0YDIDwkYnu0oSU65oquElRRjJ0",
+            "children": [
+              {
+                "name": "REDACCIÓN_Y_COMUNICACIÓN.pdf",
+                "type": "file",
+                "id": "1qPquQsi_mFGufqLh3V8smS1lnANkZ0Ks",
+                "mimeType": "application/pdf",
+                "size": "192362"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 30
+      }
+    ],
+    "total_files": 30
+  }
+}

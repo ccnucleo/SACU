@@ -1,0 +1,197 @@
+{
+  "course_id": "CC411",
+  "course_name": "Seguridad_en_Sistemas_Informáticos",
+  "id": "1Ps_F3XpW5f7R74tLI-FkGUflOb842M1v",
+  "scanned_at": "2026-12-19T23:57:29.794196+00:00",
+  "tree": {
+    "name": "Seguridad_en_Sistemas_Informáticos",
+    "type": "folder",
+    "id": "1Ps_F3XpW5f7R74tLI-FkGUflOb842M1v",
+    "children": [
+      {
+        "name": "CC411_Seguridad_en_Sistemas_Informáticos",
+        "type": "folder",
+        "id": "1xTUhHhRQNPAAGt-vsNm1-ehqmUkZ1RWQ",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1Pi6CtVRU9aYJet3L-ruCr3o27nt7gxGf",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "18243jsxiWFaxj_IKehdOFwpJ38PftlVw",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1iguB5lqfE7318assfW9UU5SPVumEPMfO",
+                "children": [
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1HNpZnKJfwuS3rIiR2-WGPsPCW7Y1Z45A",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial_(1).docx",
+                        "type": "file",
+                        "id": "1zMA2X_cWNJc0ZzDIfIXCFC3Ml0wZw_rs",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "410131"
+                      },
+                      {
+                        "name": "Pregunta_1_-_Examen_Parcial.pdf",
+                        "type": "file",
+                        "id": "1aheCVmm_lOY6E4TBq12P2zANfzT21UDC",
+                        "mimeType": "application/pdf",
+                        "size": "161728"
+                      },
+                      {
+                        "name": "Pregunta_2.py",
+                        "type": "file",
+                        "id": "1SMd5mYtDj0bziGR7R-SsMQyR4QqYyikf",
+                        "mimeType": "text/x-python",
+                        "size": "1431"
+                      },
+                      {
+                        "name": "Pregunta_2_Evidencia.png",
+                        "type": "file",
+                        "id": "13h_6WgEW5Eq8eoLeGDXpOg49fildoNko",
+                        "mimeType": "image/png",
+                        "size": "228955"
+                      },
+                      {
+                        "name": "Pregunta_3.py",
+                        "type": "file",
+                        "id": "166Y_40H56SXI1_ILfSRAMfXYyFO0FVUf",
+                        "mimeType": "text/x-python",
+                        "size": "529"
+                      },
+                      {
+                        "name": "Pregunta_3_Evidencia.png",
+                        "type": "file",
+                        "id": "170v6ZdRS4AX4p3w-lQVqkZU_Wu3IOOSS",
+                        "mimeType": "image/png",
+                        "size": "171486"
+                      },
+                      {
+                        "name": "Pregunta_4.py",
+                        "type": "file",
+                        "id": "1mM-VfvIKESZ_OM1b21qVpxVOVud4ZS5p",
+                        "mimeType": "text/x-python",
+                        "size": "2455"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Practica_1",
+                    "type": "folder",
+                    "id": "170adaUckj5fqIY3qxW_vX1PKILqUWGwg",
+                    "children": [
+                      {
+                        "name": "Practica_1.docx",
+                        "type": "file",
+                        "id": "1SEExPyzJrycCjIYEeCBdDIRT3duvXBaA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "98151"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Practica_2",
+                    "type": "folder",
+                    "id": "1ut3lXNwiDFGExjsseaLtFInMO3fHDxJ7",
+                    "children": [
+                      {
+                        "name": "Practica_2.docx",
+                        "type": "file",
+                        "id": "1AF87sRgQurhAxJGuGeJBUsjWIlWf_Uvl",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "401308"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Practica_5",
+                    "type": "folder",
+                    "id": "1wXY_N9lrtfqkVCuWoaaehsTaAWc10_NV",
+                    "children": [
+                      {
+                        "name": "audio2021.wav",
+                        "type": "file",
+                        "id": "1bBTUEaKuQw_ees4RqsutMawlJcuAGGuC",
+                        "mimeType": "audio/wav",
+                        "size": "95866"
+                      },
+                      {
+                        "name": "Captcha.ipynb",
+                        "type": "file",
+                        "id": "1V6tpbZu75jVeX7GRF6LQsOYvyv7WJkuu",
+                        "mimeType": "application/octet-stream",
+                        "size": "4007"
+                      },
+                      {
+                        "name": "Captcha.pdf",
+                        "type": "file",
+                        "id": "1K7NX--7OR156UicPnp_w3Y6idwsWxY98",
+                        "mimeType": "application/pdf",
+                        "size": "27212"
+                      },
+                      {
+                        "name": "imagenLima_es_la_capital_de_Peru.png",
+                        "type": "file",
+                        "id": "1Kc50cdLD4ChzFN_m2KzuI7hDuVqqzXkL",
+                        "mimeType": "image/png",
+                        "size": "14159"
+                      },
+                      {
+                        "name": "imagenPeru.png",
+                        "type": "file",
+                        "id": "1FdEEeCmeMm634dF98midNHfvb8RcwU9d",
+                        "mimeType": "image/png",
+                        "size": "7999"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "17HW61bv1M4XsXHVbRyrf_LHZhxN-ly9g",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1lehDzwLlKhgP7wGtGrOaLu9Nv-ZCGUoR",
+            "children": [
+              {
+                "name": "CC411_Seguridad_en_sistemas_informáticos.pdf",
+                "type": "file",
+                "id": "1lI_e2kjX1TGlUcYce0Kf37qLZPpllJ8l",
+                "mimeType": "application/pdf",
+                "size": "152955"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 15
+      }
+    ],
+    "total_files": 15
+  }
+}

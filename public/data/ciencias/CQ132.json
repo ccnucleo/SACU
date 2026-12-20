@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ132",
+  "course_name": "Química,_Ciencia_y_Tecnología",
+  "id": "1D33KKIHrd4jS4nharWQ_1D-y6XH3_P5E",
+  "scanned_at": "2026-12-19T23:46:37.236531+00:00",
+  "tree": {
+    "name": "Química,_Ciencia_y_Tecnología",
+    "type": "folder",
+    "id": "1D33KKIHrd4jS4nharWQ_1D-y6XH3_P5E",
+    "children": [
+      {
+        "name": "CQ132_Química,_Ciencia_y_Tecnología",
+        "type": "folder",
+        "id": "12kwiDxC_aQq-dKMV8sbTNrH7zMd3TwFC",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1KeGQr-HmHudA6I5kOQjYFYlMK7gxfauA",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1hhyGL3I0wswoai8LwTsruKRvu1vn3Cqf",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1NryTij1gcg_PlwA4kZ-8zJiWAGlWaHsh",
+            "children": [
+              {
+                "name": "QUÍMICA,_CIENCIA_Y_TECNOLOGÍA.pdf",
+                "type": "file",
+                "id": "16WKXep4P3E2eg-lOb2KViL_t3eGSfJl8",
+                "mimeType": "application/pdf",
+                "size": "305899"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

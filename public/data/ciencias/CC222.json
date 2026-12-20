@@ -1,0 +1,1364 @@
+{
+  "course_id": "CC222",
+  "course_name": "Sistemas_Operativos",
+  "id": "1k0RfCiGdUO7PYbrkF7XN2YUZ25Bz-IMu",
+  "scanned_at": "2026-12-19T23:58:20.176064+00:00",
+  "tree": {
+    "name": "Sistemas_Operativos",
+    "type": "folder",
+    "id": "1k0RfCiGdUO7PYbrkF7XN2YUZ25Bz-IMu",
+    "children": [
+      {
+        "name": "CC222_Sistemas_Operativos",
+        "type": "folder",
+        "id": "1fPM5NZ2kWBc0q5dsE66FYWi1TVgtuoBV",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1BCfJLsBF6DfqLgPEUx0mtgDrXqNQrxKC",
+            "children": [
+              {
+                "name": "CC222SilaboCalendarizado2022-2.pdf",
+                "type": "file",
+                "id": "1oRiNUUv6xuRObT48UgEz0eKmNZwsHt4-",
+                "mimeType": "application/pdf",
+                "size": "78130"
+              },
+              {
+                "name": "FormatoInforme.pdf",
+                "type": "file",
+                "id": "15GaqzwXMIQtBuKSCPyIaqr1DExjrVog2",
+                "mimeType": "application/pdf",
+                "size": "24190"
+              },
+              {
+                "name": "GestionDelCiclo.pdf",
+                "type": "file",
+                "id": "1H_3IM3uyBRDJeC51VF-vkG9w5xgWipMW",
+                "mimeType": "application/pdf",
+                "size": "129324"
+              },
+              {
+                "name": "Proyecto_Formativo_PC3-PC5.pdf",
+                "type": "file",
+                "id": "1ZP4PQANMEgMoyoM_JJ5rWfaXUkWfDdgr",
+                "mimeType": "application/pdf",
+                "size": "72503"
+              },
+              {
+                "name": "Sesiones",
+                "type": "folder",
+                "id": "12tLBfW5d29IiDj69xaMnXAIQAokLFJEQ",
+                "children": [
+                  {
+                    "name": "Semana_01_Funciones_del_SO",
+                    "type": "folder",
+                    "id": "1cGxU3v5qPxwJ9J9THDdCoQPjdVz3D3sa",
+                    "children": [
+                      {
+                        "name": "00Funciones_SO.pdf",
+                        "type": "file",
+                        "id": "11ed_akv9Ja4N9Pj5-dj5ToX22298p6Zw",
+                        "mimeType": "application/pdf",
+                        "size": "217046"
+                      },
+                      {
+                        "name": "01Introducción_a_los_sistemas_operativos.pdf",
+                        "type": "file",
+                        "id": "1F--Kp5yCxpzrsOl2BJ8MOoCxM12UIxRk",
+                        "mimeType": "application/pdf",
+                        "size": "289967"
+                      },
+                      {
+                        "name": "01PlanificaciónGestión.pdf",
+                        "type": "file",
+                        "id": "1iZGvF0Nt7HWapk696Ukujb6MydF01qw6",
+                        "mimeType": "application/pdf",
+                        "size": "70595"
+                      },
+                      {
+                        "name": "Sistemas_Operativos.pdf",
+                        "type": "file",
+                        "id": "1F9fTBp569jYNdNcKESE6OHDJPX1qPyuU",
+                        "mimeType": "application/pdf",
+                        "size": "1413715"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Semana_02_Descripción_de_Procesos",
+                    "type": "folder",
+                    "id": "14QoBtXMg0-I4-Kv3i-X77o2D0HUcaFKs",
+                    "children": [
+                      {
+                        "name": "00Procesos.pdf",
+                        "type": "file",
+                        "id": "1HEiregiUuEQ5So5TG28X7Y4jVSA5cc0u",
+                        "mimeType": "application/pdf",
+                        "size": "30309"
+                      },
+                      {
+                        "name": "01fork.c",
+                        "type": "file",
+                        "id": "1VQAC2Df4KGVQHhs9B6g4hHbVRF-59Dt_",
+                        "mimeType": "text/x-csrc",
+                        "size": "557"
+                      },
+                      {
+                        "name": "01Procesos.pdf",
+                        "type": "file",
+                        "id": "1Bf3_Ud9VwmTSYVk2PNga8VtP3tr3ppFQ",
+                        "mimeType": "application/pdf",
+                        "size": "661671"
+                      },
+                      {
+                        "name": "02execve.c",
+                        "type": "file",
+                        "id": "10JSlIXLXPiENlCQorBCnAV_VwYZylQ53",
+                        "mimeType": "text/x-csrc",
+                        "size": "1062"
+                      },
+                      {
+                        "name": "03UNIX.c",
+                        "type": "file",
+                        "id": "1NzlZRCD_q6iqmkpZWzvd7yj4m9WRNfCO",
+                        "mimeType": "text/x-csrc",
+                        "size": "1430"
+                      },
+                      {
+                        "name": "04Kill.c",
+                        "type": "file",
+                        "id": "1xddvgMBTsds6YvHY7g1NpWZSCmQU2bTX",
+                        "mimeType": "text/x-csrc",
+                        "size": "1633"
+                      },
+                      {
+                        "name": "05Collatz.c",
+                        "type": "file",
+                        "id": "14L2njv6JGMrvgG0avrjYSTN42T34_Pm8",
+                        "mimeType": "text/x-csrc",
+                        "size": "1385"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Semana_03_Planificación_de_procesos",
+                    "type": "folder",
+                    "id": "15ZUAFSHmK6xqbN6acQ8qFVVjKV1H5l0m",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1koowAuZWnrL9XpzkFqX607CUlnf1lpjr",
+                        "children": [
+                          {
+                            "name": "NotasGestiónPersonalSocial.pdf",
+                            "type": "file",
+                            "id": "1MfuDzXkkXq94CD8oB3LzOIqRIiG4_Blb",
+                            "mimeType": "application/pdf",
+                            "size": "32708"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "1QcsZsqsxQBu0_cpmRuEWrUUvEwb5-loH",
+                        "children": [
+                          {
+                            "name": "00Planificacion.pdf",
+                            "type": "file",
+                            "id": "1Ih6jwKbQFnW4Yf5myzqKzkzvdWN2aPg4",
+                            "mimeType": "application/pdf",
+                            "size": "23866"
+                          },
+                          {
+                            "name": "01Planificacion.pdf",
+                            "type": "file",
+                            "id": "1-YeHiCXZNTdL0CaVrwbmzA0om9ifMVHc",
+                            "mimeType": "application/pdf",
+                            "size": "897797"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_04_Concurrencia",
+                    "type": "folder",
+                    "id": "1of8PZrEHfVdX9rQJSLuLTnwc8aH8Z4jt",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1EXml2R-IFOKBmknsVQp3NZsoMxl2gY7c",
+                        "children": [
+                          {
+                            "name": "00Semaforos.pdf",
+                            "type": "file",
+                            "id": "1bDBXEMOBHwql9mq6XzWX7e6CXzNKPa_Q",
+                            "mimeType": "application/pdf",
+                            "size": "37961"
+                          },
+                          {
+                            "name": "01aConCarr.c",
+                            "type": "file",
+                            "id": "1povthHXn8I9RYkePWgecW0z0yiwL65JK",
+                            "mimeType": "text/x-csrc",
+                            "size": "872"
+                          },
+                          {
+                            "name": "01bConCarr.c",
+                            "type": "file",
+                            "id": "1swCe3WRcjG95n4dUyqSvSQrSwIYJWA16",
+                            "mimeType": "text/x-csrc",
+                            "size": "755"
+                          },
+                          {
+                            "name": "02ExcMut.c",
+                            "type": "file",
+                            "id": "16DBnYIDLH7WoTQlS4gTHe2_48TRTExht",
+                            "mimeType": "text/x-csrc",
+                            "size": "1851"
+                          },
+                          {
+                            "name": "03aProdCons.c",
+                            "type": "file",
+                            "id": "162oUTcNc4NfBCD8R-GdX0b41LB7jRaFm",
+                            "mimeType": "text/x-csrc",
+                            "size": "1515"
+                          },
+                          {
+                            "name": "03bProdCons.c",
+                            "type": "file",
+                            "id": "1CKnMaFhJLZcUViSkVv-y8SepINqDkLNF",
+                            "mimeType": "text/x-csrc",
+                            "size": "1916"
+                          },
+                          {
+                            "name": "03cProdCons.c",
+                            "type": "file",
+                            "id": "1xbvRXjzuZILmkTMUdQPnP1ci1ZlknY0j",
+                            "mimeType": "text/x-csrc",
+                            "size": "2300"
+                          },
+                          {
+                            "name": "04LecEsc.c",
+                            "type": "file",
+                            "id": "1TcdGMo2NnBWGSkw33rdFm6CCY5wZ2NOl",
+                            "mimeType": "text/x-csrc",
+                            "size": "1336"
+                          }
+                        ],
+                        "total_files": 8
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "1ZaHkItdDU3mPr7rxicKDSjkj3KLBxSA1",
+                        "children": [
+                          {
+                            "name": "00Concurrencia.pdf",
+                            "type": "file",
+                            "id": "1i3aOIOFSQbVa-a40JjTG96_ZxS9x4vyl",
+                            "mimeType": "application/pdf",
+                            "size": "25634"
+                          },
+                          {
+                            "name": "01Concurrencia.pdf",
+                            "type": "file",
+                            "id": "1PSHJ_IkmbkK2xZz2e8WjuBmZZ4RBUyHE",
+                            "mimeType": "application/pdf",
+                            "size": "917837"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "Threads",
+                        "type": "folder",
+                        "id": "16gGY51lNrVRr_RqR7wcvkP8TBrdKz4vI",
+                        "children": [
+                          {
+                            "name": "00ThreadsC.pdf",
+                            "type": "file",
+                            "id": "1dHo3fN_s-ypxerzONeSiDPcUBBdFg2VA",
+                            "mimeType": "application/pdf",
+                            "size": "33957"
+                          },
+                          {
+                            "name": "01hello.c",
+                            "type": "file",
+                            "id": "12wqSHD8dTd5a9LeWqWLNoi5GzC0qhblp",
+                            "mimeType": "text/x-csrc",
+                            "size": "599"
+                          },
+                          {
+                            "name": "01ThreadsC++.pdf",
+                            "type": "file",
+                            "id": "135ORJaimCUbjswgl4zf9KSiA8PdGFgM4",
+                            "mimeType": "application/pdf",
+                            "size": "23590"
+                          },
+                          {
+                            "name": "02argumentos.c",
+                            "type": "file",
+                            "id": "1WtAEI35qBOogDaUPoPuZK5KfW9gEna8U",
+                            "mimeType": "text/x-csrc",
+                            "size": "611"
+                          },
+                          {
+                            "name": "03retorno.c",
+                            "type": "file",
+                            "id": "1ELbu-NeDIiF90QadnVAR5zXHOe5dWU3W",
+                            "mimeType": "text/x-csrc",
+                            "size": "1070"
+                          },
+                          {
+                            "name": "04suma.c",
+                            "type": "file",
+                            "id": "1QrO9XnIAzlzKMq9Noj4C5RTE31GUr_1C",
+                            "mimeType": "text/x-csrc",
+                            "size": "483"
+                          },
+                          {
+                            "name": "05thread.c",
+                            "type": "file",
+                            "id": "1Hb7y5Bc1alviLJrtwY2bZDt_VXRspp4Q",
+                            "mimeType": "text/x-csrc",
+                            "size": "450"
+                          },
+                          {
+                            "name": "06thread.c",
+                            "type": "file",
+                            "id": "1x81bh7jp-qjta7_BShQMR99GigBn4pMh",
+                            "mimeType": "text/x-csrc",
+                            "size": "450"
+                          }
+                        ],
+                        "total_files": 8
+                      }
+                    ],
+                    "total_files": 18
+                  },
+                  {
+                    "name": "Semana_05_Interbloqueo",
+                    "type": "folder",
+                    "id": "1_TeODfFlSaumy-Zqi_q0339xcYCH6Kst",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1mkbSoV5-5_qwhWDmQq2kWBGHqt8kGqEb",
+                        "children": [
+                          {
+                            "name": "00Semaforos.pdf",
+                            "type": "file",
+                            "id": "1SuGPyjTXh-3aOYuBMZFPOqcm2Ddrr2V_",
+                            "mimeType": "application/pdf",
+                            "size": "37961"
+                          },
+                          {
+                            "name": "01ConCarrA.c",
+                            "type": "file",
+                            "id": "1SSBW8M-2HPJ4vPBO5r2cIn2H60cC77ww",
+                            "mimeType": "text/x-csrc",
+                            "size": "740"
+                          },
+                          {
+                            "name": "01ConCarrB.c",
+                            "type": "file",
+                            "id": "1zczfZnsCgrv_jUddOb8rcvwvdnAzj5DQ",
+                            "mimeType": "text/x-csrc",
+                            "size": "637"
+                          },
+                          {
+                            "name": "03ProdConsA.c",
+                            "type": "file",
+                            "id": "1jUEm_XxOTYxz3eHOc-U2no7KTDYh5n9-",
+                            "mimeType": "text/x-csrc",
+                            "size": "1408"
+                          },
+                          {
+                            "name": "03ProdConsB.c",
+                            "type": "file",
+                            "id": "1DSdAREcl1qAnbC9_kZYzI7j-pzU_vJIY",
+                            "mimeType": "text/x-csrc",
+                            "size": "1786"
+                          },
+                          {
+                            "name": "03ProdConsC.c",
+                            "type": "file",
+                            "id": "1adylCkr_JnVkrZhFiVE-oVtnk-GxlJdT",
+                            "mimeType": "text/x-csrc",
+                            "size": "2171"
+                          },
+                          {
+                            "name": "04LecEsc.c",
+                            "type": "file",
+                            "id": "108IJ2IjUO1fH_GNZtB-Tm_-XOcv14NU3",
+                            "mimeType": "text/x-csrc",
+                            "size": "1258"
+                          }
+                        ],
+                        "total_files": 7
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "1RHB9qp3-1qG3F2x3MBj63ExYjkKaDB6B",
+                        "children": [
+                          {
+                            "name": "00Interbloqueo.pdf",
+                            "type": "file",
+                            "id": "1io38TpwbvrnCv3yMwvnw0j7Psqt9pxrW",
+                            "mimeType": "application/pdf",
+                            "size": "77158"
+                          },
+                          {
+                            "name": "01Interbloqueo.pdf",
+                            "type": "file",
+                            "id": "1Jbi16CrOHSxVIt6gt5knR9KXnU9XW0-7",
+                            "mimeType": "application/pdf",
+                            "size": "911382"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "Semana_06_Memoria",
+                    "type": "folder",
+                    "id": "1WLoTny9yLKvv_vYkhrLoRZcVDJYmetau",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1UHVehjpOHnymWLOVZmwlQzJG6ogdt0Da",
+                        "children": [
+                          {
+                            "name": "01GestionMemoria.pdf",
+                            "type": "file",
+                            "id": "12dJze0OYH2p0Ec824IfpU7ii7sbSJ0Rl",
+                            "mimeType": "application/pdf",
+                            "size": "364673"
+                          },
+                          {
+                            "name": "soporte-4x4.pdf",
+                            "type": "file",
+                            "id": "1lrIZjBsWpYqWr0GRfy6y2w9arMx3JP3S",
+                            "mimeType": "application/pdf",
+                            "size": "15648526"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "Teoria",
+                        "type": "folder",
+                        "id": "1zjpf_HFeICqxrYADaShUfK8s8djh6f6m",
+                        "children": [
+                          {
+                            "name": "00Memoria.pdf",
+                            "type": "file",
+                            "id": "1uLhEIGH2l1ZwtcUuW-0jZnHML8Kjtgwq",
+                            "mimeType": "application/pdf",
+                            "size": "296545"
+                          },
+                          {
+                            "name": "00stack.c",
+                            "type": "file",
+                            "id": "1efelGM8xhP3fBU8gfr15ngLCfcSrO1jt",
+                            "mimeType": "text/x-csrc",
+                            "size": "616"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Semana_07_Memoria_Virtual",
+                    "type": "folder",
+                    "id": "1Cdirkhy8NKcSLPWweIIU1p6-MMAHycd3",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1ZPtBLDun8YivsBrGyoRpBXeJnHGu6Ek0",
+                        "children": [
+                          {
+                            "name": "Practica.pdf",
+                            "type": "file",
+                            "id": "1mbB__zVPfU803tqR2e-l1E-j4lCIm_eO",
+                            "mimeType": "application/pdf",
+                            "size": "86986"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Teoria",
+                        "type": "folder",
+                        "id": "1qZZEWm8GGzkM5NTEAE0sJ-QbZ8LXmytQ",
+                        "children": [
+                          {
+                            "name": "00MemoriaVirtual.pdf",
+                            "type": "file",
+                            "id": "1Ft0Oxoy4H_zGE1IQ_WQYVYXeAEfu4pLY",
+                            "mimeType": "application/pdf",
+                            "size": "160443"
+                          },
+                          {
+                            "name": "01Memoriavirtual.pdf",
+                            "type": "file",
+                            "id": "1zNWY7TcQZH2Q8ikrgJ9-wjifLfov1jL_",
+                            "mimeType": "application/pdf",
+                            "size": "3888661"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_10_Entrada-Salida",
+                    "type": "folder",
+                    "id": "1yTVjl4dCz-D3cnNcvEPRU2Db7KfZbLNr",
+                    "children": [
+                      {
+                        "name": "01EntradaSalida.pdf",
+                        "type": "file",
+                        "id": "11BtZjMDjQHR0tPYasXnYHxuQ3QjC2kSr",
+                        "mimeType": "application/pdf",
+                        "size": "1312477"
+                      },
+                      {
+                        "name": "10POSIXTocaltime.c",
+                        "type": "file",
+                        "id": "1JQJhO2RE1frxXyD04pZuvQYVKcLdK-kt",
+                        "mimeType": "text/x-csrc",
+                        "size": "474"
+                      },
+                      {
+                        "name": "11POSIXTimes.c",
+                        "type": "file",
+                        "id": "1DZ4k3hreav6majQAbFX60JrKePEMxPXU",
+                        "mimeType": "text/x-csrc",
+                        "size": "1222"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_11_Almacenamiento",
+                    "type": "folder",
+                    "id": "1OC9-i4y5VptxaCYI2tl0pVdbpk518UYl",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1tWYtJcAHTr131_hewdX8x1T5Q55t7GQL",
+                        "children": [
+                          {
+                            "name": "bufferCircular2.c",
+                            "type": "file",
+                            "id": "1bPT3b8ZVxaqpPD3daimYn4lYsWX6SJJV",
+                            "mimeType": "text/x-csrc",
+                            "size": "3775"
+                          },
+                          {
+                            "name": "Semáforos.pdf",
+                            "type": "file",
+                            "id": "1YRzaZfEfqYzs1ZJmLomLVgzAdKy4F7dd",
+                            "mimeType": "application/pdf",
+                            "size": "43905"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "1zO2UyyvYDlHh4hSGxtCBfQyiVC7KWx2M",
+                        "children": [
+                          {
+                            "name": "00GestionAlmacenamiento.pdf",
+                            "type": "file",
+                            "id": "1LLvDrBcnY-VIcnkUpwNsto2jjQl5Yp-H",
+                            "mimeType": "application/pdf",
+                            "size": "511672"
+                          },
+                          {
+                            "name": "01lmacenamientoMemoriaHumana.pdf",
+                            "type": "file",
+                            "id": "1McxiQzzX5fXr3lrWJEoAfrr2OUbCkmBx",
+                            "mimeType": "application/pdf",
+                            "size": "372995"
+                          },
+                          {
+                            "name": "02Almacenamiento.pdf",
+                            "type": "file",
+                            "id": "1Jlckt-VGtG7ALHZwSS049NybxmwUk-3u",
+                            "mimeType": "application/pdf",
+                            "size": "517791"
+                          }
+                        ],
+                        "total_files": 3
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Semana_12_Archivos",
+                    "type": "folder",
+                    "id": "11hdiA319EbdO9gHbmMzZZMoN_JrmHlNY",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "1dVsvScyoKkosSlo4eswsdV8IGXwUcqLa",
+                        "children": [
+                          {
+                            "name": "capitulo5_IS11.pdf",
+                            "type": "file",
+                            "id": "1wX6XMcoCbbExvbTfEwAmU-djzgFPx_yT",
+                            "mimeType": "application/pdf",
+                            "size": "79647"
+                          },
+                          {
+                            "name": "escribir.c",
+                            "type": "file",
+                            "id": "1GdpbWQXudrj84bYVCjyKfD6sx6T4thi3",
+                            "mimeType": "text/x-csrc",
+                            "size": "366"
+                          },
+                          {
+                            "name": "leer.c",
+                            "type": "file",
+                            "id": "1OhlkLUXvZhwAOsAEWZzW1uY0XD-PKdN0",
+                            "mimeType": "text/x-csrc",
+                            "size": "359"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "10OGhJP8-Snj4DUacspB9qLIZAPyKsKf-",
+                        "children": [
+                          {
+                            "name": "00Archivos.pdf",
+                            "type": "file",
+                            "id": "1CMo3s4GvaIPfJD34gTvpPrCsT5q9ApW3",
+                            "mimeType": "application/pdf",
+                            "size": "171424"
+                          },
+                          {
+                            "name": "01ArchivosDirectorio.pdf",
+                            "type": "file",
+                            "id": "1ekBxY_zdSeepe9i70GHT40DWOG8n3LC0",
+                            "mimeType": "application/pdf",
+                            "size": "8821349"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Semana_13_Directorios",
+                    "type": "folder",
+                    "id": "1vFVFpYuhyVJPYRlRE-yh1ACOe2ANvyNT",
+                    "children": [
+                      {
+                        "name": "Práctica",
+                        "type": "folder",
+                        "id": "19O0sbqW7o2nJ7dpoL-zfV5l__gkWlwS6",
+                        "children": [
+                          {
+                            "name": "00ES-Seguridad.pdf",
+                            "type": "file",
+                            "id": "1nhpUD6zFCjH5XcUpdr3Vp186FeY8Y7UN",
+                            "mimeType": "application/pdf",
+                            "size": "114497"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Teoría",
+                        "type": "folder",
+                        "id": "1oUBv3Jh6d4yVe-r13VwIRlP--Ixi6tTz",
+                        "children": [
+                          {
+                            "name": "00Directorios.pdf",
+                            "type": "file",
+                            "id": "1B4ePWiq3WVTunW6DHmzQ1DX2KIvbb23V",
+                            "mimeType": "application/pdf",
+                            "size": "31270"
+                          },
+                          {
+                            "name": "01Directorios.pdf",
+                            "type": "file",
+                            "id": "1LDJ495n_4AQ857b7EOnmRsrt0Nl0WfwC",
+                            "mimeType": "application/pdf",
+                            "size": "562751"
+                          },
+                          {
+                            "name": "02AlmacenamientoMemoriaHumana.odt",
+                            "type": "file",
+                            "id": "1FoPaBJK026wGb9JAjhe4_r5NpXMXpgSI",
+                            "mimeType": "application/vnd.oasis.opendocument.text",
+                            "size": "1558909"
+                          }
+                        ],
+                        "total_files": 3
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 65
+              }
+            ],
+            "total_files": 69
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1lxznZPjLhsOXnLDu1cnYMkZzfZUyIui4",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1AmZ7rpP0UzCnHzGj-2WAc937T1EsSNRz",
+                "children": [
+                  {
+                    "name": "CC222-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "1VI9bFgajd9mnzY_T3yz6zMegzioy01YB",
+                    "mimeType": "application/pdf",
+                    "size": "61304"
+                  },
+                  {
+                    "name": "CC222-EP-2021-2.pdf",
+                    "type": "file",
+                    "id": "1prkyQeXmVR-H1-HOdLfZ9pCm7QEc6iLP",
+                    "mimeType": "application/pdf",
+                    "size": "29166"
+                  },
+                  {
+                    "name": "CC222-ES-2021-2.pdf",
+                    "type": "file",
+                    "id": "1dIy0TqS5zp-Becrg-5mm8QJTop4tp5ED",
+                    "mimeType": "application/pdf",
+                    "size": "59499"
+                  },
+                  {
+                    "name": "CC222-PC1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1vTl-_4AsqllIScEYrLUHyHLC2kLkhVW7",
+                    "mimeType": "application/pdf",
+                    "size": "28472"
+                  },
+                  {
+                    "name": "CC222-PC2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1iMkHEaf1YZ-jO3NrkdK3PW2UUtFndeug",
+                    "mimeType": "application/pdf",
+                    "size": "28203"
+                  },
+                  {
+                    "name": "CC222-PC4-2021-2.pdf",
+                    "type": "file",
+                    "id": "1t9H8NL6gV5JXYsaPdBYpz6SsJW4NBNxW",
+                    "mimeType": "application/pdf",
+                    "size": "27199"
+                  },
+                  {
+                    "name": "SOLUCIONARIOS",
+                    "type": "folder",
+                    "id": "1yGupf6v1BpPufLiKnERQp9ceGotVdNBk",
+                    "children": [
+                      {
+                        "name": "CC222-EF-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1v4K_qoYJWJmR46Kr7qzGAmcJO0yhHFBt",
+                        "mimeType": "application/pdf",
+                        "size": "65948"
+                      },
+                      {
+                        "name": "CC222-EP-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1yA8fb7q12Q0qnZbh67yMEHD6LOgOtwXd",
+                        "mimeType": "application/pdf",
+                        "size": "33166"
+                      },
+                      {
+                        "name": "CC222-ES-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1o5AQPiXfMaD7snD3Ggb-yp3dx8eBF4xF",
+                        "mimeType": "application/pdf",
+                        "size": "65558"
+                      },
+                      {
+                        "name": "CC222-PC1-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1zmz3m-RyB0GemEOOb533cLLpfHiTf8bm",
+                        "mimeType": "application/pdf",
+                        "size": "38906"
+                      },
+                      {
+                        "name": "CC222-PC2-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1mXbBQExsNQNX9FNKoyfbJfCM02mJaUAv",
+                        "mimeType": "application/pdf",
+                        "size": "36498"
+                      },
+                      {
+                        "name": "CC222-PC4-2021-2-SOL.pdf",
+                        "type": "file",
+                        "id": "13_MBjmJmrol_E49V33H5yxIZZCO3jclT",
+                        "mimeType": "application/pdf",
+                        "size": "32448"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "13UfuM2ozfHQS-LeFHCcfjPlfDPQyybnB",
+                "children": [
+                  {
+                    "name": "Examen_Exploratorio",
+                    "type": "folder",
+                    "id": "1Uq0n-xbTdgjW5sC5h3qpf2O16FUFb_Kr",
+                    "children": [
+                      {
+                        "name": "1.c",
+                        "type": "file",
+                        "id": "1E5Ia6B_JSOCpASsYs_QjwQUZGm4PY11J",
+                        "mimeType": "text/x-csrc",
+                        "size": "540"
+                      },
+                      {
+                        "name": "2.c",
+                        "type": "file",
+                        "id": "1m1lCUX7X6ajuX5NMVFXkvlIDQMBMJXs0",
+                        "mimeType": "text/x-csrc",
+                        "size": "801"
+                      },
+                      {
+                        "name": "Exploratorio.pdf",
+                        "type": "file",
+                        "id": "1Z8EWCCQllMRltkW0u3hlTo8_fBAdXOk_",
+                        "mimeType": "application/pdf",
+                        "size": "70495"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Examen_Final",
+                    "type": "folder",
+                    "id": "1YA98dnyqUlW-bNPmRE4CYYreAk2P1w4B",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "1UG9bwxQ91GG0GCWdwUefIMi9Nau62IA5",
+                        "mimeType": "image/png",
+                        "size": "36655"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "1DoJkliWiYm3wE7L9dgclKCvgx_DYcO5_",
+                        "mimeType": "image/png",
+                        "size": "59381"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1FHbwTIj-eQoZuOaavX61GXlU4pJIchuO",
+                        "mimeType": "image/png",
+                        "size": "30489"
+                      },
+                      {
+                        "name": "Solucionario_Examen_Final_2022-I.pdf",
+                        "type": "file",
+                        "id": "1QQMrLvttQ38Z8OAvCjcyD4wXUAcPnhKS",
+                        "mimeType": "application/pdf",
+                        "size": "39880"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Examen_Parcial",
+                    "type": "folder",
+                    "id": "11Rxwk1zamcRel2qxuXx3MrN2PwCRwIL4",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "120WCVXBbheESkd4tW3QJffzkb_7ST7AJ",
+                        "mimeType": "image/png",
+                        "size": "52936"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "10bi_2UjZPf7T86aRZ2VpA7gGERB16bEN",
+                        "mimeType": "image/png",
+                        "size": "41941"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1pfFQwAqpbn-0UvMmUDEC1APME5-hXDAQ",
+                        "mimeType": "image/png",
+                        "size": "128623"
+                      },
+                      {
+                        "name": "Captura.PNG",
+                        "type": "file",
+                        "id": "1ILaGR-nhAcSCwuwdOXAp1yOt4h8WbQMU",
+                        "mimeType": "image/png",
+                        "size": "113472"
+                      },
+                      {
+                        "name": "Solucionario_Examen_Parcial_2022-I.pdf",
+                        "type": "file",
+                        "id": "1npHx6KtqpUbu1hdwX5nstG-bjwUmHA4G",
+                        "mimeType": "application/pdf",
+                        "size": "42324"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Examen_Sustitutorio",
+                    "type": "folder",
+                    "id": "1mqxqPY9yr6pfADhA0zEa8V4VoT_R2FT-",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "1XcWrZB2bxK4tQNDVOTcozgX607OvTVol",
+                        "mimeType": "image/png",
+                        "size": "51538"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "12n9wIKlo5psXLqnVlfNW80NRC_J6Q3bs",
+                        "mimeType": "image/png",
+                        "size": "38132"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1yUiUnnK6xGY_-GCXxWq-5poUyovPB-0J",
+                        "mimeType": "image/png",
+                        "size": "40787"
+                      },
+                      {
+                        "name": "Solucionario_del_Examen_Sustitutorio_2022-I.pdf",
+                        "type": "file",
+                        "id": "1W0J-U_Dv6PwyH0ndjDuwHbpYWx9uJQ7r",
+                        "mimeType": "application/pdf",
+                        "size": "41110"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC_01",
+                    "type": "folder",
+                    "id": "1T61aZ0pdUpWzhP-R-UoDeod8AQ1c-8uQ",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "17hVDzhGMszr3rapGoAHI64Nee37CY4BY",
+                        "mimeType": "image/png",
+                        "size": "34204"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "17I8M6pVB1v4l_kZS--8C1HV7zK2hs6Cb",
+                        "mimeType": "image/png",
+                        "size": "43477"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1xY8ut0LtKNswfUohzcqsrXrs6uVwk99W",
+                        "mimeType": "image/png",
+                        "size": "40274"
+                      },
+                      {
+                        "name": "Solucionario_PC_N°_1.pdf",
+                        "type": "file",
+                        "id": "1iguceTQZv2dbgXHjDUlQ88yO9Cyu85VM",
+                        "mimeType": "application/pdf",
+                        "size": "46931"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC_02",
+                    "type": "folder",
+                    "id": "1waoJk97n64hJxlFNsrhsUA7iXOxdiVQY",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "1aokR3Bq-TCFeoCidTaIUGMDCoPoX9byU",
+                        "mimeType": "image/png",
+                        "size": "43282"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "1NurxhvEMQuVzo90E5no7yvkda2GbNxHW",
+                        "mimeType": "image/png",
+                        "size": "49276"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1xXdArZch5Kn_KWKUDayCWARQToFJvERC",
+                        "mimeType": "image/png",
+                        "size": "33365"
+                      },
+                      {
+                        "name": "Solucionario_PC_N°_2.pdf",
+                        "type": "file",
+                        "id": "1iFti0ZIrF5mz1jVhW4ZIvTweC1hbBbKe",
+                        "mimeType": "application/pdf",
+                        "size": "54193"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC_04",
+                    "type": "folder",
+                    "id": "1qR8XEhkkc6Gqb0hr7Ps2F5LOAXpuBt-u",
+                    "children": [
+                      {
+                        "name": "1.PNG",
+                        "type": "file",
+                        "id": "1mrtPBKEBqrCpYuVImrwQ7tDMmAKLmg5j",
+                        "mimeType": "image/png",
+                        "size": "58415"
+                      },
+                      {
+                        "name": "2.PNG",
+                        "type": "file",
+                        "id": "18x6ay73BPT3aoS5K5VRzcfZ331SiHjLI",
+                        "mimeType": "image/png",
+                        "size": "43247"
+                      },
+                      {
+                        "name": "3.PNG",
+                        "type": "file",
+                        "id": "1ipERze06wCPfgco_9a2lQN87_tMfjhAi",
+                        "mimeType": "image/png",
+                        "size": "30582"
+                      },
+                      {
+                        "name": "Solucionario_PC_N°_4.pdf",
+                        "type": "file",
+                        "id": "1EagnwIUkv7z0G8mxBw01KFBxDcIgOHg0",
+                        "mimeType": "application/pdf",
+                        "size": "34688"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Proyecto_Formativo_(PC_03_y_PC_05)",
+                    "type": "folder",
+                    "id": "1BnRS7-n9Svzru0OnVwzHja72YttlQxVT",
+                    "children": [
+                      {
+                        "name": "01ProyectoFormativo.pdf",
+                        "type": "file",
+                        "id": "1C4v88Z2umGK-qtgdBRtNe26ISWMl8bY_",
+                        "mimeType": "application/pdf",
+                        "size": "49688"
+                      },
+                      {
+                        "name": "02DirectivasDecisiones.pdf",
+                        "type": "file",
+                        "id": "1eTDypcNalUhT01FzaacdcPz6x4utXdIo",
+                        "mimeType": "application/pdf",
+                        "size": "32793"
+                      },
+                      {
+                        "name": "03FormatoInforme.pdf",
+                        "type": "file",
+                        "id": "1ykqFN9Byh0hpLVUxmHNDA7hobIhlKMU4",
+                        "mimeType": "application/pdf",
+                        "size": "24190"
+                      },
+                      {
+                        "name": "Ejemplo.pdf",
+                        "type": "file",
+                        "id": "1-bBpAiZPVBcDcz_jwepL5jXqp0hwE5P3",
+                        "mimeType": "application/pdf",
+                        "size": "1662128"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 32
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1Kf7MYSuszKu3AZD2ojl6ilTgpgx8w1gc",
+                "children": [
+                  {
+                    "name": "CC222-PC1-2022-2-SOL.pdf",
+                    "type": "file",
+                    "id": "1G7-5JwjlHXAHzu6aRHTPmE6JZafoiELu",
+                    "mimeType": "application/pdf",
+                    "size": "46390"
+                  },
+                  {
+                    "name": "CC222-PC1-2022-2.pdf",
+                    "type": "file",
+                    "id": "1ccwaYoipCsgJbLUp3xejZ8d8jBPtzJ_R",
+                    "mimeType": "application/pdf",
+                    "size": "41674"
+                  },
+                  {
+                    "name": "CC222-PC2-2022-2-SOL.pdf",
+                    "type": "file",
+                    "id": "1vTxB9_m5-DD4eG22Dpn-wHcFOFDBlzFB",
+                    "mimeType": "application/pdf",
+                    "size": "45136"
+                  },
+                  {
+                    "name": "CC222-PC2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1BDlGKIWe-Qj3S20Rg1cgK58lvhM1rGm-",
+                    "mimeType": "application/pdf",
+                    "size": "28480"
+                  },
+                  {
+                    "name": "CC222-PC4-2022-2-SOL.pdf",
+                    "type": "file",
+                    "id": "1vtUAQeWqGlG3YhHSLHEAtrkA6a5ti0Uy",
+                    "mimeType": "application/pdf",
+                    "size": "30936"
+                  },
+                  {
+                    "name": "CC222-PC4-2022-2.pdf",
+                    "type": "file",
+                    "id": "1bC-GMuUbtjj5PxCTh_IpZM7brxdi0Vnd",
+                    "mimeType": "application/pdf",
+                    "size": "26233"
+                  },
+                  {
+                    "name": "CC222-PE-2022-2.pdf",
+                    "type": "file",
+                    "id": "1EVA1sS-aE7MSc17rJu53L1aNqvGt0fhj",
+                    "mimeType": "application/pdf",
+                    "size": "70343"
+                  },
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "1PgCpyc6Ip-GVy4qh2OpGpyT3xpiwRqcf",
+                    "children": [
+                      {
+                        "name": "CC222-EF-2022-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1XLKrojpVSbCo50XiBJC90aV4H_knJrOq",
+                        "mimeType": "application/pdf",
+                        "size": "55824"
+                      },
+                      {
+                        "name": "CC222-EF-2022-2.pdf",
+                        "type": "file",
+                        "id": "1jhLkj_h0Cb5VUXv6VpRb1ItrEJQt6MH5",
+                        "mimeType": "application/pdf",
+                        "size": "41351"
+                      },
+                      {
+                        "name": "CC222-EP-2022-2-SOL.pdf",
+                        "type": "file",
+                        "id": "1AGw96UCiCC_HwILSZtom9DfMV1Hmiq9c",
+                        "mimeType": "application/pdf",
+                        "size": "57096"
+                      },
+                      {
+                        "name": "CC222-EP-2022-2.pdf",
+                        "type": "file",
+                        "id": "1N3jndOKH0crJPPnJbQmdW6GAT22Cn0Ky",
+                        "mimeType": "application/pdf",
+                        "size": "39606"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1cDNW67Ym7XBOc1w2cdGR43GuFvlfh2yG",
+                "children": [
+                  {
+                    "name": "CC222-EXAMEN_FINAL-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "1qyEKrFp1Emwl4Vrz4zLwwifDECjYfsf9",
+                    "mimeType": "application/pdf",
+                    "size": "35635"
+                  },
+                  {
+                    "name": "CC222-EXAMEN_PARCIAL-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "127AZcqLxM3Z8V_CIf-Mas8PhF6T15M3z",
+                    "mimeType": "application/pdf",
+                    "size": "40399"
+                  },
+                  {
+                    "name": "CC222-EXAMEN_SUSTITUTORIO-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "1LQolkUV6OdooRpqloima6bnmzV2CzmLQ",
+                    "mimeType": "application/pdf",
+                    "size": "34332"
+                  },
+                  {
+                    "name": "CC222-PC1-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "1PKcUnqOCKBsezx4zjNdCpxH6djmrOuxL",
+                    "mimeType": "application/pdf",
+                    "size": "33218"
+                  },
+                  {
+                    "name": "CC222-PC2-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "1Scg6pdooER77trtOYoBIMYmOKoN35wM4",
+                    "mimeType": "application/pdf",
+                    "size": "49924"
+                  },
+                  {
+                    "name": "CC222-PC4-2025-1-SOL.pdf",
+                    "type": "file",
+                    "id": "186cM6Nj02RR-6exaqML8TXjan6h4Crsl",
+                    "mimeType": "application/pdf",
+                    "size": "39500"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 61
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1ltjW3hK4ViAms_6sbejcLpvv6uJijXj-",
+            "children": [
+              {
+                "name": "00-2004SLRichardStallman.pdf",
+                "type": "file",
+                "id": "1MLjv0q5-s_cyQcp7QGCronjCfBSQRb-M",
+                "mimeType": "application/pdf",
+                "size": "800102"
+              },
+              {
+                "name": "01-Operating_System_Concepts_by_Abraham_Silberschatz,_Greg_Gagne,_Peter_B._Galvin_(z-lib.org).pdf",
+                "type": "file",
+                "id": "1fIoc1cePraw5-Pn8f-ZjwxTEZI3tt9Xc",
+                "mimeType": "application/pdf",
+                "size": "31133896"
+              },
+              {
+                "name": "02-2005SistemasOperativos.pdf",
+                "type": "file",
+                "id": "10xm3M56IVv-STVj2tCYDD6pxClZv1K6h",
+                "mimeType": "application/pdf",
+                "size": "5566227"
+              },
+              {
+                "name": "03-2001SO.PDF",
+                "type": "file",
+                "id": "1rzRWdrT_r7O0w2WezyTMT_9YAYuBf9n3",
+                "mimeType": "application/pdf",
+                "size": "3093785"
+              },
+              {
+                "name": "2009SistemasOperativosModernos.pdf",
+                "type": "file",
+                "id": "1cTdTgOzMc0TUYxD2mUovzKihuNKjVA9d",
+                "mimeType": "application/pdf",
+                "size": "4564416"
+              },
+              {
+                "name": "2012Operating_Systems-_Internals_and_Design_Principles_7.pdf",
+                "type": "file",
+                "id": "1cyKaWwuOgx-1rZQkALTk30nu41cJb0LE",
+                "mimeType": "application/pdf",
+                "size": "7090215"
+              },
+              {
+                "name": "Educar_los_sentimientos.pdf",
+                "type": "file",
+                "id": "1ZFOXSfppLt64ZjP3hos4G__n6TTTLFLB",
+                "mimeType": "application/pdf",
+                "size": "730551"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1FSWNqD887nAeDXgNsw1r2yswRjRizlPJ",
+            "children": [
+              {
+                "name": "CC222_Sistemas_Operativos.pdf",
+                "type": "file",
+                "id": "1wk6GTFgUEXXWZ94GvUbOI8zHLCXXx-_J",
+                "mimeType": "application/pdf",
+                "size": "154473"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 138
+      }
+    ],
+    "total_files": 138
+  }
+}

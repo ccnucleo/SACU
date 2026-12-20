@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ302",
+  "course_name": "Química_Inorgánica_Aplicada",
+  "id": "1ddbxcPG1b66zwRK2iob6vHt8FSYF47Ct",
+  "scanned_at": "2026-12-19T23:46:28.727708+00:00",
+  "tree": {
+    "name": "Química_Inorgánica_Aplicada",
+    "type": "folder",
+    "id": "1ddbxcPG1b66zwRK2iob6vHt8FSYF47Ct",
+    "children": [
+      {
+        "name": "CQ302_Química_Inorgánica_Aplicada",
+        "type": "folder",
+        "id": "1YZn277ZmBQ8csV62ZPy5drphbtsukg8P",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1kdm1YqzIVPqQd7yxRc9D-ZOWppPbx0YH",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1N42vqtHWQOquDxLICCjQ7SH0Mo4XadA7",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1s3nXGTxCLQ8O0Zmpt6RKTTJmfdFRY1BL",
+            "children": [
+              {
+                "name": "QUÍMICA_INORGÁNICA_APLICADA.pdf",
+                "type": "file",
+                "id": "1bQA56xERjnX5zv5e6Q--nPI-jV2IQMUY",
+                "mimeType": "application/pdf",
+                "size": "332196"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

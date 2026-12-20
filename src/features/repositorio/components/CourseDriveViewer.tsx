@@ -14,6 +14,7 @@ import Astronauta from '../../../core/public/astronauta.png'
 
 interface CourseDriveViewerProps {
   courseId: string
+  faculty?: string
   driveFolderId?: string
   onBack: () => void
 }
@@ -32,7 +33,7 @@ function countTreeFiles(node: any): number {
   return sum
 }
 
-export function CourseDriveViewer({ courseId, onBack }: CourseDriveViewerProps) {
+export function CourseDriveViewer({ courseId, faculty = 'sistemas', onBack }: CourseDriveViewerProps) {
   const [data, setData] = useState<DriveCourseData | null>(null)
   const [selectedFolder, setSelectedFolder] = useState<DriveFolderNode | null>(null)
   const [loading, setLoading] = useState(true)
@@ -45,7 +46,7 @@ export function CourseDriveViewer({ courseId, onBack }: CourseDriveViewerProps) 
     let isMounted = true
     setLoading(true)
 
-    fetchCourseDriveData(courseId)
+    fetchCourseDriveData(courseId, faculty)
       .then((res) => {
         if (isMounted) {
           setData(res)
@@ -65,7 +66,7 @@ export function CourseDriveViewer({ courseId, onBack }: CourseDriveViewerProps) 
     return () => {
       isMounted = false
     }
-  }, [courseId])
+  }, [courseId, faculty])
 
   const formattedCourseTitle = data ? formatDisplayName(data.course_name) : courseId
   const totalCourseFiles = data?.tree ? countTreeFiles(data.tree) : 0

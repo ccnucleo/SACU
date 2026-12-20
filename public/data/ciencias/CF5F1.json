@@ -1,0 +1,998 @@
+{
+  "course_id": "CF5F1",
+  "course_name": "Física_del_Estado_Sólido_I",
+  "id": "1Iz1gKmwxKZTjIBdFziomfrvfuWU-_Srz",
+  "scanned_at": "2026-12-20T00:00:52.329206+00:00",
+  "tree": {
+    "name": "Física_del_Estado_Sólido_I",
+    "type": "folder",
+    "id": "1Iz1gKmwxKZTjIBdFziomfrvfuWU-_Srz",
+    "children": [
+      {
+        "name": "CF5F1_Física_del_Estado_Sólido_I",
+        "type": "folder",
+        "id": "1phKm9a84noVPdWEwu-JTR2Aq7V-0D3oL",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1ZNweq3qSOLt9O1xV64DFGjbkkxVA-1br",
+            "children": [
+              {
+                "name": "Física_del_Estado_Sólido_-_CF5F1_Apuntes_by_Alejandra.pdf",
+                "type": "file",
+                "id": "1P0Pmd2cZvLH07TmWoxutOriX7dqCKaV_",
+                "mimeType": "application/pdf",
+                "size": "18160894"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "1qDGIBz_fTCponaAIaTTDkuVgZAed_RTs",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1pwqa3j2BeCvkak_OFO-0Xienk0XhdLrx",
+                "children": [
+                  {
+                    "name": "CF5F1_Examen_Final_2021-I.pdf",
+                    "type": "file",
+                    "id": "13kxyv1WkvI2IAM5sZVDMXjXwHyyx3DzA",
+                    "mimeType": "application/pdf",
+                    "size": "68599"
+                  },
+                  {
+                    "name": "CF5F1_Examen_Parcial_2021-I.pdf",
+                    "type": "file",
+                    "id": "10KC3czdl7uVYeHYarqQN4P6Mo5L3eVES",
+                    "mimeType": "application/pdf",
+                    "size": "79122"
+                  },
+                  {
+                    "name": "CF5F1_Examen_Sustitutorio_2021-I.pdf",
+                    "type": "file",
+                    "id": "1xCVuRw4qjKzxmBD5XG3A7loXE9jsJ5I6",
+                    "mimeType": "application/pdf",
+                    "size": "13297"
+                  },
+                  {
+                    "name": "CF5F1_Solucionario_Examen_Final_2021-I.pdf",
+                    "type": "file",
+                    "id": "1zMpI0pXmVV-tHDFVwXznSfiRqahoOZaw",
+                    "mimeType": "application/pdf",
+                    "size": "228458"
+                  },
+                  {
+                    "name": "CF5F1_Solucionario_Examen_Parcial_2021-I.pdf",
+                    "type": "file",
+                    "id": "1NYoT0gjUPDc0rl60wp7XmYjqTFpe0MSX",
+                    "mimeType": "application/pdf",
+                    "size": "188665"
+                  },
+                  {
+                    "name": "LAB01",
+                    "type": "folder",
+                    "id": "18bAvGJ9p18O5DAQ2XmLVnrzTcligHVH_",
+                    "children": [
+                      {
+                        "name": "LAB01-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1nYiuy4o0eCFWJp6sWFs4VYb3jz0VeamL",
+                        "mimeType": "application/pdf",
+                        "size": "159286"
+                      },
+                      {
+                        "name": "SOL_LAB01_CF5F1A_2021-I.pdf",
+                        "type": "file",
+                        "id": "142qX9tf2m92mf2oZFIarcdwC1lVFavYj",
+                        "mimeType": "application/pdf",
+                        "size": "455433"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "LAB02",
+                    "type": "folder",
+                    "id": "1TwICB0YoGp3ZGw0CZuh4Sao8yBoIUZXu",
+                    "children": [
+                      {
+                        "name": "LAB02-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1B0ozPTZXrm_re57g4JxDBm9Q1ICXGl-d",
+                        "mimeType": "application/pdf",
+                        "size": "216354"
+                      },
+                      {
+                        "name": "SOL_LAB02_CF5F1A_2021-1.pdf",
+                        "type": "file",
+                        "id": "1bK0LbDVFLy-2sb1i1qkZFJiSXsDQc_BA",
+                        "mimeType": "application/pdf",
+                        "size": "578257"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "LAB03",
+                    "type": "folder",
+                    "id": "1Q5cSprXnYzzawcaCZMn3ZQG1Dqg9MNWD",
+                    "children": [
+                      {
+                        "name": "LAB03-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1m4M6hEwuSJQhT2TaHZ-oBSO05tENnMd9",
+                        "mimeType": "application/pdf",
+                        "size": "119771"
+                      },
+                      {
+                        "name": "Labo3.pdf",
+                        "type": "file",
+                        "id": "1D5ZoCtMgYPVa41yyJEulP4xhssd43JEW",
+                        "mimeType": "application/pdf",
+                        "size": "3878696"
+                      },
+                      {
+                        "name": "pregunta02-cap01.png",
+                        "type": "file",
+                        "id": "1cap1E9RMA05AAPxft8wPcmhiSSn4l2ac",
+                        "mimeType": "image/png",
+                        "size": "294786"
+                      },
+                      {
+                        "name": "pregunta02-cap13.png",
+                        "type": "file",
+                        "id": "1uTj3TMQiYoA6XxmMRkBVMxlxoj_LbdyQ",
+                        "mimeType": "image/png",
+                        "size": "219688"
+                      },
+                      {
+                        "name": "pregunta03-cap01.png",
+                        "type": "file",
+                        "id": "1PM6_eN_MQEaWse759bjzE7WhIWFXZAAB",
+                        "mimeType": "image/png",
+                        "size": "326949"
+                      },
+                      {
+                        "name": "pregunta05-cap13.png",
+                        "type": "file",
+                        "id": "1aAA870DCXCOfMWdwz7PWJ1wnBbYRDyOC",
+                        "mimeType": "image/png",
+                        "size": "431229"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "LAB04",
+                    "type": "folder",
+                    "id": "1CdQ-dBG4u10woH9SU6pMUV-IO_YOzOIr",
+                    "children": [
+                      {
+                        "name": "FES-sol-lab4.pdf",
+                        "type": "file",
+                        "id": "1aOXaYTMlk6qpv3tlSg6Rycm6aJDYDiqq",
+                        "mimeType": "application/pdf",
+                        "size": "1956507"
+                      },
+                      {
+                        "name": "LAB04-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1nQ61Gy-SNvYJYeF0cPmNwfz_RQnyFpmd",
+                        "mimeType": "application/pdf",
+                        "size": "259193"
+                      },
+                      {
+                        "name": "pregunta01-cap06.png",
+                        "type": "file",
+                        "id": "1MQekZscRmLQdpY-WQLobpjiMK4xZvA0l",
+                        "mimeType": "image/png",
+                        "size": "172059"
+                      },
+                      {
+                        "name": "pregunta12-cap09.png",
+                        "type": "file",
+                        "id": "1SJVBdsVUMvbgnZZfLpQNFwvDHXs1ploO",
+                        "mimeType": "image/png",
+                        "size": "234070"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC01",
+                    "type": "folder",
+                    "id": "17sSuHnwSGHp0kqgqe6c1u7CMZPLcspf_",
+                    "children": [
+                      {
+                        "name": "PC01-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1s5TTp6R1M13eSR1gFzNvLlk_E6cw7lPP",
+                        "mimeType": "application/pdf",
+                        "size": "264020"
+                      },
+                      {
+                        "name": "SOL_PC01_CF5F1A_2021-I.pdf",
+                        "type": "file",
+                        "id": "1G5RE0IXgeoqqtnpCAmyM7X71rfEjFz4v",
+                        "mimeType": "application/pdf",
+                        "size": "634254"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC02",
+                    "type": "folder",
+                    "id": "13847Fci1HSHhKuC7E0lEMdioawmh4qfz",
+                    "children": [
+                      {
+                        "name": "PC02-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1JnvvkITB-9mzOW0D6QwBCyl6WoBcgNGA",
+                        "mimeType": "application/pdf",
+                        "size": "138657"
+                      },
+                      {
+                        "name": "problema_01.pdf",
+                        "type": "file",
+                        "id": "1d8iM8lRHgv7c9qX9eZMgnMaNQ5svLrIl",
+                        "mimeType": "application/pdf",
+                        "size": "101289"
+                      },
+                      {
+                        "name": "problema_02.pdf",
+                        "type": "file",
+                        "id": "1tC4Af85a6UFpJpllnbDXkhX5ZG_Hjbbz",
+                        "mimeType": "application/pdf",
+                        "size": "381054"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC03",
+                    "type": "folder",
+                    "id": "1Tyv-aQtLG952hT67JyrbLY6WskuUscZi",
+                    "children": [
+                      {
+                        "name": "PC03-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1hfEHHB8hjTeoJtds97rmekQvDwtmtB1c",
+                        "mimeType": "application/pdf",
+                        "size": "163770"
+                      },
+                      {
+                        "name": "SOL_PC03_CF5F1A_2021-I.pdf",
+                        "type": "file",
+                        "id": "1PvWQA7NP0awo082adj1XoYv7RCv0b3rB",
+                        "mimeType": "application/pdf",
+                        "size": "389900"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC04",
+                    "type": "folder",
+                    "id": "1Jic6YO52qgB1wrW2MgszQtYsHJq83t-8",
+                    "children": [
+                      {
+                        "name": "PC04-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1helkfv3Rlyn6o_BD7R3edkEd3C5p3q0P",
+                        "mimeType": "application/pdf",
+                        "size": "534090"
+                      },
+                      {
+                        "name": "SOL_PC04_CF5F1A_2021-I.pdf",
+                        "type": "file",
+                        "id": "1gV6lMSqjO12LCcgCOboE-QaDWTO9gz61",
+                        "mimeType": "application/pdf",
+                        "size": "566461"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC05",
+                    "type": "folder",
+                    "id": "1b1d77FLljUhS-IK3XQIBodYLxD6dMSWX",
+                    "children": [
+                      {
+                        "name": "PC05-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1m7ayDzjmvQQgYJq1o_TL59xwOGjxfu6X",
+                        "mimeType": "application/pdf",
+                        "size": "192269"
+                      },
+                      {
+                        "name": "SOL_PC05_(Preg._2_y_3).pdf",
+                        "type": "file",
+                        "id": "1hRBvKye9yzYM6r2kuXS11GgKCzntL6mJ",
+                        "mimeType": "application/pdf",
+                        "size": "3675178"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC06",
+                    "type": "folder",
+                    "id": "1T9OUvvnl3EmT1THmCpq7MFKGWsL3jRjz",
+                    "children": [
+                      {
+                        "name": "PC06-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1m99EC1WGQrwcyS_nAspe6hVLv8DZsLUH",
+                        "mimeType": "application/pdf",
+                        "size": "182784"
+                      },
+                      {
+                        "name": "SOL_PC06_(Preg_3_y_4).pdf",
+                        "type": "file",
+                        "id": "1Eu1Z0sNHGgpa60NLb1q2vw0V2WbU9h_s",
+                        "mimeType": "application/pdf",
+                        "size": "129416"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC07",
+                    "type": "folder",
+                    "id": "1OIjWNICC6-iAapi1X4PXbT7Io12nJtti",
+                    "children": [
+                      {
+                        "name": "PC07-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1gCyH-VNVomHMtxZnZFbq5expViDRgOvs",
+                        "mimeType": "application/pdf",
+                        "size": "168370"
+                      },
+                      {
+                        "name": "Problema_Kittel.png",
+                        "type": "file",
+                        "id": "1SUwQC3KOrV-tW40F58WBw8Y78ohcmMfT",
+                        "mimeType": "image/png",
+                        "size": "83657"
+                      },
+                      {
+                        "name": "Problemas_Omar.png",
+                        "type": "file",
+                        "id": "18ryT_RU2nerZPHVI8o9Lc-6-3w6BMdn5",
+                        "mimeType": "image/png",
+                        "size": "462015"
+                      },
+                      {
+                        "name": "sol-pc7-preg1-2.pdf",
+                        "type": "file",
+                        "id": "14n8o7t2N5eiS-n4fCY5O_tdNohkpbyf-",
+                        "mimeType": "application/pdf",
+                        "size": "216483"
+                      },
+                      {
+                        "name": "solucion_rptas_3y4_PC7_(1).pdf",
+                        "type": "file",
+                        "id": "1VxlHlxP4wNlPYn70fzGwi8g2gWFY2PKS",
+                        "mimeType": "application/pdf",
+                        "size": "2376708"
+                      },
+                      {
+                        "name": "Table_1.2.png",
+                        "type": "file",
+                        "id": "1KuLDa-wRKkppHnUA8nMEpA-ZIrt-eekP",
+                        "mimeType": "image/png",
+                        "size": "167324"
+                      },
+                      {
+                        "name": "Table_3.3.png",
+                        "type": "file",
+                        "id": "1Q3xolQetIl7az4GQ9-8kohYH_-Lfjppa",
+                        "mimeType": "image/png",
+                        "size": "173443"
+                      },
+                      {
+                        "name": "Table_8.4.png",
+                        "type": "file",
+                        "id": "15k7q7L3s7cn9ALRfEGxqLH9Hro_lS4mO",
+                        "mimeType": "image/png",
+                        "size": "308576"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "PC08",
+                    "type": "folder",
+                    "id": "1PXNTZd7Oxt3gyJWzHcucOudhQNH4JEwj",
+                    "children": [
+                      {
+                        "name": "FES-sol-pc8.pdf",
+                        "type": "file",
+                        "id": "1VSbXICzrl-fdEp-vCpOzHbldyrCYFyrz",
+                        "mimeType": "application/pdf",
+                        "size": "585372"
+                      },
+                      {
+                        "name": "PC08-CF5F1-2021I.pdf",
+                        "type": "file",
+                        "id": "1rJjo5yckA64Cet2RugTtzruSyMPB5pgs",
+                        "mimeType": "application/pdf",
+                        "size": "362774"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 42
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1oO0Gmpu-NP1AgjfNYCvWsWq28HNe22ym",
+                "children": [
+                  {
+                    "name": "CF5F1_Examen_Final_2022-II.pdf",
+                    "type": "file",
+                    "id": "1oMOzNnJhWfz0yQKQKlhk47jUJ86onUaN",
+                    "mimeType": "application/pdf",
+                    "size": "132364"
+                  },
+                  {
+                    "name": "CF5F1_Examen_Parcial_2022-II.pdf",
+                    "type": "file",
+                    "id": "1X1cDe1yNJmVE91QYolBrc8falgcgmOdj",
+                    "mimeType": "application/pdf",
+                    "size": "206510"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_1_2022-II.pdf",
+                    "type": "file",
+                    "id": "1PVy7TgEr8hir3rGtjVdZGckFzLNJ-aaS",
+                    "mimeType": "application/pdf",
+                    "size": "425796"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "12EWv70sFvUzkqJhh0rZdkr4eX7VGLfZJ",
+                    "mimeType": "application/pdf",
+                    "size": "442715"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_3_2022-II.pdf",
+                    "type": "file",
+                    "id": "1d9-ecrrKmLIc4XMNmivE4wRa0WlN_Wcn",
+                    "mimeType": "application/pdf",
+                    "size": "421869"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1ZXVZv5n50PkcUgKIrPQxIuerAkRndYCo",
+                    "mimeType": "application/pdf",
+                    "size": "386082"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_1_2022-II.pdf",
+                    "type": "file",
+                    "id": "1UGZQ8KRQ1ik0eE868p5IfSVJovmAn1XR",
+                    "mimeType": "application/pdf",
+                    "size": "426944"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "12PewA2JgExM7VNBTDqItxOKNnrzM94wD",
+                    "mimeType": "application/pdf",
+                    "size": "423818"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_3_2022-II.pdf",
+                    "type": "file",
+                    "id": "1Pde8tQ6Ht6XDljEP1SWCgCdgm1Owk2tK",
+                    "mimeType": "application/pdf",
+                    "size": "399995"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1I6uWfgNvAa9oPHliEJIHYE3lEhLA89sJ",
+                    "mimeType": "application/pdf",
+                    "size": "421764"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_5_2022-II.pdf",
+                    "type": "file",
+                    "id": "1WGNtW3CaOAtri1So19D1F0AWk8IF5MUq",
+                    "mimeType": "application/pdf",
+                    "size": "475233"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_6_2022-II.pdf",
+                    "type": "file",
+                    "id": "1LaEgPFVHCnu2rhbI83EP0Zpo8Uhyw-tE",
+                    "mimeType": "application/pdf",
+                    "size": "403753"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_7_2022-II.pdf",
+                    "type": "file",
+                    "id": "11uOMQhlWEVSxorhz25tpkK-LHSWUAu5p",
+                    "mimeType": "application/pdf",
+                    "size": "410281"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_8_2022-II.pdf",
+                    "type": "file",
+                    "id": "1ngnKqwEidZtP76c-pU-WAzybjM1YFLWy",
+                    "mimeType": "application/pdf",
+                    "size": "419690"
+                  },
+                  {
+                    "name": "Solucionario_CF5F1_2022-II",
+                    "type": "folder",
+                    "id": "1oGShbxZMoQqcPb0PV8vSvTJYNKU0AfDM",
+                    "children": [
+                      {
+                        "name": "CF5F1_Solucionario_Examen_Final_2022-I.pdf",
+                        "type": "file",
+                        "id": "1G6DFMTUiSVU5Cx8rwis0CwYWSXd3gsZ1",
+                        "mimeType": "application/pdf",
+                        "size": "103191"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Examen_Parcial_2022-I.pdf",
+                        "type": "file",
+                        "id": "1mOAbhqTH5T0IFiIwNNyddFwfGfQg6-yV",
+                        "mimeType": "application/pdf",
+                        "size": "1236597"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_1_2022-I.pdf",
+                        "type": "file",
+                        "id": "1Pfqb6702w15RN071balBmlsJDI-TOzh6",
+                        "mimeType": "application/pdf",
+                        "size": "3333454"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_3_2022-I.pdf",
+                        "type": "file",
+                        "id": "1lrwPaDbm9Z7I9WocwWhEeKmRWl3jaTwY",
+                        "mimeType": "application/pdf",
+                        "size": "1820636"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_1_2022-I.pdf",
+                        "type": "file",
+                        "id": "1o5du0uSM4oHsmzsLhPkUxSvuaxIE_uhb",
+                        "mimeType": "application/pdf",
+                        "size": "1233945"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_2_2022-I.pdf",
+                        "type": "file",
+                        "id": "1bRBPUw3W5acCsoAbRppisbtz00uwp1zL",
+                        "mimeType": "application/pdf",
+                        "size": "1023863"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_3_2022-I.pdf",
+                        "type": "file",
+                        "id": "1Lqr5owjPv7HeCe93Zl_ZwfzZkyscTCp-",
+                        "mimeType": "application/pdf",
+                        "size": "3090959"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_4_2022-I.pdf",
+                        "type": "file",
+                        "id": "1_CI78DUsDt5HEiBL2DP3pNeVxlBx1qKe",
+                        "mimeType": "application/pdf",
+                        "size": "1020917"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_5_2022-I.pdf",
+                        "type": "file",
+                        "id": "1NFBgEvVjHLHafAjv719neTGw07tXqo1E",
+                        "mimeType": "application/pdf",
+                        "size": "1914558"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_6_2022-I.pdf",
+                        "type": "file",
+                        "id": "1Tnts4BaMM9uXRmsPYR8aZKhvSb1ly7gW",
+                        "mimeType": "application/pdf",
+                        "size": "2607029"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_7_2022-I.pdf",
+                        "type": "file",
+                        "id": "1jD9kh9TYxHSgrDxRH175BOPp9W9vZ2K_",
+                        "mimeType": "application/pdf",
+                        "size": "542460"
+                      }
+                    ],
+                    "total_files": 11
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1fTK_lrOKv7UyCmAo47AuBMix9udem1XB",
+                "children": [
+                  {
+                    "name": "CF5F1_Examen_Final_2022-II.pdf",
+                    "type": "file",
+                    "id": "1a7Ceav9xk8HHjM1sRuw1RbAdgInlB5w_",
+                    "mimeType": "application/pdf",
+                    "size": "201035"
+                  },
+                  {
+                    "name": "CF5F1_Examen_Parcial_2022-II.pdf",
+                    "type": "file",
+                    "id": "1Oe_FLimEJ8UPjdRVEUNXZB0ZHVpZwVUu",
+                    "mimeType": "application/pdf",
+                    "size": "192940"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_1_2022-II.pdf",
+                    "type": "file",
+                    "id": "1qqpP_L3oqLzJXTz55MlYH-7CS60xhloW",
+                    "mimeType": "application/pdf",
+                    "size": "455003"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "1Gc6Jo4vYKPo1szVnbyZZLa1JnEaa3Ihq",
+                    "mimeType": "application/pdf",
+                    "size": "408106"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_3_2022-II.pdf",
+                    "type": "file",
+                    "id": "19m5_lEkgoIBZki1izwIAhlx7cDw45Scz",
+                    "mimeType": "application/pdf",
+                    "size": "412156"
+                  },
+                  {
+                    "name": "CF5F1_Laboratorio_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1dahc_-Jf8cERw2NHVl95hwpHt5NdZ4lh",
+                    "mimeType": "application/pdf",
+                    "size": "424611"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_1_2022-II.pdf",
+                    "type": "file",
+                    "id": "1zhCYapn_jSyCzknHE0pgtLBsJokMhpBd",
+                    "mimeType": "application/pdf",
+                    "size": "111860"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "1O2OOl1oGz7IP5TXx5R_9T3Ili3LY6Of2",
+                    "mimeType": "application/pdf",
+                    "size": "98925"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_3_2022-II.pdf",
+                    "type": "file",
+                    "id": "10gOwQM80q3HlnpISfwcUOTsAhOT7PmIV",
+                    "mimeType": "application/pdf",
+                    "size": "105804"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1lZZ8f7oD-gAEBdoRtuqJOpIQMyXTrECP",
+                    "mimeType": "application/pdf",
+                    "size": "135389"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_5_2022-II.pdf",
+                    "type": "file",
+                    "id": "13hYMkCOzJZ94EZMrIa2bhGVgPWQxhtRW",
+                    "mimeType": "application/pdf",
+                    "size": "118539"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_7_2022-II.pdf",
+                    "type": "file",
+                    "id": "1O8_ct139_iC0JmRL910l2lMbav1v6Imo",
+                    "mimeType": "application/pdf",
+                    "size": "428498"
+                  },
+                  {
+                    "name": "CF5F1_Práctica_Calificada_8_2022-II.pdf",
+                    "type": "file",
+                    "id": "1545T2hxYU62P0ZEGZdJM6cnrWJ9ib8nn",
+                    "mimeType": "application/pdf",
+                    "size": "444496"
+                  },
+                  {
+                    "name": "CF5F1_Solucionario_2022-II",
+                    "type": "folder",
+                    "id": "1Sat4IBCjmLdLdr4ZPY4TLjsg7Q7LbcHd",
+                    "children": [
+                      {
+                        "name": "CF5F1_Solucionario_Examen_Final_2022-II.pdf",
+                        "type": "file",
+                        "id": "19_SkSmktax5Bb91YDlwlP6CHFAnZyLvn",
+                        "mimeType": "application/pdf",
+                        "size": "796199"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Examen_Parcial_2022-II.pdf",
+                        "type": "file",
+                        "id": "1f_szcpMSU0BTJaritRkongnkxFBBHI-U",
+                        "mimeType": "application/pdf",
+                        "size": "479910"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_1_2022-II.pdf",
+                        "type": "file",
+                        "id": "1m08UCSOoaOzagekJzrQkEmsnXMX_JItW",
+                        "mimeType": "application/pdf",
+                        "size": "40747"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_2_2022-II.pdf",
+                        "type": "file",
+                        "id": "1fCiUfrtYq2ef3_mVLagyw8JNRbd-Fv1T",
+                        "mimeType": "application/pdf",
+                        "size": "849754"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_3_2022-II.pdf",
+                        "type": "file",
+                        "id": "12fhSNcuquk6dDaWCqYte6tH16Jk7pqc4",
+                        "mimeType": "application/pdf",
+                        "size": "324333"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Laboratorio_4_2022-II.pdf",
+                        "type": "file",
+                        "id": "1FOiQL5xJ5Cwa9yjfWul7WgFfi0jkMtUD",
+                        "mimeType": "application/pdf",
+                        "size": "1235538"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_1_2022-II.pdf",
+                        "type": "file",
+                        "id": "1cJPHjEnAJKrwPs6cjVlCa4pk-E7Wf07A",
+                        "mimeType": "application/pdf",
+                        "size": "89809"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_2_2022-II.pdf",
+                        "type": "file",
+                        "id": "1zvTQ4TytMeStip_Z2vWJQN04B8qWL55-",
+                        "mimeType": "application/pdf",
+                        "size": "72415"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_5_2022-II.pdf",
+                        "type": "file",
+                        "id": "1Ws009QtmfID2054gp1ykLEJVXZznpWkm",
+                        "mimeType": "application/pdf",
+                        "size": "726659"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_6_2022-II.pdf",
+                        "type": "file",
+                        "id": "11leXRkJ5Thz9oaKVESmvvDolvZBAJJU4",
+                        "mimeType": "application/pdf",
+                        "size": "1183432"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_7_2022-II.pdf",
+                        "type": "file",
+                        "id": "13PekXO3Uc6xyZB2grsEq-FEPTW-IGkMO",
+                        "mimeType": "application/pdf",
+                        "size": "461756"
+                      },
+                      {
+                        "name": "CF5F1_Solucionario_Práctica_Calificada_8_2022-II.pdf",
+                        "type": "file",
+                        "id": "1QKjBC-BF4EkoQqQ6ild8ilXJIGh2W6ML",
+                        "mimeType": "application/pdf",
+                        "size": "358804"
+                      }
+                    ],
+                    "total_files": 12
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "2023-I_(FALTA)",
+                "type": "folder",
+                "id": "1XcVjNF-xEqeiQKtR_iiC2ME5-aCyaBQc",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II_(FALTA)",
+                "type": "folder",
+                "id": "1bNUaroL4HJ5NAg8iAGk7-2fN0CdO_L__",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "1T-huZkBiGnQCbKkoDBuZyn0TeyKx3ZSX",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2025-II",
+                "type": "folder",
+                "id": "1hjvr-zDQIkvc5r3uzv26y2PBW-etlh6p",
+                "children": [
+                  {
+                    "name": "Parcial_y_Final",
+                    "type": "folder",
+                    "id": "1PRT0KZl_EsY_quaVarM0JjsY7fi29BMb",
+                    "children": [
+                      {
+                        "name": "Final_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1k7HtTwDDB3h9Bk-rnXGHHr40L0LfFmA2",
+                        "mimeType": "application/pdf",
+                        "size": "1493409"
+                      },
+                      {
+                        "name": "Parcial_sólidos.pdf",
+                        "type": "file",
+                        "id": "1sjFYpa25z22JAuGhOcAwfmSajD0RtTho",
+                        "mimeType": "application/pdf",
+                        "size": "732573"
+                      },
+                      {
+                        "name": "Solucion_Examen_Final_2025-2.pdf",
+                        "type": "file",
+                        "id": "1b4ZtwjdMTqYK9_JrVwY0yqK1keUELKdR",
+                        "mimeType": "application/pdf",
+                        "size": "1527476"
+                      },
+                      {
+                        "name": "Solucion_Examen_parcial_2025-2.pdf",
+                        "type": "file",
+                        "id": "1vQ_E_G476z3Ap-4tZL6bJuid4MM7Q4Cl",
+                        "mimeType": "application/pdf",
+                        "size": "1053384"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prácticas_Calificadas",
+                    "type": "folder",
+                    "id": "1AKKbhtrxsWDGgP5N501fQz6FXcL1j9Wf",
+                    "children": [
+                      {
+                        "name": "Pc_01_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1WjkKAuNaBdjKu7v2jJp5jzVllOL-4IYN",
+                        "mimeType": "application/pdf",
+                        "size": "968482"
+                      },
+                      {
+                        "name": "Pc_02_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1CN4ckpgqmeZFfCSfIVFXsB2JGTMZcWEm",
+                        "mimeType": "application/pdf",
+                        "size": "907534"
+                      },
+                      {
+                        "name": "Pc_04_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1bOd9w12e9N1N-hNM41UAG9rK5vWiFPzq",
+                        "mimeType": "application/pdf",
+                        "size": "677586"
+                      },
+                      {
+                        "name": "Pc_05_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1fHx6GyuYJ-zSqtGXeZ0U_hskGldWJ0Rk",
+                        "mimeType": "application/pdf",
+                        "size": "947082"
+                      },
+                      {
+                        "name": "Pc_07_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1DwEqPsFHEd3dE0_r3goqWAlkDKpNsd7y",
+                        "mimeType": "application/pdf",
+                        "size": "1037516"
+                      },
+                      {
+                        "name": "Pc_08_sólidos_.pdf",
+                        "type": "file",
+                        "id": "1pINExUj6jwVWGV7jVlNrOgOo0btbHvx4",
+                        "mimeType": "application/pdf",
+                        "size": "801988"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2026-I",
+                "type": "folder",
+                "id": "1f-3i9586BnhHbR9jGSKGoNl31oIuQrVl",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 102
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1aUggb7Td7UFkpHGDnNhpapkOyOZ4Vxt0",
+            "children": [
+              {
+                "name": "351631215-JESUS-MAZA-Fisica-Del-Estado-Solido-Problemas_(1).pdf",
+                "type": "file",
+                "id": "1ygnSKmlU9XprMQgrx4IY2yfNaFuyrXXp",
+                "mimeType": "application/pdf",
+                "size": "5282061"
+              },
+              {
+                "name": "AshcroftSolidState.pdf",
+                "type": "file",
+                "id": "1PYqRE3YEBUIoLn7_a1k9qwoLDASefJh2",
+                "mimeType": "application/pdf",
+                "size": "30301575"
+              },
+              {
+                "name": "KittelCharles-IntroductionToSolidStatePhysics8ThEd.pdf",
+                "type": "file",
+                "id": "1MoO4oWdmgi0BdIEd8OyLwn6_JTS_S8DF",
+                "mimeType": "application/pdf",
+                "size": "87580803"
+              },
+              {
+                "name": "xixaro_Han_Fuxiang_-_Problems_in_solid_state_physics_with_solutions-World_Scientific_2012.pdf",
+                "type": "file",
+                "id": "1OpIsAD6qZz47GdkzZRbP3I62G_62WD4W",
+                "mimeType": "application/pdf",
+                "size": "38362919"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1b-1g2Qi1kOumzzG5BwGXDHOLmxULB80X",
+            "children": [
+              {
+                "name": "FÍSICA_DEL_ESTADO_SÓLIDO_I.pdf",
+                "type": "file",
+                "id": "1eKbIFUReJdqCq1g4uzMCC6W3I3JRNl36",
+                "mimeType": "application/pdf",
+                "size": "142628"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 108
+      }
+    ],
+    "total_files": 108
+  }
+}

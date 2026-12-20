@@ -1,0 +1,463 @@
+{
+  "course_id": "IF292",
+  "course_name": "Ingeniería_de_Procesos_Mecánicos",
+  "id": "1KPGmIjn39oldgEYqf3UqFMbaejfhYLdT",
+  "scanned_at": "2026-12-20T00:15:13.123863+00:00",
+  "tree": {
+    "name": "Ingeniería_de_Procesos_Mecánicos",
+    "type": "folder",
+    "id": "1KPGmIjn39oldgEYqf3UqFMbaejfhYLdT",
+    "children": [
+      {
+        "name": "IF292_Ingeniería_de_Procesos_Mecánicos",
+        "type": "folder",
+        "id": "1TYkNp7_UsLrP-FQuZz8Nkl5mBck41jRw",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1nPBWfxGPe_ZCMxfZjXyykxwe3ErDp8Ie",
+            "children": [
+              {
+                "name": "EXTRA",
+                "type": "folder",
+                "id": "1DL_uYLnuJ42g8vWNkvMaoXUK9TV314dp",
+                "children": [
+                  {
+                    "name": "ACTIVIDAD_.1.pdf",
+                    "type": "file",
+                    "id": "1OdiL_W9WY5-ekSDXejXoZWSqE4P5HoBr",
+                    "mimeType": "application/pdf",
+                    "size": "544544"
+                  },
+                  {
+                    "name": "micrometro-milimetro-centesimo-exercicio-resultado-1.pdf",
+                    "type": "file",
+                    "id": "1bU5uVC5j7N7b7F_Mj1c9s4RHwWNWaEw6",
+                    "mimeType": "application/pdf",
+                    "size": "1832575"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "impresoras_3d.pdf",
+                "type": "file",
+                "id": "1JxjKSaBboSGM4KyBCc9T_LjAbTYyDVRN",
+                "mimeType": "application/pdf",
+                "size": "718661"
+              },
+              {
+                "name": "manufactura_CNC.pdf",
+                "type": "file",
+                "id": "10jmRxhBjbWOOKQ5Mlo_9RR62Gacr0l3r",
+                "mimeType": "application/pdf",
+                "size": "404189"
+              },
+              {
+                "name": "Tema_01.pdf",
+                "type": "file",
+                "id": "1McF6FSTN3r48_hUfOXvhu4QokDi-3XR6",
+                "mimeType": "application/pdf",
+                "size": "3404448"
+              },
+              {
+                "name": "Tema_02.pdf",
+                "type": "file",
+                "id": "1G6Wtd8BPlAgaHGgyWx5BD7nFds6R1sBG",
+                "mimeType": "application/pdf",
+                "size": "4092750"
+              },
+              {
+                "name": "Tema_03.pdf",
+                "type": "file",
+                "id": "1i8QtxWxhcbNG3GxeA1tJy14XSY_ixX8n",
+                "mimeType": "application/pdf",
+                "size": "4761271"
+              },
+              {
+                "name": "Tema_04.pdf",
+                "type": "file",
+                "id": "1nLbnVxifRU7TCPHZ57BhSmUP14rgmH4n",
+                "mimeType": "application/pdf",
+                "size": "1408407"
+              },
+              {
+                "name": "Tema_05.pdf",
+                "type": "file",
+                "id": "1_GCXJil1niSUJgFSqnRmaue8_9_KAF-0",
+                "mimeType": "application/pdf",
+                "size": "718661"
+              },
+              {
+                "name": "Tema_06.pdf",
+                "type": "file",
+                "id": "1EsPoFsnkUeVs5xcmBba2HcNwH1YBkAeL",
+                "mimeType": "application/pdf",
+                "size": "404189"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1sDBJwC7pPr2ZLs8_rMKIb5BLtSfVTZhm",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1dpqpVSOV5a1W7DRb6W8TbIgMjabGe_On",
+                "children": [
+                  {
+                    "name": "IF292-EF-2021-1.pdf",
+                    "type": "file",
+                    "id": "1KU9CtjdM45o1SkpBuAi5QkptSh5tQGSC",
+                    "mimeType": "application/pdf",
+                    "size": "777993"
+                  },
+                  {
+                    "name": "IF292-EP-2021-1.pdf",
+                    "type": "file",
+                    "id": "1LokHLxSbmBPLaruCV4BZuYXGtGxSAbQM",
+                    "mimeType": "application/pdf",
+                    "size": "845159"
+                  },
+                  {
+                    "name": "IF292-ES-2021-1.pdf",
+                    "type": "file",
+                    "id": "12m-tQCCQdJqmJpRMaunpPGYf2oock-RW",
+                    "mimeType": "application/pdf",
+                    "size": "644340"
+                  },
+                  {
+                    "name": "IF292-PC2-2021-1.pdf",
+                    "type": "file",
+                    "id": "1h47ETGXDfGCVNyHF4I4uDeZ3kAaUesyG",
+                    "mimeType": "application/pdf",
+                    "size": "738058"
+                  },
+                  {
+                    "name": "IF292-PC3-2021-1.docx",
+                    "type": "file",
+                    "id": "1zdVZTRru8lbNq4BXilsORxTVyXQhSQoU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "86298"
+                  },
+                  {
+                    "name": "IF292-PC3-2021-1.pdf",
+                    "type": "file",
+                    "id": "1ZcsGSATmuBtOMVmSfVYP5pqT4hFmMtvH",
+                    "mimeType": "application/pdf",
+                    "size": "179362"
+                  },
+                  {
+                    "name": "IF292-PE-2021-1.pdf",
+                    "type": "file",
+                    "id": "1YlS8DpdtAAk5q9DPrl1dd7-mS_pt1SI5",
+                    "mimeType": "application/pdf",
+                    "size": "209583"
+                  },
+                  {
+                    "name": "Pieza12.SLDPRT",
+                    "type": "file",
+                    "id": "1Nn8bQ9f9p-VqDLlxg2WwVfZUV4bWwAGu",
+                    "mimeType": "application/sldworks",
+                    "size": "145897"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1oBFpYNTE7qjLwy6fVYZcY46Bdda9y5jc",
+                "children": [
+                  {
+                    "name": "IF292_Examen_Final_2022-II.pdf",
+                    "type": "file",
+                    "id": "1DGkJgamN44PrBnaTFd_ScsmZoN4UhRMk",
+                    "mimeType": "application/pdf",
+                    "size": "182273"
+                  },
+                  {
+                    "name": "IF292_Examen_Parcial_2022-II.pdf",
+                    "type": "file",
+                    "id": "1cFKTpQB2HOXYzzR27eogK8F87KrGm1gQ",
+                    "mimeType": "application/pdf",
+                    "size": "1187408"
+                  },
+                  {
+                    "name": "IF292_Práctica_Calificada_1_2022-II(Hacer_eso_en_la_vida_real).jpeg",
+                    "type": "file",
+                    "id": "1HvD1AToCy38HSpkRWxqQ1PJyBsAONVD9",
+                    "mimeType": "image/jpeg",
+                    "size": "336543"
+                  },
+                  {
+                    "name": "IF292_Práctica_Calificada_2_2022-II.pdf",
+                    "type": "file",
+                    "id": "195z4j27fPbe3341uG3OD4ed4inym1KIo",
+                    "mimeType": "application/pdf",
+                    "size": "115368"
+                  },
+                  {
+                    "name": "IF292_Práctica_Calificada_3_2022-II(Hacer_el_código_G_de_eso).jpeg",
+                    "type": "file",
+                    "id": "1i7FsCoiAmuHOd4MGLuulmt6wnIsk_g4_",
+                    "mimeType": "image/jpeg",
+                    "size": "124117"
+                  },
+                  {
+                    "name": "IF292_Práctica_Calificada_4_2022-II.pdf",
+                    "type": "file",
+                    "id": "1D25-H9FulOJ27lxzN7Ni9DnmSsMzIUCv",
+                    "mimeType": "application/pdf",
+                    "size": "54186"
+                  },
+                  {
+                    "name": "IF292_Solucionario_Examen_Final_2022-II.pdf",
+                    "type": "file",
+                    "id": "1XRmiwvh-90iFkknLVoBl6ACFNyEEYUbX",
+                    "mimeType": "application/pdf",
+                    "size": "48068"
+                  },
+                  {
+                    "name": "IF292_Solucionario_Examen_Parcial_2022-II.pdf",
+                    "type": "file",
+                    "id": "1QuyoCjMxTlffZd-KurAm17ZWeoe0KH6O",
+                    "mimeType": "application/pdf",
+                    "size": "69832"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1UfWYS05gyGduzM5K276YKNv8IZV3X3KK",
+                "children": [
+                  {
+                    "name": "IF292_Examen_Final_2023-II.pdf",
+                    "type": "file",
+                    "id": "1ZLQiRz5kpWG8NvkRaODh7fRiv46JhrhP",
+                    "mimeType": "application/pdf",
+                    "size": "370308"
+                  },
+                  {
+                    "name": "IF292_Examen_Parcial_2023-I.pdf",
+                    "type": "file",
+                    "id": "1QyQdgcyaOg22EY7vuIVKoFwN0qQ_gQJn",
+                    "mimeType": "application/pdf",
+                    "size": "352211"
+                  },
+                  {
+                    "name": "IF292_Práctica_Calificada_1_2023-I.pdf",
+                    "type": "file",
+                    "id": "1MDrr7yZNgyVk_S0gJh4bJtpKuWF0j8-r",
+                    "mimeType": "application/pdf",
+                    "size": "294159"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1HL9N-4ZTi6TitO2mcdYLVVBRwenOMB_H",
+                "children": [
+                  {
+                    "name": "Examenes",
+                    "type": "folder",
+                    "id": "1xmzf2OhPEfFBarW_Sutbbtbnb5p67P_S",
+                    "children": [
+                      {
+                        "name": "IF292_Ex._Final_2023-II.pdf",
+                        "type": "file",
+                        "id": "1qbov7cTVje9pkUzmsXa8EoKAESsiFm4b",
+                        "mimeType": "application/pdf",
+                        "size": "914166"
+                      },
+                      {
+                        "name": "IF292_Ex._Parcial_2023-II.pdf",
+                        "type": "file",
+                        "id": "14Xpx4vDjLbai2ucb6F6hzv_3AGmkFJdO",
+                        "mimeType": "application/pdf",
+                        "size": "917339"
+                      },
+                      {
+                        "name": "IF292_Solucionario_Ex._Final_2023-II.pdf",
+                        "type": "file",
+                        "id": "117sJ2PF_2EdycWzE0ABaLOC2zdOaDsNI",
+                        "mimeType": "application/pdf",
+                        "size": "135193"
+                      },
+                      {
+                        "name": "IF292_Solucionario_Ex._Parcial_2023-II.pdf",
+                        "type": "file",
+                        "id": "1RZcP0KHqh8aRbAhmfp019kUiSH_vuZa4",
+                        "mimeType": "application/pdf",
+                        "size": "64814"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Practica",
+                    "type": "folder",
+                    "id": "1qVY4-n3GjzNDLmPub2SDZRTrvUaUCDdM",
+                    "children": [
+                      {
+                        "name": "PC1-Procesos.pdf",
+                        "type": "file",
+                        "id": "1Zi6ZruTDHMbyUdPKSLaz6D3uqnRQ5WWY",
+                        "mimeType": "application/pdf",
+                        "size": "361691"
+                      },
+                      {
+                        "name": "PC3-Procesos.pdf",
+                        "type": "file",
+                        "id": "1eCyZ1yO3nuyTA6fJwg_wu2nYAYqwTi1a",
+                        "mimeType": "application/pdf",
+                        "size": "461453"
+                      },
+                      {
+                        "name": "Solucion.txt",
+                        "type": "file",
+                        "id": "1DVR5hVT-IzINb76jUsOfdhOFnasOUb2e",
+                        "mimeType": "text/plain",
+                        "size": "153"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "12hyDB9GH2UGf8kd_NrglKtVzOXYWzkvs",
+                "children": [
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "17JHoKCkJnqsov4qAXtr9XOH8nae9fz7Z",
+                    "children": [
+                      {
+                        "name": "IF292_Examen_Final_2024-I.pdf",
+                        "type": "file",
+                        "id": "1RDuvAevcaM0FGAlK0wcymklhZDGNJz2u",
+                        "mimeType": "application/pdf",
+                        "size": "222078"
+                      },
+                      {
+                        "name": "IF292_Examen_Parcial_2024-I.pdf",
+                        "type": "file",
+                        "id": "1nzITFywPJ1QEHH_wR_ep0w_SmyeW-dA3",
+                        "mimeType": "application/pdf",
+                        "size": "361896"
+                      },
+                      {
+                        "name": "IF292_Examen_Sustitutorio_2024-I.pdf",
+                        "type": "file",
+                        "id": "1q-YtmbVBh4K4lyJe3zdxlX_ES8T1n-eZ",
+                        "mimeType": "application/pdf",
+                        "size": "1132438"
+                      },
+                      {
+                        "name": "IF292_Solucionario_Examen_Final_2024-I.pdf",
+                        "type": "file",
+                        "id": "1bumyxEML84pCT02fB54QInmW5V8ogbuW",
+                        "mimeType": "application/pdf",
+                        "size": "90123"
+                      },
+                      {
+                        "name": "IF292_Solucionario_Examen_Parcial_2024-I.pdf",
+                        "type": "file",
+                        "id": "1bINIPQioJkPkDrnxATbFQdEz7MyFeu-0",
+                        "mimeType": "application/pdf",
+                        "size": "24395"
+                      },
+                      {
+                        "name": "IF292_Solucionario_Examen_Sustitutorio_2024-I.pdf",
+                        "type": "file",
+                        "id": "1J-jB5gBMfG0WjiVWQAJt_ToGEoCDmjhg",
+                        "mimeType": "application/pdf",
+                        "size": "24230"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Prácticas_Calificadas",
+                    "type": "folder",
+                    "id": "1mfPjVUV07iZqEDbsUrKWGcR1SZKsnyaE",
+                    "children": [
+                      {
+                        "name": "IF292_PC1_2024-1.pdf",
+                        "type": "file",
+                        "id": "1g5Nb2NfotEj1N9vakwB1J4BAPlBydidM",
+                        "mimeType": "application/pdf",
+                        "size": "291697"
+                      },
+                      {
+                        "name": "IF292_PC3_2024-I.pdf",
+                        "type": "file",
+                        "id": "1V6AVGupO83dh0yowT6f7cegFxcFKTgUV",
+                        "mimeType": "application/pdf",
+                        "size": "174836"
+                      },
+                      {
+                        "name": "IF292_PC4_PARTE_2_CNC_PROYECTO_.pdf",
+                        "type": "file",
+                        "id": "1yCEMzUuRBeqk8MgU02SuqxASTPcEOi4Q",
+                        "mimeType": "application/pdf",
+                        "size": "59942"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "24-2",
+                "type": "folder",
+                "id": "1Mj2DgzunqNgOI96OXyErUK5DWtNK45aY",
+                "children": [
+                  {
+                    "name": "IF292-PC1_24_2.pdf",
+                    "type": "file",
+                    "id": "1MZqpPezXdZJH4ClyomVZS38QcvkKFb8r",
+                    "mimeType": "application/pdf",
+                    "size": "3001394"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 36
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Z-XP60AavPcUlKp825ifHbBNMt3l0IIT",
+            "children": [
+              {
+                "name": "INGENIERÍA_DE_PROCESOS_MECÁNICOS.pdf",
+                "type": "file",
+                "id": "11XsJ3Ki4_TUG_F1DKBf52f4o1RPrE_Py",
+                "mimeType": "application/pdf",
+                "size": "260494"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 47
+      }
+    ],
+    "total_files": 47
+  }
+}

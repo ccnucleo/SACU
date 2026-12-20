@@ -182,7 +182,7 @@ export default function RepositorioFeature({
   const setUploadModal = useUIStore((state) => state.setUploadModal)
 
   const { data: faculties = [] } = useFaculties()
-  const { driveCourses } = useDriveCourses()
+  const { driveCourses } = useDriveCourses(selectedFaculty)
   const { data: materials = [] } = useMaterials({
     faculty: selectedFaculty,
     search: searchQuery,
@@ -232,6 +232,7 @@ export default function RepositorioFeature({
     return (
       <CourseDriveViewer
         courseId={targetCourseId}
+        faculty={selectedFaculty}
         onBack={() => onSelectCourse(null)}
       />
     )

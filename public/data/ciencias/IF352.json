@@ -1,0 +1,459 @@
+{
+  "course_id": "IF352",
+  "course_name": "Física_Térmica_I",
+  "id": "1z4BR-q96-el2EWSUhYuKgs0URCjy6Zw0",
+  "scanned_at": "2026-12-20T00:14:28.429897+00:00",
+  "tree": {
+    "name": "Física_Térmica_I",
+    "type": "folder",
+    "id": "1z4BR-q96-el2EWSUhYuKgs0URCjy6Zw0",
+    "children": [
+      {
+        "name": "IF352_Física_Térmica_I",
+        "type": "folder",
+        "id": "1mMkmYPENAMVq4aCsa41FM8PTWID1CoLf",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1aAqqeXy2EiivQ56ihrJvsm5vYV22loV1",
+            "children": [
+              {
+                "name": "clase1.pdf",
+                "type": "file",
+                "id": "108ah-hmeHTtdPv9lf3Rsq2H50Y1JoLls",
+                "mimeType": "application/pdf",
+                "size": "690748"
+              },
+              {
+                "name": "clase14.pdf",
+                "type": "file",
+                "id": "1MDbC4Zpng8_mRvgQULInIU70iIPWY7qj",
+                "mimeType": "application/pdf",
+                "size": "499369"
+              },
+              {
+                "name": "clase15.pdf",
+                "type": "file",
+                "id": "1gRTsh5NDTnaDYTP9OOZhhULp8BZK6Fiv",
+                "mimeType": "application/pdf",
+                "size": "2064992"
+              },
+              {
+                "name": "clase2.pdf",
+                "type": "file",
+                "id": "1ftBtwoRqZsS38VShlWh0gw17eUo0vWL5",
+                "mimeType": "application/pdf",
+                "size": "1134997"
+              },
+              {
+                "name": "clase2_3n.pptx",
+                "type": "file",
+                "id": "1VvT8Giu-zqR0HMXdPRokVXoJm-2dV9bt",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "600829"
+              },
+              {
+                "name": "clase2n.ppt",
+                "type": "file",
+                "id": "1ms9FLupKJl6saJnePGtRz5i9-TBwgf_k",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "2177024"
+              },
+              {
+                "name": "clase4.pptx",
+                "type": "file",
+                "id": "1SIHx1do3lXOZ2AQwC1vvf0xH-3ZDtwS8",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1461932"
+              },
+              {
+                "name": "clase5n.pdf",
+                "type": "file",
+                "id": "1_KceGL86QfOLuVEDAxumFDsJtKpI_eMd",
+                "mimeType": "application/pdf",
+                "size": "1411475"
+              },
+              {
+                "name": "clase8.pdf",
+                "type": "file",
+                "id": "1OsU1aksvkAI1TmcxVhCK0bsupxSWs7pm",
+                "mimeType": "application/pdf",
+                "size": "1240742"
+              },
+              {
+                "name": "clase85.pdf",
+                "type": "file",
+                "id": "1zsFyFxup4g4INGDmLf20wipEnB45wwjl",
+                "mimeType": "application/pdf",
+                "size": "288539"
+              },
+              {
+                "name": "Rubrica_Física_Térmica_4P2020-1.docx.pdf",
+                "type": "file",
+                "id": "17lpSf_zXBkyhXXknG_xkoH0VMMHC2dR9",
+                "mimeType": "application/pdf",
+                "size": "8670"
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1Ys9gFwV6tfORRawzLhkCAtOE1NLNWbm_",
+            "children": [
+              {
+                "name": "2019-II",
+                "type": "folder",
+                "id": "1HRi6SaF8HWBxjvEEGAHofcsEuaha3-GV",
+                "children": [
+                  {
+                    "name": "BalanceDeMasa.pdf",
+                    "type": "file",
+                    "id": "1q7wcneXdHBOMZP710-tT_JDIRmWamWra",
+                    "mimeType": "application/pdf",
+                    "size": "614922"
+                  },
+                  {
+                    "name": "clases",
+                    "type": "folder",
+                    "id": "1u5awkJdVDZuggj5EUuDZrI_v5pmZQvvt",
+                    "children": [
+                      {
+                        "name": "clase1.pdf",
+                        "type": "file",
+                        "id": "16ZGZjsGtr2d3qGzkVop7uMdEyXYooJZP",
+                        "mimeType": "application/pdf",
+                        "size": "690748"
+                      },
+                      {
+                        "name": "clase14.pdf",
+                        "type": "file",
+                        "id": "1zvZH1xnLrUN67YK3XSLngH22M5ZdnTHy",
+                        "mimeType": "application/pdf",
+                        "size": "499369"
+                      },
+                      {
+                        "name": "clase15.pdf",
+                        "type": "file",
+                        "id": "1xDFXs50Xo3yaTtNIcKXi8rsalnX_zwwh",
+                        "mimeType": "application/pdf",
+                        "size": "2064992"
+                      },
+                      {
+                        "name": "clase2.pdf",
+                        "type": "file",
+                        "id": "1wRLRD5whzengbVtHyRYL57-WsL80N0mo",
+                        "mimeType": "application/pdf",
+                        "size": "1134997"
+                      },
+                      {
+                        "name": "clase2_3n.pptx",
+                        "type": "file",
+                        "id": "1ypnBeNb0zQyWPB0azwvDkAKX878YDHD0",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "600829"
+                      },
+                      {
+                        "name": "clase2n.ppt",
+                        "type": "file",
+                        "id": "1jvjAhTSuxbrMIjZIJSuvPI_Y87kVJCyz",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "2177024"
+                      },
+                      {
+                        "name": "clase4.pptx",
+                        "type": "file",
+                        "id": "1I8ByZFxRD5iSH34pXaLX_DXiSsIVY_dy",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1461932"
+                      },
+                      {
+                        "name": "clase5n.pdf",
+                        "type": "file",
+                        "id": "1W4TdFxM5AuHoUtESl4xRouiQwQ7LV7Pa",
+                        "mimeType": "application/pdf",
+                        "size": "1411475"
+                      },
+                      {
+                        "name": "clase8.pdf",
+                        "type": "file",
+                        "id": "1mqKl7hpyeWSZvzGVziQjRlnyQkGFygn3",
+                        "mimeType": "application/pdf",
+                        "size": "1240742"
+                      },
+                      {
+                        "name": "clase85.pdf",
+                        "type": "file",
+                        "id": "1s2VRjyj6slMzi_f8WwGiq83yWI5qgxJ6",
+                        "mimeType": "application/pdf",
+                        "size": "288539"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "EXAMEN_PARCIAL_DE_FISICA_TÉRMICA20201.docx",
+                    "type": "file",
+                    "id": "1gFHvK0wyIb9UbVNM2yCrTRIri90j5UIk",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "75738"
+                  },
+                  {
+                    "name": "pcs",
+                    "type": "folder",
+                    "id": "1sKpbJ3VSsMcJZlWeKzWbEIHelfNY98gw",
+                    "children": [
+                      {
+                        "name": "0_FISICATERMICAPROB4.2.pdf",
+                        "type": "file",
+                        "id": "1KW8X242RGqHYUFmuUQ7IRHb9CTGNhn-o",
+                        "mimeType": "application/pdf",
+                        "size": "482300"
+                      },
+                      {
+                        "name": "final.pdf",
+                        "type": "file",
+                        "id": "1_n7WVqF4EdlQObdG8LBeGgnn-W2sJJ01",
+                        "mimeType": "application/pdf",
+                        "size": "435105"
+                      },
+                      {
+                        "name": "pc_1.docx",
+                        "type": "file",
+                        "id": "1DasFrnRV0oqrNOgH0PxNvIMHRLmnWTBm",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "52931"
+                      },
+                      {
+                        "name": "pc_2.pdf",
+                        "type": "file",
+                        "id": "1xhM86mYlet4QhZ1nWycFAOza7vcc8ago",
+                        "mimeType": "application/pdf",
+                        "size": "859159"
+                      },
+                      {
+                        "name": "pc_5.pdf",
+                        "type": "file",
+                        "id": "1VG2FczwgRehLfcRQY7sE9P8yHSriZRbW",
+                        "mimeType": "application/pdf",
+                        "size": "688670"
+                      },
+                      {
+                        "name": "pc_6.pdf",
+                        "type": "file",
+                        "id": "1EDLO2fhNatpgfVkB3QySfm-S0ReHAbtN",
+                        "mimeType": "application/pdf",
+                        "size": "281102"
+                      },
+                      {
+                        "name": "SEGUNDA_PRÁCTICA20201.pdf",
+                        "type": "file",
+                        "id": "1Smoi9I4rxdrBwgDqCTt-fY0z2CH_V7pJ",
+                        "mimeType": "application/pdf",
+                        "size": "392013"
+                      },
+                      {
+                        "name": "susti.pdf",
+                        "type": "file",
+                        "id": "1s-0aZ0IX4Ido1o3DC7ZQ30vf3gAs6WXg",
+                        "mimeType": "application/pdf",
+                        "size": "204769"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "Rubrica_Física_Térmica_4P2020-1.docx.pdf",
+                    "type": "file",
+                    "id": "1vwHzvhmvkUIOcDLOtvq9EqnM2tqw9OP0",
+                    "mimeType": "application/pdf",
+                    "size": "8670"
+                  },
+                  {
+                    "name": "Rubrica_Física_Térmica_7P2020-1.docx",
+                    "type": "file",
+                    "id": "1_4aP1X3vNTOXyHZ8_44OjTXqYTNpmtrL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14509"
+                  },
+                  {
+                    "name": "Tablas-Termodinámica-completas-Hadzich_(1).pdf",
+                    "type": "file",
+                    "id": "1wv4-OmkirNiaMTQIlxmO_mxdjdeiQD7z",
+                    "mimeType": "application/pdf",
+                    "size": "33394587"
+                  },
+                  {
+                    "name": "Tarea_1P.pdf",
+                    "type": "file",
+                    "id": "1MxQU_ibczxhvX2ZpqjVFQ9XhVrfD8Gy6",
+                    "mimeType": "application/pdf",
+                    "size": "345587"
+                  },
+                  {
+                    "name": "Trabajos_calificados_en_Física_Térmica.docx",
+                    "type": "file",
+                    "id": "1iGHT_-OxTIr2tPDl3AHJgqeb8DHOTaS9",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14370"
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "2020-I",
+                "type": "folder",
+                "id": "1O3xaYsEoLtX6U78_0zPOOqVRQkKv2utn",
+                "children": [
+                  {
+                    "name": "examenes",
+                    "type": "folder",
+                    "id": "1W2-YFPZ8WCRcMOJ0DW4TmhqJiuzvQmIJ",
+                    "children": [
+                      {
+                        "name": "Examen_Final_2020_1.pdf",
+                        "type": "file",
+                        "id": "1m11ElebHaN6DrxrVGJ4yWoJkxXQo2XAA",
+                        "mimeType": "application/pdf",
+                        "size": "435105"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL_DE_FISICA_TÉRMICA20201_(1).docx",
+                        "type": "file",
+                        "id": "10uIJ38wix3KUZMqJXumoSNQUhxb-zgZY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "75738"
+                      },
+                      {
+                        "name": "SUSTITUTORIO_FT_2020.pdf",
+                        "type": "file",
+                        "id": "1ZX3s_2Y7Ty9csDjFZw3EPW2056lIsE9J",
+                        "mimeType": "application/pdf",
+                        "size": "204769"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Pcs",
+                    "type": "folder",
+                    "id": "1B0AvdF13nPVY9bYLi3xMG5-HenDtGy3R",
+                    "children": [
+                      {
+                        "name": "PRIMERA_PRÁCTICA_CALIFICADA_(1).pdf",
+                        "type": "file",
+                        "id": "1lBPFz2UKxhMRjfQ8mb4HfZqjcP1eKoum",
+                        "mimeType": "application/pdf",
+                        "size": "510181"
+                      },
+                      {
+                        "name": "Quinta_Práctica20201.pdf",
+                        "type": "file",
+                        "id": "18R_VnWmEDMPFKNhwruFe160Urdz-kv-f",
+                        "mimeType": "application/pdf",
+                        "size": "688670"
+                      },
+                      {
+                        "name": "SEGUNDA_PRÁCTICA20201_(2).pdf",
+                        "type": "file",
+                        "id": "1-q0AbHgVzBOTGr0X27HCH7tM3-QxIcyD",
+                        "mimeType": "application/pdf",
+                        "size": "392013"
+                      },
+                      {
+                        "name": "sextapractica.pdf",
+                        "type": "file",
+                        "id": "1f67dxJyNX_x7uWTbzuohLhtttoM4gz-W",
+                        "mimeType": "application/pdf",
+                        "size": "281102"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Rubrica_Física_Térmica_4P2020-1.docx.pdf",
+                    "type": "file",
+                    "id": "1-DLM5o7AIJvzJQ5b3jD58jT7jjhNTkCv",
+                    "mimeType": "application/pdf",
+                    "size": "8670"
+                  },
+                  {
+                    "name": "Rubrica_Física_Térmica_7P2020-1.docx",
+                    "type": "file",
+                    "id": "18hlmBZVLQu2o-vkDXdk9-7oV9w1MGttI",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14509"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1R3yNYi5qVj1VSnEK1lbS3jyYwPLV17Oy",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1_PxxRWV9nMvyAJKFNQqJhqo7fsTPtZWh",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 34
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1zRzIOMBfIZJ12v4pkVMLVv5yjh4bvs0j",
+            "children": [
+              {
+                "name": "Schaums_Outline_of_Thermodynamics_for_En.pdf",
+                "type": "file",
+                "id": "1wiYi7AdQ8RUj2HGpgWl0C0SbWBKQ86H5",
+                "mimeType": "application/pdf",
+                "size": "7958753"
+              },
+              {
+                "name": "Yunus_A._Cengel,_Michael_A._Boles_-_Thermodynamics_An_Engineering_Approach_w_Student_Resources_DVD_-McGraw-Hill_Science_Engineering_Math_(2005).pdf",
+                "type": "file",
+                "id": "1tKzpZu6UclFglmyBibECLkxLVsXHBcRN",
+                "mimeType": "application/pdf",
+                "size": "22655121"
+              },
+              {
+                "name": "Yunus_A._Çengel_Michael_Boles_-_Termodinámica-McGraw_Hill.pdf",
+                "type": "file",
+                "id": "18Kr6YcYPxxkm0-X4bgaEnx1wqXt8Rv_L",
+                "mimeType": "application/pdf",
+                "size": "152859145"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1y2mn1aoMEbdxJKe6m8JZSljnIswFReZ4",
+            "children": [
+              {
+                "name": "FÍSICA_TÉRMICA_I.pdf",
+                "type": "file",
+                "id": "1QqmIUR2SEX3Z5V6Ur9eEPbwCX1DCPpMJ",
+                "mimeType": "application/pdf",
+                "size": "173421"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 49
+      }
+    ],
+    "total_files": 49
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "course_id": "CC443",
+  "course_name": "Programación_Concurrente_y_Distribuida",
+  "id": "1Uc5QmijL9QGzq4oAsEQE2DF5sEDKsaBs",
+  "scanned_at": "2026-12-19T23:55:08.638909+00:00",
+  "tree": {
+    "name": "Programación_Concurrente_y_Distribuida",
+    "type": "folder",
+    "id": "1Uc5QmijL9QGzq4oAsEQE2DF5sEDKsaBs",
+    "children": [
+      {
+        "name": "CC443_Programación_Concurrente_y_Distribuida",
+        "type": "folder",
+        "id": "1OlHZwZEn9sTeTljXvSG6UeKSQz45NrP_",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "17acl1UcbkG0RXuMbw6acXcQfb2f_apjx",
+            "children": [
+              {
+                "name": "Semana_01",
+                "type": "folder",
+                "id": "1_WaWN7pnzMWRPzSmIQuNmluyM2s6D6XB",
+                "children": [
+                  {
+                    "name": "Formato4_CC4P1_ProgramacionConcurrenteyDistribuida.pdf",
+                    "type": "file",
+                    "id": "18ns2d6iq22V2xTaD2EOLy2C_LSk1Gv1p",
+                    "mimeType": "application/pdf",
+                    "size": "190087"
+                  },
+                  {
+                    "name": "scdHilos01.pdf",
+                    "type": "file",
+                    "id": "1e6Q_KmVp1BCbonhym5wd9FuBDJQJQian",
+                    "mimeType": "application/pdf",
+                    "size": "298945"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_02",
+                "type": "folder",
+                "id": "16zLC4ktB6PLbE4XlERf1yB-xifeQq4_V",
+                "children": [
+                  {
+                    "name": "Distribuidos.pdf",
+                    "type": "file",
+                    "id": "1_dlZFzQbrSt8kg7Lhpg7rFeha2PrZwLs",
+                    "mimeType": "application/pdf",
+                    "size": "749392"
+                  },
+                  {
+                    "name": "Plantilla201latex.zip",
+                    "type": "file",
+                    "id": "1MsP8rzVTdoGtDp9bOr4l1KjZ8jrIBV44",
+                    "mimeType": "application/zip",
+                    "size": "106507"
+                  },
+                  {
+                    "name": "thread1402.rar",
+                    "type": "file",
+                    "id": "1GYkyT2focX2tiWiWLSUERF1ClaZe4PkO",
+                    "mimeType": "application/x-rar",
+                    "size": "199969"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_03",
+                "type": "folder",
+                "id": "1zAyAgE4amZ5QGUmgFvYsdusJj5p4ihTt",
+                "children": [
+                  {
+                    "name": "04_-Sockets_A.pdf",
+                    "type": "file",
+                    "id": "1flaQ6L3MRknJm9HDrjQQIciGLRTSftcF",
+                    "mimeType": "application/pdf",
+                    "size": "284529"
+                  },
+                  {
+                    "name": "LabCC4P1-212v03.pdf",
+                    "type": "file",
+                    "id": "13kXbmdp70NT9aXTY2dmhB-4Xp6DUB8dv",
+                    "mimeType": "application/pdf",
+                    "size": "110253"
+                  },
+                  {
+                    "name": "net01.zip",
+                    "type": "file",
+                    "id": "1w_f73kZ_7QG0f0pmUyPZCNmBNnjJ2kJW",
+                    "mimeType": "application/zip",
+                    "size": "1963779"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_04",
+                "type": "folder",
+                "id": "1Klnsc_jEDsaU4fsohVc13WupFoGJfhYS",
+                "children": [
+                  {
+                    "name": "05_-Sockets_B.pdf",
+                    "type": "file",
+                    "id": "1gU98xLeGPOKuCC8C2zm4EQKOBX3XxPhu",
+                    "mimeType": "application/pdf",
+                    "size": "603195"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_05",
+                "type": "folder",
+                "id": "14ZyRF6SIn4M1L1ASjkiCAHOn2N8lRH-j",
+                "children": [
+                  {
+                    "name": "01_ClienteServidor.pdf",
+                    "type": "file",
+                    "id": "1R8IC_0Cpqb76ZIYJIdmgjtwr5DjS8iBs",
+                    "mimeType": "application/pdf",
+                    "size": "443228"
+                  },
+                  {
+                    "name": "scdHilos02.pdf",
+                    "type": "file",
+                    "id": "1CIVmFY0YuNjRE4TrMTt0FO9KvSNBqLb7",
+                    "mimeType": "application/pdf",
+                    "size": "286911"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_06",
+                "type": "folder",
+                "id": "1kw_rHONmpmrgmmwHs-AfbKyCEMffndba",
+                "children": [
+                  {
+                    "name": "02_NTier.pdf",
+                    "type": "file",
+                    "id": "1j0CCpjolqLr5bZHiY7VbbYRnHGsplyk1",
+                    "mimeType": "application/pdf",
+                    "size": "424353"
+                  },
+                  {
+                    "name": "L2cc4p1_212v02.pdf",
+                    "type": "file",
+                    "id": "1yXJk4Nts2JMO9saNKXt16n_s8mEg9hk5",
+                    "mimeType": "application/pdf",
+                    "size": "160343"
+                  },
+                  {
+                    "name": "scdHilos03.pdf",
+                    "type": "file",
+                    "id": "1jCOBvp2wMljFkjY6LRhAwwj3aTX9Wo5E",
+                    "mimeType": "application/pdf",
+                    "size": "303962"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_07",
+                "type": "folder",
+                "id": "1oxetCsLAbqA1Ug9jxZPAQeOCOp98-u0f",
+                "children": [
+                  {
+                    "name": "03_SistemaArchivos.pdf",
+                    "type": "file",
+                    "id": "1nF3lpS9bt11dR4UuB7kNPt4r0981tI77",
+                    "mimeType": "application/pdf",
+                    "size": "877107"
+                  },
+                  {
+                    "name": "TransaccionesDistribuidas.pdf",
+                    "type": "file",
+                    "id": "1rC_OfPU-BscOwwNdrkKrFRPIzupTvxV2",
+                    "mimeType": "application/pdf",
+                    "size": "565167"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1YGIjDSCvg1EJ5NVsI9J1ZBI6GL7tI_QA",
+                "children": [
+                  {
+                    "name": "02_El_diseño_para_máquinas.pdf",
+                    "type": "file",
+                    "id": "1Z9BsuLEe4ZkopPtIEIjA2Nl5iixZOXR4",
+                    "mimeType": "application/pdf",
+                    "size": "501228"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_11",
+                "type": "folder",
+                "id": "1mBHSHhVYZxQ-Uw4YdRsNd3FzHxaxwqWM",
+                "children": [
+                  {
+                    "name": "06_Middleware.pdf",
+                    "type": "file",
+                    "id": "1_t_PUuPLMoBqlTM74Gtx7kc1pSIzEfUF",
+                    "mimeType": "application/pdf",
+                    "size": "768870"
+                  },
+                  {
+                    "name": "bitcoin.pdf",
+                    "type": "file",
+                    "id": "1pt_ZsYUCAYxPQ-j_mWxmy_Q8SY5mWYWe",
+                    "mimeType": "application/pdf",
+                    "size": "184292"
+                  },
+                  {
+                    "name": "bitcoin_es.pdf",
+                    "type": "file",
+                    "id": "1RjSPMIsFu4c38kBsCbpxsvtVQCBuIVBI",
+                    "mimeType": "application/pdf",
+                    "size": "202099"
+                  },
+                  {
+                    "name": "L3_4P212_v03.pdf",
+                    "type": "file",
+                    "id": "1a2Xs9MM2DRB_FbIS5pss_OXVwi3VcbVJ",
+                    "mimeType": "application/pdf",
+                    "size": "160664"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1YoidbOJSvZrU3yyVj1unTL23XS995mFT",
+                "children": [
+                  {
+                    "name": "02_El_diseño_para_máquinas.pdf",
+                    "type": "file",
+                    "id": "14xPlPleBi24FQcreYadGplpC68T6X-Cf",
+                    "mimeType": "application/pdf",
+                    "size": "857360"
+                  },
+                  {
+                    "name": "net02.rar",
+                    "type": "file",
+                    "id": "1-d7JMsuKe01qY5Bdgpz61ZD2bm7rNLD3",
+                    "mimeType": "application/x-rar",
+                    "size": "210864"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "1aWHmFQpdZAMe6CltbJt5S-D8Wn61f5_V",
+                "children": [
+                  {
+                    "name": "02_ReplicacionConsistenciaTF.pdf",
+                    "type": "file",
+                    "id": "1yraf0g6H-7hvgBGjm3SvCafCii0_Vbzu",
+                    "mimeType": "application/pdf",
+                    "size": "572944"
+                  },
+                  {
+                    "name": "06-SocketsC.pdf",
+                    "type": "file",
+                    "id": "1saSy5rO_MHJvA6eSQKLzm3U0S-o3Das7",
+                    "mimeType": "application/pdf",
+                    "size": "370330"
+                  },
+                  {
+                    "name": "Algoritmos_Consenso.pdf",
+                    "type": "file",
+                    "id": "1FNAX95FFJyuewWzh_IQknEJWY_fFcflg",
+                    "mimeType": "application/pdf",
+                    "size": "679709"
+                  },
+                  {
+                    "name": "L4cc4P1_212v02.pdf",
+                    "type": "file",
+                    "id": "10iA9sRqZ3jnDkp1_xXLbdpmjvwOiaBu_",
+                    "mimeType": "application/pdf",
+                    "size": "183252"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Semana_14",
+                "type": "folder",
+                "id": "1UlXm6yiQX3VtOmReldkqU9J0f757XdzP",
+                "children": [
+                  {
+                    "name": "Algoritmo_Bizantino.pdf",
+                    "type": "file",
+                    "id": "1mv8d-C9NKeWr6NO9dfndtEPX9dgFPMtG",
+                    "mimeType": "application/pdf",
+                    "size": "320916"
+                  },
+                  {
+                    "name": "algoritmobizantino.zip",
+                    "type": "file",
+                    "id": "1_jvZ4yv4aNf-0HbfJQzAHDOLbgNWLbbC",
+                    "mimeType": "application/zip",
+                    "size": "18031"
+                  },
+                  {
+                    "name": "Intro_to_CUDA_C-TS.pdf",
+                    "type": "file",
+                    "id": "1m8YAxUwrdu8_GjkEvAAFRggAAbgOI1Xo",
+                    "mimeType": "application/pdf",
+                    "size": "1971827"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_15",
+                "type": "folder",
+                "id": "1yELVr-dusuCF54NWslijortqX1EXNDN1",
+                "children": [
+                  {
+                    "name": "05_ZooKeeper.pdf",
+                    "type": "file",
+                    "id": "1GIO7_0SSI8oGtptkWIMJK05487NpJQFq",
+                    "mimeType": "application/pdf",
+                    "size": "639834"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 31
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1UbGgSleMudg3kxnMWuz2gzaJsJ9s6Ql1",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1MKfc9KjOOfMf-uD-r_uxeurOwUSOzAJE",
+                "children": [
+                  {
+                    "name": "Final4P1_212_v03.pdf",
+                    "type": "file",
+                    "id": "1sqD6cX2zrGliMzefNkjMsfrTpHkeE69R",
+                    "mimeType": "application/pdf",
+                    "size": "143404"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1ITpXZRnzw7LACjFSs7izQnAQzIgf6Zqi",
+                "children": [
+                  {
+                    "name": "parcial4p1_212v03_(1).pdf",
+                    "type": "file",
+                    "id": "1BN-AXFx7of7eUx18LwyO1j5aC2dnPeVz",
+                    "mimeType": "application/pdf",
+                    "size": "228709"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Sustitutorio",
+                "type": "folder",
+                "id": "1lCTPb3NJK0jmWtVqy9yB7icRQtUWYSWS",
+                "children": [
+                  {
+                    "name": "Su4P1_212_v04.pdf",
+                    "type": "file",
+                    "id": "1W5-RA19Sl6rNN9fBcHmK9Ws6wWzH4K-M",
+                    "mimeType": "application/pdf",
+                    "size": "341018"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Ij17W1RDQNgbdlXz6adFWcdfQN1Vl_R-",
+            "children": [
+              {
+                "name": "CC443_Programación_concurrente_y_distribuida.pdf",
+                "type": "file",
+                "id": "1SmaWSz9JYyY4xZE4Izlpzls4MXofegQw",
+                "mimeType": "application/pdf",
+                "size": "145694"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 35
+      }
+    ],
+    "total_files": 35
+  }
+}
