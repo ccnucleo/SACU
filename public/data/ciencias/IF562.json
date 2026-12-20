@@ -1,0 +1,51 @@
+{
+  "course_id": "IF562",
+  "course_name": "Técnicas_Físicas_para_la_Industria",
+  "id": "1R9VgjVg3GEQ7X4XiuSiiOINJewIYKWlz",
+  "scanned_at": "2026-12-20T00:18:42.531202+00:00",
+  "tree": {
+    "name": "Técnicas_Físicas_para_la_Industria",
+    "type": "folder",
+    "id": "1R9VgjVg3GEQ7X4XiuSiiOINJewIYKWlz",
+    "children": [
+      {
+        "name": "IF562_Técnicas_Físicas_para_la_Industria",
+        "type": "folder",
+        "id": "1cNY29VA3JH3bf5XhRW-8eZDXtU2OGYUE",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "13odjMaWaI6jy4q6JtChHoGGFOpE7FQMj",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1kiglxhnP16-n3uWzqVuQNIcQVOV2WhA2",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Jm6rYogFdBNh5IWVvDjsqPDLNtjMnKvA",
+            "children": [
+              {
+                "name": "TÉCNICAS_FÍSICAS_PARA_LA_INDUSTRIA.pdf",
+                "type": "file",
+                "id": "1BP31AnCCAbajxC0tE2AD31oTKqXeJT0z",
+                "mimeType": "application/pdf",
+                "size": "153913"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

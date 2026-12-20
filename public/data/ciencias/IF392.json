@@ -1,0 +1,1250 @@
+{
+  "course_id": "IF392",
+  "course_name": "Cálculo_Numérico_II",
+  "id": "1-uZJYWXc0y_RMJkxJTzfgBqxmefJ68M4",
+  "scanned_at": "2026-12-20T00:11:39.761078+00:00",
+  "tree": {
+    "name": "Cálculo_Numérico_II",
+    "type": "folder",
+    "id": "1-uZJYWXc0y_RMJkxJTzfgBqxmefJ68M4",
+    "children": [
+      {
+        "name": "IF392_Cálculo_Numérico_II",
+        "type": "folder",
+        "id": "1Lg7yLUtVOhTLdeJ9xgqn2Gswb3nhjpy2",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "13TrtAEoPuZzupymGHP2ggeSXQUc7BCGF",
+            "children": [
+              {
+                "name": "CLASES_24-1",
+                "type": "folder",
+                "id": "14OunAohEZGq4YCCM_XcYvpBHEq5t6c6T",
+                "children": [
+                  {
+                    "name": "Clase_1_Cálculo_Numérico_II_PGRA_2024_1.pdf",
+                    "type": "file",
+                    "id": "10pvcfimhghVi9CphVOzIGYf0aI4A5EH5",
+                    "mimeType": "application/pdf",
+                    "size": "1650543"
+                  },
+                  {
+                    "name": "Clase_2_Calculo_Numerico_II_PGRA_2024_1.pdf",
+                    "type": "file",
+                    "id": "1s2JHG0w65bdhUA1fJrYDOgDiceS8dNDB",
+                    "mimeType": "application/pdf",
+                    "size": "1785530"
+                  },
+                  {
+                    "name": "Clase_3_Calculo_Numerico_II_PGRA_2024_1.pdf",
+                    "type": "file",
+                    "id": "1t8zsDnOI5naYCbYRjnRwwOCF2OlJ_a9y",
+                    "mimeType": "application/pdf",
+                    "size": "631059"
+                  },
+                  {
+                    "name": "Clase_4_Calculo_Numerico_II_PGRA_2024_I.pdf",
+                    "type": "file",
+                    "id": "1PU37bVZmofeVn4gFfZQbuQ7i4LbJ83BD",
+                    "mimeType": "application/pdf",
+                    "size": "868345"
+                  },
+                  {
+                    "name": "Clase_5_Calculo_Numerico_II_PGRA_2024_I.pdf",
+                    "type": "file",
+                    "id": "1EUSqD6-3GPaqGfbilguzfzxy4LU_4zzQ",
+                    "mimeType": "application/pdf",
+                    "size": "2906183"
+                  },
+                  {
+                    "name": "Clase_6_Calculo_Numerico_II_PGRA_2024_I.pdf",
+                    "type": "file",
+                    "id": "1CL8QfyBSuUERdsJ2CRisDHPrwhw3eO7l",
+                    "mimeType": "application/pdf",
+                    "size": "964671"
+                  },
+                  {
+                    "name": "Clase_7_Calculo_Numerico_II_PGRA_2024_I.pdf",
+                    "type": "file",
+                    "id": "1q-mnaqkRrw8XWDBUFo60RHfI6_FxFi54",
+                    "mimeType": "application/pdf",
+                    "size": "1526404"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "CLASES_24-2",
+                "type": "folder",
+                "id": "1_hPhoyXABg0SHArL5T_DJCbyocdmLiBq",
+                "children": [
+                  {
+                    "name": "Semana_1",
+                    "type": "folder",
+                    "id": "1W_sxnLuJiGBsPoPWjbOQD8sT9aI97Bg8",
+                    "children": [
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1vIugOpevp9sw77hZgCCCR70CPuc8odxd",
+                        "children": [
+                          {
+                            "name": "euler_method_2.m",
+                            "type": "file",
+                            "id": "1DPjywSwDcCgPVf_ufBnISxRi27iQCcPC",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2298"
+                          },
+                          {
+                            "name": "euler_method_ejemplo.m",
+                            "type": "file",
+                            "id": "1D8Z2vgNIzXR-zzceS4aYm0mBXFzioxtt",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2314"
+                          },
+                          {
+                            "name": "taylorcuartoOrdenEjemplo_2.m",
+                            "type": "file",
+                            "id": "1qOSON-BS3StAgmvnQEbWUYvZj6LCi145",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1846"
+                          },
+                          {
+                            "name": "taylorSegundoOrdenEjemplo.m",
+                            "type": "file",
+                            "id": "1NAg_Px_CzUuK37YzzfNAWl3GCBF-vLHD",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1052"
+                          },
+                          {
+                            "name": "taylorSegundoOrdenEjemplo_2.m",
+                            "type": "file",
+                            "id": "1p0TVBvU6meyWMNfW0t_u9ZNLDn8o9PCc",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1606"
+                          },
+                          {
+                            "name": "taylorSegundoOrdenEjemplo_4.m",
+                            "type": "file",
+                            "id": "153I5lCTI3MeJ1SqjoFtBYrTFVhMsCB3o",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1618"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "Semana_1_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1RpDGfawVREOQSQL2ucvRkSRLCaqS5P73",
+                        "mimeType": "application/pdf",
+                        "size": "1589989"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Semana_10",
+                    "type": "folder",
+                    "id": "1q8p_PEG8xqHmFw1nvSNwEMWTSSDH3Ldk",
+                    "children": [
+                      {
+                        "name": "Clase_9_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1Q72wpeR6ndcdxj43RsjWYLaBPmV8-UQ4",
+                        "mimeType": "application/pdf",
+                        "size": "2160347"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1zazcI0b9cEcI1WJgUsZNypdXXpYkd8zl",
+                        "children": [
+                          {
+                            "name": "Ejercicio_01_Clase9.m",
+                            "type": "file",
+                            "id": "1IQPjT4f7HDxP3SOA6XxY85ad0PvuNsWw",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2592"
+                          },
+                          {
+                            "name": "Ejercicio_01_Clase9_Comp.m",
+                            "type": "file",
+                            "id": "1sZjGmeI27z28LMF9KTcSR0DzUHQg9qTV",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "5996"
+                          },
+                          {
+                            "name": "Example01Clase09.m",
+                            "type": "file",
+                            "id": "1Tv7HzwMDk2RIvDV79skO6SFG6iO-jIaI",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3135"
+                          },
+                          {
+                            "name": "Example_02_Clase_09.m",
+                            "type": "file",
+                            "id": "1dl5bWrZo7OQ4PcCj2N7QAZZvFnxKXYsx",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2618"
+                          },
+                          {
+                            "name": "Metodo_Biseccion_Ejemplo_2.m",
+                            "type": "file",
+                            "id": "1gFobFTrO_1tqgDc-ZzKuLU8l624XZvod",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3561"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Semana_11",
+                    "type": "folder",
+                    "id": "1QrKj9ycirhhV9OPTgcbamn-fDJ5LKgX6",
+                    "children": [
+                      {
+                        "name": "Clase_10_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "13IvjL9TAXuQZ6vPOmGnADvy7bIRGBR_a",
+                        "mimeType": "application/pdf",
+                        "size": "766593"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1N509G3hLbsC9KqhZUsUPVrm1IzQ9AnU4",
+                        "children": [
+                          {
+                            "name": "Ejemplo02_EDP_Clase10.m",
+                            "type": "file",
+                            "id": "1NdsJP-GUBzrE-Z93f4rk5HUdpwkrjajK",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "4021"
+                          },
+                          {
+                            "name": "Ejercicio01_EDP_Clase10.m",
+                            "type": "file",
+                            "id": "107oe16CJpo53zck56XhZUh06kKkh__Cl",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3263"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_12",
+                    "type": "folder",
+                    "id": "1TO8eCCA3zc_0kjDiU0thKrwZUbFMCDJg",
+                    "children": [
+                      {
+                        "name": "Clase_11_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1aOTuFk1UWzRXd4u1LM0cCEDkhtlA-JFQ",
+                        "mimeType": "application/pdf",
+                        "size": "1423976"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1JZQj7mKNSQzeWcz8DwCrE9_CepdtelkP",
+                        "children": [
+                          {
+                            "name": "Ejemplo01_Clase_11.m",
+                            "type": "file",
+                            "id": "1bkDfERncEN1a3oNY__VAgw-2mGBW8WT9",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1567"
+                          }
+                        ],
+                        "total_files": 1
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_13",
+                    "type": "folder",
+                    "id": "1BIpH3le48qi2qTg7bwau8k2O1T8ujDLr",
+                    "children": [
+                      {
+                        "name": "Clase_12_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1G0X8dvDbutJo0qXlYDJq1q4IbxazXVXP",
+                        "mimeType": "application/pdf",
+                        "size": "1372325"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1nmtXUNEtC_0XX3n2wbHm8IeeuTOQjG1k",
+                        "children": [
+                          {
+                            "name": "Example01_Clase12.m",
+                            "type": "file",
+                            "id": "1yFMkiRu3eCNBXIi0-4UGp_dLOihdprf_",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3341"
+                          },
+                          {
+                            "name": "Example02_Clase12_Comp.m",
+                            "type": "file",
+                            "id": "1r6NjLvNIpAa9bGOcWFVTLHse5JYt7Owg",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3217"
+                          },
+                          {
+                            "name": "Exercise01_Clase12.m",
+                            "type": "file",
+                            "id": "1hqy7ZwfRLYMDH30fVLMJSBJBiVLCSTyn",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3144"
+                          }
+                        ],
+                        "total_files": 3
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Semana_14",
+                    "type": "folder",
+                    "id": "1qU_mMQo3AEljOYB8r-DQ1hGmo6vq979H",
+                    "children": [
+                      {
+                        "name": "Clase_13_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1y1aJulbtR6yjxXNNuuHjkZD-DZNuDkdI",
+                        "mimeType": "application/pdf",
+                        "size": "1338975"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1gzEkYnU2zk8cQ_WjRiYrZjVswpGFTGcL",
+                        "children": [
+                          {
+                            "name": "Diferencias_Finitas_EDP.m",
+                            "type": "file",
+                            "id": "1XoSvzj_lsLtXPXdrtA4el9hnunjFeeBl",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1937"
+                          },
+                          {
+                            "name": "EDP_Crank_Nicolson.m",
+                            "type": "file",
+                            "id": "1gwTyF-TDT4uNoHqC6iaCtWS1k8P4qtAl",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2604"
+                          },
+                          {
+                            "name": "EDP_Crank_Nicolson_Ejercicio_2.m",
+                            "type": "file",
+                            "id": "1gSQBuTbX9cnfqo4mW5UUC_wqS3fnD3kQ",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2360"
+                          },
+                          {
+                            "name": "EDP_Crank_Nicolson_ver2.m",
+                            "type": "file",
+                            "id": "1HlPWZB1xLp_DCs9pCAKirBxyWbQw0FeK",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2337"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Semana_15",
+                    "type": "folder",
+                    "id": "1T5yRRYwhDjooztqLTZllR3Uv85t_nDPG",
+                    "children": [
+                      {
+                        "name": "Clase_14_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "10QDT-Im2zFDgntdB3JVtvXKbjCFl_ZYX",
+                        "mimeType": "application/pdf",
+                        "size": "1345035"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1n3ctAuLfxc91vjGQSUqNf_9ncoolqAz6",
+                        "children": [
+                          {
+                            "name": "Example01_Clase14.m",
+                            "type": "file",
+                            "id": "1HJdWJjjwhE7thUqcAuag8MGkDt94_GbL",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2778"
+                          },
+                          {
+                            "name": "Exercise01_Clase14_comp.m",
+                            "type": "file",
+                            "id": "1ic952ft5ohhI1575KKIiiv2uEyE1InVp",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3961"
+                          },
+                          {
+                            "name": "Exercise02_Clase14.m",
+                            "type": "file",
+                            "id": "1q1g-J8O0sQDKdEgZyDYyobnMVP9xBjHA",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2809"
+                          }
+                        ],
+                        "total_files": 3
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Semana_2",
+                    "type": "folder",
+                    "id": "1LdVZ2cyFwH992H9sA2IhOiC23qD8l1_w",
+                    "children": [
+                      {
+                        "name": "Clase_2_Calculo_Numerico_II_PGRA_2024_2.pdf",
+                        "type": "file",
+                        "id": "1inT81T56DKF3n0HXFk-hT0N8w5mEZ2Fp",
+                        "mimeType": "application/pdf",
+                        "size": "1823664"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1coej6MB9dJ3E9Aw8LRkrwozifEKxQful",
+                        "children": [
+                          {
+                            "name": "Ejemplo_Compara.m",
+                            "type": "file",
+                            "id": "1P5yrAvmWCO1ZDcBQGkhLlfOZaC5mrx6N",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2152"
+                          },
+                          {
+                            "name": "Ejemplo_RK_2.m",
+                            "type": "file",
+                            "id": "1_fTc7ThZyBljAZ0IvoD9x-W1iAMLYq5G",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1582"
+                          },
+                          {
+                            "name": "Ejercicio_3.m",
+                            "type": "file",
+                            "id": "1WnANWFdhEt46rJMG9lFXalQYQ8-oyBky",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1619"
+                          },
+                          {
+                            "name": "runge_kutta_4th_order.m",
+                            "type": "file",
+                            "id": "15FjOuWuS9U4rjn04EHzwEY6Zxb_VxJPk",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1596"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Semana_3",
+                    "type": "folder",
+                    "id": "1jI97MyjCMnntWe5d7jP0uWH5t8RdMypX",
+                    "children": [
+                      {
+                        "name": "Clase_3_Calculo_Numerico_II_PGRA_2024_2.pdf",
+                        "type": "file",
+                        "id": "1eXOyPCk8QwIIMre7Og-G14W7az2W4oWV",
+                        "mimeType": "application/pdf",
+                        "size": "625038"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1eiUQh_mj1bFo-WjZPl2W9EOpu5ePf0w5",
+                        "children": [
+                          {
+                            "name": "RK_Comparacion.m",
+                            "type": "file",
+                            "id": "1K9xe8CFGxUJKLgqdtWmquUYCCuY1E6Gy",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3557"
+                          },
+                          {
+                            "name": "SistemaEDO_Euler.m",
+                            "type": "file",
+                            "id": "10hPwFe6pE2te0xrWpc7bVsQiT7P5gc9K",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2526"
+                          },
+                          {
+                            "name": "SistemaEDO_RK2.m",
+                            "type": "file",
+                            "id": "1Sg62JXfZUzQal-6Pna4uLnNwA4VF1GFF",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2671"
+                          },
+                          {
+                            "name": "SistemaEDO_RK4.m",
+                            "type": "file",
+                            "id": "1J2N74c1LTgs33_804fWk3eh65Ii6UooU",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3039"
+                          },
+                          {
+                            "name": "SistemaEDO_RK4_Ejemplo_2.m",
+                            "type": "file",
+                            "id": "12o8lbaSEzJzzjQxZdXD_eLqZopg8rZuU",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2389"
+                          },
+                          {
+                            "name": "SistemaEDO_RK4_Kirchoff.m",
+                            "type": "file",
+                            "id": "1fhkvI8F4_Il38A0k4wp4wlYklqogQmXm",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3066"
+                          }
+                        ],
+                        "total_files": 6
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Semana_4",
+                    "type": "folder",
+                    "id": "1BrK92RvwPghcVplKmeXzoWFBo7eccs-K",
+                    "children": [
+                      {
+                        "name": "Clase_4_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "17ivgrPzR9-MvlUmsxW6EIH0GN6sa3q78",
+                        "mimeType": "application/pdf",
+                        "size": "889169"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1_DpvdHfi8NGBsrxwM2ZC7vd_h69jV-J6",
+                        "children": [
+                          {
+                            "name": "ABM3.m",
+                            "type": "file",
+                            "id": "1fkdXobnkZUyHT16Fy0SPgh6TvOagxMhO",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1611"
+                          },
+                          {
+                            "name": "ABM4_Comp.m",
+                            "type": "file",
+                            "id": "14B56Firq1ToiPDuWL5POP9ZmNQJq-EDd",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1986"
+                          },
+                          {
+                            "name": "adams_bashforth_2nd_order_with_RK4.m",
+                            "type": "file",
+                            "id": "1-g3zYQnWUAcjeNCjjSrLg9VT4EwZ8JJM",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2115"
+                          },
+                          {
+                            "name": "adams_bashforth_3rd_order_with_RK4_Ex_01.m",
+                            "type": "file",
+                            "id": "1T7nVU6d8ymE0LdtH2B8TKzASCxNY6UOZ",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2142"
+                          },
+                          {
+                            "name": "adams_moulton_2nd_order_2.m",
+                            "type": "file",
+                            "id": "1SVuFfjPbyT-mpBqwjMc_d9QMijRJpSVM",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2543"
+                          },
+                          {
+                            "name": "adams_moulton_3rd_order_Ex2.m",
+                            "type": "file",
+                            "id": "1ooJJaE675IC7FrIZygzNvt0V1WsYr6Kz",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3027"
+                          },
+                          {
+                            "name": "adams_moulton_4th_order_2.m",
+                            "type": "file",
+                            "id": "1KWi-sn0wg7FsgSwOmYXsPmbMnbALnphZ",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3111"
+                          }
+                        ],
+                        "total_files": 7
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "Semana_5",
+                    "type": "folder",
+                    "id": "1E_VM16Ji5Oz024lzrgAklppiQXD-qN0X",
+                    "children": [
+                      {
+                        "name": "Clase_5_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1ukGVXHC0B4gicpp_NhwmfV99cw4G4ydP",
+                        "mimeType": "application/pdf",
+                        "size": "2904246"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1V4yGr-G42Rybtr38tW8B_kx700K-OEQj",
+                        "children": [
+                          {
+                            "name": "ode23_solver.m",
+                            "type": "file",
+                            "id": "1VeiObUUS9BwoUn47phzpKQakjUWR1x3x",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1173"
+                          },
+                          {
+                            "name": "ode23_solver_h.m",
+                            "type": "file",
+                            "id": "1ooS94NIKcPIq-ApqebLQlZe1x5fnAYDC",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1358"
+                          },
+                          {
+                            "name": "ode45_solver.m",
+                            "type": "file",
+                            "id": "164m6GvVDu6hBfV3DdUl3GMbvtD_zLVeB",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1174"
+                          },
+                          {
+                            "name": "RK_adaptativo_new_comp.m",
+                            "type": "file",
+                            "id": "1MbduEQPKbrbRBiGfPb5N1VJd_LFFdc7w",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3709"
+                          },
+                          {
+                            "name": "runge_kutta_fehlberg_Cash_Karp_4.m",
+                            "type": "file",
+                            "id": "1CXvPqGYhGnLKgP5qJudjCfGt_9lsFcQz",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "4051"
+                          }
+                        ],
+                        "total_files": 5
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Semana_6",
+                    "type": "folder",
+                    "id": "19iAhIoFsHYd8fCmKWpECMgcF3y1U49sp",
+                    "children": [
+                      {
+                        "name": "Clase_6_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "13QdZmTL-r-sZbhQDEFekeABcbPM-BSgk",
+                        "mimeType": "application/pdf",
+                        "size": "965103"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1bj68L2x9QehuNfjHAN8N7khPTr-JwUrN",
+                        "children": [
+                          {
+                            "name": "LagrangeInterp.m",
+                            "type": "file",
+                            "id": "121xHFhw3PeqwuQvQqPqT17oK0nKJO7J7",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "865"
+                          },
+                          {
+                            "name": "metodo_disparo.m",
+                            "type": "file",
+                            "id": "1XwkzFBeg8Jlq1VGM1HghX76kGGvpkKyI",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3170"
+                          },
+                          {
+                            "name": "metodo_disparo_ejemplo.m",
+                            "type": "file",
+                            "id": "1Po_JPzZR5YK63qAaCQv-YETCY_TTTacZ",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3649"
+                          },
+                          {
+                            "name": "Sistema_EDO_PVF_RK4.m",
+                            "type": "file",
+                            "id": "1g5mv1eZSGaleosxCXruz06PgYG7Wnqvq",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2387"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Semana_7",
+                    "type": "folder",
+                    "id": "1_zeXeAdTJonP1EMrvCCAZu_pSDkc5wX6",
+                    "children": [
+                      {
+                        "name": "Clase_7_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1nnVpUBCeaBU9ozoauJE9n9mSrSTvkv3m",
+                        "mimeType": "application/pdf",
+                        "size": "1538666"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1XZ6qYNlKNaZDGfIWjn8GeYsIdy2zDolD",
+                        "children": [
+                          {
+                            "name": "Matrices_sol.m",
+                            "type": "file",
+                            "id": "1rtJyMUM-VUOcg6PLKuRqavBgMUI4p2GQ",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "271"
+                          },
+                          {
+                            "name": "Metodo_disparo_biseccion_4.m",
+                            "type": "file",
+                            "id": "1PlRa_RyWvSUpWbcPkWJEOgXuqYz47t3P",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3549"
+                          },
+                          {
+                            "name": "Metodo_disparo_newton_5.m",
+                            "type": "file",
+                            "id": "1hffJN3YxTWOBUq88KiOyK7bqrIPI248V",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "1982"
+                          },
+                          {
+                            "name": "Metodo_disparo_newton_comp.m",
+                            "type": "file",
+                            "id": "1gfxSfXfktU-5ZS9y6J_T8Rw2koX80LSO",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2812"
+                          },
+                          {
+                            "name": "RK4_ODE_Sistema_BVP_2.m",
+                            "type": "file",
+                            "id": "1bFgf5cCo9-jgpjurtx7S2KQJp9zSEPyS",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2567"
+                          },
+                          {
+                            "name": "thomas_algorithm.m",
+                            "type": "file",
+                            "id": "1bTzwcupCBJdtSShWmpEg6E47DDHf9g-a",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "736"
+                          }
+                        ],
+                        "total_files": 6
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Semana_9",
+                    "type": "folder",
+                    "id": "1J6SeFNyiylvrZ6c0dAucCnODZyEqVpRA",
+                    "children": [
+                      {
+                        "name": "Clase_8_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                        "type": "file",
+                        "id": "1b-JbGwxXeDa8RLCqfKYWViJI1dXJt5HO",
+                        "mimeType": "application/pdf",
+                        "size": "1122294"
+                      },
+                      {
+                        "name": "Códigos_Matlab",
+                        "type": "folder",
+                        "id": "1JIRJX4Zl3nzmlCpDJavhHb_SfZTBRZzs",
+                        "children": [
+                          {
+                            "name": "Ejercicio_1_Clase8.m",
+                            "type": "file",
+                            "id": "1tYUqWEsaQtzkPPIUXMLU1n3t4woyqcq4",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2001"
+                          },
+                          {
+                            "name": "Ejercicio_Clase8_2.m",
+                            "type": "file",
+                            "id": "1dES_bPieLsx7i0My732Js4Wu3g0DwDxC",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "3552"
+                          },
+                          {
+                            "name": "Metodo_Disparo_Ejercicio01.m",
+                            "type": "file",
+                            "id": "16Nzkj-BVrWezaH96suo4mcOSm4RN1zMo",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2135"
+                          },
+                          {
+                            "name": "Metodo_Disparo_Example02.m",
+                            "type": "file",
+                            "id": "1poAny4wW-XbAXSRhK1_YzCoWKMTRMwsb",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2973"
+                          },
+                          {
+                            "name": "Metodo_Disparo_Example03.m",
+                            "type": "file",
+                            "id": "1Ypel5pE5LfccHWh83VtqM1X6rGYqoGz5",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "2133"
+                          },
+                          {
+                            "name": "thomas_algorithm_2.m",
+                            "type": "file",
+                            "id": "19LVQzNdzwGkDibmUikXChCd0uIHdF0lX",
+                            "mimeType": "text/x-objcsrc",
+                            "size": "908"
+                          }
+                        ],
+                        "total_files": 6
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 76
+              },
+              {
+                "name": "CLASES_SOLANO",
+                "type": "folder",
+                "id": "1DiXWiLZ0gi6tBQxh4uopv5YhD3kHLzJ0",
+                "children": [
+                  {
+                    "name": "Cap0-DiferenciacionNumerica.pdf",
+                    "type": "file",
+                    "id": "17SEX0Ar_kTI3Wx5Pro5WiSGRZJfQasCu",
+                    "mimeType": "application/pdf",
+                    "size": "298629"
+                  },
+                  {
+                    "name": "Cap0-IntegracionNumerica-IF392.pdf",
+                    "type": "file",
+                    "id": "12dWyWYo_djEkUeu8p-uHI_CHaceie4nA",
+                    "mimeType": "application/pdf",
+                    "size": "565246"
+                  },
+                  {
+                    "name": "Cap1-IPV.pdf",
+                    "type": "file",
+                    "id": "1GsLF6McCPq9ArPCx8Au1PaKuuVt3sprE",
+                    "mimeType": "application/pdf",
+                    "size": "866092"
+                  },
+                  {
+                    "name": "Cap1-Sistema_de_ecuaciones.pdf",
+                    "type": "file",
+                    "id": "1v8ykhqVe6-oBqh3ZSLgYROdE4opp5PtA",
+                    "mimeType": "application/pdf",
+                    "size": "210175"
+                  },
+                  {
+                    "name": "Cap3-Problemas_de_valor_de_frontera_de_dos_puntos_c.pdf",
+                    "type": "file",
+                    "id": "1QjCAehyMR3WJw0bJC855x6VbNHeJIWQj",
+                    "mimeType": "application/pdf",
+                    "size": "753563"
+                  },
+                  {
+                    "name": "Cap3-PVF2-DiferencFinitas.pdf",
+                    "type": "file",
+                    "id": "1I0eDCNNJkOMPipWAU6gferflpt9Bi995",
+                    "mimeType": "application/pdf",
+                    "size": "820565"
+                  },
+                  {
+                    "name": "Introducción-IF392.docx",
+                    "type": "file",
+                    "id": "1oppgWKUsW7wtLeavL-kN6pbqv7VfaonS",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "936435"
+                  },
+                  {
+                    "name": "Introducción-IF392.pdf",
+                    "type": "file",
+                    "id": "1Wi_lpcYsGTYSsMmy3cDINbDP6awo-7Vd",
+                    "mimeType": "application/pdf",
+                    "size": "705992"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 91
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "12VNeG9cB2GctwyBBrf7Mgm0s-VuzV0dy",
+            "children": [
+              {
+                "name": "2020-I",
+                "type": "folder",
+                "id": "1jfpg1IcddM8QzBkavrqFvMalHsPp6Ape",
+                "children": [
+                  {
+                    "name": "EF-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1mVJF7AufXU0yfg_2RyM3d4fF68fYJOdy",
+                    "mimeType": "application/pdf",
+                    "size": "114945"
+                  },
+                  {
+                    "name": "EP_IF392-Calculo_Numerico_II_2020-I.pdf",
+                    "type": "file",
+                    "id": "1OIORzU_vXsdM4KtlDu-uhd1vyOwySwZe",
+                    "mimeType": "application/pdf",
+                    "size": "117456"
+                  },
+                  {
+                    "name": "PC1-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "19Gk9DfByoi0fKUHCTv19BxGMznb7SZJ3",
+                    "mimeType": "application/pdf",
+                    "size": "121132"
+                  },
+                  {
+                    "name": "PC2-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1JtZVVYBge-YbC38_BL0l3jBIAFSXDGeZ",
+                    "mimeType": "application/pdf",
+                    "size": "141764"
+                  },
+                  {
+                    "name": "PC3-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1ILdKVHlruR5D4sH7-RtXjRAyHhDTMAur",
+                    "mimeType": "application/pdf",
+                    "size": "162527"
+                  },
+                  {
+                    "name": "PC4-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1dykQ1-6F8K6LsEvoCldPZf-obvtujQPD",
+                    "mimeType": "application/pdf",
+                    "size": "110621"
+                  },
+                  {
+                    "name": "PC5-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "188iaSSE8xydDesgGKt9HCyBCjq8peRDJ",
+                    "mimeType": "application/pdf",
+                    "size": "133197"
+                  },
+                  {
+                    "name": "PC6-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1H38q6Ga6IItKZdWBXGAVBhHqQCb2EOlj",
+                    "mimeType": "application/pdf",
+                    "size": "117592"
+                  },
+                  {
+                    "name": "PC7-IF392-2020-1.pdf",
+                    "type": "file",
+                    "id": "1SYPmGAwHoyaPp3-aCOrQSiarxyxhIYKA",
+                    "mimeType": "application/pdf",
+                    "size": "116700"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1FFIRpM1U7-czqbFqYPezl34dcLhlhvOd",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1iwKeveM3-w5JSNrdU1VPS_pnGDE0b8aR",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "146Yvcpl1KOBU-YYwuwuxRGiD23i5meR7",
+                "children": [
+                  {
+                    "name": "IF392_Ex._Final_2024-I.pdf",
+                    "type": "file",
+                    "id": "15Ej8YUCW5OL6UC4_yKRjmHpdZV51AduB",
+                    "mimeType": "application/pdf",
+                    "size": "1417301"
+                  },
+                  {
+                    "name": "IF392_Ex._Parcial_2024-I.pdf",
+                    "type": "file",
+                    "id": "11sfwCQWA0ggwd5JqJsRIUaKqzzRK-LW9",
+                    "mimeType": "application/pdf",
+                    "size": "628543"
+                  },
+                  {
+                    "name": "IF392_PC1_2024-I.pdf",
+                    "type": "file",
+                    "id": "1JXDzPY7qrWJPsGk4Zo05SmZyCB1Bsv2h",
+                    "mimeType": "application/pdf",
+                    "size": "193259"
+                  },
+                  {
+                    "name": "IF392_PC2_2024-I.pdf",
+                    "type": "file",
+                    "id": "13t3xs01-RVzqKkz4wK6sfaKWxO1QfZC-",
+                    "mimeType": "application/pdf",
+                    "size": "464702"
+                  },
+                  {
+                    "name": "IF392_PC3_2024-I.pdf",
+                    "type": "file",
+                    "id": "1PdzbXKtV0ImHlnB2o019c6fKUtCou-zE",
+                    "mimeType": "application/pdf",
+                    "size": "574085"
+                  },
+                  {
+                    "name": "IF392_PC4_2024-I.pdf",
+                    "type": "file",
+                    "id": "1M_uQaGRd11ZXYJxfhflvKhTvC33pcA8-",
+                    "mimeType": "application/pdf",
+                    "size": "469485"
+                  },
+                  {
+                    "name": "IF392_PC6_2024-I.pdf",
+                    "type": "file",
+                    "id": "12rr1mL7pic7lg8o0O0LnULcf66kCtr8b",
+                    "mimeType": "application/pdf",
+                    "size": "480691"
+                  },
+                  {
+                    "name": "IF392_PC7_2024-I.pdf",
+                    "type": "file",
+                    "id": "1sYRDqzNxKF6nNt6_ArprE6fSwiyc1qxW",
+                    "mimeType": "application/pdf",
+                    "size": "810535"
+                  },
+                  {
+                    "name": "NOTAS.txt",
+                    "type": "file",
+                    "id": "1tGxncZuCG-rBKC2a8r1VM9jQbTotrp9g",
+                    "mimeType": "text/plain",
+                    "size": "182"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2024-II",
+                "type": "folder",
+                "id": "1T4cB_QuBg73VCvSRULVWhSk94It7wbxw",
+                "children": [
+                  {
+                    "name": "1ra_Practica_Calificada_Calculo_Numerico_II_2024_II.pdf",
+                    "type": "file",
+                    "id": "1rllyqUarZzm7aGHs1nnNmidDlWXhOKbD",
+                    "mimeType": "application/pdf",
+                    "size": "562003"
+                  },
+                  {
+                    "name": "2da_Practica_Calificada_Calculo_Numerico_II_2024_II.pdf",
+                    "type": "file",
+                    "id": "1cv1fR9Srrk3hFWOE1QegypIOZc9KhqhF",
+                    "mimeType": "application/pdf",
+                    "size": "147408"
+                  },
+                  {
+                    "name": "3ra_Practica_Calificada_Calculo_II_2024_II.pdf",
+                    "type": "file",
+                    "id": "1K2s6yMwFwHqpN8YixbPl3yVj_EGfEBpc",
+                    "mimeType": "application/pdf",
+                    "size": "827434"
+                  },
+                  {
+                    "name": "4ta_Practica_Calificada_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                    "type": "file",
+                    "id": "1sOFh6LzvtM4pli64MpWESRzeMWD7zpI_",
+                    "mimeType": "application/pdf",
+                    "size": "145841"
+                  },
+                  {
+                    "name": "5ta_Practica_Calificada_Calculo_Numerico_II_2024.pdf",
+                    "type": "file",
+                    "id": "1c8YyyRcxCXpmdSV2lC3IXTNrmzxsLYGn",
+                    "mimeType": "application/pdf",
+                    "size": "825359"
+                  },
+                  {
+                    "name": "6ta_Practica_Calificada_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                    "type": "file",
+                    "id": "1H2Um5TLiC4ybZLVQK1UTwz9wpdA5k5Pz",
+                    "mimeType": "application/pdf",
+                    "size": "113776"
+                  },
+                  {
+                    "name": "7ta_Practica_Calificada_Calculo_Numerico_II_2024_II.pdf",
+                    "type": "file",
+                    "id": "1lrDNqnu2q7b1rpzJdbubFdHrpDFUGTd_",
+                    "mimeType": "application/pdf",
+                    "size": "1457133"
+                  },
+                  {
+                    "name": "EX_Final_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                    "type": "file",
+                    "id": "1stF2OeWH9e5LTfYPtaXetdo4Wjku3yhW",
+                    "mimeType": "application/pdf",
+                    "size": "124725"
+                  },
+                  {
+                    "name": "EX_Parcial_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                    "type": "file",
+                    "id": "1G2E9uPbPfN1h6r1cDn1mlQvO-Xprf52g",
+                    "mimeType": "application/pdf",
+                    "size": "185431"
+                  },
+                  {
+                    "name": "EX_Sustitutorio_Calculo_Numerico_II_PGRA_2024_II.pdf",
+                    "type": "file",
+                    "id": "15MuUPW3FoqbfcPOJ8AAGWFZM8SdjcgfG",
+                    "mimeType": "application/pdf",
+                    "size": "230386"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "Códigos",
+                "type": "folder",
+                "id": "1uJKeJNiIehmOW4U_qxGgN6qctLm0xfgz",
+                "children": [
+                  {
+                    "name": "derivadas.py",
+                    "type": "file",
+                    "id": "1N-iUtPDhHQL7DshRyVXs2nFq38KPKjU5",
+                    "mimeType": "text/x-python",
+                    "size": "319"
+                  },
+                  {
+                    "name": "metodo_adaptativo_mitad.py",
+                    "type": "file",
+                    "id": "1X46FMtpqgdkpfuy8NLND5eZe069ahfiX",
+                    "mimeType": "text/x-python",
+                    "size": "2351"
+                  },
+                  {
+                    "name": "metodo_euler.py",
+                    "type": "file",
+                    "id": "1WuElPXyXBHlpMYqH7awzauSvalWWpOLW",
+                    "mimeType": "text/x-python",
+                    "size": "1431"
+                  },
+                  {
+                    "name": "Metodo_RK_Felbergh.py",
+                    "type": "file",
+                    "id": "1qh10GxhqeYsS6X9oiE9ffBPmGThU6PWM",
+                    "mimeType": "text/x-python",
+                    "size": "2376"
+                  },
+                  {
+                    "name": "metodo_runge_kutta_2do_orden.py",
+                    "type": "file",
+                    "id": "1i3aFs-CUgCjLxGhPsdFZ_wEtr6y_eGir",
+                    "mimeType": "text/x-python",
+                    "size": "1609"
+                  },
+                  {
+                    "name": "Pregunta5_parcial.py",
+                    "type": "file",
+                    "id": "1q-xPj7bXL3TtiGoI7aDkmbPsuXvpf-Zb",
+                    "mimeType": "text/x-python",
+                    "size": "2558"
+                  },
+                  {
+                    "name": "RK4sist.m",
+                    "type": "file",
+                    "id": "1wuHQMVPjFfvBBeJDiAW7iuLATQHHY75t",
+                    "mimeType": "text/x-objcsrc",
+                    "size": "2459"
+                  },
+                  {
+                    "name": "Sistema_de_ecuaciones_RK4.py",
+                    "type": "file",
+                    "id": "16yAsA9YSoAMetOKZMoLFCBt2YCZ_3_k4",
+                    "mimeType": "text/x-python",
+                    "size": "1339"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 36
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1vOhYLlUkgs2qQN5OPBVpkQ30o5uIOO9U",
+            "children": [
+              {
+                "name": "Chapra.pdf",
+                "type": "file",
+                "id": "1tCCxuo0chBQkLZsNFkQxk9CJUIRk4x7G",
+                "mimeType": "application/pdf",
+                "size": "14505392"
+              },
+              {
+                "name": "Richard_L._Burden,_Douglas_J._Faires_-_Análisis_Numérico-Thomson_Learning_(2002).pdf",
+                "type": "file",
+                "id": "10E4u_goUtWQzFLsiInBwWBEsct9ruX-i",
+                "mimeType": "application/pdf",
+                "size": "25818307"
+              },
+              {
+                "name": "Richard_L._Burden,_J._Douglas_Faires_-_Numerical_Analysis,_9th_Edition_-Brooks_Cole_(2010).pdf",
+                "type": "file",
+                "id": "1j8ZmqLGMNQ4pfs17pMy45-0yHQ1m3dMp",
+                "mimeType": "application/pdf",
+                "size": "15247927"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 130
+      }
+    ],
+    "total_files": 130
+  }
+}

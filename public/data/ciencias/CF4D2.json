@@ -1,0 +1,68 @@
+{
+  "course_id": "CF4D2",
+  "course_name": "Proyecto_de_Tesis_I",
+  "id": "11x3aYnmhFaCYRXZnbXjCrw80o-Lo5JxN",
+  "scanned_at": "2026-12-20T00:06:43.863125+00:00",
+  "tree": {
+    "name": "Proyecto_de_Tesis_I",
+    "type": "folder",
+    "id": "11x3aYnmhFaCYRXZnbXjCrw80o-Lo5JxN",
+    "children": [
+      {
+        "name": "CF4D2_Proyecto_de_Tesis_I",
+        "type": "folder",
+        "id": "1LEOjhLAlCzYvp9SOYKuY24e1LnmrjVlb",
+        "children": [
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1sj5sHepI4F3kXprRb1ar93qtY08LvJgI",
+            "children": [
+              {
+                "name": "Proyecto_de_Tesis_I.pdf",
+                "type": "file",
+                "id": "17laqP5lJgBFZcUiYg-pBvduCqx6FLTne",
+                "mimeType": "application/pdf",
+                "size": "280675"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Temas-de-tesis",
+            "type": "folder",
+            "id": "17J9PyD-SbdoRtRMRFVmBNBm89CXG4gvM",
+            "children": [
+              {
+                "name": "2022-2",
+                "type": "folder",
+                "id": "1gPtF9xeR3Tk2mkYl30n_NdSBkmA7UMeK",
+                "children": [
+                  {
+                    "name": "Matemática",
+                    "type": "folder",
+                    "id": "1C7pdKM9-PnGJfguxcXDzO-XfabNhRBjI",
+                    "children": [
+                      {
+                        "name": "EXPOSICIONES_DE_PROYECTO_DE_TESIS_PERIODO_ACADÉMICO_2022-2-N2.pdf",
+                        "type": "file",
+                        "id": "1gJaJOaU-JEqSeapySJwUHN5wa49ih-Rr",
+                        "mimeType": "application/pdf",
+                        "size": "230554"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

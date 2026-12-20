@@ -1,0 +1,193 @@
+{
+  "course_id": "CC521",
+  "course_name": "Programación_Evolutiva",
+  "id": "1yjKF8J3Y3ujIzBZ4ywrZmNOgtz6CzWG5",
+  "scanned_at": "2026-12-19T23:55:13.721743+00:00",
+  "tree": {
+    "name": "Programación_Evolutiva",
+    "type": "folder",
+    "id": "1yjKF8J3Y3ujIzBZ4ywrZmNOgtz6CzWG5",
+    "children": [
+      {
+        "name": "CC521_Programación_Evolutiva",
+        "type": "folder",
+        "id": "1-S-aBjhkOvV-x7xyCHRhlkCzNnPxgSvo",
+        "children": [
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "1fJ6KBPjla-2gkzLMitOCNfA0kph8SoUQ",
+            "children": [
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1VROzHI5LYVOJkQE3pPxBdnO8l02xaRUw",
+                "children": [
+                  {
+                    "name": "2025-I_PC2.pdf",
+                    "type": "file",
+                    "id": "1Ta2ZVSCTvj8ToXGsQbV32Fyj1da7Vetq",
+                    "mimeType": "application/pdf",
+                    "size": "1858453"
+                  },
+                  {
+                    "name": "2025-I_PC3.zip",
+                    "type": "file",
+                    "id": "1i_R8ECyetvPX-pGnRyV9rJfoN0K2RjzY",
+                    "mimeType": "application/zip",
+                    "size": "152877"
+                  },
+                  {
+                    "name": "2025-I_PC4.zip",
+                    "type": "file",
+                    "id": "1YzTHxyYxKFv6jxwreZ_dXI8eju2YHUwE",
+                    "mimeType": "application/zip",
+                    "size": "22461"
+                  },
+                  {
+                    "name": "2025-I_PD.pdf",
+                    "type": "file",
+                    "id": "1143D1P-v_5odTRVqDcC_YgGNGSDqook6",
+                    "mimeType": "application/pdf",
+                    "size": "1797884"
+                  },
+                  {
+                    "name": "2025-I_PE.pdf",
+                    "type": "file",
+                    "id": "1YCmP5qz2lxbSsUxOh3lwNGPJr3Q3sNJF",
+                    "mimeType": "application/pdf",
+                    "size": "104876"
+                  },
+                  {
+                    "name": "Ejercicios_Control_de_Parámetros.zip",
+                    "type": "file",
+                    "id": "1jZKaUF8dKJgm63IRdTVqK_IbT4-IPh7B",
+                    "mimeType": "application/zip",
+                    "size": "510779"
+                  },
+                  {
+                    "name": "Laboratorio.zip",
+                    "type": "file",
+                    "id": "1SY1RfpwPFGIFIyCwZyz3FtNpZUUAMXqa",
+                    "mimeType": "application/zip",
+                    "size": "25055"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1R81cBm-9PzRpGy2pIu5idYPfJQjexG7Y",
+            "children": [
+              {
+                "name": "10.1007@978-3-030-39958-0.pdf",
+                "type": "file",
+                "id": "15JFOcocXCQGbNB3HV4MOPG_Cts060DZd",
+                "mimeType": "application/pdf",
+                "size": "11412412"
+              },
+              {
+                "name": "[_Germain_Chartier]_Introduction_to_Genetic_Algorithms.docx",
+                "type": "file",
+                "id": "16QxN4DIP1n7bswjYXUMoohgIRTYvFqVc",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "668053"
+              },
+              {
+                "name": "[_Germain_Chartier]_Introduction_to_Genetic_Algorithms.pdf",
+                "type": "file",
+                "id": "1ULBCGX4GEx_pYohsX-osyK-Se3lbL96O",
+                "mimeType": "application/pdf",
+                "size": "9950296"
+              },
+              {
+                "name": "[A.E._Eiben]_Introduction_To_Evolutionary_Computing_2015(1).docx",
+                "type": "file",
+                "id": "1vTzxb-YDRRemYVMYfbmh4qMKl9YVM8L9",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "195992"
+              },
+              {
+                "name": "[A.E._Eiben]_Introduction_To_Evolutionary_Computing_2015.docx",
+                "type": "file",
+                "id": "1kGbq-OF6dQfTQgbzW39PLcdxhFu4dJ4K",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "195971"
+              },
+              {
+                "name": "[A.E._Eiben]_Introduction_To_Evolutionary_Computing_2015.pdf",
+                "type": "file",
+                "id": "1KqAR0grv53wpB1lfo8ZygsN5RqF5uwbo",
+                "mimeType": "application/pdf",
+                "size": "3910015"
+              },
+              {
+                "name": "[Stuart_Russell,_Peter_Norvig]_Artificial_Intelligence_-_A_Modern_Approach_[3th_Edition](1).docx",
+                "type": "file",
+                "id": "1NCbBpax-trah3hVn9Tccr30kBo9I358q",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "183441"
+              },
+              {
+                "name": "[Stuart_Russell,_Peter_Norvig]_Artificial_Intelligence_-_A_Modern_Approach_[3th_Edition](2).docx",
+                "type": "file",
+                "id": "1FgFOD2V4N69O02wn6M8UtFwLiDytnwBt",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "182889"
+              },
+              {
+                "name": "[Stuart_Russell,_Peter_Norvig]_Artificial_Intelligence_-_A_Modern_Approach_[3th_Edition].docx",
+                "type": "file",
+                "id": "13IPq6QqBj02lBGE7VZUphenlON8i7I3H",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "183443"
+              },
+              {
+                "name": "[Stuart_Russell,_Peter_Norvig]_Artificial_Intelligence_-_A_Modern_Approach_[3th_Edition].pdf",
+                "type": "file",
+                "id": "1euQb2vRAFgufoR1rSwra2Drt3aJpSytm",
+                "mimeType": "application/pdf",
+                "size": "14588334"
+              },
+              {
+                "name": "[Thomas_Bäck,_D.B_Fogel,_Z_Michalewicz]_Evolutionary_computation_1_-Basic_algorithms_and_operators.djvu",
+                "type": "file",
+                "id": "1fD1JOKcICF2-RAl2JhQekn5fwNXJQx7m",
+                "mimeType": "image/vnd.djvu",
+                "size": "4418651"
+              },
+              {
+                "name": "[Thomas_Bäck,_D.B_Fogel,_Z_Michalewicz]_Evolutionary_computation_2_-_Advanced_algorithms_and_operators_(2000).djvu",
+                "type": "file",
+                "id": "1ihe8BERZm2zDkhklr_j-5T7Fr9urB9Mx",
+                "mimeType": "image/vnd.djvu",
+                "size": "3359119"
+              },
+              {
+                "name": "[Thomas_Bäck]_Evolutionary_algorithms_in_theory_and_practice_-_evolution_strategies,_evolutionary_programming,_genetic_algorithms_(Oxford_University_Press_1996).djvu",
+                "type": "file",
+                "id": "14mE4VsOzThqrSOfkwci42LPlnLjbPNwa",
+                "mimeType": "image/vnd.djvu",
+                "size": "3154671"
+              },
+              {
+                "name": "Clinton_Sheppard_-_Genetic_Algorithms_with_Python_(2019)_-_libgen.lc.pdf",
+                "type": "file",
+                "id": "11arEiskRgbvsQcHlaqhc1w9t0ZIhReU1",
+                "mimeType": "application/pdf",
+                "size": "8875702"
+              }
+            ],
+            "total_files": 14
+          }
+        ],
+        "total_files": 21
+      }
+    ],
+    "total_files": 21
+  }
+}

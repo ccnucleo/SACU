@@ -1,0 +1,186 @@
+{
+  "course_id": "BEF01",
+  "course_name": "Ética_y_Filosofía_Política",
+  "id": "1jcKj94LXlQB_WgxgDa2jjzDBMm2frBUY",
+  "scanned_at": "2026-12-20T00:19:29.527682+00:00",
+  "tree": {
+    "name": "Ética_y_Filosofía_Política",
+    "type": "folder",
+    "id": "1jcKj94LXlQB_WgxgDa2jjzDBMm2frBUY",
+    "children": [
+      {
+        "name": "BEF01_Ética_y_Filosofía_Política",
+        "type": "folder",
+        "id": "1aYPpbu8OV2KqJvDPTOLjNcSp7ZcI3TLb",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1en4fXEnGE7G4nRU5dQTcl1qpGvQCGrZO",
+            "children": [
+              {
+                "name": "Apología_de_Sócrates.pdf",
+                "type": "file",
+                "id": "1pbldGzrReK6o12Yf06Ub62eAxe4oR_9V",
+                "mimeType": "application/pdf",
+                "size": "1936838"
+              },
+              {
+                "name": "Aristoteles_P.Ruiz_Trujillo_De_la_potencia_al_acto.pdf",
+                "type": "file",
+                "id": "1eKPS2iCkjdtUh-jKc-Ea7JQNjhS8F1TW",
+                "mimeType": "application/pdf",
+                "size": "3616198"
+              },
+              {
+                "name": "De_príncipes,_caciques_y_otros_animales_políticos-Maquiavelo.pdf",
+                "type": "file",
+                "id": "1uoN-ratQ67eJwTNhP6faS5Hu6uTh7XeX",
+                "mimeType": "application/pdf",
+                "size": "3320527"
+              },
+              {
+                "name": "Del_ágora_al_mercado-Marx.pdf",
+                "type": "file",
+                "id": "1OqobQcm9TSqziKVYiZ_laubGeT_87r_f",
+                "mimeType": "application/pdf",
+                "size": "4219026"
+              },
+              {
+                "name": "Discurso_sobre_el_origen_de_la_desigualdad-Rousseau.pdf",
+                "type": "file",
+                "id": "1Nw77lV9u0gqc2KqMbhNGJERx_y7hAcdn",
+                "mimeType": "application/pdf",
+                "size": "319080"
+              },
+              {
+                "name": "El_giro_copernicano_en_la_filosofía-Kant.pdf",
+                "type": "file",
+                "id": "1vmlt9WyGh0ftj9u61h1pJLY2kp1iRqFO",
+                "mimeType": "application/pdf",
+                "size": "3544452"
+              },
+              {
+                "name": "El_pensamiento_platónico.pdf",
+                "type": "file",
+                "id": "1WgQ3XGcOczUprp75re9HkREiZFRulsoY",
+                "mimeType": "application/pdf",
+                "size": "1287369"
+              },
+              {
+                "name": "Fernando_politica_para_amador.pdf",
+                "type": "file",
+                "id": "1tz2uRZErob8Xzo6a_P85xkRrUqfQt3mG",
+                "mimeType": "application/pdf",
+                "size": "422316"
+              },
+              {
+                "name": "La_autoridad_suprema_del_gran_Leviatán-Hobbes.pdf",
+                "type": "file",
+                "id": "1u8u0r0EM_KRB5ZYdTMvC87oAG6wDiPkt",
+                "mimeType": "application/pdf",
+                "size": "3367047"
+              },
+              {
+                "name": "La_mente_es_una_«tabula_rasa»-Locke.pdf",
+                "type": "file",
+                "id": "1KocY8wzigaLWtoWIrGpiqU4gGbq65qXI",
+                "mimeType": "application/pdf",
+                "size": "3326842"
+              },
+              {
+                "name": "LEVIATAN_1_THOMAS_HOBBES.PDF",
+                "type": "file",
+                "id": "127fRIIBl_QXW0b5k6IkW0wcK9Crm3wSW",
+                "mimeType": "application/pdf",
+                "size": "1436662"
+              },
+              {
+                "name": "Lo_real_y_lo_racional-Hegel.pdf",
+                "type": "file",
+                "id": "1nD1eGNL7DZEVlN1Kc5IBlwjcRqDAADuc",
+                "mimeType": "application/pdf",
+                "size": "24800525"
+              },
+              {
+                "name": "Platón_la_verdad_está_en_otra_parte.pdf",
+                "type": "file",
+                "id": "18BR_Z-LQURjD5rNVH0xt3bh0B-0ML6y8",
+                "mimeType": "application/pdf",
+                "size": "3493926"
+              },
+              {
+                "name": "Poítica_para_Amador-Fernando_Savater.pdf",
+                "type": "file",
+                "id": "1QHulO4_z6r3F2nSyhywSdhgDMeX17UaA",
+                "mimeType": "application/pdf",
+                "size": "770759"
+              },
+              {
+                "name": "Sócrates_Maestro_de_filosofía_y_de_vida.pdf",
+                "type": "file",
+                "id": "16IoYYpUrYapTqU04i9nFmRm8lOpes--T",
+                "mimeType": "application/pdf",
+                "size": "3477943"
+              },
+              {
+                "name": "Y_la_política_hizo_al_hombre_(tal_como_es)-Rousseau.pdf",
+                "type": "file",
+                "id": "1xK_j29sVwaa48rJMTBOVGuQsMc1YlttV",
+                "mimeType": "application/pdf",
+                "size": "2813754"
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Examenes_pasados",
+            "type": "folder",
+            "id": "1xTKh_9e6Ueq-PmZwDkeTeUZaD4f6DjPb",
+            "children": [
+              {
+                "name": "NO_HAY_EXAMEN_FINAL_EN_DICHO_CURSO.txt",
+                "type": "file",
+                "id": "1e1aEqAkyFOamaHTqvZGYvOJIvbNotEkg",
+                "mimeType": "text/plain",
+                "size": null
+              },
+              {
+                "name": "NO_HAY_EXAMEN_PARCIAL_EN_DICHO_CURSO.txt",
+                "type": "file",
+                "id": "1uNcDknf5HHemdJXJPmBj4Zff3KH0dx1E",
+                "mimeType": "text/plain",
+                "size": null
+              },
+              {
+                "name": "PRÁCTICAS_SE_BASAN_EN_EXPOSICIONES.txt",
+                "type": "file",
+                "id": "1OpyP4omShM2BGYHGLWkFmG5GPSGvR8Nw",
+                "mimeType": "text/plain",
+                "size": null
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1lKkFFoyoa9SiwFgr8Dv11rEsdcxwDoib",
+            "children": [
+              {
+                "name": "SÍLABO_GENERAL_DE_ÉTICA_Y_FILOSOFÍA_POLÍTICA_2021-II.pdf",
+                "type": "file",
+                "id": "1XCSvQ1kuNIxIW1AgZi2OZZsBPyUe9cE3",
+                "mimeType": "application/pdf",
+                "size": "257669"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 20
+      }
+    ],
+    "total_files": 20
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "total_courses": 138,
+  "total_files": 12506,
+  "scanned_at": "2026-12-20T00:19:30.039990+00:00",
+  "courses": [
+    {
+      "course_id": "BEF01",
+      "course_name": "Ética_y_Filosofía_Política",
+      "id": "1jcKj94LXlQB_WgxgDa2jjzDBMm2frBUY",
+      "scanned_at": "2026-12-20T00:19:29.527682+00:00",
+      "total_files": 20
+    },
+    {
+      "course_id": "BEG01",
+      "course_name": "Economía_General",
+      "id": "1hq8w81tLLd0z_Y2lg0sU9aBRzQHRbHPt",
+      "scanned_at": "2026-12-20T00:12:10.103953+00:00",
+      "total_files": 80
+    },
+    {
+      "course_id": "BFI01",
+      "course_name": "Física_I",
+      "id": "17Zm53uw7VtVr5adD6CzXC3BKIeuYWHMr",
+      "scanned_at": "2026-12-20T00:14:15.707524+00:00",
+      "total_files": 259
+    },
+    {
+      "course_id": "BIC01",
+      "course_name": "Introducción_a_la_Computación",
+      "id": "1u4nPFAGCLXwgzsSDT8z-UAj66v0Ykhii",
+      "scanned_at": "2026-12-20T00:16:45.822720+00:00",
+      "total_files": 140
+    },
+    {
+      "course_id": "BMA01",
+      "course_name": "Cálculo_Diferencial",
+      "id": "1znvBuxr9cFgMTrB3SyEvJx0oW5cFp9KJ",
+      "scanned_at": "2026-12-20T00:10:17.886930+00:00",
+      "total_files": 269
+    },
+    {
+      "course_id": "BMA02",
+      "course_name": "Cálculo_Integral",
+      "id": "1t9cFZuqiIpWuDCMWfEK5Sra4olzA79PW",
+      "scanned_at": "2026-12-20T00:10:43.996234+00:00",
+      "total_files": 251
+    },
+    {
+      "course_id": "BMA03",
+      "course_name": "Álgebra_Lineal",
+      "id": "1ItQ1uwFsDJugz3mD3tvJ6x5URfXXcpYl",
+      "scanned_at": "2026-12-20T00:19:25.271081+00:00",
+      "total_files": 270
+    },
+    {
+      "course_id": "BQU01",
+      "course_name": "Química_I",
+      "id": "1LayzYO7iGR0lk6sX1-ls8GVgzYJ0uD4t",
+      "scanned_at": "2026-12-20T00:18:17.809183+00:00",
+      "total_files": 133
+    },
+    {
+      "course_id": "BRC01",
+      "course_name": "Redacción_y_Comunicación",
+      "id": "1fNBjxwdY4tvtu1iFLlWYCWTO04uv2Sk_",
+      "scanned_at": "2026-12-20T00:18:32.292776+00:00",
+      "total_files": 30
+    },
+    {
+      "course_id": "BRN01",
+      "course_name": "Realidad_Nacional,_Constitución_y_Derechos_Humanos",
+      "id": "1zQoWRVXbBH2m0jTqtMaF8EYW4kAiQO9S",
+      "scanned_at": "2026-12-20T00:18:25.486054+00:00",
+      "total_files": 22
+    },
+    {
+      "course_id": "CC112",
+      "course_name": "Fundamentos_de_Programación",
+      "id": "1yP6iTdFNPit9-MeG1aXCL63TM5x5CXm2",
+      "scanned_at": "2026-12-19T23:51:42.324168+00:00",
+      "total_files": 350
+    },
+    {
+      "course_id": "CC202",
+      "course_name": "Base_de_Datos",
+      "id": "1wzN1BSJGkWaLurEj7xIimYCUlJNcvKu0",
+      "scanned_at": "2026-12-19T23:49:04.417207+00:00",
+      "total_files": 110
+    },
+    {
+      "course_id": "CC211",
+      "course_name": "Programación_Orientada_a_Objetos",
+      "id": "1ukx0-UWeUZot2yD7df178vyYH5Vx_17T",
+      "scanned_at": "2026-12-19T23:57:00.424971+00:00",
+      "total_files": 210
+    },
+    {
+      "course_id": "CC221",
+      "course_name": "Arquitectura_de_Computadores",
+      "id": "1xkxjfFpzvpYFLC1K563kQg1LG7ov7mgZ",
+      "scanned_at": "2026-12-19T23:48:43.926159+00:00",
+      "total_files": 301
+    },
+    {
+      "course_id": "CC222",
+      "course_name": "Sistemas_Operativos",
+      "id": "1k0RfCiGdUO7PYbrkF7XN2YUZ25Bz-IMu",
+      "scanned_at": "2026-12-19T23:58:20.176064+00:00",
+      "total_files": 138
+    },
+    {
+      "course_id": "CC232",
+      "course_name": "Algoritmos_y_Estructuras_de_datos",
+      "id": "1eFFYkHWh33U4LQ4OFv5M2E4ya3OI-lQZ",
+      "scanned_at": "2026-12-19T23:47:39.537593+00:00",
+      "total_files": 46
+    },
+    {
+      "course_id": "CC311",
+      "course_name": "Computación_Centrada_en_Redes",
+      "id": "1bOKwPI2vu2RgmYvwCh0nq5xU8A4E4WRJ",
+      "scanned_at": "2026-12-19T23:49:13.643663+00:00",
+      "total_files": 21
+    },
+    {
+      "course_id": "CC312",
+      "course_name": "Administración_de_redes",
+      "id": "1jgqyuHfvtMmdGIrTEz7uRMv2JUyNC_N5",
+      "scanned_at": "2026-12-19T23:47:30.387975+00:00",
+      "total_files": 25
+    },
+    {
+      "course_id": "CC321",
+      "course_name": "Teoría_de_Autómatas,_Lenguajes_y_Computación",
+      "id": "1snI-FnvpfVAyiUjzi9FeIsNmCQIXxQEf",
+      "scanned_at": "2026-12-19T23:58:31.385465+00:00",
+      "total_files": 56
+    },
+    {
+      "course_id": "CC332",
+      "course_name": "Programación_Paralela",
+      "id": "1IVxpwVlbcRoHlQC3LwCcDEFCtcP3KSM2",
+      "scanned_at": "2026-12-19T23:57:06.501666+00:00",
+      "total_files": 2
+    },
+    {
+      "course_id": "CC341",
+      "course_name": "Ingeniería_de_Software",
+      "id": "1v7Emq2kirtDZcS6pk5QiugshoIckYzQj",
+      "scanned_at": "2026-12-19T23:53:20.498966+00:00",
+      "total_files": 474
+    },
+    {
+      "course_id": "CC371",
+      "course_name": "Análisis_y_Diseño_de_Algoritmos",
+      "id": "1uDz_9l0xe_TlMOYpZqrmUEX8pWVBZ-wG",
+      "scanned_at": "2026-12-19T23:47:49.817812+00:00",
+      "total_files": 27
+    },
+    {
+      "course_id": "CC3M2",
+      "course_name": "Matemática_Computacional",
+      "id": "1EZ6Rvx4vasP7tGB-va4xpe-3VAfOig41",
+      "scanned_at": "2026-12-19T23:54:26.658620+00:00",
+      "total_files": 83
+    },
+    {
+      "course_id": "CC3S2",
+      "course_name": "Desarrollo_de_Software",
+      "id": "1E0bZ8ENbZL8ePqlmPSw3bDZJDhcBnn7q",
+      "scanned_at": "2026-12-19T23:49:29.636788+00:00",
+      "total_files": 17
+    },
+    {
+      "course_id": "CC411",
+      "course_name": "Seguridad_en_Sistemas_Informáticos",
+      "id": "1Ps_F3XpW5f7R74tLI-FkGUflOb842M1v",
+      "scanned_at": "2026-12-19T23:57:29.794196+00:00",
+      "total_files": 15
+    },
+    {
+      "course_id": "CC421",
+      "course_name": "Inteligencia_Artificial",
+      "id": "1RxiJIgn8u9htO9XyPLtfYuuezN5uf44j",
+      "scanned_at": "2026-12-19T23:53:26.598470+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CC422",
+      "course_name": "Infraestructura_de_Computación",
+      "id": "1OI-AW4aM3Lz04oDMWnhTIvJ16QJR8Y2p",
+      "scanned_at": "2026-12-19T23:51:49.834651+00:00",
+      "total_files": 13
+    },
+    {
+      "course_id": "CC431",
+      "course_name": "Computación_Gráfica",
+      "id": "1ysPFwlqfkjK-y5HpNiE2rOvytT3vkWS1",
+      "scanned_at": "2026-12-19T23:49:20.559429+00:00",
+      "total_files": 8
+    },
+    {
+      "course_id": "CC432",
+      "course_name": "Robótica",
+      "id": "1zK8DTdVv3j5P9dGz_ty86bpSsyf7i4tQ",
+      "scanned_at": "2026-12-19T23:57:18.364509+00:00",
+      "total_files": 18
+    },
+    {
+      "course_id": "CC443",
+      "course_name": "Programación_Concurrente_y_Distribuida",
+      "id": "1Uc5QmijL9QGzq4oAsEQE2DF5sEDKsaBs",
+      "scanned_at": "2026-12-19T23:55:08.638909+00:00",
+      "total_files": 35
+    },
+    {
+      "course_id": "CC451",
+      "course_name": "Interacción_Humano-Computador",
+      "id": "1l9GQiwO1Mf05h514MTsRZBtt0v0syrRM",
+      "scanned_at": "2026-12-19T23:53:31.792648+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CC521",
+      "course_name": "Programación_Evolutiva",
+      "id": "1yjKF8J3Y3ujIzBZ4ywrZmNOgtz6CzWG5",
+      "scanned_at": "2026-12-19T23:55:13.721743+00:00",
+      "total_files": 21
+    },
+    {
+      "course_id": "CC531",
+      "course_name": "Análisis_en_Macrodatos",
+      "id": "1L26KAeOj9c6HcN_zzE-oLFWFhliZpsP6",
+      "scanned_at": "2026-12-19T23:47:41.321805+00:00",
+      "total_files": 0
+    },
+    {
+      "course_id": "CC842",
+      "course_name": "Minería_de_Datos",
+      "id": "1vD8XEkscKphpjKN_E3HOiIqoDS7pc_T-",
+      "scanned_at": "2026-12-19T23:54:47.702339+00:00",
+      "total_files": 173
+    },
+    {
+      "course_id": "CF045",
+      "course_name": "Mecánica_Celeste",
+      "id": "1PdKRhFoyXFa0u5aZHScpwzg6ldBptR71",
+      "scanned_at": "2026-12-20T00:03:29.857744+00:00",
+      "total_files": 12
+    },
+    {
+      "course_id": "CF046",
+      "course_name": "Introducción_a_la_astronomía",
+      "id": "1lpPDVOFwgFVC7z9RNObppzrm2mrz_t16",
+      "scanned_at": "2026-12-20T00:02:56.866600+00:00",
+      "total_files": 14
+    },
+    {
+      "course_id": "CF1B2",
+      "course_name": "Física_II",
+      "id": "1xskZLR0AlkWz_HsCA8Pwkwy9sEERZ7ON",
+      "scanned_at": "2026-12-20T00:01:19.944008+00:00",
+      "total_files": 164
+    },
+    {
+      "course_id": "CF1C2",
+      "course_name": "Álgebra_Lineal_para_Físicos_I",
+      "id": "1U_RZkVXdDt1HelsbC8hGvxQNR_TaUwWS",
+      "scanned_at": "2026-12-20T00:07:33.911194+00:00",
+      "total_files": 177
+    },
+    {
+      "course_id": "CF2B1",
+      "course_name": "Física_III",
+      "id": "1mL8eD5Zz2RR5vAjKrQAaDIm7L-h-7iCR",
+      "scanned_at": "2026-12-20T00:02:10.857443+00:00",
+      "total_files": 234
+    },
+    {
+      "course_id": "CF2B2",
+      "course_name": "Óptica_Clásica",
+      "id": "1xP59-fGPAh7ojje9XJ4AdXeVsJgvtWj1",
+      "scanned_at": "2026-12-20T00:09:09.826019+00:00",
+      "total_files": 238
+    },
+    {
+      "course_id": "CF2C1",
+      "course_name": "Álgebra_Lineal_para_Físicos_II",
+      "id": "1HyTqiCRWxBCXGZkvztx3Dt0tRzWT9Di1",
+      "scanned_at": "2026-12-20T00:08:33.258028+00:00",
+      "total_files": 684
+    },
+    {
+      "course_id": "CF2C2",
+      "course_name": "Métodos_Matemáticos_para_Físicos_I",
+      "id": "1sYPgxrxM-NjfCr3ngkPjCwjQaon1zKFY",
+      "scanned_at": "2026-12-20T00:06:23.519808+00:00",
+      "total_files": 241
+    },
+    {
+      "course_id": "CF3C1",
+      "course_name": "Métodos_Matemáticos_para_Físicos_II",
+      "id": "1Ad_8H8LnVRazTPKRRDFRsImkoH-pulS2",
+      "scanned_at": "2026-12-20T00:06:39.039130+00:00",
+      "total_files": 130
+    },
+    {
+      "course_id": "CF3E1",
+      "course_name": "Circuitos_Electrónicos_Analógicos",
+      "id": "1LKh5FpznYYnRqtf1WGKji7vnCIBcE39a",
+      "scanned_at": "2026-12-19T23:59:43.356191+00:00",
+      "total_files": 368
+    },
+    {
+      "course_id": "CF3F1",
+      "course_name": "Mecánica_Clásica",
+      "id": "1cPnUhmUwrA3K0eODyBVbzsaVGPFaoQFT",
+      "scanned_at": "2026-12-20T00:05:05.922013+00:00",
+      "total_files": 477
+    },
+    {
+      "course_id": "CF3F2",
+      "course_name": "Mecánica_Cuántica_I",
+      "id": "1BJne41bwyB9FddQB5-ndn9EeRMZrwp8x",
+      "scanned_at": "2026-12-20T00:05:33.921763+00:00",
+      "total_files": 106
+    },
+    {
+      "course_id": "CF3F3",
+      "course_name": "Física_Moderna",
+      "id": "148upHGJZWR6okwdCfL5LXJGBceGNAgfH",
+      "scanned_at": "2026-12-20T00:02:38.705011+00:00",
+      "total_files": 111
+    },
+    {
+      "course_id": "CF3F4",
+      "course_name": "Electromagnetismo_I",
+      "id": "1Ea7CUIXFhz3q7Ai6tU_4ULmTJd4f1oCx",
+      "scanned_at": "2026-12-20T00:00:09.375800+00:00",
+      "total_files": 112
+    },
+    {
+      "course_id": "CF4D2",
+      "course_name": "Proyecto_de_Tesis_I",
+      "id": "11x3aYnmhFaCYRXZnbXjCrw80o-Lo5JxN",
+      "scanned_at": "2026-12-20T00:06:43.863125+00:00",
+      "total_files": 2
+    },
+    {
+      "course_id": "CF4E1",
+      "course_name": "Laboratorio_de_Física_Intermedia",
+      "id": "121Yjl8SQaYUPwRXY_zdaGSJlreJpHGPR",
+      "scanned_at": "2026-12-20T00:03:21.853456+00:00",
+      "total_files": 41
+    },
+    {
+      "course_id": "CF4E2",
+      "course_name": "Laboratorio_de_Física_Avanzada",
+      "id": "1JEPxew7RI68RJJ7qTEhdf5v_VEhwKD9v",
+      "scanned_at": "2026-12-20T00:03:04.294461+00:00",
+      "total_files": 9
+    },
+    {
+      "course_id": "CF4F1",
+      "course_name": "Termodinámica_y_Mecánica_Estadística",
+      "id": "10o4ybRB2Pay5bRtI3bk0_zTBgBALsNSA",
+      "scanned_at": "2026-12-20T00:07:14.453843+00:00",
+      "total_files": 192
+    },
+    {
+      "course_id": "CF4F2",
+      "course_name": "Física_Atómica_y_Molecular",
+      "id": "1enblqJKttR6OdlvBsfqJ1BsjnajssDYT",
+      "scanned_at": "2026-12-20T00:00:21.010632+00:00",
+      "total_files": 42
+    },
+    {
+      "course_id": "CF4F3",
+      "course_name": "Mecánica_Cuántica_II",
+      "id": "1kWH1DuyTyIhOMfIVts5av8LV0RrCeLEw",
+      "scanned_at": "2026-12-20T00:05:59.125974+00:00",
+      "total_files": 192
+    },
+    {
+      "course_id": "CF5D1",
+      "course_name": "Proyecto_de_Tesis_II",
+      "id": "1EGh3jyrGSKVF0oN9FsYlZmNbIkH3zrrU",
+      "scanned_at": "2026-12-20T00:06:46.363353+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CF5D2",
+      "course_name": "Proyecto_de_Tesis_III",
+      "id": "1KvMrz_jV2CtOZsgX_5u9YHSEhufzrkwB",
+      "scanned_at": "2026-12-20T00:06:48.869587+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CF5F1",
+      "course_name": "Física_del_Estado_Sólido_I",
+      "id": "1Iz1gKmwxKZTjIBdFziomfrvfuWU-_Srz",
+      "scanned_at": "2026-12-20T00:00:52.329206+00:00",
+      "total_files": 108
+    },
+    {
+      "course_id": "CF5F3",
+      "course_name": "Física_Nuclear_y_de_Partículas",
+      "id": "1BXsqPFZ6ECVuSPZ5cyzk9qxRpaiX1XB8",
+      "scanned_at": "2026-12-20T00:02:48.458625+00:00",
+      "total_files": 18
+    },
+    {
+      "course_id": "CH061",
+      "course_name": "Biología",
+      "id": "1Ne6j7Gk5p8sNFIPSKLjAKOPb4uSflkDJ",
+      "scanned_at": "2026-12-20T00:09:35.432036+00:00",
+      "total_files": 57
+    },
+    {
+      "course_id": "CL002",
+      "course_name": "Inglés_I",
+      "id": "1Km4QtedzLd7f6_DH1_buf9g3ma4NrXXi",
+      "scanned_at": "2026-12-20T00:15:55.880816+00:00",
+      "total_files": 106
+    },
+    {
+      "course_id": "CM1A2",
+      "course_name": "Lógica_y_Teoría_de_Conjuntos",
+      "id": "1bWNtLiUSZzyjTD8j98Lik7Fh_-_88vze",
+      "scanned_at": "2026-12-19T23:38:46.542271+00:00",
+      "total_files": 164
+    },
+    {
+      "course_id": "CM1B2",
+      "course_name": "Álgebra_Lineal_I",
+      "id": "11NhdXOujOLrsft0-kNOkmBG9nZC2RUgn",
+      "scanned_at": "2026-12-19T23:42:08.309360+00:00",
+      "total_files": 195
+    },
+    {
+      "course_id": "CM1H2",
+      "course_name": "Cálculo_de_Probabilidades",
+      "id": "1UeL5enhvdQ_LrxPCpzBHqf4qtvAw-GsZ",
+      "scanned_at": "2026-12-19T23:36:28.657859+00:00",
+      "total_files": 120
+    },
+    {
+      "course_id": "CM2A1",
+      "course_name": "Cálculo_Diferencial_e_Integral_Avanzado",
+      "id": "12mdsfcdnaZGp-MZJmupO0EX_L_UbyWXS",
+      "scanned_at": "2026-12-19T23:37:10.476404+00:00",
+      "total_files": 376
+    },
+    {
+      "course_id": "CM2A2",
+      "course_name": "Análisis_Real",
+      "id": "1HOPFwoTYX_Pc8qFnE9YviApgN8xzN7TK",
+      "scanned_at": "2026-12-19T23:35:32.984627+00:00",
+      "total_files": 307
+    },
+    {
+      "course_id": "CM2B1",
+      "course_name": "Álgebra_Lineal_II",
+      "id": "1AyYOaKkht0e2IvZZ0tiyw_1jQod2dDS4",
+      "scanned_at": "2026-12-19T23:42:28.576930+00:00",
+      "total_files": 168
+    },
+    {
+      "course_id": "CM2F1",
+      "course_name": "Programación_Estructurada",
+      "id": "14B4d0zdRLv5GqRgXsiajjugs8b0Yawus",
+      "scanned_at": "2026-12-19T23:40:01.948941+00:00",
+      "total_files": 76
+    },
+    {
+      "course_id": "CM2F2",
+      "course_name": "Procesador_de_Texto_y_Programación",
+      "id": "1Eh4AnqAFq0MXo2gq3sa90xFMDKvh-wdD",
+      "scanned_at": "2026-12-19T23:39:32.855426+00:00",
+      "total_files": 32
+    },
+    {
+      "course_id": "CM2G2",
+      "course_name": "Introducción_a_las_Ecuaciones_Diferenciales_Ordinarias",
+      "id": "1lHFbjeKX0FGcjzsNJwHdK0_tQeoqjGHl",
+      "scanned_at": "2026-12-19T23:38:25.607968+00:00",
+      "total_files": 96
+    },
+    {
+      "course_id": "CM2H1",
+      "course_name": "Matemática_Discreta",
+      "id": "1ftsrckpDbEc-mpNXVcYhduNHcLH79E8c",
+      "scanned_at": "2026-12-19T23:39:22.653847+00:00",
+      "total_files": 194
+    },
+    {
+      "course_id": "CM2H2",
+      "course_name": "Estadística_Inferencial",
+      "id": "1Kq7UBtF2KMLkU4RIEwjuEn3iAY7bCT2f",
+      "scanned_at": "2026-12-19T23:38:03.208215+00:00",
+      "total_files": 99
+    },
+    {
+      "course_id": "CM2I2",
+      "course_name": "Estructuras_Algebraicas",
+      "id": "1bX1yQih4q-Qvcu7u-8y6gorEiIgT4qOO",
+      "scanned_at": "2026-12-19T23:38:13.703242+00:00",
+      "total_files": 61
+    },
+    {
+      "course_id": "CM3A1",
+      "course_name": "Análisis_Complejo",
+      "id": "15XeyloxYS16PfzGTm9gjE6xWqDa-ITcm",
+      "scanned_at": "2026-12-19T23:33:29.564716+00:00",
+      "total_files": 45
+    },
+    {
+      "course_id": "CM3C1",
+      "course_name": "Análisis_en_Rn",
+      "id": "1fJkmPudCyyyUju7bbh6voR4z_VADV8cr",
+      "scanned_at": "2026-12-19T23:34:34.981173+00:00",
+      "total_files": 40
+    },
+    {
+      "course_id": "CM3C2",
+      "course_name": "Teoría_de_la_Medida",
+      "id": "1n9eeDMYBWUOt-lSckVvXLk-A72mB-2VE",
+      "scanned_at": "2026-12-19T23:40:36.123093+00:00",
+      "total_files": 63
+    },
+    {
+      "course_id": "CM3E2",
+      "course_name": "Análisis_Convexo",
+      "id": "13tRuAdwwE3EFWOJeVYICU6DnzW4reZLK",
+      "scanned_at": "2026-12-19T23:34:25.214982+00:00",
+      "total_files": 110
+    },
+    {
+      "course_id": "CM3G2",
+      "course_name": "Ecuaciones_Diferenciales_Ordinarias",
+      "id": "1D2y6v_hnZAJ8FbbJ6q6W1kEHOatQZtit",
+      "scanned_at": "2026-12-19T23:37:30.324760+00:00",
+      "total_files": 118
+    },
+    {
+      "course_id": "CM3I1",
+      "course_name": "Teoría_Local_de_Superficies",
+      "id": "1Mjx3JQw998xVW-HoVOT03i03tyApAjJt",
+      "scanned_at": "2026-12-19T23:41:11.994027+00:00",
+      "total_files": 36
+    },
+    {
+      "course_id": "CM3I2",
+      "course_name": "Topología",
+      "id": "1iN1fdGHHlG4KKX3qPWstc2YJP8u2Zieb",
+      "scanned_at": "2026-12-19T23:41:31.728247+00:00",
+      "total_files": 96
+    },
+    {
+      "course_id": "CM4C1",
+      "course_name": "Análisis_Funcional_I",
+      "id": "1PYgvj8_-slJxGzMj6Xhhs2ZSEpjKTDO9",
+      "scanned_at": "2026-12-19T23:34:42.287793+00:00",
+      "total_files": 24
+    },
+    {
+      "course_id": "CM4C2",
+      "course_name": "Análisis_Funcional_II",
+      "id": "1AWFcj4WiVnc6G6X2DTJXc00MGTPLWWtA",
+      "scanned_at": "2026-12-19T23:34:47.104294+00:00",
+      "total_files": 12
+    },
+    {
+      "course_id": "CM4E1",
+      "course_name": "Programación_Lineal_y_Flujo_en_Redes",
+      "id": "1UvpCyrumd_Yv0VxGB0ROWlU9mthweMFx",
+      "scanned_at": "2026-12-19T23:40:14.400987+00:00",
+      "total_files": 24
+    },
+    {
+      "course_id": "CM4E2",
+      "course_name": "Programación_no_Lineal",
+      "id": "14wmxg-KDWhS2LSrSjd7RWfx9XDGtdOqW",
+      "scanned_at": "2026-12-19T23:40:20.567540+00:00",
+      "total_files": 27
+    },
+    {
+      "course_id": "CM4F1",
+      "course_name": "Análisis_y_Modelamiento_Numérico_I",
+      "id": "1Nnjz4vc5cswAx1CkUvcqcizb9QIwxx4i",
+      "scanned_at": "2026-12-19T23:35:59.371469+00:00",
+      "total_files": 123
+    },
+    {
+      "course_id": "CM4G2",
+      "course_name": "Ecuaciones_Diferenciales_Parciales",
+      "id": "1fvvyCicC2taCAwD7HE2dR1ceH8K72zFl",
+      "scanned_at": "2026-12-19T23:37:37.512536+00:00",
+      "total_files": 47
+    },
+    {
+      "course_id": "CM4H1",
+      "course_name": "Teoría_de_la_Probabilidad",
+      "id": "10xHyHXZ2CTdw46iIYefXRNcRw3KEE2El",
+      "scanned_at": "2026-12-19T23:40:43.468448+00:00",
+      "total_files": 14
+    },
+    {
+      "course_id": "CM5F1",
+      "course_name": "Análisis_y_Modelamiento_Numérico_II",
+      "id": "1SElFDFyis53XON7DkIGWPRl0S1BUfWkO",
+      "scanned_at": "2026-12-19T23:36:07.178196+00:00",
+      "total_files": 19
+    },
+    {
+      "course_id": "CM5H1",
+      "course_name": "Introducción_a_los_procesos_estocásticos",
+      "id": "1uTBmOB2jy5iruQMXDs5OMQqp2vi67OOW",
+      "scanned_at": "2026-12-19T23:38:30.365755+00:00",
+      "total_files": 11
+    },
+    {
+      "course_id": "CQ102",
+      "course_name": "Química_Experimental",
+      "id": "1s0txqMXPDIzd6Oh4-TSFI9ccCjAm6bde",
+      "scanned_at": "2026-12-19T23:46:24.600956+00:00",
+      "total_files": 14
+    },
+    {
+      "course_id": "CQ132",
+      "course_name": "Química,_Ciencia_y_Tecnología",
+      "id": "1D33KKIHrd4jS4nharWQ_1D-y6XH3_P5E",
+      "scanned_at": "2026-12-19T23:46:37.236531+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ221",
+      "course_name": "Introducción_a_la_Electricidad_y_Magnetismo",
+      "id": "1Xc3aT0PDB_pWTlUD7966RIzVqAPuLsBy",
+      "scanned_at": "2026-12-19T23:44:48.549663+00:00",
+      "total_files": 96
+    },
+    {
+      "course_id": "CQ241",
+      "course_name": "Elementos_Químicos,_Propiedades_y_aplicaciones",
+      "id": "12xxF1UJKRdgUzk0wo8iUKsGm2j6D_wcY",
+      "scanned_at": "2026-12-19T23:43:29.737870+00:00",
+      "total_files": 39
+    },
+    {
+      "course_id": "CQ242",
+      "course_name": "Estructura_Química_y_Reactividad",
+      "id": "1Wy7AvsV34LNLExgAOuJd-nvSjDWwh1XI",
+      "scanned_at": "2026-12-19T23:43:35.455190+00:00",
+      "total_files": 21
+    },
+    {
+      "course_id": "CQ261",
+      "course_name": "Hidrocarburos_Alifáticos,_Alcoholes_y_derivados",
+      "id": "1aLxbXki47c6VBiww6pcBBrmsfTp7dfKc",
+      "scanned_at": "2026-12-19T23:44:18.464192+00:00",
+      "total_files": 96
+    },
+    {
+      "course_id": "CQ262",
+      "course_name": "Compuestos_Carbonílicos_y_Aromáticos",
+      "id": "17m9kNvNA-E66PFZvlYbteJeEMoCQZh4b",
+      "scanned_at": "2026-12-19T23:43:16.316791+00:00",
+      "total_files": 62
+    },
+    {
+      "course_id": "CQ271",
+      "course_name": "Principios_de_Fisicoquímica",
+      "id": "18eSUnwkaEFLLoFwWYpfWYURgTVvCtbU9",
+      "scanned_at": "2026-12-19T23:45:36.059434+00:00",
+      "total_files": 88
+    },
+    {
+      "course_id": "CQ272",
+      "course_name": "Fundamentos_de_Electroquímica",
+      "id": "1uiIlYNYeirUR4Rsup8P-yVdsug-iH2iM",
+      "scanned_at": "2026-12-19T23:43:44.838344+00:00",
+      "total_files": 36
+    },
+    {
+      "course_id": "CQ282",
+      "course_name": "Química_Analítica",
+      "id": "1No7vqbUf_rpwJ0pflmLTv6WSHyHkDsUa",
+      "scanned_at": "2026-12-19T23:45:45.553323+00:00",
+      "total_files": 17
+    },
+    {
+      "course_id": "CQ300",
+      "course_name": "Métodos_numéricos_aplicados_a_la_química",
+      "id": "1qZwxtaDt9dLCAVG3UTfvdwUhSZwaC3oI",
+      "scanned_at": "2026-12-19T23:45:20.052291+00:00",
+      "total_files": 103
+    },
+    {
+      "course_id": "CQ301",
+      "course_name": "Química_de_coordinación",
+      "id": "1EuC4Imqt0xdhX32t1uuUlowr-djLs4By",
+      "scanned_at": "2026-12-19T23:46:16.840111+00:00",
+      "total_files": 22
+    },
+    {
+      "course_id": "CQ302",
+      "course_name": "Química_Inorgánica_Aplicada",
+      "id": "1ddbxcPG1b66zwRK2iob6vHt8FSYF47Ct",
+      "scanned_at": "2026-12-19T23:46:28.727708+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ361",
+      "course_name": "Carbohidratos,_Aminoácidos_y_Heterocíclicos",
+      "id": "1iI_mqadUdXp87xMyf7h_NKRmScLYUa7w",
+      "scanned_at": "2026-12-19T23:42:45.117429+00:00",
+      "total_files": 12
+    },
+    {
+      "course_id": "CQ371",
+      "course_name": "Cinética_Química_y_fenómenos_de_superficie",
+      "id": "1-5h9UqKRK_XT0Sxa0lMWM0yYX5rGPJeU",
+      "scanned_at": "2026-12-19T23:42:57.809381+00:00",
+      "total_files": 24
+    },
+    {
+      "course_id": "CQ372",
+      "course_name": "Química_de_Coloides_y_Nanopartículas",
+      "id": "1-kvxOQ5Av8YvZonHo8nfnvtS1_P9_dZ9",
+      "scanned_at": "2026-12-19T23:46:04.492183+00:00",
+      "total_files": 13
+    },
+    {
+      "course_id": "CQ381",
+      "course_name": "Tratamiento_Estadístico_en_Química_Analítica",
+      "id": "1lSi034a04CuHsuncJ5ShkWOulmhveTZr",
+      "scanned_at": "2026-12-19T23:46:43.327456+00:00",
+      "total_files": 26
+    },
+    {
+      "course_id": "CQ382",
+      "course_name": "Técnicas_Espectroscópicas_en_Química_Analítica",
+      "id": "1M0wLRuUCC5MMb-n-jiNc-EmLscWA04r2",
+      "scanned_at": "2026-12-19T23:47:05.288400+00:00",
+      "total_files": 24
+    },
+    {
+      "course_id": "CQ392",
+      "course_name": "Identificación_Espectroscópica_de_Compuestas_Orgánicos",
+      "id": "1p2J1SmDTSj7C4facRPObgM81uW1cXtDo",
+      "scanned_at": "2026-12-19T23:44:32.982699+00:00",
+      "total_files": 74
+    },
+    {
+      "course_id": "CQ401",
+      "course_name": "Microbiología",
+      "id": "1vppTNnTRLyxygz8zLyJNXF47D6L3-m9l",
+      "scanned_at": "2026-12-19T23:44:55.348552+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ402",
+      "course_name": "Técnicas_de_Características_de_Materiales",
+      "id": "1Y4cR14Eoy3NjOQufQAgNFV7j8xrI_zW5",
+      "scanned_at": "2026-12-19T23:46:45.991443+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ431",
+      "course_name": "Química_y_Gestión_Ambiental",
+      "id": "1psKPlXL5BrfUyJ1OCNZTAgD4cv7c8yqP",
+      "scanned_at": "2026-12-19T23:46:33.079851+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ471",
+      "course_name": "Química_Cuántica",
+      "id": "1TQp4v60fRspesrG4cgbkmf2O8CjoSxYZ",
+      "scanned_at": "2026-12-19T23:45:52.435124+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ472",
+      "course_name": "Química_de_Materiales",
+      "id": "1QxxKSf6BU63MMvNb1xfti7EAXrRLqC0s",
+      "scanned_at": "2026-12-19T23:46:19.471720+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ482",
+      "course_name": "Gestión_de_la_Calidad_de_Laboratorios",
+      "id": "1J8F3RvkC_SFFEfkya_0h9AHpycvj5LVE",
+      "scanned_at": "2026-12-19T23:43:47.511438+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ491",
+      "course_name": "Técnicas_Electroquímicas_y_Cromatográficas_en_Química_Analítica",
+      "id": "1sB7YobdxcosPST5qCdlI-o54q3K5mc7D",
+      "scanned_at": "2026-12-19T23:46:55.691041+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ501",
+      "course_name": "Procesos_Químicos_Industriales",
+      "id": "11DrBjKVsyzlY4Rpvwt_6RFtqydi6eb3f",
+      "scanned_at": "2026-12-19T23:45:38.529060+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "CQ511",
+      "course_name": "Diseño_Organizacional_y_Seguridad_en_el_Laboratorio",
+      "id": "1DlLzE_7To2zsBeJB6CYgKQ-ErlmkmI1F",
+      "scanned_at": "2026-12-19T23:43:18.829172+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "FC_GENERAL",
+      "course_name": "FC_General",
+      "id": "1T4ehZ4M0KRqJMZoqhKom5FBFafdnZCSq",
+      "scanned_at": "2026-12-20T00:13:22.905772+00:00",
+      "total_files": 373
+    },
+    {
+      "course_id": "FC_PLANES",
+      "course_name": "FC_Planes_de_Estudio",
+      "id": "15XcON2atpy69mKlIvef5Lj1OEvg_68il",
+      "scanned_at": "2026-12-19T23:20:39.553349+00:00",
+      "total_files": 10
+    },
+    {
+      "course_id": "IF242",
+      "course_name": "Introducción_a_la_Metrología",
+      "id": "1l1MnKYso7BO9U30byIS6oHOdUD6H_eZ2",
+      "scanned_at": "2026-12-20T00:17:02.517040+00:00",
+      "total_files": 71
+    },
+    {
+      "course_id": "IF252",
+      "course_name": "Métodos_Matemáticos_para_Ingeniería",
+      "id": "1AlDaEnedOw1KfonqjH-ush1-2Pz6kwHY",
+      "scanned_at": "2026-12-20T00:17:33.741403+00:00",
+      "total_files": 190
+    },
+    {
+      "course_id": "IF281",
+      "course_name": "Dibujo_y_Diseño_para_Ingeniería",
+      "id": "1Yo1JgyCUYp-ftlvdUQHwWp-PM5pMhrHt",
+      "scanned_at": "2026-12-20T00:11:56.359041+00:00",
+      "total_files": 89
+    },
+    {
+      "course_id": "IF292",
+      "course_name": "Ingeniería_de_Procesos_Mecánicos",
+      "id": "1KPGmIjn39oldgEYqf3UqFMbaejfhYLdT",
+      "scanned_at": "2026-12-20T00:15:13.123863+00:00",
+      "total_files": 47
+    },
+    {
+      "course_id": "IF294",
+      "course_name": "Ingeniería_de_Instalaciones_Industriales",
+      "id": "1RW5vpdPP6IiQryXFkc9GOnuIhGwsBd46",
+      "scanned_at": "2026-12-20T00:14:59.448134+00:00",
+      "total_files": 137
+    },
+    {
+      "course_id": "IF321",
+      "course_name": "Cálculo_Numérico_I",
+      "id": "1n6_ro_d6xBtGWII0EdwCmchWE2sdpCSM",
+      "scanned_at": "2026-12-20T00:11:05.837320+00:00",
+      "total_files": 79
+    },
+    {
+      "course_id": "IF325",
+      "course_name": "Física_Térmica_II",
+      "id": "1RgOWjOPZF_tiumXX8WQZZX4a-xZzoIZy",
+      "scanned_at": "2026-12-20T00:14:36.828945+00:00",
+      "total_files": 33
+    },
+    {
+      "course_id": "IF342",
+      "course_name": "Procesamiento_de_Señales_y_Datos",
+      "id": "1z4JSTDBSSZXOONE1iX4Trknd38ShcpqX",
+      "scanned_at": "2026-12-20T00:17:39.662149+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "IF352",
+      "course_name": "Física_Térmica_I",
+      "id": "1z4BR-q96-el2EWSUhYuKgs0URCjy6Zw0",
+      "scanned_at": "2026-12-20T00:14:28.429897+00:00",
+      "total_files": 49
+    },
+    {
+      "course_id": "IF362",
+      "course_name": "Ingeniería_Económica",
+      "id": "1sNua_QRqMuemWbH_LtkKK7wbg4W4lnnw",
+      "scanned_at": "2026-12-20T00:15:23.298295+00:00",
+      "total_files": 45
+    },
+    {
+      "course_id": "IF372",
+      "course_name": "Electromagnetismo_para_Ingeniería",
+      "id": "1g07g7LCLzPSZ3_9JcNkPLWmkZpqcQwM_",
+      "scanned_at": "2026-12-20T00:12:23.739032+00:00",
+      "total_files": 103
+    },
+    {
+      "course_id": "IF392",
+      "course_name": "Cálculo_Numérico_II",
+      "id": "1-uZJYWXc0y_RMJkxJTzfgBqxmefJ68M4",
+      "scanned_at": "2026-12-20T00:11:39.761078+00:00",
+      "total_files": 130
+    },
+    {
+      "course_id": "IF411",
+      "course_name": "Mecánica_Cuántica",
+      "id": "17lLv8gKrluspbdCjnT1UYUsSdxV4WhOb",
+      "scanned_at": "2026-12-20T00:17:07.524159+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "IF441",
+      "course_name": "Mecánica_de_Fluidos",
+      "id": "1doUZKk90ovG9fyvetqAwPavInm5isG3n",
+      "scanned_at": "2026-12-20T00:17:14.997153+00:00",
+      "total_files": 19
+    },
+    {
+      "course_id": "IF462",
+      "course_name": "Teoría_de_Control",
+      "id": "1MCxRMQHRK-KubOY47EaUkvcM-77vZwxs",
+      "scanned_at": "2026-12-20T00:18:38.288257+00:00",
+      "total_files": 3
+    },
+    {
+      "course_id": "IF471",
+      "course_name": "Sistemas_Digitales",
+      "id": "1vU5-3hSL9JsD3ZoeQsIOZPAD4lqZDuwB",
+      "scanned_at": "2026-12-19T23:21:30.508694+00:00",
+      "total_files": 76
+    },
+    {
+      "course_id": "IF482",
+      "course_name": "Introducción_a_la_Ciencia_e_Ingeniería_de_los_Materiales",
+      "id": "1tjyeHsLLTX5pvqPWyObul1kTAmIcNIyV",
+      "scanned_at": "2026-12-20T00:16:16.659845+00:00",
+      "total_files": 67
+    },
+    {
+      "course_id": "IF492",
+      "course_name": "Ingeniería_Solar",
+      "id": "1U5crJDCtrGJbkYezxwqEfiHeSvf7ZJUq",
+      "scanned_at": "2026-12-20T00:15:35.177511+00:00",
+      "total_files": 50
+    },
+    {
+      "course_id": "IF511",
+      "course_name": "Proyecto_de_Instrumentación_Electrónica",
+      "id": "1r4lnfPbSI5raZq0TaZjc5oy75swCbGAU",
+      "scanned_at": "2026-12-20T00:17:43.842445+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "IF562",
+      "course_name": "Técnicas_Físicas_para_la_Industria",
+      "id": "1R9VgjVg3GEQ7X4XiuSiiOINJewIYKWlz",
+      "scanned_at": "2026-12-20T00:18:42.531202+00:00",
+      "total_files": 1
+    }
+  ]
+}

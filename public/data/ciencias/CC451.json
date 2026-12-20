@@ -1,0 +1,51 @@
+{
+  "course_id": "CC451",
+  "course_name": "Interacción_Humano-Computador",
+  "id": "1l9GQiwO1Mf05h514MTsRZBtt0v0syrRM",
+  "scanned_at": "2026-12-19T23:53:31.792648+00:00",
+  "tree": {
+    "name": "Interacción_Humano-Computador",
+    "type": "folder",
+    "id": "1l9GQiwO1Mf05h514MTsRZBtt0v0syrRM",
+    "children": [
+      {
+        "name": "CC451_Interacción_Humano-Computador",
+        "type": "folder",
+        "id": "18dP9akFg2oWQlqnDAuBOPCGGn5yNY7Tc",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1C-3ze15QnlKl1uEN3BfzuERrpLMQjiRG",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1VvQFzDsbhYhzma3xrV0615XLAKO4keCG",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1-AJ_k-8V1pbR7flqyYIMe97di9OzFfaR",
+            "children": [
+              {
+                "name": "CC451_Interacción_Humano-Computadora.pdf",
+                "type": "file",
+                "id": "1T1qRCDVk8r1gjtB7gx11Dmb6mp1_dpcp",
+                "mimeType": "application/pdf",
+                "size": "149414"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

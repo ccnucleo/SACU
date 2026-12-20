@@ -1,0 +1,486 @@
+{
+  "course_id": "CC321",
+  "course_name": "Teoría_de_Autómatas,_Lenguajes_y_Computación",
+  "id": "1snI-FnvpfVAyiUjzi9FeIsNmCQIXxQEf",
+  "scanned_at": "2026-12-19T23:58:31.385465+00:00",
+  "tree": {
+    "name": "Teoría_de_Autómatas,_Lenguajes_y_Computación",
+    "type": "folder",
+    "id": "1snI-FnvpfVAyiUjzi9FeIsNmCQIXxQEf",
+    "children": [
+      {
+        "name": "CC321_Teoría_de_Autómatas,_Lenguajes_y_Computación",
+        "type": "folder",
+        "id": "1TWfnVRGgWxX-sJxjtYx9g7S5m9D21P0i",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1sTPF2MOGqMBGvAykh584Qe0GQeV70JCo",
+            "children": [
+              {
+                "name": "01._Lógica_y_Conjuntos_en_TALC.pdf",
+                "type": "file",
+                "id": "1WNGGeEAYww3dJ2jwzUqm4iAoMhzWJyEP",
+                "mimeType": "application/pdf",
+                "size": "127960"
+              },
+              {
+                "name": "02._Relaciones_en_TdC.pdf",
+                "type": "file",
+                "id": "1AY_i8_7xpwRRKu158UUrYPxV1d749EMm",
+                "mimeType": "application/pdf",
+                "size": "131923"
+              },
+              {
+                "name": "03._Funciones_en_TdC.pdf",
+                "type": "file",
+                "id": "1lFjTPQD8MoMRb0OqjzVKFQTJ5z0EzT6e",
+                "mimeType": "application/pdf",
+                "size": "184481"
+              },
+              {
+                "name": "04._Operaciones_Binarias_y_Semigrupos.pdf",
+                "type": "file",
+                "id": "1FwzfLqxcmgZRzpMlqcl9s6mkuA9unykV",
+                "mimeType": "application/pdf",
+                "size": "153177"
+              },
+              {
+                "name": "05._Grupos.pdf",
+                "type": "file",
+                "id": "1aVq4O9TrfURrp_F0ZwDvtoQblI8HvXEW",
+                "mimeType": "application/pdf",
+                "size": "121270"
+              },
+              {
+                "name": "06._Lenguajes_Formales.pdf",
+                "type": "file",
+                "id": "1QHgEcw0vMfFn20Fnxlcm1ow85uPXr-yX",
+                "mimeType": "application/pdf",
+                "size": "168352"
+              },
+              {
+                "name": "07._Lenguajes_Regulares.pdf",
+                "type": "file",
+                "id": "1hPGcsB3x0uSX-fNViAFWg0nvOmJ4CDAN",
+                "mimeType": "application/pdf",
+                "size": "158647"
+              },
+              {
+                "name": "08._Propiedades_de_ER.pdf",
+                "type": "file",
+                "id": "1yPN6hsKBKxqBMGvKWeOKnKHZmzXu2MBs",
+                "mimeType": "application/pdf",
+                "size": "129527"
+              },
+              {
+                "name": "09._Introducción_a_MEF.pdf",
+                "type": "file",
+                "id": "1nWJazRHr9rQw8STcW9PgNrPiAl2HoZFI",
+                "mimeType": "application/pdf",
+                "size": "1096762"
+              },
+              {
+                "name": "10._MEF.pdf",
+                "type": "file",
+                "id": "1gu3fcaMIuxHNz2VBX75KKyTgO60K5-Bz",
+                "mimeType": "application/pdf",
+                "size": "148512"
+              },
+              {
+                "name": "11._Tipos_de_Estados_MEF.pdf",
+                "type": "file",
+                "id": "1PRUWFb0k4Rjof-No84l9FN0VvF6k3V8_",
+                "mimeType": "application/pdf",
+                "size": "103199"
+              },
+              {
+                "name": "12._AFD.pdf",
+                "type": "file",
+                "id": "1c-WC8bFmIVbH2dGaYOwLVG523WTg0LbP",
+                "mimeType": "application/pdf",
+                "size": "182447"
+              },
+              {
+                "name": "13._AFND.pdf",
+                "type": "file",
+                "id": "19erYFtjHKHJ-DW3JbdsFraBGCH77IPwS",
+                "mimeType": "application/pdf",
+                "size": "343140"
+              },
+              {
+                "name": "14._AFND-ε.pdf",
+                "type": "file",
+                "id": "1CE44U2j_P54HolTFFPRk8Iu1MoCDUlrD",
+                "mimeType": "application/pdf",
+                "size": "192395"
+              },
+              {
+                "name": "15._Técnica_de_construccion_de_subconjuntos_AFND-ε_a_AFD.pdf",
+                "type": "file",
+                "id": "1lfmlgHX4ecvskvRjBm1J-TQs3IPZ3-G1",
+                "mimeType": "application/pdf",
+                "size": "131772"
+              },
+              {
+                "name": "16._Gramáticas.pdf",
+                "type": "file",
+                "id": "1N0W3HPnSf6Y9jTjn3AFVf_AW8kX-ETaO",
+                "mimeType": "application/pdf",
+                "size": "170860"
+              },
+              {
+                "name": "17._AF_y_GR.pdf",
+                "type": "file",
+                "id": "15ud87ULysLjFEP2wUZDvVW_ydfTRZsOe",
+                "mimeType": "application/pdf",
+                "size": "168807"
+              },
+              {
+                "name": "18._Arbol_de_Derivacion.pdf",
+                "type": "file",
+                "id": "1ecth_lvYEGujiBvelw7pqj3DntJaHLRn",
+                "mimeType": "application/pdf",
+                "size": "121096"
+              },
+              {
+                "name": "19._Equivalencias_Gramaticales.pdf",
+                "type": "file",
+                "id": "1aPrwmk6Mm40172LCbngpIci7xK2dfRhZ",
+                "mimeType": "application/pdf",
+                "size": "180293"
+              },
+              {
+                "name": "20._FN_Chomsky.pdf",
+                "type": "file",
+                "id": "1jZ1fg1rSQxJmf4NbWuOMftUU5PkntoI8",
+                "mimeType": "application/pdf",
+                "size": "139599"
+              },
+              {
+                "name": "21._FN_Greibach.pdf",
+                "type": "file",
+                "id": "1rq6508C1fdQRDr8I762Vtp7kMRzbpl3z",
+                "mimeType": "application/pdf",
+                "size": "141022"
+              },
+              {
+                "name": "22._PDA-D.pdf",
+                "type": "file",
+                "id": "1fWdEN1Hltu3HbziJmKZFQEjJ8zKnWtzs",
+                "mimeType": "application/pdf",
+                "size": "145528"
+              },
+              {
+                "name": "23._PDA-ND.pdf",
+                "type": "file",
+                "id": "1ohbj0ZulM0AsYzQNgvXJ0WY8M-k_HLEw",
+                "mimeType": "application/pdf",
+                "size": "135839"
+              },
+              {
+                "name": "24._MT_I.pdf",
+                "type": "file",
+                "id": "1Jq2bQ7yGxMrPGiQY62Gsah718cDxZO-9",
+                "mimeType": "application/pdf",
+                "size": "131292"
+              },
+              {
+                "name": "25._MT_II.pdf",
+                "type": "file",
+                "id": "1FUiD4dX3mcMKLkVbHUDnUmu6CdbsyXuI",
+                "mimeType": "application/pdf",
+                "size": "266373"
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1NmtAPcH2FMlomlCVCndg4W-pGmdx2DAn",
+            "children": [
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1qhN-LhRx9VML8SjIdpLC47x669OJmy2Q",
+                "children": [
+                  {
+                    "name": "Final.pdf",
+                    "type": "file",
+                    "id": "18czTGcyYUQrpporLmqhuwbRb3XmtRVGU",
+                    "mimeType": "application/pdf",
+                    "size": "94003"
+                  },
+                  {
+                    "name": "Parcial.pdf",
+                    "type": "file",
+                    "id": "1uZ1Wb01fPV9nKwcRqBHv2UQBaPkVjhmu",
+                    "mimeType": "application/pdf",
+                    "size": "79400"
+                  },
+                  {
+                    "name": "PC2_22-2.pdf",
+                    "type": "file",
+                    "id": "1Fo1zPlYRhTfiBsfjOh8xStSsJn45iGh4",
+                    "mimeType": "application/pdf",
+                    "size": "183464"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1ii_opkjgUMmI8SIV0nPrp-01v0vRp_Yl",
+                "children": [
+                  {
+                    "name": "CC321-PC1-23-1.pdf",
+                    "type": "file",
+                    "id": "1kk7SWSOP0eARjDyy1JKxkf4TKdNJjo8d",
+                    "mimeType": "application/pdf",
+                    "size": "447541"
+                  },
+                  {
+                    "name": "CC321-PC3-23-1.pdf",
+                    "type": "file",
+                    "id": "1w2joBeSCLaJrOin8I62OYBXF5rT6DBPa",
+                    "mimeType": "application/pdf",
+                    "size": "1339240"
+                  },
+                  {
+                    "name": "CC321-PC4-23-1.pdf",
+                    "type": "file",
+                    "id": "1qEteD4R2jl0SADx5tk3e2P9qqCqjNoHe",
+                    "mimeType": "application/pdf",
+                    "size": "1374938"
+                  },
+                  {
+                    "name": "CC321-PE-23-1.pdf",
+                    "type": "file",
+                    "id": "10-WT20Qhx4pfESOe05MZT4Idi5sYnoxG",
+                    "mimeType": "application/pdf",
+                    "size": "442144"
+                  },
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "1yczNPlXWqmYAJLKFYA8JQhwcGTYayOKw",
+                    "children": [
+                      {
+                        "name": "CC321-EF-23-1-SOL.pdf",
+                        "type": "file",
+                        "id": "1N2fhqjpyLi9ETism9rwffgQd3dxmdET3",
+                        "mimeType": "application/pdf",
+                        "size": "2335246"
+                      },
+                      {
+                        "name": "CC321-EF-23-1.pdf",
+                        "type": "file",
+                        "id": "1s_OB0-5ZkfBcBXKRreF-Mwece8HcjjfT",
+                        "mimeType": "application/pdf",
+                        "size": "84243"
+                      },
+                      {
+                        "name": "CC321-EP-23-1-SOL.pdf",
+                        "type": "file",
+                        "id": "1bfWwJeLRS9igpWc9Hr_xqgzrxSa3nXNH",
+                        "mimeType": "application/pdf",
+                        "size": "795641"
+                      },
+                      {
+                        "name": "CC321-EP-23-1.pdf",
+                        "type": "file",
+                        "id": "12NkVJbR660CvB0qbr7faVtZww6qu00zC",
+                        "mimeType": "application/pdf",
+                        "size": "91037"
+                      },
+                      {
+                        "name": "CC321-ES-23-1-SOL.pdf",
+                        "type": "file",
+                        "id": "111qHwK4R858lszes7objvSsv4RJop2P_",
+                        "mimeType": "application/pdf",
+                        "size": "855920"
+                      },
+                      {
+                        "name": "CC321-ES-23-1.pdf",
+                        "type": "file",
+                        "id": "1Sp_BGxS3PUjYSd_s45_2oZHOp2Mwga-M",
+                        "mimeType": "application/pdf",
+                        "size": "86607"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1HvQKHW8L8SnRSYOBzjdoM3gCEwCfjtW_",
+                "children": [
+                  {
+                    "name": "Final.pdf",
+                    "type": "file",
+                    "id": "1d84AvPDDTXCYTG38nEX1ECYXHP53JIvH",
+                    "mimeType": "application/pdf",
+                    "size": "494660"
+                  },
+                  {
+                    "name": "PARCIAL.pdf",
+                    "type": "file",
+                    "id": "1dfdXLy8btiEuO8RjnOnWobVa3KcwxImA",
+                    "mimeType": "application/pdf",
+                    "size": "55858"
+                  },
+                  {
+                    "name": "PC2.pdf",
+                    "type": "file",
+                    "id": "1YGs1vuXJ_eus9--1Vj6Ipvta-ni9E-UY",
+                    "mimeType": "application/pdf",
+                    "size": "492436"
+                  },
+                  {
+                    "name": "PC3.pdf",
+                    "type": "file",
+                    "id": "1U23VzIjEtCWmf46kYCEaXrsxXg6sV_N_",
+                    "mimeType": "application/pdf",
+                    "size": "45599"
+                  },
+                  {
+                    "name": "PRUEBA_DE_ENTRADA.pdf",
+                    "type": "file",
+                    "id": "1v-HbCegWdkLKZKYBdX0cv27voAyM_sLy",
+                    "mimeType": "application/pdf",
+                    "size": "37165"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "2025-II",
+                "type": "folder",
+                "id": "19qlNzNyNVq1s76u03FvU7aEk6Oef0kxw",
+                "children": [
+                  {
+                    "name": "CC321_FINAL_252.pdf",
+                    "type": "file",
+                    "id": "1SQ-6NuRXvBzVEfSjm7aYlW-esiizIugl",
+                    "mimeType": "application/pdf",
+                    "size": "1868938"
+                  },
+                  {
+                    "name": "CC321_FINAL_252_SOL.pdf",
+                    "type": "file",
+                    "id": "1nrfyxVi2ShXNvHZeVBy4WSrtogmzxwMY",
+                    "mimeType": "application/pdf",
+                    "size": "917389"
+                  },
+                  {
+                    "name": "CC321_PARCIAL_252.pdf",
+                    "type": "file",
+                    "id": "1hkU-yC6qIWuhktvkGUGUILL5Gm8PoysR",
+                    "mimeType": "application/pdf",
+                    "size": "93839"
+                  },
+                  {
+                    "name": "CC321_SUSTITUTORIO_252.pdf",
+                    "type": "file",
+                    "id": "1loHzjgFzUb-IsjrnBnzVUfAekd_ZU2rn",
+                    "mimeType": "application/pdf",
+                    "size": "1521086"
+                  },
+                  {
+                    "name": "CC321_SUSTITUTORIO_252_SOL.pdf",
+                    "type": "file",
+                    "id": "1kbWntOnl84YoCWjms_iOCs4yAgWDkU74",
+                    "mimeType": "application/pdf",
+                    "size": "685022"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 23
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1-boHYK5nikEf6dW-Ef0-A-crgsgqVgs_",
+            "children": [
+              {
+                "name": "Dexter_C._Kozen_-_Automata_and_Computability-Springer_Science_Business_Media_(2012).pdf",
+                "type": "file",
+                "id": "1BFGSoxZTm5cAMFnoAKd9hapMy9amzRY1",
+                "mimeType": "application/pdf",
+                "size": "22722041"
+              },
+              {
+                "name": "Efim_Kinber,_Carl_Smith_-_Theory_of_Computing_A_Gentle_Introduction-PH_(2000).pdf",
+                "type": "file",
+                "id": "1bOZyQe-3wWkI5feAekTdBNOxxJ3TDXJ2",
+                "mimeType": "application/pdf",
+                "size": "9082420"
+              },
+              {
+                "name": "J._Glenn_Brookshear_-_Theory_of_Computation_Formal_Languages,_Automata,_and_Complexity-Prentice_Hall_(1989).pdf",
+                "type": "file",
+                "id": "10GhFdEW6e2-7EvXA0sj4v91l0uHTmBG4",
+                "mimeType": "application/pdf",
+                "size": "34330771"
+              },
+              {
+                "name": "J._Gruska_-_Foundations_of_Computing_-Thomson_Learning_(1997).pdf",
+                "type": "file",
+                "id": "18sJtoGHpePD0jgPuxn65G08otOgYDsgc",
+                "mimeType": "application/pdf",
+                "size": "40742884"
+              },
+              {
+                "name": "☆_Harry_Lewis,_Christos_H._Papadimitriou_-_Elements_of_the_Theory_of_Computation-Prentice-Hall_(1998).pdf",
+                "type": "file",
+                "id": "1-o7heKnzEGlw239CYGtuv6d7_aRZeINs",
+                "mimeType": "application/pdf",
+                "size": "15154788"
+              },
+              {
+                "name": "☆_John_E._Hopcroft_Rajeev_Motwani_Jeffrey_D._Ullman_-_Introduction_to_Automata_Theory,_Languages,_and_Computation-Prentice_Hall_(2006).pdf",
+                "type": "file",
+                "id": "1yiUYwX34PLHo2_olHaNWtWyIh_Gzcz7n",
+                "mimeType": "application/pdf",
+                "size": "10741903"
+              },
+              {
+                "name": "☆_Michael_Sipser_-_Introduction_to_the_Theory_of_Computation-Thomson_South-Western_(2012).pdf",
+                "type": "file",
+                "id": "1WcUHmMdOWWq9xMhWIl7fNuRa8K1Eg_nh",
+                "mimeType": "application/pdf",
+                "size": "7788402"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Hbf3TuDkdUcomnzWDFJ_SuF55d4LAe68",
+            "children": [
+              {
+                "name": "CC321_Teoría_de_Autómatas,_Lenguajes_y_Computación.pdf",
+                "type": "file",
+                "id": "1nRZ5U3HLzL_Sum1PkPA5CAXfw0gpXWeB",
+                "mimeType": "application/pdf",
+                "size": "148049"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 56
+      }
+    ],
+    "total_files": 56
+  }
+}

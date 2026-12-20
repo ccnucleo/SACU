@@ -1,0 +1,308 @@
+{
+  "course_id": "CC312",
+  "course_name": "Administración_de_redes",
+  "id": "1jgqyuHfvtMmdGIrTEz7uRMv2JUyNC_N5",
+  "scanned_at": "2026-12-19T23:47:30.387975+00:00",
+  "tree": {
+    "name": "Administración_de_redes",
+    "type": "folder",
+    "id": "1jgqyuHfvtMmdGIrTEz7uRMv2JUyNC_N5",
+    "children": [
+      {
+        "name": "CC312_Administración_de_redes",
+        "type": "folder",
+        "id": "1Hp1XBiydRqp1Z1yNWpoFIw1dRJPr1brI",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1XUhfvSiWQCW5Jc8Nd8cWD_zJDb9cPH_Z",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1tYIzWGWo1MncscfXQSTppFzrTQU8qaIB",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1v3Sa-3awMXEELKhEtPz19ZdlGZvizvoF",
+                "children": [
+                  {
+                    "name": "Examen_Final",
+                    "type": "folder",
+                    "id": "1yIXFwUEotqtOPloH2ReQ_agm8sInR-Li",
+                    "children": [
+                      {
+                        "name": "Examen_Final.pdf",
+                        "type": "file",
+                        "id": "1egf90G5GkhYV_F1LEySt8rVqsKyXLHjH",
+                        "mimeType": "application/pdf",
+                        "size": "313346"
+                      },
+                      {
+                        "name": "Sol_Final.pdf",
+                        "type": "file",
+                        "id": "1gxIRfEhNnIuglzYGMqIP79rm3BDAG_o0",
+                        "mimeType": "application/pdf",
+                        "size": "340932"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Examen_Parcial",
+                    "type": "folder",
+                    "id": "1HrkI0rjSvDwy1RKI5oT9AyR2ujLfvJlR",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial.pdf",
+                        "type": "file",
+                        "id": "1v3SdVNb1WmcyN1nkbJ2d5lHeUnxTdKUr",
+                        "mimeType": "application/pdf",
+                        "size": "584633"
+                      },
+                      {
+                        "name": "Sol_Parcial.pdf",
+                        "type": "file",
+                        "id": "1NpP874CjuUbHtzpkECIJMbxCJexIqJOz",
+                        "mimeType": "application/pdf",
+                        "size": "604448"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Examen_Sustitutorio",
+                    "type": "folder",
+                    "id": "18WbyCWJqIgmd6BEfZsxSVv26wPcyt6c-",
+                    "children": [
+                      {
+                        "name": "Examen_Sustitutorio.pdf",
+                        "type": "file",
+                        "id": "1by5aBk3lxSWkK_6-50RSXdWJCEzFHma-",
+                        "mimeType": "application/pdf",
+                        "size": "117519"
+                      },
+                      {
+                        "name": "Sol_Susti.pdf",
+                        "type": "file",
+                        "id": "1V0khO86bE0AI2K4lYlOTUTZt8EkXIlwJ",
+                        "mimeType": "application/pdf",
+                        "size": "123978"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Practica_1",
+                    "type": "folder",
+                    "id": "15eiCb_X5tFqvDV2MFcxQ0sLaZ8qBl9Xb",
+                    "children": [
+                      {
+                        "name": "PC1.pdf",
+                        "type": "file",
+                        "id": "1kDG8K9EfmgM9Qz8dqCTHK9JDlCupI96q",
+                        "mimeType": "application/pdf",
+                        "size": "78529"
+                      },
+                      {
+                        "name": "Sol_PC1.pdf",
+                        "type": "file",
+                        "id": "1uAKhnwuepwKgH_1n7R9_7aieCHaEMg-T",
+                        "mimeType": "application/pdf",
+                        "size": "189890"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Practica_2",
+                    "type": "folder",
+                    "id": "1DQ6-QRM8H2H3qU9ZLCqIPujwdK6XEoT3",
+                    "children": [
+                      {
+                        "name": "PC2.pdf",
+                        "type": "file",
+                        "id": "1_dwQq2LrkJIAcXXoRt5BbhINDr5eP5h-",
+                        "mimeType": "application/pdf",
+                        "size": "175915"
+                      },
+                      {
+                        "name": "Sol_PC2.pdf",
+                        "type": "file",
+                        "id": "10I_puE2cw8qYeRIN0xkBFJPD1wy4B4zy",
+                        "mimeType": "application/pdf",
+                        "size": "179080"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Practica_3",
+                    "type": "folder",
+                    "id": "1C_8QHuMnNSDTnIzJjy9nOLdjuzYtu_bE",
+                    "children": [
+                      {
+                        "name": "PC3.pdf",
+                        "type": "file",
+                        "id": "1n7TyUn3qNYHiuKceuz_nAZHyP5ln_Jgl",
+                        "mimeType": "application/pdf",
+                        "size": "67300"
+                      },
+                      {
+                        "name": "Sol_PC3.pdf",
+                        "type": "file",
+                        "id": "1ssn7G-j2q9f-K_X93WASWZUmvQQmyp3M",
+                        "mimeType": "application/pdf",
+                        "size": "75731"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Practica_4",
+                    "type": "folder",
+                    "id": "1hH94W9EBqSY9r-xgVuA1mv0lIUaoLFp6",
+                    "children": [
+                      {
+                        "name": "PC4.pdf",
+                        "type": "file",
+                        "id": "1EjZWBTiENg5mnPBpgfNB4o2UGDqk_iUk",
+                        "mimeType": "application/pdf",
+                        "size": "42604"
+                      },
+                      {
+                        "name": "Sol_PC4.pdf",
+                        "type": "file",
+                        "id": "1m0BIyod5XICpAJqgGjRDqAY_7xDasAh0",
+                        "mimeType": "application/pdf",
+                        "size": "238902"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Practica_5",
+                    "type": "folder",
+                    "id": "10jvFDovQwQhbDVRYBbMd_Cj8kcfOk8Uh",
+                    "children": [
+                      {
+                        "name": "Proyecto.pdf",
+                        "type": "file",
+                        "id": "1hd-3cEonukSm3035wIC97Ey6eEiFp442",
+                        "mimeType": "application/pdf",
+                        "size": "61015"
+                      },
+                      {
+                        "name": "Sol_Proy.pdf",
+                        "type": "file",
+                        "id": "1nQ_7gzaZHZFKLRN_uyQJw5PJkZfK53mm",
+                        "mimeType": "application/pdf",
+                        "size": "1586158"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 16
+              },
+              {
+                "name": "2023-II_(Prof._Ccoicca)",
+                "type": "folder",
+                "id": "1fy4y_toKK2k54nms1Va_OZ9lUfFYzt4k",
+                "children": [
+                  {
+                    "name": "EF_AR_UNI_2023-II.pdf",
+                    "type": "file",
+                    "id": "1TseL9VYfupCExhF0kZwjkLeI_8j60X6t",
+                    "mimeType": "application/pdf",
+                    "size": "622465"
+                  },
+                  {
+                    "name": "EP_AR_P_UNI_2023-II.zip",
+                    "type": "file",
+                    "id": "1S3XFbhsZkv0mZweaIv3zMwzFY2YPFH12",
+                    "mimeType": "application/zip",
+                    "size": "383569"
+                  },
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1D3n1sordyxXO86ok6vbqrAOF7YcC9Z2a",
+                    "children": [
+                      {
+                        "name": "PC1.rar",
+                        "type": "file",
+                        "id": "14kx2YaH1xDo0au--jv5nBEgfM8SSxDoK",
+                        "mimeType": "application/x-rar",
+                        "size": "485657"
+                      },
+                      {
+                        "name": "PC2.pdf",
+                        "type": "file",
+                        "id": "1xiTtospZKRjLQID4xKi5A3C7SCZiAzvI",
+                        "mimeType": "application/pdf",
+                        "size": "550677"
+                      },
+                      {
+                        "name": "PC3.rar",
+                        "type": "file",
+                        "id": "1_ZuluxaM5UVEEMtBQuBhOz_MZUkAbaQL",
+                        "mimeType": "application/x-rar",
+                        "size": "582080"
+                      },
+                      {
+                        "name": "PC4.pdf",
+                        "type": "file",
+                        "id": "1TOFKyTbyNtMEKaKk8UsJceVM7IEaeGr-",
+                        "mimeType": "application/pdf",
+                        "size": "389407"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Solucionario_EF_AR_UNI_2023-II.pdf",
+                    "type": "file",
+                    "id": "1KwE4uFvRqmvgQxPjyxHQMdaOqLClGQ1k",
+                    "mimeType": "application/pdf",
+                    "size": "625738"
+                  },
+                  {
+                    "name": "Solucionario_EP_AR_UNI_2023-II.pdf",
+                    "type": "file",
+                    "id": "1zOdHkO632uerZ6jqO_n-oK_7Ubx7MoR8",
+                    "mimeType": "application/pdf",
+                    "size": "169192"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 24
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1chTsWnRZVJ7dF70sHCG0v5ojvarRoWAs",
+            "children": [
+              {
+                "name": "CC312_Administración_de_redes.pdf",
+                "type": "file",
+                "id": "10BCbEi6j2RS9MwahjJyMPJq4fqOn_ifl",
+                "mimeType": "application/pdf",
+                "size": "153037"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 25
+      }
+    ],
+    "total_files": 25
+  }
+}

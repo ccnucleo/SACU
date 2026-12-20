@@ -1,0 +1,940 @@
+{
+  "course_id": "CF3F4",
+  "course_name": "Electromagnetismo_I",
+  "id": "1Ea7CUIXFhz3q7Ai6tU_4ULmTJd4f1oCx",
+  "scanned_at": "2026-12-20T00:00:09.375800+00:00",
+  "tree": {
+    "name": "Electromagnetismo_I",
+    "type": "folder",
+    "id": "1Ea7CUIXFhz3q7Ai6tU_4ULmTJd4f1oCx",
+    "children": [
+      {
+        "name": "CF3F4_Electromagnetismo_I",
+        "type": "folder",
+        "id": "1RpMVQI2eIW1i0vEbJ9QO_DJw55_glrXj",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1F-EPuKZYvYQPTRgIuAyfezlo2Y1VoT_Z",
+            "children": [
+              {
+                "name": "Electro_I-_CF3F4_apuntes_by_Alejandra.pdf",
+                "type": "file",
+                "id": "12iloki2BJMScrxq04RADKL9EMw1sWGWC",
+                "mimeType": "application/pdf",
+                "size": "43175859"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Exámenes_Pasados_Electromagnetismo",
+            "type": "folder",
+            "id": "1Bd3PmboBBxrGmjHFE2pijUgWjY15p2dD",
+            "children": [
+              {
+                "name": "Examenes_Pasados",
+                "type": "folder",
+                "id": "1UAAT17-OGsDGTV6PVK6OWhWUyXX7P375",
+                "children": [
+                  {
+                    "name": "2020-II",
+                    "type": "folder",
+                    "id": "1aLz6uYNy2z0HDqC5T4WJAaaUJhQtJ_wq",
+                    "children": [
+                      {
+                        "name": "CF3F4_Laboratorio_1_2020-II.pdf",
+                        "type": "file",
+                        "id": "1yNh-8-DpZZG9M23p9F6WT0ZFIJGVIHr4",
+                        "mimeType": "application/pdf",
+                        "size": "96757"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_2_2020-II.pdf",
+                        "type": "file",
+                        "id": "10NaDYruxb0SI_UwZuMxq8tMGi31LnA9i",
+                        "mimeType": "application/pdf",
+                        "size": "117905"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_3_2020-II.pdf",
+                        "type": "file",
+                        "id": "1OY3zlbnrg2u_ElZdb9fPWgSU-y4904nX",
+                        "mimeType": "application/pdf",
+                        "size": "93018"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_4_2020-II.pdf",
+                        "type": "file",
+                        "id": "1cUEsshieSBD0DZtRQWX07X-mXssqtLwi",
+                        "mimeType": "application/pdf",
+                        "size": "188213"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_1_2020-II.pdf",
+                        "type": "file",
+                        "id": "1hapexb6q9IcNRkggRY2A7Vmxe3V1Dghr",
+                        "mimeType": "application/pdf",
+                        "size": "95796"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_2_2020-II.pdf",
+                        "type": "file",
+                        "id": "1kw-hXWHQDNLws8HVxjbYHiNl7R2tdHep",
+                        "mimeType": "application/pdf",
+                        "size": "131572"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_3_2020-II.pdf",
+                        "type": "file",
+                        "id": "10v-hl7bwfeYMi_4w_dCWO7ZZLYQSnLLq",
+                        "mimeType": "application/pdf",
+                        "size": "115395"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_5_2020-II.pdf",
+                        "type": "file",
+                        "id": "1ByH0F9-_5xmxrtx7OOhRfPzyHarLvaZe",
+                        "mimeType": "application/pdf",
+                        "size": "147072"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_6_2020-II.pdf",
+                        "type": "file",
+                        "id": "1Wqfia0Gf5caGNe6MnuRlzWWfaeKKT8pY",
+                        "mimeType": "application/pdf",
+                        "size": "138759"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_8_2020-II.pdf",
+                        "type": "file",
+                        "id": "1chwMxhoibsSjnqz_kv2SEwNB_B9nBbKw",
+                        "mimeType": "application/pdf",
+                        "size": "168520"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_de_Entrada_2020-II.pdf",
+                        "type": "file",
+                        "id": "1UTc-654VLTkQGb5Kzt8_KrLsNB7RmPzK",
+                        "mimeType": "application/pdf",
+                        "size": "35252"
+                      },
+                      {
+                        "name": "CF3F4_Solucionario_2020-II",
+                        "type": "folder",
+                        "id": "1AOs7qrCmAb0BF36uKFOo6ZXWgbZ6fdAW",
+                        "children": [
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_1_2020-II.pdf",
+                            "type": "file",
+                            "id": "1HIclJG_QQSNM-6ZViPGYjVexjIwXeIF2",
+                            "mimeType": "application/pdf",
+                            "size": "406653"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_2_2020-II.pdf",
+                            "type": "file",
+                            "id": "1Dxc1OCFHM9pfbTLwX8Z1bi7QIh_Lw1ti",
+                            "mimeType": "application/pdf",
+                            "size": "562531"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_3_2020-II.pdf",
+                            "type": "file",
+                            "id": "1wYX_SYaPFmJFVFzLaZ9IRn8Nx_lBJNmQ",
+                            "mimeType": "application/pdf",
+                            "size": "419728"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_1_2020-II.pdf",
+                            "type": "file",
+                            "id": "1OT40A0myXew-dreouZd1DzSE7uW18Xra",
+                            "mimeType": "application/pdf",
+                            "size": "142630"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_2_2020-II.pdf",
+                            "type": "file",
+                            "id": "1wP3YAw_4J1U9ZbXI1teVnCxdVKYg5_ze",
+                            "mimeType": "application/pdf",
+                            "size": "186437"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_3_2020-II.pdf",
+                            "type": "file",
+                            "id": "1FVOO_2DJLqW3qsPopVIZTZ77qT-soXRt",
+                            "mimeType": "application/pdf",
+                            "size": "561613"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_4_2020-II.pdf",
+                            "type": "file",
+                            "id": "1_6r9zbgF9n90AQw3HQBAOF6iLpUQnpat",
+                            "mimeType": "application/pdf",
+                            "size": "345345"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_5_2020-II.pdf",
+                            "type": "file",
+                            "id": "1Rwe8aeJK8583Q3nzC1kEK4m-8wrScxPj",
+                            "mimeType": "application/pdf",
+                            "size": "452834"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_6_2020-II.pdf",
+                            "type": "file",
+                            "id": "1K8M9ikTLQ5qS_BcozWODwJ2puN02O5e8",
+                            "mimeType": "application/pdf",
+                            "size": "415507"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_7_2020-II.pdf",
+                            "type": "file",
+                            "id": "19L27j4K94Q00VfGRuSLFBRq087-ABApV",
+                            "mimeType": "application/pdf",
+                            "size": "262510"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_8_2020-II.pdf",
+                            "type": "file",
+                            "id": "1zlr4f637TaSCHilQZoaEbDgKaVTq6EL2",
+                            "mimeType": "application/pdf",
+                            "size": "110844"
+                          }
+                        ],
+                        "total_files": 11
+                      }
+                    ],
+                    "total_files": 22
+                  },
+                  {
+                    "name": "2021-I",
+                    "type": "folder",
+                    "id": "1Wvq_gqnbwBg_Eci1_v0Hqly7jkrg1WOf",
+                    "children": [
+                      {
+                        "name": "CF3F4_Examen_Final_2021-I.pdf",
+                        "type": "file",
+                        "id": "1mLaYXR7YMwrNyhObrbhtzKL9_Iq3uOc2",
+                        "mimeType": "application/pdf",
+                        "size": "495247"
+                      },
+                      {
+                        "name": "CF3F4_Examen_Parcial_2021-I.pdf",
+                        "type": "file",
+                        "id": "1qPac7xst3bFHqkfTsLmwXQvfrRu4BwKw",
+                        "mimeType": "application/pdf",
+                        "size": "229950"
+                      },
+                      {
+                        "name": "CF3F4_Examen_Sustitutorio_2021-I.pdf",
+                        "type": "file",
+                        "id": "1Bx2uJYijuNIw93a4yeeiLeb8jsyLOQls",
+                        "mimeType": "application/pdf",
+                        "size": "478602"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_1_2021-I.pdf",
+                        "type": "file",
+                        "id": "1rLlPSl6eoHrEaxB80qjuc8ilUJkX-xS0",
+                        "mimeType": "application/pdf",
+                        "size": "217229"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_2_2021-I.pdf",
+                        "type": "file",
+                        "id": "1NovtoEx3FVN2TE98Zm5Jewcj7NZrzz-R",
+                        "mimeType": "application/pdf",
+                        "size": "100495"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_3_2021-I.pdf",
+                        "type": "file",
+                        "id": "1nEcRqdxe1FpO3w_MBWrhkAoF0QATsYru",
+                        "mimeType": "application/pdf",
+                        "size": "312197"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_4_2021-I.pdf",
+                        "type": "file",
+                        "id": "1Rjq7T8JOCWBUPJjGDGwoomn8LQ0QyIfB",
+                        "mimeType": "application/pdf",
+                        "size": "160739"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_1_2021-I.pdf",
+                        "type": "file",
+                        "id": "1EAbdlqN0YCfTL6ZXGmyYAjLxywIairn0",
+                        "mimeType": "application/pdf",
+                        "size": "127444"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_2_2021-I.pdf",
+                        "type": "file",
+                        "id": "14DhxLEbNDzxvfLKHT5q0mwjFXRHeIulQ",
+                        "mimeType": "application/pdf",
+                        "size": "268203"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_3_2021-I.pdf",
+                        "type": "file",
+                        "id": "1VqPkBvdnfrLF7RLp7NCbafbbHjUCKgfi",
+                        "mimeType": "application/pdf",
+                        "size": "165047"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_4_2021-I.pdf",
+                        "type": "file",
+                        "id": "1eLyibillN4wVmW-ro3BGmY1_SPnTa-E4",
+                        "mimeType": "application/pdf",
+                        "size": "197747"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_5_2021-I.pdf",
+                        "type": "file",
+                        "id": "1GH4FVsn60nZG_DTicJdtgL733XNfZ-dN",
+                        "mimeType": "application/pdf",
+                        "size": "166593"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_6_2021-I.pdf",
+                        "type": "file",
+                        "id": "1BAoOw-49hgKQWqPewaou1sp8dUggzCWB",
+                        "mimeType": "application/pdf",
+                        "size": "182163"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_7_2021-I.pdf",
+                        "type": "file",
+                        "id": "1laGWeTLSNrA2CadgrSC2SZKStv6EySuw",
+                        "mimeType": "application/pdf",
+                        "size": "354631"
+                      },
+                      {
+                        "name": "CF3F4_Práctica_Calificada_8_2021-I.pdf",
+                        "type": "file",
+                        "id": "13P9RPvQAQrxnIVTfghrrnkMTlgm6XHZZ",
+                        "mimeType": "application/pdf",
+                        "size": "215830"
+                      },
+                      {
+                        "name": "CF3F4_Solucionario_2021-I",
+                        "type": "folder",
+                        "id": "1SpGgZA1f7ObI4dcKh2xlsIu2ypezxU1p",
+                        "children": [
+                          {
+                            "name": "CF3F4_Solucionario_Examen_Final_2021-I.pdf",
+                            "type": "file",
+                            "id": "1slEPfqZuIZpDqdzj_AE5yIe4ywsW6Yn8",
+                            "mimeType": "application/pdf",
+                            "size": "3028003"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Examen_Parcial_2021-I.pdf",
+                            "type": "file",
+                            "id": "1r9YRW9ps936u-qsYzcVRcdvYG_Uw5NAi",
+                            "mimeType": "application/pdf",
+                            "size": "1013573"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Examen_Sustitutorio_2021-I.pdf",
+                            "type": "file",
+                            "id": "1q6eCiaBl0rxfvoVHuJY6Y60_Y19YoWrz",
+                            "mimeType": "application/pdf",
+                            "size": "2371596"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_1_2021-I.pdf",
+                            "type": "file",
+                            "id": "1q2231PkSsDVxuqz4QwSoHi91VAqnByk2",
+                            "mimeType": "application/pdf",
+                            "size": "332808"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_2_2021-I.pdf",
+                            "type": "file",
+                            "id": "19_bG58YWnL-zr_GwB6cS52ff04vV8HVN",
+                            "mimeType": "application/pdf",
+                            "size": "261053"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_3_2021-I.pdf",
+                            "type": "file",
+                            "id": "1It4ovxMozAs5dFoma48srCwgitT9eZQU",
+                            "mimeType": "application/pdf",
+                            "size": "465615"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Laboratorio_4_2021-I.pdf",
+                            "type": "file",
+                            "id": "1j-OGkWdFwm9r3REoseBzb9mDVZDWq21g",
+                            "mimeType": "application/pdf",
+                            "size": "345618"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_1_2021-I.pdf",
+                            "type": "file",
+                            "id": "11MCRjaiPnSDiO6CmnLfBJFroOHdbczFg",
+                            "mimeType": "application/pdf",
+                            "size": "479013"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_2_2021-I.pdf",
+                            "type": "file",
+                            "id": "1wIHll_XgdwBkxJcNrWYus68BZISaPmf9",
+                            "mimeType": "application/pdf",
+                            "size": "282795"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_3_2021-I.pdf",
+                            "type": "file",
+                            "id": "1yGL2DOHnDQCALt7YNcE-XqZHg9UnHIf9",
+                            "mimeType": "application/pdf",
+                            "size": "332827"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_4_2021-I.pdf",
+                            "type": "file",
+                            "id": "1UfSC_MBeQLRha0CxYwip6gDDWVGKeI_8",
+                            "mimeType": "application/pdf",
+                            "size": "412277"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_5_2021-I.pdf",
+                            "type": "file",
+                            "id": "1SVpfxpZ-sS4UVK7dYtoQxqhCEwFoQNkf",
+                            "mimeType": "application/pdf",
+                            "size": "844659"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_6_2021-I.pdf",
+                            "type": "file",
+                            "id": "1wkfZVDNo5USQTrcuA-HWmtUiprNHowBx",
+                            "mimeType": "application/pdf",
+                            "size": "579356"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_7_2021-I.pdf",
+                            "type": "file",
+                            "id": "16ujvWgAvgAHjH5H9ypxiz5iFpoCnXn67",
+                            "mimeType": "application/pdf",
+                            "size": "900992"
+                          },
+                          {
+                            "name": "CF3F4_Solucionario_Práctica_Calificada_8_2021-I.pdf",
+                            "type": "file",
+                            "id": "1bEPFCVah_52V01fbxX4tSup6-HSdnlP0",
+                            "mimeType": "application/pdf",
+                            "size": "460747"
+                          }
+                        ],
+                        "total_files": 15
+                      }
+                    ],
+                    "total_files": 30
+                  },
+                  {
+                    "name": "2023-I_(VACIO)",
+                    "type": "folder",
+                    "id": "1AuI5rnnAj0Ff3tAU_P56j8F2FpV37dgv",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "2023-II",
+                    "type": "folder",
+                    "id": "1qky9LtueQMPA0hTbbjOQnvAqti8VmI7G",
+                    "children": [
+                      {
+                        "name": "Exámenes_23-II",
+                        "type": "folder",
+                        "id": "13997UtAWBWJbsB88AV91797lTZz_dEwd",
+                        "children": [
+                          {
+                            "name": "Examen_Final_Preguntas.pdf",
+                            "type": "file",
+                            "id": "1MwCktu5iGjHSHjCg_wAvItcej-yMj6DZ",
+                            "mimeType": "application/pdf",
+                            "size": "136372"
+                          },
+                          {
+                            "name": "Examen_Final_Solucionario.pdf",
+                            "type": "file",
+                            "id": "1F8XS2vy_JsjgVNFcxCU7OD_4P_2fcKkg",
+                            "mimeType": "application/pdf",
+                            "size": "221616"
+                          },
+                          {
+                            "name": "Examen_Parcial_Preguntas.pdf",
+                            "type": "file",
+                            "id": "1OAPVv813ALtIOkEJfXOBC7noXcnDEGXs",
+                            "mimeType": "application/pdf",
+                            "size": "94987"
+                          },
+                          {
+                            "name": "Examen_Parcial_Solucionario.pdf",
+                            "type": "file",
+                            "id": "1JSvhjJ-9t5-HRNKvG7CVD8sG0aVE70Ap",
+                            "mimeType": "application/pdf",
+                            "size": "1070453"
+                          },
+                          {
+                            "name": "Examen_Sustitutorio_Preguntas.pdf",
+                            "type": "file",
+                            "id": "1Zyd7TDJ0g6Jn2uVUSeu8SLoydczTZgK_",
+                            "mimeType": "application/pdf",
+                            "size": "72696"
+                          },
+                          {
+                            "name": "Examen_Sustitutorio_Solucionario.pdf",
+                            "type": "file",
+                            "id": "1Wc0LX2lLz61c5zWfvQatjret-YKj2cbP",
+                            "mimeType": "application/pdf",
+                            "size": "1302166"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "Laboratorios_23-II",
+                        "type": "folder",
+                        "id": "1jaEQPqQ6J_QduuYAUMOFvjhrU3j1rAPl",
+                        "children": [
+                          {
+                            "name": "Lab1_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1HBwPlefPLl-NTovXCgbGBUVFgqEoDd7S",
+                            "mimeType": "application/pdf",
+                            "size": "194744"
+                          },
+                          {
+                            "name": "Lab1_Solucion_23-2.pdf",
+                            "type": "file",
+                            "id": "1EM-G89VFrEcZL1VlEYN9o-7GIEdvn6on",
+                            "mimeType": "application/pdf",
+                            "size": "1485071"
+                          },
+                          {
+                            "name": "Lab2_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1X5Wwshoylt-tZp6Cdh7Z2Xbszk26GSZ4",
+                            "mimeType": "application/pdf",
+                            "size": "172868"
+                          },
+                          {
+                            "name": "Lab2_Solucion_23-2.pdf",
+                            "type": "file",
+                            "id": "1ewqlgBqyz10d8VUJOMookplJyxNgLffG",
+                            "mimeType": "application/pdf",
+                            "size": "1815791"
+                          },
+                          {
+                            "name": "Lab3_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1N1YIUvRcq-JDnlXuTMPMQ_Xyq5SOQgWK",
+                            "mimeType": "application/pdf",
+                            "size": "191745"
+                          },
+                          {
+                            "name": "Lab3_Solucion_23-2.pdf",
+                            "type": "file",
+                            "id": "19TuqXQnxhS_niZYwfLR6ikAktIiWvHHH",
+                            "mimeType": "application/pdf",
+                            "size": "1543937"
+                          },
+                          {
+                            "name": "Lab4_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1gzclJ-B8Ivh-gEa6fXQyNAjtXroVbBNd",
+                            "mimeType": "application/pdf",
+                            "size": "119579"
+                          }
+                        ],
+                        "total_files": 7
+                      },
+                      {
+                        "name": "Prácticas_calificadas_23-II",
+                        "type": "folder",
+                        "id": "1LfujQzmpyZXAbvTDO4nojC5xSo4NJSuW",
+                        "children": [
+                          {
+                            "name": "PC1_Preguntas_y_Solucionario_23-2.pdf",
+                            "type": "file",
+                            "id": "1Zm1S7asHsyVLS9mRdGlGAO1Z8pvz6gCm",
+                            "mimeType": "application/pdf",
+                            "size": "180604"
+                          },
+                          {
+                            "name": "PC2_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1f4uJwqyc2YV_AMewIK7u5XNQan7t9CcP",
+                            "mimeType": "application/pdf",
+                            "size": "188854"
+                          },
+                          {
+                            "name": "PC2_Solucionario_23-2.pdf",
+                            "type": "file",
+                            "id": "1WhPf1l5zB3EXqxHqWuDHHfuhDb6GF1-h",
+                            "mimeType": "application/pdf",
+                            "size": "183132"
+                          },
+                          {
+                            "name": "PC3_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1lU2G1UMfnZSU5V8Gbt6VYXpC_ooPsazA",
+                            "mimeType": "application/pdf",
+                            "size": "183576"
+                          },
+                          {
+                            "name": "PC4_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1PLW0UizTSJeX1O7P8TAxBxEgR_bqO2BA",
+                            "mimeType": "application/pdf",
+                            "size": "166356"
+                          },
+                          {
+                            "name": "PC5_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "15jgz9W2OO5lTLNYJDzRNpDd3rY0ogA9r",
+                            "mimeType": "application/pdf",
+                            "size": "210339"
+                          },
+                          {
+                            "name": "PC6_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1NW2qKdlrs0jjYKwG1mL1s41l0yZwUhAp",
+                            "mimeType": "application/pdf",
+                            "size": "189216"
+                          },
+                          {
+                            "name": "PC7_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1l-F5RWo3svk6KYLsNq4SGB_V7XnaJKTD",
+                            "mimeType": "application/pdf",
+                            "size": "196523"
+                          },
+                          {
+                            "name": "PC8_Preguntas_23-2.pdf",
+                            "type": "file",
+                            "id": "1ntIwr2cYdmEmJy0ctj6RvYcqPRgW4k91",
+                            "mimeType": "application/pdf",
+                            "size": "325176"
+                          },
+                          {
+                            "name": "PC8_Solucion_23-2.pdf",
+                            "type": "file",
+                            "id": "1VRtQvB0Aeo4SGRtSE9UNGy1SldAOL9Nt",
+                            "mimeType": "application/pdf",
+                            "size": "1308333"
+                          }
+                        ],
+                        "total_files": 10
+                      }
+                    ],
+                    "total_files": 23
+                  },
+                  {
+                    "name": "2024-I",
+                    "type": "folder",
+                    "id": "1cvdlgfm9sY8ebo1vPsgeLyGYDgkLASQu",
+                    "children": [
+                      {
+                        "name": "ExamenFinal2_Electro_CF3F4_2024-1.pdf",
+                        "type": "file",
+                        "id": "18ZZlOpe4-jxUxb3hVF-pLdAuZPHcHWmq",
+                        "mimeType": "application/pdf",
+                        "size": "380945"
+                      },
+                      {
+                        "name": "ExamenParcial_Electro_CF3F4_2024-1.pdf",
+                        "type": "file",
+                        "id": "1rhqsCLJSAt2uaAy1UnamSy13mopYG-fE",
+                        "mimeType": "application/pdf",
+                        "size": "249841"
+                      },
+                      {
+                        "name": "ExamenParcial_Electro_CF3F4_Solucionario_2024-1-3-6.pdf",
+                        "type": "file",
+                        "id": "12h32OFttsyTX-pzXt9svobAURTZc4-CI",
+                        "mimeType": "application/pdf",
+                        "size": "409391"
+                      },
+                      {
+                        "name": "ExSustitutorio-Electromagnetismo-2024-1.pdf",
+                        "type": "file",
+                        "id": "1LvmTo2ckHUT-bXClGHRvnnSuk3tBhoxu",
+                        "mimeType": "application/pdf",
+                        "size": "498276"
+                      },
+                      {
+                        "name": "pc1.jpg",
+                        "type": "file",
+                        "id": "10c71JVzWhRHnsSD-Fp0B7M4_Xai9yhdZ",
+                        "mimeType": "image/jpeg",
+                        "size": "387847"
+                      },
+                      {
+                        "name": "pc2.jpg",
+                        "type": "file",
+                        "id": "1s-XDbQvPfvQDIKqRQtHeHguRGJjISFG2",
+                        "mimeType": "image/jpeg",
+                        "size": "383091"
+                      },
+                      {
+                        "name": "pc3.jpg",
+                        "type": "file",
+                        "id": "1RNBVHyngXPaAvTQWFd1uv83A0Z-M1bC_",
+                        "mimeType": "image/jpeg",
+                        "size": "421705"
+                      },
+                      {
+                        "name": "pc4.jpg",
+                        "type": "file",
+                        "id": "1FeKxJ2vJptOnN2C_r5fv2wdDvvG7W8_W",
+                        "mimeType": "image/jpeg",
+                        "size": "537603"
+                      },
+                      {
+                        "name": "pc5.jpg",
+                        "type": "file",
+                        "id": "1NW6CrcZmbOtMpnWwqdulDYwVyf-lmSc2",
+                        "mimeType": "image/jpeg",
+                        "size": "484590"
+                      },
+                      {
+                        "name": "pc7.jpg",
+                        "type": "file",
+                        "id": "1JF2nGPZTXPcISEnnv6NdCjUlSu-9az28",
+                        "mimeType": "image/jpeg",
+                        "size": "420047"
+                      },
+                      {
+                        "name": "pc8.jpg",
+                        "type": "file",
+                        "id": "1Z9Pd-lwFb903cF61tkRwvMWXTNa3Y2wU",
+                        "mimeType": "image/jpeg",
+                        "size": "437043"
+                      },
+                      {
+                        "name": "Sol-ExF-CF3F4-2024-1.pdf",
+                        "type": "file",
+                        "id": "1RpyoXBIw0g0Am-4xiMOmUemnG4cPTN9O",
+                        "mimeType": "application/pdf",
+                        "size": "453384"
+                      },
+                      {
+                        "name": "Sol-ExSust-CF3F4-2024-resumido.pdf",
+                        "type": "file",
+                        "id": "1NukAiDo36kENwhgjeHtWJGnOp3c478Az",
+                        "mimeType": "application/pdf",
+                        "size": "433744"
+                      }
+                    ],
+                    "total_files": 13
+                  },
+                  {
+                    "name": "2024-II_(PENDIENTE)",
+                    "type": "folder",
+                    "id": "19gCqdteUY2e7yQPD15vk3eTDtr0MRoC9",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "2024-III",
+                    "type": "folder",
+                    "id": "1Td9GhHVNvCSiujupNBVIRsPkibFSQYVu",
+                    "children": [
+                      {
+                        "name": "CF3F4_Examen_Final_2025-I.pdf",
+                        "type": "file",
+                        "id": "1OhBkG1mZDu3W8AbseFw23J03v_ZxCfXI",
+                        "mimeType": "application/pdf",
+                        "size": "869371"
+                      },
+                      {
+                        "name": "CF3F4_Examen_Parcial_2025-I.pdf",
+                        "type": "file",
+                        "id": "1lkAWwu-N2ub_mYY5woet5vJPG1kNY1Eb",
+                        "mimeType": "application/pdf",
+                        "size": "756026"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_N°_1_2025-I.pdf",
+                        "type": "file",
+                        "id": "1GQX-C_CQn7KNlpcGTyrg46ag8y9jLKSD",
+                        "mimeType": "application/pdf",
+                        "size": "382894"
+                      },
+                      {
+                        "name": "CF3F4_Laboratorio_N°_2_2025-I.pdf",
+                        "type": "file",
+                        "id": "1tNrHLSnD1GY3y8Uid8jBKsW1u1K-ZRag",
+                        "mimeType": "application/pdf",
+                        "size": "417671"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_1_2025-I.pdf",
+                        "type": "file",
+                        "id": "1-EaL7IOeguf-z95aKtPLaKfE0oERRA2R",
+                        "mimeType": "application/pdf",
+                        "size": "422723"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_2_2025-I.pdf",
+                        "type": "file",
+                        "id": "1YgvUvJwRwGa6tdQ_4w00bi-CqNFRjdo9",
+                        "mimeType": "application/pdf",
+                        "size": "743671"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_3_2025-I.pdf",
+                        "type": "file",
+                        "id": "1ZnEWh-bPXbzI-kvgGy0T9l3bAqGV6XNu",
+                        "mimeType": "application/pdf",
+                        "size": "886572"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_4_2025-I.pdf",
+                        "type": "file",
+                        "id": "17U1nekpPQ9294E4BrmN-HwFXf7kZgXBu",
+                        "mimeType": "application/pdf",
+                        "size": "468400"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_5_2025-I.pdf",
+                        "type": "file",
+                        "id": "1tX6l_RJ9KU5fE2tDcUFrGPdeyHiTAgUq",
+                        "mimeType": "application/pdf",
+                        "size": "763140"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_7_2025-I.pdf",
+                        "type": "file",
+                        "id": "1YYey0P3ycn67q2Xu41XgCxWu1-pOpdqR",
+                        "mimeType": "application/pdf",
+                        "size": "1100330"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_8_2025-I.pdf",
+                        "type": "file",
+                        "id": "1l15TrQCmzVf1I9anu0Inbo0shrBXRrug",
+                        "mimeType": "application/pdf",
+                        "size": "1066420"
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "2025-I",
+                    "type": "folder",
+                    "id": "1f7mVldyd4yVSJOD-s2d_8rpnxpJJwC6j",
+                    "children": [
+                      {
+                        "name": "CF3F4_Ex._Final_25-I.pdf",
+                        "type": "file",
+                        "id": "1cI9W_XoD-hDaEeZGR4axM4-shGpKAbXV",
+                        "mimeType": "application/pdf",
+                        "size": "898406"
+                      },
+                      {
+                        "name": "CF3F4_Ex._Parcial_25-I.pdf",
+                        "type": "file",
+                        "id": "1gqbjPI68OXMJ75cRsKaoQso-FoooNsL0",
+                        "mimeType": "application/pdf",
+                        "size": "857962"
+                      },
+                      {
+                        "name": "CF3F4_Labo_N°_2_25-I.pdf",
+                        "type": "file",
+                        "id": "1ADgRQICsLisApZhpZDfgJc2qMdEDBoCe",
+                        "mimeType": "application/pdf",
+                        "size": "860758"
+                      },
+                      {
+                        "name": "CF3F4_Labo_N°_3_25-I.pdf",
+                        "type": "file",
+                        "id": "1uAiMPY674Y6IdziFS-6Uc3VGDFEMD9jm",
+                        "mimeType": "application/pdf",
+                        "size": "430415"
+                      },
+                      {
+                        "name": "CF3F4_Labo_N°_4_25-I.pdf",
+                        "type": "file",
+                        "id": "1uUPXA0NmKKs8KOFttkP4XDgaYlG1lThK",
+                        "mimeType": "application/pdf",
+                        "size": "476902"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_1_25-1.pdf",
+                        "type": "file",
+                        "id": "1yP-Br4Bv3PVfgVArS8KTSgIwXP7pzncZ",
+                        "mimeType": "application/pdf",
+                        "size": "562588"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_4_25-I.pdf",
+                        "type": "file",
+                        "id": "1CQ8V_fputrSlpThlZhdDPyfATkTVRwmX",
+                        "mimeType": "application/pdf",
+                        "size": "385693"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_5_25-1.pdf",
+                        "type": "file",
+                        "id": "1z0i3LCI0_utW4l-r8Hp-oLfSCR_21FKO",
+                        "mimeType": "application/pdf",
+                        "size": "493071"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_6_25-1.pdf",
+                        "type": "file",
+                        "id": "1u34eDTgoHQqaJs10qQp07Qemu_pexLZ1",
+                        "mimeType": "application/pdf",
+                        "size": "672717"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_7_25-I.pdf",
+                        "type": "file",
+                        "id": "1io044rLfg1qzkxjYx4S5j23xEoHSWSPl",
+                        "mimeType": "application/pdf",
+                        "size": "565736"
+                      },
+                      {
+                        "name": "CF3F4_PC_N°_8_25-1.pdf",
+                        "type": "file",
+                        "id": "1LuPCzYEdX-UASWTzeosIp-h_DqbRCKdn",
+                        "mimeType": "application/pdf",
+                        "size": "342492"
+                      }
+                    ],
+                    "total_files": 11
+                  }
+                ],
+                "total_files": 110
+              }
+            ],
+            "total_files": 110
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "1q1hsWkVoXhGODy8Qb-rSGqdgd2YCOPd4",
+            "children": [
+              {
+                "name": "Electromagnetismo_I.pdf",
+                "type": "file",
+                "id": "1Vm3wevsjjFoqqOuuM5nTw_JKbfcZGjpJ",
+                "mimeType": "application/pdf",
+                "size": "173977"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 112
+      }
+    ],
+    "total_files": 112
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "course_id": "CQ262",
+  "course_name": "Compuestos_Carbonílicos_y_Aromáticos",
+  "id": "17m9kNvNA-E66PFZvlYbteJeEMoCQZh4b",
+  "scanned_at": "2026-12-19T23:43:16.316791+00:00",
+  "tree": {
+    "name": "Compuestos_Carbonílicos_y_Aromáticos",
+    "type": "folder",
+    "id": "17m9kNvNA-E66PFZvlYbteJeEMoCQZh4b",
+    "children": [
+      {
+        "name": "CQ262_Compuestos_Carbonílicos_y_Aromáticos",
+        "type": "folder",
+        "id": "1yRmRmURxBAudt7VGJlCx_RGXbrUia5in",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1m9YH0_ngl4MNKUvVXasBFnKw6Kgo95bC",
+            "children": [
+              {
+                "name": "CQ262_-_Cap_2_(ÁCIDOS_CARBOXÍLICOS_Y_DERIVADOS_DE_ÁCIDOS)-14_pag..pdf",
+                "type": "file",
+                "id": "1DntWoQBFAlCnhdFl-eywtZ3iXFzrpJpi",
+                "mimeType": "application/pdf",
+                "size": "442530"
+              },
+              {
+                "name": "CQ262_-Cap.1_(Aldehidos_y_Cetonas)_-_19p_(03_Oct).pdf",
+                "type": "file",
+                "id": "1ShKgfSlDc7oTSW2gGhLr7oLt0HjEjDrS",
+                "mimeType": "application/pdf",
+                "size": "1081238"
+              },
+              {
+                "name": "CQ262_-Cap.3_Aromáticos-Notas_(2022-2)_(14.Nov.2022).pdf",
+                "type": "file",
+                "id": "1qAAsCOwJcrOKY49PVzPQ_oi1D818FvlH",
+                "mimeType": "application/pdf",
+                "size": "1104643"
+              },
+              {
+                "name": "CQ262-_Cap.5_(Aminas)_-Notas_(2022-2)_-_Completo_(13Dic2022).pdf",
+                "type": "file",
+                "id": "1KgJALF6k-31BzUJAKQk-K6bjXcih6TBv",
+                "mimeType": "application/pdf",
+                "size": "1183557"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1qYfywMJmLq0bWggP6unZc8QzxjXjO8JQ",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1247hbH2uPEW5S3Wyu32jiRFirTXH0aBg",
+                "children": [
+                  {
+                    "name": "CQ262-EF-2021-2.docx.pdf",
+                    "type": "file",
+                    "id": "1kUKsiUxbqhxOEvgHyWdsreZms0pC3Ny7",
+                    "mimeType": "application/pdf",
+                    "size": "106168"
+                  },
+                  {
+                    "name": "CQ262-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "153hlKlO92gVWZmti5Qh6ehjmIql90ZMg",
+                    "mimeType": "application/pdf",
+                    "size": "122897"
+                  },
+                  {
+                    "name": "CQ262-EP-2021-2.pdf",
+                    "type": "file",
+                    "id": "1lP46fq1CFkCJncemCviIJVUJsROStPPg",
+                    "mimeType": "application/pdf",
+                    "size": "119473"
+                  },
+                  {
+                    "name": "PD_1",
+                    "type": "folder",
+                    "id": "1YeuJTEnCyGTbnIDT8iGcxaYmIk6LDgP5",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_01_-_Guía.pdf",
+                        "type": "file",
+                        "id": "12rOGN2c8CpG-q3_BmkiZAFk3OtUnHyfW",
+                        "mimeType": "application/pdf",
+                        "size": "91080"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_01.pdf",
+                        "type": "file",
+                        "id": "1CPK__nEUJdSO88CWl5i-MH8mj-Wn02iX",
+                        "mimeType": "application/pdf",
+                        "size": "34083"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_01.pdf",
+                        "type": "file",
+                        "id": "1tsNqmwAh4Q8xteWk5_2plL13dCFyZj6P",
+                        "mimeType": "application/pdf",
+                        "size": "16445"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_2",
+                    "type": "folder",
+                    "id": "1UxiSfYRTeoxFM3UaGuk4MHFD2GyUkpx1",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_02_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1nzRA-tcYv0wuwJbNNv5zvAdP_G0scF61",
+                        "mimeType": "application/pdf",
+                        "size": "94443"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_02.pdf",
+                        "type": "file",
+                        "id": "1VThC8GASpLn1B2IzrQEwY5OlLaf74XZP",
+                        "mimeType": "application/pdf",
+                        "size": "28723"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_02.pdf",
+                        "type": "file",
+                        "id": "14bYO--3M9eSQnmed2AiPbDlqjpBKshZT",
+                        "mimeType": "application/pdf",
+                        "size": "65120"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_3",
+                    "type": "folder",
+                    "id": "1QBhfjMnjk7mHnXPE5KynUJs5GpMD_DU9",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_03_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1HjrieIaFwd3zH3_Fujfc28aSeurUTmB8",
+                        "mimeType": "application/pdf",
+                        "size": "47035"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_03.pdf",
+                        "type": "file",
+                        "id": "1AmhiAF6r0NC9z1s7umTueqAriLl-dztj",
+                        "mimeType": "application/pdf",
+                        "size": "34066"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_03.pdf",
+                        "type": "file",
+                        "id": "18hQ9QwWbY_Rb8HGiHYL2V2Tq_RWe9PZI",
+                        "mimeType": "application/pdf",
+                        "size": "73672"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_4",
+                    "type": "folder",
+                    "id": "1-ts02AkPCnX5NysioBWDhzq558sHcej0",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_04_-_Guía.pdf",
+                        "type": "file",
+                        "id": "111MrUk2bswjYGZfwjMwwVXgZSolt5tS0",
+                        "mimeType": "application/pdf",
+                        "size": "163621"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_04.pdf",
+                        "type": "file",
+                        "id": "1fBPsAVqRMPuqmofNoZlsZir0vkoLv5pe",
+                        "mimeType": "application/pdf",
+                        "size": "28641"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_04.pdf",
+                        "type": "file",
+                        "id": "1GbsvvOYYuqhDqw3NngqVKKvYEXQQYoqA",
+                        "mimeType": "application/pdf",
+                        "size": "67242"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_5",
+                    "type": "folder",
+                    "id": "15UAUKJjlzDMauy14to8MwmziNV--5E1i",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_05_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1HrjbVttEux2rL3ct_sV6gzFnJD2mH9op",
+                        "mimeType": "application/pdf",
+                        "size": "76498"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_05.pdf",
+                        "type": "file",
+                        "id": "1Nhr5dPT-nWzLK6HXPiQ0bmeRFIuN_0Dp",
+                        "mimeType": "application/pdf",
+                        "size": "34066"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_05.pdf",
+                        "type": "file",
+                        "id": "1TqFSWWFeI6PlE-QTrMjtPQl4Sj_gu9Oa",
+                        "mimeType": "application/pdf",
+                        "size": "13017"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_6",
+                    "type": "folder",
+                    "id": "1M8q6rSF_X4br_6fqNB0ea9Nmvtlg6kon",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_06_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1ow0PSm996XYHMe63wJ7diY8ynVm6nVvY",
+                        "mimeType": "application/pdf",
+                        "size": "125331"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_06.pdf",
+                        "type": "file",
+                        "id": "1MNW7iPxajpmcmz42yzsgLkpxRFX7z1FJ",
+                        "mimeType": "application/pdf",
+                        "size": "28641"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_06.pdf",
+                        "type": "file",
+                        "id": "19Io4nIl3gVn9jtN6vBJHZ2FgKeEanpNN",
+                        "mimeType": "application/pdf",
+                        "size": "56916"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_7",
+                    "type": "folder",
+                    "id": "1kyMN-FwFYCCX433NZfWzNB6CixkL0klH",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_07_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1PdXkk0ZtEJ_sQ_2uZxWmzUR58N7uMXnD",
+                        "mimeType": "application/pdf",
+                        "size": "170348"
+                      },
+                      {
+                        "name": "Tarea_previa_Nº_07.pdf",
+                        "type": "file",
+                        "id": "1BUnG2sQRjt0rvdjAV9kKF9YqPZakIbPU",
+                        "mimeType": "application/pdf",
+                        "size": "34083"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_07.pdf",
+                        "type": "file",
+                        "id": "1gWRZ7XIug6RrGJVQuydwaHyCM7HKsesZ",
+                        "mimeType": "application/pdf",
+                        "size": "60503"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PD_8",
+                    "type": "folder",
+                    "id": "18wol2kamK5iJUdoQrwmu4zc5osiUKAAr",
+                    "children": [
+                      {
+                        "name": "Práctica_demostrativa_N°_08_-_Guía.pdf",
+                        "type": "file",
+                        "id": "1K4QigCEvMrWH4EB-QnhAIL9g54ARpZxQ",
+                        "mimeType": "application/pdf",
+                        "size": "132904"
+                      },
+                      {
+                        "name": "Trabajo_en_sesión_Nº_08.pdf",
+                        "type": "file",
+                        "id": "1rnf51eOA6AimPlobkWOsoz_5CBS3_PsC",
+                        "mimeType": "application/pdf",
+                        "size": "13053"
+                      },
+                      {
+                        "name": "TRADUCCIÓN_VIDEO_DIAZOAMINOBENCENO.pdf",
+                        "type": "file",
+                        "id": "1W0C3CReKDXmlWmrHcBqxNeOASWfIrpu1",
+                        "mimeType": "application/pdf",
+                        "size": "115606"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 27
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1Y31C7j42PDNKyBk8DnjsLEkaN24rpUtI",
+                "children": [
+                  {
+                    "name": "CQ262_-_Ex._Final_(Solucionario_2022-2).pdf",
+                    "type": "file",
+                    "id": "1mU7LW1sjA5Wss2Bt3U4pb6PXwNfmzfwu",
+                    "mimeType": "application/pdf",
+                    "size": "947585"
+                  },
+                  {
+                    "name": "CQ262_-_Ex._SUSTI_(Solucionario)_2022-2.pdf",
+                    "type": "file",
+                    "id": "1Tzlqqo6bLGDkEDnGUKgfhs69ahJoUm3j",
+                    "mimeType": "application/pdf",
+                    "size": "1054194"
+                  },
+                  {
+                    "name": "CQ262-_EX_PARCIAL_(2022-2).pdf",
+                    "type": "file",
+                    "id": "13XmGArmXyU61yaDT5Q4yz0TEEUhpQ5WR",
+                    "mimeType": "application/pdf",
+                    "size": "184529"
+                  },
+                  {
+                    "name": "CQ262-Ex_Sust_(2022-2).pdf",
+                    "type": "file",
+                    "id": "1m-jlCNeGQi2FovRifD3Mm_rdryzW-lI1",
+                    "mimeType": "application/pdf",
+                    "size": "121287"
+                  },
+                  {
+                    "name": "CQ262-ExFinal(2022-2).pdf",
+                    "type": "file",
+                    "id": "1qEENC6BKbb_GRt-EKTUl6k51RWj-lUdS",
+                    "mimeType": "application/pdf",
+                    "size": "152296"
+                  },
+                  {
+                    "name": "Ex_Parcial_(p.1-3).pdf",
+                    "type": "file",
+                    "id": "1W-paIL8qRN96P1tlxItUXNlAhYE_ECYQ",
+                    "mimeType": "application/pdf",
+                    "size": "500315"
+                  },
+                  {
+                    "name": "TEST",
+                    "type": "folder",
+                    "id": "1mJzAYYe1Cji9Pc1Y-QscTu26_-sL6PyY",
+                    "children": [
+                      {
+                        "name": "CQ262_-Test_1_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1ODiqKa5Itp_Ikx811yapeOaQFWNoNdRJ",
+                        "mimeType": "application/pdf",
+                        "size": "399626"
+                      },
+                      {
+                        "name": "CQ262_-Test_2_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1g07_SHvNC72Pq5fOYIpCJWYr3ZtEVrYc",
+                        "mimeType": "application/pdf",
+                        "size": "404709"
+                      },
+                      {
+                        "name": "CQ262_-Test_3_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1vcIDNn6heYEI8bzn-E4CgeqtWimnZ6zL",
+                        "mimeType": "application/pdf",
+                        "size": "387280"
+                      },
+                      {
+                        "name": "CQ262_-Test_4_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1BLOD28rg2aOQ4p7NWZ7UtQq1T1t5RSAw",
+                        "mimeType": "application/pdf",
+                        "size": "333737"
+                      },
+                      {
+                        "name": "CQ262_-Test_5_(2022-2).pdf",
+                        "type": "file",
+                        "id": "16g-aJMJ02zomxCuwvRUDO3kBCVd1FS_g",
+                        "mimeType": "application/pdf",
+                        "size": "356589"
+                      },
+                      {
+                        "name": "CQ262_-Test_6_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1fCwFhj-GKTrxJm0yp45tjxCkliItcLrg",
+                        "mimeType": "application/pdf",
+                        "size": "23641"
+                      },
+                      {
+                        "name": "CQ262_-Test_7_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1jC6pBeL4vxpAdkBbw8fgQNdaxanInTfn",
+                        "mimeType": "application/pdf",
+                        "size": "75742"
+                      },
+                      {
+                        "name": "CQ262_-Test_8_(2022-2).pdf",
+                        "type": "file",
+                        "id": "1vgMekphUTiVhtbZvGRGEYtt1zQS7Ylt2",
+                        "mimeType": "application/pdf",
+                        "size": "381945"
+                      }
+                    ],
+                    "total_files": 8
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1YoYUUt17Nu5C-R8QVdVO1NKXr4pIgg9j",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "13y2WJCSlVHSE8gQvOr8jhVX7Z2LnSyDK",
+                "children": [
+                  {
+                    "name": "organic-chemistry-2814._B.S.FURNISS.pdf",
+                    "type": "file",
+                    "id": "1E1lSVYX0pO3cSHo__QXkz69suc9MkaS6",
+                    "mimeType": "application/pdf",
+                    "size": "25923247"
+                  },
+                  {
+                    "name": "Quimica_orgánica_-_John_McMurry_-_7ed.pdf",
+                    "type": "file",
+                    "id": "18lSMrJWKPyWufuAzzjTK5_slnfkWWRjv",
+                    "mimeType": "application/pdf",
+                    "size": "20753895"
+                  },
+                  {
+                    "name": "Química_orgánica_volumen_1_-_L.G._Wade_Jr_-_7ed.pdf",
+                    "type": "file",
+                    "id": "1cW9BtmTPwjJ4JZ6Gke9_x4TsOGnH75ij",
+                    "mimeType": "application/pdf",
+                    "size": "14515904"
+                  },
+                  {
+                    "name": "Química_orgánica_volumen_2_-_L.G._Wade_Jr_-_7ed.pdf",
+                    "type": "file",
+                    "id": "1tdy83SwLCt58uKdczGyjLInrmS3Gv9BO",
+                    "mimeType": "application/pdf",
+                    "size": "13352512"
+                  },
+                  {
+                    "name": "Solomons_-_Química_Orgánica_-_2_Edición.pdf",
+                    "type": "file",
+                    "id": "1YaIfqce_g3N1XgFsxmorDuIqB_r4uH95",
+                    "mimeType": "application/pdf",
+                    "size": "100759745"
+                  },
+                  {
+                    "name": "Yurkanis,_B.P._(2008)._Química_orgánica._Pearson_Prentice_Hall.pdf",
+                    "type": "file",
+                    "id": "1qeZxo3zQC9fgAYpOnFjkUGlWIcH67nHf",
+                    "mimeType": "application/pdf",
+                    "size": "24858279"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 47
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1Sb9KV27Nl3paMPrtemH23NvYOTO8Jdhs",
+            "children": [
+              {
+                "name": "FESSENDEN_-_FESSENDEN.pdf",
+                "type": "file",
+                "id": "1Ue7nXieueZmlAQB2luP4ssgsqnDZWQML",
+                "mimeType": "application/pdf",
+                "size": "45284528"
+              },
+              {
+                "name": "Fundamentals_of_Organic_Chemistry,_7th_Edition_by_John_E._McMurry.pdf",
+                "type": "file",
+                "id": "18fwR0I5BSgBzrpV-DEmXhbyRzGe6jLYK",
+                "mimeType": "application/pdf",
+                "size": "46113016"
+              },
+              {
+                "name": "Nomenclatura_y_Formulación_Química.pdf",
+                "type": "file",
+                "id": "1X9DlV4CMvDe_1Esr8ihXhDUoC4JunxFB",
+                "mimeType": "application/pdf",
+                "size": "2330322"
+              },
+              {
+                "name": "Organic_Chemistry_-_T._W._Graham_Solomons,_Craig_B._Fryhle_-_10th_Edition.pdf",
+                "type": "file",
+                "id": "1YDH_c5d1PwoFLUYhv0OE9DMi6TkGOuK_",
+                "mimeType": "application/pdf",
+                "size": "84867150"
+              },
+              {
+                "name": "Quimica_Organica_-_Carey_6edi.pdf",
+                "type": "file",
+                "id": "1U9JdHTDrYm3EPwVofvTHa-Pjz0HTMwGR",
+                "mimeType": "application/pdf",
+                "size": "26316566"
+              },
+              {
+                "name": "Solomons-Organic_Chemistry-10th_Ed.pdf",
+                "type": "file",
+                "id": "1Tt5ipH278Uf5tJ2inrgC9QOyNLDOfSe8",
+                "mimeType": "application/pdf",
+                "size": "84237746"
+              },
+              {
+                "name": "Vogelorganic.pdf",
+                "type": "file",
+                "id": "1dmzyx4g0szyjJzljuExyIbo-e3P93FDF",
+                "mimeType": "application/pdf",
+                "size": "14995853"
+              },
+              {
+                "name": "Wade-Química_organica_Vol_1_-_7ma.pdf",
+                "type": "file",
+                "id": "1gUZvTZcBiIoG25G2sYNi4agbaOSfUs76",
+                "mimeType": "application/pdf",
+                "size": "14515904"
+              },
+              {
+                "name": "Wade-Química_organica_Vol_2_-_7ma.pdf",
+                "type": "file",
+                "id": "1srJS7_toSvKEdx2Hl4fhepUqZdQE1jFi",
+                "mimeType": "application/pdf",
+                "size": "13352512"
+              },
+              {
+                "name": "Yurkanis-Quimica_Organica-5ta_Edición.pdf",
+                "type": "file",
+                "id": "1344epLVVpgSFp7NtI4ZWE-0YyzUjytmP",
+                "mimeType": "application/pdf",
+                "size": "27156882"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1x_uBT9wp38qcrHJGybXYPruOuJ3ToPee",
+            "children": [
+              {
+                "name": "COMPUESTOS_CARBONÍLICOS_Y_AROMÁTICOS.pdf",
+                "type": "file",
+                "id": "1HF7mqCqsPBNbxND7eALQLIDBJ2WV0tiA",
+                "mimeType": "application/pdf",
+                "size": "150361"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 62
+      }
+    ],
+    "total_files": 62
+  }
+}

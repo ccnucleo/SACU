@@ -1,0 +1,212 @@
+{
+  "course_id": "CC3S2",
+  "course_name": "Desarrollo_de_Software",
+  "id": "1E0bZ8ENbZL8ePqlmPSw3bDZJDhcBnn7q",
+  "scanned_at": "2026-12-19T23:49:29.636788+00:00",
+  "tree": {
+    "name": "Desarrollo_de_Software",
+    "type": "folder",
+    "id": "1E0bZ8ENbZL8ePqlmPSw3bDZJDhcBnn7q",
+    "children": [
+      {
+        "name": "CC3S2_Desarrollo_de_Software",
+        "type": "folder",
+        "id": "1PtEamZeGGj5lZGBSfh4MvuPRzL8ddotG",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1EgrrukLeYZeqqTD2NRT30tp_9IEaF9oo",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1ywcajEGZpBIrjJLKmKC5WObQdg2stpGp",
+            "children": [
+              {
+                "name": "2021-1",
+                "type": "folder",
+                "id": "1mE7vsBeW4vb5HyJGNABmKSy6OYqwKJYF",
+                "children": [
+                  {
+                    "name": "Examen_Final",
+                    "type": "folder",
+                    "id": "1x-jhMEPujKrK7Bus5KtkGXeyj_kurEYx",
+                    "children": [
+                      {
+                        "name": "cc3s2-EF-2021-1.pdf",
+                        "type": "file",
+                        "id": "15S2nqmJ2P_hqUX_D_vizQFKrGlXCUc71",
+                        "mimeType": "application/pdf",
+                        "size": "47331"
+                      },
+                      {
+                        "name": "cc3s2-EF-S-2021-1.pdf",
+                        "type": "file",
+                        "id": "1rA5pBH_OgKE-wBBF-3nKEiNKcpQwhUJ5",
+                        "mimeType": "application/pdf",
+                        "size": "312848"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Examen_Parcial",
+                    "type": "folder",
+                    "id": "1TsZEQkhY_1DDcweFp4_UTsIoQgGUgCwi",
+                    "children": [
+                      {
+                        "name": "cc3s2-EP-2021-1.pdf",
+                        "type": "file",
+                        "id": "1-M3CODp51lKyIiazi7q08-guNApnUk1L",
+                        "mimeType": "application/pdf",
+                        "size": "249750"
+                      },
+                      {
+                        "name": "cc3s2-EP-S-2021-1.pdf",
+                        "type": "file",
+                        "id": "1SFzDWmVnvbBjRDdzGHU1C7-lILOidhUa",
+                        "mimeType": "application/pdf",
+                        "size": "745640"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Examen_Sustitutorio",
+                    "type": "folder",
+                    "id": "1jQzUnMsCeZO-zg91ntb-E08lNSPb0NtH",
+                    "children": [
+                      {
+                        "name": "cc3s2-ES-2021-1-sol.pdf",
+                        "type": "file",
+                        "id": "1cJcUjUPwRRtFnaOtOnkBGwwOR9sFJg_U",
+                        "mimeType": "application/pdf",
+                        "size": "317156"
+                      },
+                      {
+                        "name": "cc3s2-ES-2021-1.pdf",
+                        "type": "file",
+                        "id": "1F0_C9dtAmlcPj9fyq_ElE0CRVQgR7fg0",
+                        "mimeType": "application/pdf",
+                        "size": "48900"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC_1",
+                    "type": "folder",
+                    "id": "1W9pBFPDOTW9eUZ8gjM0AdoN8PAcz1TtL",
+                    "children": [
+                      {
+                        "name": "cc3S2-pc01-2021-1.pdf",
+                        "type": "file",
+                        "id": "1Xp8PxxlBSKwpYa2HGVacBe1JCJB7vDze",
+                        "mimeType": "application/pdf",
+                        "size": "140260"
+                      },
+                      {
+                        "name": "cc3S2-pc01-sol-2021-1.pdf",
+                        "type": "file",
+                        "id": "1AyndqGunAAESuWE4r7esEST1zI7P_YE8",
+                        "mimeType": "application/pdf",
+                        "size": "240749"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2023-2_(Prof._Lara_-_ruby)",
+                "type": "folder",
+                "id": "1fkO-EhSSz06EXm5sXsSL0fUZF4XChm82",
+                "children": [
+                  {
+                    "name": "ExamenFinal-CC3S2.zip",
+                    "type": "file",
+                    "id": "1KDbfrMgmUQoKd0MR8CuCkgR4PrBaeQgs",
+                    "mimeType": "application/zip",
+                    "size": "404249"
+                  },
+                  {
+                    "name": "ExamenParcial-CC3S2.docx",
+                    "type": "file",
+                    "id": "1uYwjBZqm3Xm0bY8qRC-pGSCTpXTZWQ3-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "59434"
+                  },
+                  {
+                    "name": "ExamenSustitutorio-CC3S2.zip",
+                    "type": "file",
+                    "id": "1JLSWTLGHUm76NPemW1rA8NJ22yb7jcuL",
+                    "mimeType": "application/zip",
+                    "size": "398862"
+                  },
+                  {
+                    "name": "PracticaCalificada1-CC3S2.docx",
+                    "type": "file",
+                    "id": "1cdxyB1qiWGHIuJnWw-mAyBSFOFpz7r2e",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "83844"
+                  },
+                  {
+                    "name": "PracticaCalificada2-CC3S2.docx",
+                    "type": "file",
+                    "id": "1e0S-LSzFa891XN7M5TVLfNcITPSJdF2k",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "218136"
+                  },
+                  {
+                    "name": "PracticaCalificada3-CC3S2.docx",
+                    "type": "file",
+                    "id": "16yQI_KuwktD3Vhm8bxeSf6x636g7_G9_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "365932"
+                  },
+                  {
+                    "name": "PracticaCalificada4-CC3S2.zip",
+                    "type": "file",
+                    "id": "1LoSK86n3M1SviJoFDzRoocbLOJNSvJ1N",
+                    "mimeType": "application/zip",
+                    "size": "40869"
+                  },
+                  {
+                    "name": "PracticaCalificada5-CC3S2.zip",
+                    "type": "file",
+                    "id": "1GP7K-KYjcD1Iag9hNVi3jeivK1lQjP0t",
+                    "mimeType": "application/zip",
+                    "size": "164763"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1hgViyir4Ef14zI0-iBe7gDoHWFjY0ble",
+            "children": [
+              {
+                "name": "CC344_Desarrollo_de_Software.pdf",
+                "type": "file",
+                "id": "1wcgkQF-obDkSnxBm__3bHlMaZgUa24Z-",
+                "mimeType": "application/pdf",
+                "size": "141027"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 17
+      }
+    ],
+    "total_files": 17
+  }
+}

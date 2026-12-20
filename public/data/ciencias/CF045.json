@@ -1,0 +1,145 @@
+{
+  "course_id": "CF045",
+  "course_name": "Mecánica_Celeste",
+  "id": "1PdKRhFoyXFa0u5aZHScpwzg6ldBptR71",
+  "scanned_at": "2026-12-20T00:03:29.857744+00:00",
+  "tree": {
+    "name": "Mecánica_Celeste",
+    "type": "folder",
+    "id": "1PdKRhFoyXFa0u5aZHScpwzg6ldBptR71",
+    "children": [
+      {
+        "name": "CF045_Mecánica_Celeste",
+        "type": "folder",
+        "id": "1zgvHVIRDLHHD4LWeNCJf0tnaBnnbzFDW",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1vTWqOuu91IS4qI3BHYbqKopB0f0_DboI",
+            "children": [
+              {
+                "name": "Cuaderno_de_Mecánica_Celeste.pdf",
+                "type": "file",
+                "id": "1uBNMAlp-HHcJlo4Y2dugrRNoXbNWjsIH",
+                "mimeType": "application/pdf",
+                "size": "111524671"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1Zbtt4Xk8Dj_PnCDOiAE9J8VxfbB-Y2Hu",
+            "children": [
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1Jyr0lwjf7SXJHcmLSSXUoUuxKr8CobgQ",
+                "children": [
+                  {
+                    "name": "CF045_Examen_parcial_2025-I.pdf",
+                    "type": "file",
+                    "id": "1QXAiwb67Mi1mwteiwrD8-YxrQUDFx85c",
+                    "mimeType": "application/pdf",
+                    "size": "614097"
+                  },
+                  {
+                    "name": "CF045_Examen_Sustitutorio_2025-I.pdf",
+                    "type": "file",
+                    "id": "1pxC9t4OAvReM7b6ZkYb3A8VyZwTp8yN3",
+                    "mimeType": "application/pdf",
+                    "size": "175239"
+                  },
+                  {
+                    "name": "CF045_PC_N°_1_2025-I.pdf",
+                    "type": "file",
+                    "id": "1aTscE4pnFu5svKfr5uTnSectXoDLiUqv",
+                    "mimeType": "application/pdf",
+                    "size": "237139"
+                  },
+                  {
+                    "name": "CF045_PC_N°_2_2025-I.pdf",
+                    "type": "file",
+                    "id": "1bx06_eA5KHB3VjrkRM39SrBuwxBUHLJH",
+                    "mimeType": "application/pdf",
+                    "size": "246456"
+                  },
+                  {
+                    "name": "CF045_PC_N°_3_2025-I.pdf",
+                    "type": "file",
+                    "id": "1bQbpUVtKzRGPl67QDiiTA4YqzMuz8JMs",
+                    "mimeType": "application/pdf",
+                    "size": "379630"
+                  },
+                  {
+                    "name": "CF045_PC_N°_4_2025-I.pdf",
+                    "type": "file",
+                    "id": "1NOUX_2taw0Ai_b7VLBHdTowwpSx2C9O2",
+                    "mimeType": "application/pdf",
+                    "size": "553301"
+                  },
+                  {
+                    "name": "CF045_PC_N°_5_2025-I.pdf",
+                    "type": "file",
+                    "id": "1DXj_VB8Sn5NivUHae9l4b6SPGABPptX-",
+                    "mimeType": "application/pdf",
+                    "size": "260089"
+                  },
+                  {
+                    "name": "CF045_PC_N°_6_2025-I.pdf",
+                    "type": "file",
+                    "id": "1lqybjb8-dnCaqHaaqiUo1cd6tnofH7bJ",
+                    "mimeType": "application/pdf",
+                    "size": "459411"
+                  },
+                  {
+                    "name": "CF045_Prueba_de_entrada_2025-I.pdf",
+                    "type": "file",
+                    "id": "1AEthn9al0bh4_F9lz1iqXam0nsiNuOrY",
+                    "mimeType": "application/pdf",
+                    "size": "537720"
+                  },
+                  {
+                    "name": "CF045_Solucionario_del_Examen_Final_2025-I.pdf",
+                    "type": "file",
+                    "id": "1uyeiBW54mvl8vH5NuHqGhXHc0qkJbDCM",
+                    "mimeType": "application/pdf",
+                    "size": "282592"
+                  }
+                ],
+                "total_files": 10
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "14TxbMHmCucytGM36zjaDPIGALe_jP9Ty",
+            "children": [
+              {
+                "name": "Libro_de_Mecánica_Celeste.pdf",
+                "type": "file",
+                "id": "1y3CYAaGtDMhLDdSqo2BqG3nhpG6WSeD5",
+                "mimeType": "application/pdf",
+                "size": "10289986"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "1f3-XwasL0j49j1OWTsrEG7ArdmR4l8d3",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 12
+      }
+    ],
+    "total_files": 12
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ491",
+  "course_name": "Técnicas_Electroquímicas_y_Cromatográficas_en_Química_Analítica",
+  "id": "1sB7YobdxcosPST5qCdlI-o54q3K5mc7D",
+  "scanned_at": "2026-12-19T23:46:55.691041+00:00",
+  "tree": {
+    "name": "Técnicas_Electroquímicas_y_Cromatográficas_en_Química_Analítica",
+    "type": "folder",
+    "id": "1sB7YobdxcosPST5qCdlI-o54q3K5mc7D",
+    "children": [
+      {
+        "name": "CQ491_Técnicas_Electroquímicas_y_Cromatográficas_en_Química_Analítica",
+        "type": "folder",
+        "id": "1hluY_ui9jEMO1lRQKmpwmS61KguPovA_",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1cPR6brzQUHP0hm2fAXdQet8RvDdFfSUQ",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1wd0PQFgWZSBHvoIs9hcc2pEuL6bB14ir",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Rj9NipBoWmn6KbwXRZ_iU7ZxWspgF0o4",
+            "children": [
+              {
+                "name": "TÉCNICAS_ELECTROQUÍMICAS_Y_CROMATOGRÁFICAS_EN_QUÍMICA_ANALÍTICA.pdf",
+                "type": "file",
+                "id": "1gsn9BO6r2lzX-eZce9sbxq40LM85ntOO",
+                "mimeType": "application/pdf",
+                "size": "333436"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

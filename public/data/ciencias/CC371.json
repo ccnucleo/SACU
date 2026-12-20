@@ -1,0 +1,275 @@
+{
+  "course_id": "CC371",
+  "course_name": "Análisis_y_Diseño_de_Algoritmos",
+  "id": "1uDz_9l0xe_TlMOYpZqrmUEX8pWVBZ-wG",
+  "scanned_at": "2026-12-19T23:47:49.817812+00:00",
+  "tree": {
+    "name": "Análisis_y_Diseño_de_Algoritmos",
+    "type": "folder",
+    "id": "1uDz_9l0xe_TlMOYpZqrmUEX8pWVBZ-wG",
+    "children": [
+      {
+        "name": "CC371_Análisis_y_Diseño_de_Algoritmos",
+        "type": "folder",
+        "id": "1efAJFIdspnsStpZtXjowwG0rR-7qLsSy",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1FkqU-lLcNzlQF8FuLaODkSYAhVOoMEJW",
+            "children": [
+              {
+                "name": "Sesion_01_Complejidad_I.pdf",
+                "type": "file",
+                "id": "1XukqL94XWl-W_suYHZBNbz1jMplff0LJ",
+                "mimeType": "application/pdf",
+                "size": "1719280"
+              },
+              {
+                "name": "Sesion_02_Complejidad_II.pdf",
+                "type": "file",
+                "id": "1Ve-jNLCwYs109YdHyul84L0DObboBaV1",
+                "mimeType": "application/pdf",
+                "size": "3342238"
+              },
+              {
+                "name": "Sesion_03_Complejidad_III.pdf",
+                "type": "file",
+                "id": "19EohUhREc0r7Z5Dw5VMp7zLlLk6dPfI0",
+                "mimeType": "application/pdf",
+                "size": "1624444"
+              },
+              {
+                "name": "Sesion_04_Análisis_de_algoritmos_recursivos.pdf",
+                "type": "file",
+                "id": "1fKJ4Ky9IIVF23wLf7ttNuli5mjDu-AoT",
+                "mimeType": "application/pdf",
+                "size": "852457"
+              },
+              {
+                "name": "Sesion_05_Grafo.pdf",
+                "type": "file",
+                "id": "1hNp-SrEubpUlJQGmIWHOEieYqIK3oI3j",
+                "mimeType": "application/pdf",
+                "size": "2725727"
+              },
+              {
+                "name": "Sesion_06_DFS.pdf",
+                "type": "file",
+                "id": "1kIMxc8GQExNmIQhvir53eYg4U9G9WWWJ",
+                "mimeType": "application/pdf",
+                "size": "3199770"
+              },
+              {
+                "name": "Sesion_07_BFS.pdf",
+                "type": "file",
+                "id": "1uXkCY073n65sM1qn-xtxRiODntFXiyMX",
+                "mimeType": "application/pdf",
+                "size": "1139417"
+              },
+              {
+                "name": "Sesion_08_Algoritmo_de_Boruvka.pdf",
+                "type": "file",
+                "id": "1Y_Tj3lSayxXtiqBWOwQqgfZyBERAZEEy",
+                "mimeType": "application/pdf",
+                "size": "670254"
+              },
+              {
+                "name": "Sesion_09_Algoritmo_de_Prim_y_Kruskal.pdf",
+                "type": "file",
+                "id": "1yjZXOoi8D1MTGETi4tRSuiwJOlXOOYI9",
+                "mimeType": "application/pdf",
+                "size": "634903"
+              },
+              {
+                "name": "Sesion_10_AlgoritmoDijkstra.pdf",
+                "type": "file",
+                "id": "1SspX__anyfXFobjbV2cICikiSKaZ6naE",
+                "mimeType": "application/pdf",
+                "size": "1070962"
+              },
+              {
+                "name": "Sesion_11_Algoritmo_de_Floyd-Warshall.pdf",
+                "type": "file",
+                "id": "17pSjX92QNtYANh2d13Pm9nbL1gzs3HJ5",
+                "mimeType": "application/pdf",
+                "size": "749410"
+              },
+              {
+                "name": "Sesion_12_Algoritmo_de_Bellman-Ford.pdf",
+                "type": "file",
+                "id": "1BQe_ctLNWrEsVxQ52jFxPnyLfaHacvuy",
+                "mimeType": "application/pdf",
+                "size": "844657"
+              },
+              {
+                "name": "Sesion_13_Tecnicas_de_Programación.pdf",
+                "type": "file",
+                "id": "11NIL7aEfhERfyfQodv0Xea7cwQbO63ZL",
+                "mimeType": "application/pdf",
+                "size": "2086639"
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1lprlVV6ybgjV5VX3v8uptaJ3hwL74maF",
+            "children": [
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1rtrLz-jFpaxEDE4DxMkPl4m8kQCPN7QO",
+                "children": [
+                  {
+                    "name": "CC371-EF-2022-1.pdf",
+                    "type": "file",
+                    "id": "1WR6Pi_iA4Uif5508pwhRNwKeNBcMqlkG",
+                    "mimeType": "application/pdf",
+                    "size": "81451"
+                  },
+                  {
+                    "name": "CC371-EP-2022-1.pdf",
+                    "type": "file",
+                    "id": "1rPXL-cGgit25B2KKETVtqauLlza_N09M",
+                    "mimeType": "application/pdf",
+                    "size": "56141"
+                  },
+                  {
+                    "name": "CC371-PC1-2022-1.pdf",
+                    "type": "file",
+                    "id": "1u4CvXGES0T_E_YTrBj4hgyQ-IoNKONpb",
+                    "mimeType": "application/pdf",
+                    "size": "130884"
+                  },
+                  {
+                    "name": "CC371-PC2-2022-1.pdf",
+                    "type": "file",
+                    "id": "170-iU78fsKk16CpxzjQZPoZuy8geJnoD",
+                    "mimeType": "application/pdf",
+                    "size": "82298"
+                  },
+                  {
+                    "name": "CC371-PC5-2022-1.pdf",
+                    "type": "file",
+                    "id": "1GOCdT7_72yz2YQpyZZ4z16iFi-EXY-Q1",
+                    "mimeType": "application/pdf",
+                    "size": "250687"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1UDhdAdExYPT88NgFeVDUKRYeMhBMqj8c",
+                "children": [
+                  {
+                    "name": "Parcial.pdf",
+                    "type": "file",
+                    "id": "1LO2yhiEkr7yTLoNvzBrXjwoDwfdq_DPL",
+                    "mimeType": "application/pdf",
+                    "size": "79046"
+                  },
+                  {
+                    "name": "pc1.pdf",
+                    "type": "file",
+                    "id": "1m0yMbtQifqEjoST94eE0uABcYNbcVE3v",
+                    "mimeType": "application/pdf",
+                    "size": "36458"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1gGVvUk7p4_Mopwq_i3ncQR2fVIKlAl3y",
+                "children": [
+                  {
+                    "name": "Prueba_de_entrada.pdf",
+                    "type": "file",
+                    "id": "1x2M1bM4bfqul6ReNail_8Yy_RHGeEuZ2",
+                    "mimeType": "application/pdf",
+                    "size": "68300"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2025-II",
+                "type": "folder",
+                "id": "1wHsWzAwDe4iJ0XgPR4xSWGdxEp_PoB2R",
+                "children": [
+                  {
+                    "name": "CC371_EXAMEN_FINAL_252_OSORIO.pdf",
+                    "type": "file",
+                    "id": "1VIOIZO-A1gPdZP8MZYgBykvcmYUS1i0v",
+                    "mimeType": "application/pdf",
+                    "size": "79208"
+                  },
+                  {
+                    "name": "CC371_EXAMEN_PARCIAL_252_OSORIO.pdf",
+                    "type": "file",
+                    "id": "10ruawmAykhnUK85VpG0yX0AIovOLYSLt",
+                    "mimeType": "application/pdf",
+                    "size": "95356"
+                  },
+                  {
+                    "name": "CC371_EXAMEN_SUSTITUTORIO_252_OSORIO.pdf",
+                    "type": "file",
+                    "id": "1SahyraA-W7Jq8CxUEK5ed_QftVPAXpjv",
+                    "mimeType": "application/pdf",
+                    "size": "62459"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1GjFyGYZGQmmghH2QPcrJm1j4mWRHvvvP",
+            "children": [
+              {
+                "name": "Algoritmos,_Teoría_y_Práctica_-_T._H._Cormen,_C._E._Leiserson,_R._L._Rivest,_C._Stein,_Editora_Campus,_2001.pdf",
+                "type": "file",
+                "id": "1DUPVM9p1sfY3FJoERiPcT4zFUTTr1FKk",
+                "mimeType": "application/pdf",
+                "size": "5795386"
+              },
+              {
+                "name": "R.C.T._Lee._Introducción_al_análisis_y_diseño_de_algoritmos,_2007.pdf",
+                "type": "file",
+                "id": "1yqLcMIdFr0oh0ZiyV2zuQdZc0Px7b_xn",
+                "mimeType": "application/pdf",
+                "size": "15940289"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "1GrPhz8z2kV5NN_q-f_EXDED6CEZeUaYu",
+            "children": [
+              {
+                "name": "CC301_Análisis_y_diseño_de_algoritmos.pdf",
+                "type": "file",
+                "id": "1xuFyIACawbPPtd0ztvMI8tie9yt1e9m1",
+                "mimeType": "application/pdf",
+                "size": "141433"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 27
+      }
+    ],
+    "total_files": 27
+  }
+}

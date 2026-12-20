@@ -31,7 +31,7 @@ export default function App() {
 
   const { data: faculties = [] } = useFaculties()
   const { data: materials = [] } = useMaterials({ faculty: selectedFaculty })
-  const { totalCourses: driveTotalCourses = 0, totalFiles: driveTotalFiles = 0 } = useDriveCourses()
+  const { totalCourses: driveTotalCourses = 0, totalFiles: driveTotalFiles = 0 } = useDriveCourses(selectedFaculty)
 
   // Listener para sincronización con los botones de Navegación del Navegador (Atrás/Adelante)
   useEffect(() => {

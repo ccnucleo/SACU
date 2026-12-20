@@ -1,0 +1,1383 @@
+{
+  "course_id": "CC842",
+  "course_name": "Minería_de_Datos",
+  "id": "1vD8XEkscKphpjKN_E3HOiIqoDS7pc_T-",
+  "scanned_at": "2026-12-19T23:54:47.702339+00:00",
+  "tree": {
+    "name": "Minería_de_Datos",
+    "type": "folder",
+    "id": "1vD8XEkscKphpjKN_E3HOiIqoDS7pc_T-",
+    "children": [
+      {
+        "name": "CC842_Minería_de_Datos",
+        "type": "folder",
+        "id": "11kIOyP3ArLZpY_4jG0RJEsh3hIvyBH3y",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "12H9l4Zsruty_8Viwup0Q0SXXko-7mTzv",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1NSu6JIO-tlO1lpU29UgpaOZnCp68aR0F",
+            "children": [
+              {
+                "name": "2022-1",
+                "type": "folder",
+                "id": "1CZLzZlOLLNNRLxlDZM0eWwEJRuBx6yey",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1w4g0NupPscv8NwUWdfA74S6_svqHnWfE",
+                    "children": [
+                      {
+                        "name": "Cereals.csv",
+                        "type": "file",
+                        "id": "1MaAOUkQVAmbNix-WTImlRjd7bmiVFHoS",
+                        "mimeType": "text/csv",
+                        "size": "5057"
+                      },
+                      {
+                        "name": "cod_kMeans.txt",
+                        "type": "file",
+                        "id": "1UPV3KRIr4p3kIr60gdc02FzNcEBwiTJR",
+                        "mimeType": "text/plain",
+                        "size": "3093"
+                      },
+                      {
+                        "name": "cod_logisticRegression_.txt",
+                        "type": "file",
+                        "id": "16b0husmMT7B-iswZmGB13oDHT5RzS2k_",
+                        "mimeType": "text/plain",
+                        "size": "1914"
+                      },
+                      {
+                        "name": "cod_TimeSeries_.txt",
+                        "type": "file",
+                        "id": "18-Uj3aBSvW4QqOHvFi8dTWxNL2N5JyJ1",
+                        "mimeType": "text/plain",
+                        "size": "5700"
+                      },
+                      {
+                        "name": "examenFinal_CC442_.pdf",
+                        "type": "file",
+                        "id": "1o9Nd7rCT1Jg2LLPBaTMFrYIdaYXyycE3",
+                        "mimeType": "application/pdf",
+                        "size": "161868"
+                      },
+                      {
+                        "name": "poluicao.xls",
+                        "type": "file",
+                        "id": "1ZScp55dzv6KWBStiTgZXbWjawnKgz4_h",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "89088"
+                      },
+                      {
+                        "name": "spambase.csv",
+                        "type": "file",
+                        "id": "1LvFwt3CSrUCJmePMAW-EvVyIbJ7x0oGS",
+                        "mimeType": "text/csv",
+                        "size": "703288"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1-ctUwSZLAVjJiWlSm0-V68n22FScthek",
+                    "children": [
+                      {
+                        "name": "cod_12.txt",
+                        "type": "file",
+                        "id": "1uJfqY2gpY8mLZz4d4NEQLPfJc5MFRh1Y",
+                        "mimeType": "text/plain",
+                        "size": "872"
+                      },
+                      {
+                        "name": "cod_4.txt",
+                        "type": "file",
+                        "id": "1uhY6RaQM9FO-rmylrkB8z58mrqzonYOE",
+                        "mimeType": "text/plain",
+                        "size": "6524"
+                      },
+                      {
+                        "name": "code_5.txt",
+                        "type": "file",
+                        "id": "1Lr5A6OgoYHHf07Yiqw8zqhk_33VoTV7J",
+                        "mimeType": "text/plain",
+                        "size": "4224"
+                      },
+                      {
+                        "name": "examenParcial_CC442.pdf",
+                        "type": "file",
+                        "id": "1Ohrq6e8eyZMJdtjhAi1LBq1seZTxZXZm",
+                        "mimeType": "application/pdf",
+                        "size": "148187"
+                      },
+                      {
+                        "name": "SystemAdministrators.csv",
+                        "type": "file",
+                        "id": "1QapfaKK1NOD6ZNZyfSIbwNnjfbt33eOS",
+                        "mimeType": "text/csv",
+                        "size": "797"
+                      },
+                      {
+                        "name": "ToyotaCorolla.csv",
+                        "type": "file",
+                        "id": "1JGq25BY8lcSBiejWjMxXuVQxlZXLr4_f",
+                        "mimeType": "text/csv",
+                        "size": "228221"
+                      },
+                      {
+                        "name": "Wine.csv",
+                        "type": "file",
+                        "id": "1zkIrrOxPwHPr5VkIoHYPOXCL9Bc113KH",
+                        "mimeType": "text/csv",
+                        "size": "11460"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1Yk_NGdJfdCCHpz9plqB6AktlIhr7DHWA",
+                    "children": [
+                      {
+                        "name": "1era_Practica_Calificada_CC442.pdf",
+                        "type": "file",
+                        "id": "1KVjzCQa2Fsmoj6KEc98cpAMBsneABFjM",
+                        "mimeType": "application/pdf",
+                        "size": "165875"
+                      },
+                      {
+                        "name": "Universities.csv",
+                        "type": "file",
+                        "id": "1xhHQK7HUeBtuyy4V0Bo07ho-Z-bMUu4E",
+                        "mimeType": "text/csv",
+                        "size": "127017"
+                      },
+                      {
+                        "name": "Wine.csv",
+                        "type": "file",
+                        "id": "12-g21MmU97NW69gHD1rMPFlzDTpM0tiV",
+                        "mimeType": "text/csv",
+                        "size": "11460"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "12eEXJQ7Dp6zzFjWUxi5cMXy5YsuH7cZ6",
+                    "children": [
+                      {
+                        "name": "2da_Practica_Calificada_CC442.pdf",
+                        "type": "file",
+                        "id": "1gQp_3ekcODrxe3TGT7saxFz2HFGHWdtJ",
+                        "mimeType": "application/pdf",
+                        "size": "184167"
+                      },
+                      {
+                        "name": "BostonHousing.csv",
+                        "type": "file",
+                        "id": "1vRLDREYJFnEUp3T9IGuBs1fl5YGkEIIf",
+                        "mimeType": "text/csv",
+                        "size": "32881"
+                      },
+                      {
+                        "name": "code_cap_5.txt",
+                        "type": "file",
+                        "id": "1EZGXHZECDqHcyA1eWgj68c7TQbMDKi_X",
+                        "mimeType": "text/plain",
+                        "size": "4224"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC3",
+                    "type": "folder",
+                    "id": "1XYuirbHcOQp1VwgwxGHgCF8770WC80ZE",
+                    "children": [
+                      {
+                        "name": "3era_Practica_Calificada_CC442.pdf",
+                        "type": "file",
+                        "id": "1XCrCAIW5A1eTRdfw6aE7vKirvUYVXKzN",
+                        "mimeType": "application/pdf",
+                        "size": "146939"
+                      },
+                      {
+                        "name": "banks.csv",
+                        "type": "file",
+                        "id": "1T_vTtKk_IluYzI--3YEJM3zNzLOhdMLN",
+                        "mimeType": "text/csv",
+                        "size": "461"
+                      },
+                      {
+                        "name": "cod_12_.txt",
+                        "type": "file",
+                        "id": "1V1Ll6LVxFOkDqRTc7ixV16fH1ZGSsyio",
+                        "mimeType": "text/plain",
+                        "size": "872"
+                      },
+                      {
+                        "name": "cod_10.txt",
+                        "type": "file",
+                        "id": "1ip3BNYFy05DBDUQdfSzmxIjhQnnfzZ1V",
+                        "mimeType": "text/plain",
+                        "size": "1914"
+                      },
+                      {
+                        "name": "FlightDelays.csv",
+                        "type": "file",
+                        "id": "1_Z3CZqRqimyEsiwOFi24ojqFuy8QRvZ9",
+                        "mimeType": "text/csv",
+                        "size": "135980"
+                      },
+                      {
+                        "name": "SystemAdministrators.csv",
+                        "type": "file",
+                        "id": "1OE0LjtAr3lwDb3zPCBZzCwrgLA5_Pg1-",
+                        "mimeType": "text/csv",
+                        "size": "797"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "1erqcrwQGdOnncmrNWxtAQ8F3NVyXeNUQ",
+                    "children": [
+                      {
+                        "name": "4ta_PracticaCalificada_CC442.pdf",
+                        "type": "file",
+                        "id": "1UJY_tfNSjFQ9cDU09GA8dB_8xrSPYF9R",
+                        "mimeType": "application/pdf",
+                        "size": "174556"
+                      },
+                      {
+                        "name": "Cereals.csv",
+                        "type": "file",
+                        "id": "1Lf1xpzlY82_aAlDEqDFQdkV5SJBPPGSB",
+                        "mimeType": "text/csv",
+                        "size": "5057"
+                      },
+                      {
+                        "name": "code_8_naiveBayes.txt",
+                        "type": "file",
+                        "id": "1y8EQcrGw6hpbBzALmjp7nqXEyCDt_oEO",
+                        "mimeType": "text/plain",
+                        "size": "2459"
+                      },
+                      {
+                        "name": "code15_k-means.txt",
+                        "type": "file",
+                        "id": "1RkzYg-lkXiLZgc0RII0MXEQx08tC-Ace",
+                        "mimeType": "text/plain",
+                        "size": "2691"
+                      },
+                      {
+                        "name": "UniversalBank.csv",
+                        "type": "file",
+                        "id": "1GmUt_xkD9POyTvGOZ18MgU5zvdhefnmU",
+                        "mimeType": "text/csv",
+                        "size": "211884"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC5",
+                    "type": "folder",
+                    "id": "12m7NqNmOJ6hBRNEgFkWJVdvp0je_ashg",
+                    "children": [
+                      {
+                        "name": "5taCalificada_CC442.pdf",
+                        "type": "file",
+                        "id": "1wh-fvGGYtj8Jruo_JOF9E5JVelsGJhg7",
+                        "mimeType": "application/pdf",
+                        "size": "130800"
+                      },
+                      {
+                        "name": "poluicao.xls",
+                        "type": "file",
+                        "id": "1GUbT3c0XVcLSMVkFXaZTZxvmdSGTyWMu",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "89088"
+                      },
+                      {
+                        "name": "script.txt",
+                        "type": "file",
+                        "id": "11nmweHPc1Em8804LtuxjF5i94TBVR3Cl",
+                        "mimeType": "text/plain",
+                        "size": "5700"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 34
+              },
+              {
+                "name": "2022-2",
+                "type": "folder",
+                "id": "1HaPCyPwOcIh6P9DHLaAssanm4MHz1_ge",
+                "children": [
+                  {
+                    "name": "CC442-EF-2022-2.pdf",
+                    "type": "file",
+                    "id": "1wReTNQRf0xn2iPF25AvRRb18IA2FJM-X",
+                    "mimeType": "application/pdf",
+                    "size": "161868"
+                  },
+                  {
+                    "name": "CC442-EP-2022-2.pdf",
+                    "type": "file",
+                    "id": "1b-amTDxziQkxjFPC2XTkZ279Sz84ppXY",
+                    "mimeType": "application/pdf",
+                    "size": "148187"
+                  },
+                  {
+                    "name": "CC442-PC1-2022-2.pdf",
+                    "type": "file",
+                    "id": "1ALket2L3fUKbgFJkd5satlBC9ZtL57Jc",
+                    "mimeType": "application/pdf",
+                    "size": "165875"
+                  },
+                  {
+                    "name": "CC442-PC2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1uQKVG0w-0MPxZ9Oo1q7RU7gOKMn3fmVI",
+                    "mimeType": "application/pdf",
+                    "size": "184167"
+                  },
+                  {
+                    "name": "CC442-PC3-2022-2.pdf",
+                    "type": "file",
+                    "id": "1zH6eHpJ84hwDSeTCtFch0GaaMNu39Mfb",
+                    "mimeType": "application/pdf",
+                    "size": "146939"
+                  },
+                  {
+                    "name": "CC442-PC4-2022-2.pdf",
+                    "type": "file",
+                    "id": "1KNIMDJMjKHGVgZIMsj41S6ElSAkRD1Od",
+                    "mimeType": "application/pdf",
+                    "size": "174556"
+                  },
+                  {
+                    "name": "CC442-PC5-2022-2.pdf",
+                    "type": "file",
+                    "id": "10O-JePr4DEHgKA0NFeeARMZ9QEnf73t-",
+                    "mimeType": "application/pdf",
+                    "size": "130800"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1NI4gLONWiYKcLY15kuMHjbU7gBemwBVg",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1OfUIBKzBc6G9z3BNwcdYxMC9mnmmM75V",
+                "children": [
+                  {
+                    "name": "Final.zip",
+                    "type": "file",
+                    "id": "1-ItiBDY0uH4Nf2zYcHjrMYYi1Ojpuj-5",
+                    "mimeType": "application/zip",
+                    "size": "282363"
+                  },
+                  {
+                    "name": "Parcial.zip",
+                    "type": "file",
+                    "id": "1KxxMMutvJGVFJj9Q_VPigysjw_BG4Y7I",
+                    "mimeType": "application/zip",
+                    "size": "475262"
+                  },
+                  {
+                    "name": "PC_01.zip",
+                    "type": "file",
+                    "id": "1KlMsLGeBR-qcDJeA7i90uLEVyXeS8-Jp",
+                    "mimeType": "application/zip",
+                    "size": "323907"
+                  },
+                  {
+                    "name": "PC_02.zip",
+                    "type": "file",
+                    "id": "1NLQJjybl_qF9jKhZZTSKauTXRhijNB13",
+                    "mimeType": "application/zip",
+                    "size": "163641"
+                  },
+                  {
+                    "name": "PC_03.zip",
+                    "type": "file",
+                    "id": "1Xy9iMZyp-1etpQIj-DxI-JA7ZENqZEQW",
+                    "mimeType": "application/zip",
+                    "size": "190559"
+                  },
+                  {
+                    "name": "PC_04.zip",
+                    "type": "file",
+                    "id": "1r1eY0d-oxAn6RhV_2wPxzs9dMBdZyPon",
+                    "mimeType": "application/zip",
+                    "size": "179676"
+                  },
+                  {
+                    "name": "PC_05.zip",
+                    "type": "file",
+                    "id": "1lScFKJrQgf1K5XMAI6AF7NnGUj4bT6nN",
+                    "mimeType": "application/zip",
+                    "size": "209585"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 48
+          },
+          {
+            "name": "Libro",
+            "type": "folder",
+            "id": "15FnS14ysCKlMzqF_DB2mxDlfbpuGSQKJ",
+            "children": [
+              {
+                "name": "Data-Mining-for-Business-Analytics-Concepts_-Techniques-and-Applications-in-Python-_-etc._-_z-lib_(1).pdf",
+                "type": "file",
+                "id": "1OetoPNlUamAXnVI2k69upeYTd10u2-ha",
+                "mimeType": "application/pdf",
+                "size": "13387246"
+              },
+              {
+                "name": "dmba-datasets",
+                "type": "folder",
+                "id": "12fOjLQWpLDXj0U1ST7-GeItJEivioBSn",
+                "children": [
+                  {
+                    "name": "_MACOSX",
+                    "type": "folder",
+                    "id": "1DBCnm0AfeaBU268Om-KtoIBPWuZVqMp8",
+                    "children": [
+                      {
+                        "name": "._dmba",
+                        "type": "file",
+                        "id": "1K67_mWHaSEzlgjA4Pw6xAkJ4ZVJ2GI5c",
+                        "mimeType": "application/octet-stream",
+                        "size": "312"
+                      },
+                      {
+                        "name": "dmba",
+                        "type": "folder",
+                        "id": "1JGerUbkWcBMtLqoxcR0hPPg-jAlQGOUJ",
+                        "children": [
+                          {
+                            "name": "._accidents.csv",
+                            "type": "file",
+                            "id": "14NmjRxn73k1hP--5ayfrADAVyRdNPU-H",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._accidentsFull.csv",
+                            "type": "file",
+                            "id": "1HBBA1rTwyddR7zB1Hpdd8V5BxyQXbdFC",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._accidentsnn.csv",
+                            "type": "file",
+                            "id": "1Jj00F81oS9WPPEUXP1l1nH73sQJMVWzT",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Amtrak.csv",
+                            "type": "file",
+                            "id": "1FCk17AJivG2mObbJUnMHxWnNicEct9O5",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._ApplianceShipments.csv",
+                            "type": "file",
+                            "id": "1aoSdxrA8PsoPOMmmZr9Iy_sNNFlXU8V-",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._AustralianWines.csv",
+                            "type": "file",
+                            "id": "1B5wI-dYeLjpOw3T79itkZ8Km9fn0LVUj",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._AutoAndElectronics.zip",
+                            "type": "file",
+                            "id": "1CnhhcOizhaaiyc2Mkb_XkhzQ4QUEdtKp",
+                            "mimeType": "application/zip",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Bankruptcy.csv",
+                            "type": "file",
+                            "id": "1nJLNrHSKe8HM8wIw68_Aa1u22GH-7ES4",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._banks.csv",
+                            "type": "file",
+                            "id": "1vWmIjFRXy7sJRGzmWOvRTLYphZFwmI6u",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._BareggTunnel.csv",
+                            "type": "file",
+                            "id": "1OBqeadtijdRYYVNQquzuyIv9wGC4YhCQ",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._BathSoapHousehold.csv",
+                            "type": "file",
+                            "id": "1f6BhfgDxoG4HQ0zrNP1mwOVLM98svaJp",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._bicup2006.csv",
+                            "type": "file",
+                            "id": "1HcbKT5QQTd961Rc2i4bmnFzAJQFAfVKv",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._BostonHousing.csv",
+                            "type": "file",
+                            "id": "1NB0Ewv6Al_zjQGv7IeaWC4XNHF15Urz6",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._CanadianWorkHours.csv",
+                            "type": "file",
+                            "id": "14NXx8e6AQZH5S0C6W1OShRcaFQL9BE4n",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._CatalogCrossSell.csv",
+                            "type": "file",
+                            "id": "1mbGsZuLpdRpp4tO3RWYFE-0yII2HTaxx",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Cereals.csv",
+                            "type": "file",
+                            "id": "19DVcPBFxlcgZ9dv1SDX97kW2s4Q0HrOx",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._CharlesBookClub.csv",
+                            "type": "file",
+                            "id": "1OdWSYKPSwCynEIsCu7Sl6B1zm39rAQhx",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Cosmetics.csv",
+                            "type": "file",
+                            "id": "1yWyWuhLoT2nwDDp-OjEDEqewVQ1l4zJg",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._DepartmentStoreSales.csv",
+                            "type": "file",
+                            "id": "1JihsDK3PEGNhaTWL-q9FcrJlfbF2bFOQ",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._drug.csv",
+                            "type": "file",
+                            "id": "19vhemBkSiEbgBbg7aBCiKuV3jrFmBArR",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._EastWestAirlinesCluster.csv",
+                            "type": "file",
+                            "id": "1L6jyZE4wtbEYuees7xqFMiIpA6lM-oR9",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._EastWestAirlinesNN.csv",
+                            "type": "file",
+                            "id": "1hqVmNr3LLWOzae_A6oa2Bp0mGz865W9F",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._eBayAuctions.csv",
+                            "type": "file",
+                            "id": "1LDN9z3MB84lpOV1Zn02MSfAp5nl-xtkF",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._eBayNetwork.csv",
+                            "type": "file",
+                            "id": "1Uo9x2f2xWPy6z7zZS-iyl-aI7CPUBU7C",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._EbayTreemap.csv",
+                            "type": "file",
+                            "id": "1o3fAFYvMl4IPEh3GiXf9vhe4VJJD9lhI",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Faceplate.csv",
+                            "type": "file",
+                            "id": "1e0wA507vxpcqhAaF5f4awrQsIKujp1Xa",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._FlightDelays.csv",
+                            "type": "file",
+                            "id": "1c3-s0DVHOeCMNxxAJnADojwYqbl6FjxB",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Fundraising.csv",
+                            "type": "file",
+                            "id": "1-4FxDouzUQa9QgQ6POydJyxjN0dHbnHH",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._FutureFundraising.csv",
+                            "type": "file",
+                            "id": "1v5suLCHywJ0FNmVEsf7Ql6CZNR-5L7Oh",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._gdp.csv",
+                            "type": "file",
+                            "id": "196aZYCwT6iB_KtAT9LnnCwi1j6ksJb9p",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._GermanCredit.csv",
+                            "type": "file",
+                            "id": "1VFQ0jgTHFXaXy9Qi7lfsKdIVev-9X4CX",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Hair-Care-Product.csv",
+                            "type": "file",
+                            "id": "1qGhI1tyJJWwd92SfmVZNeACNkMyvv1F7",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._LaptopSales.csv",
+                            "type": "file",
+                            "id": "15r-8T0H29MYteMB8vxMYfodf2XE6WH8s",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._LaptopSalesJanuary2008.csv",
+                            "type": "file",
+                            "id": "16P6tiX4A2Q1ape6ly7wf9VGT8mvtl6BJ",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._liftExample.csv",
+                            "type": "file",
+                            "id": "1KY2Xio5yYO6kiFecyWe_WRduozhTgTmT",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._NaturalGasSales.csv",
+                            "type": "file",
+                            "id": "1SUPn6Ss6HSfHlGNnpsRxsOdpj78IgDH_",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._NYPD_Motor_Vehicle_Collisions_1000.csv",
+                            "type": "file",
+                            "id": "1L1lgkFO41OAZaEtWZsQzX7qE2KOVYLhS",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._ownerExample.csv",
+                            "type": "file",
+                            "id": "19f_-1CI6s147CaRJvZfzPiWsnDJwsGsw",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._RidingMowers.csv",
+                            "type": "file",
+                            "id": "1SmgEbxAK4g664_rRGPxX3oyN30qLR_cu",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._SC-US-students-GPS-data-2016.csv",
+                            "type": "file",
+                            "id": "1m2TIxkXuYdNDxG7ZLVvoxB-mDBSa3I2y",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Sept11Travel.csv",
+                            "type": "file",
+                            "id": "1DQc3Bq9L12FCguOnlKJkfbImNvKxVPv8",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._ShampooSales.csv",
+                            "type": "file",
+                            "id": "1C2zpg6xHD0jrfhsoo3sYX7Vo92eqLH5T",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._SouvenirSales.csv",
+                            "type": "file",
+                            "id": "15s4qJn7KjJv57EVJXWPljrCVWnd9LYuA",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._SP500.csv",
+                            "type": "file",
+                            "id": "1RYHM4-zsNHsQgbENUovtXbNU3WWhRABk",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Spambase.csv",
+                            "type": "file",
+                            "id": "1cgn_t8MaWldg458U8btYBYBZOjaLocMf",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._SystemAdministrators.csv",
+                            "type": "file",
+                            "id": "13SNc5hvc1IXrs-l_9zbPd_UCnI4TNeL1",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Tayko.csv",
+                            "type": "file",
+                            "id": "1Vrj_W781LLSQ7OF1aXJ10efPib4ALebA",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._TinyData.csv",
+                            "type": "file",
+                            "id": "1V5mjQ07hMxekzT8fM_FJEr4iqRNl5l7j",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._ToyotaCorolla.csv",
+                            "type": "file",
+                            "id": "1rJ_3l4ftir9paLiDcAQeVjSl6i2a4nij",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._ToysRUsRevenues.csv",
+                            "type": "file",
+                            "id": "1dCjmCNRBkuMLCJtH3u87_g0MhhfMWWgl",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._UniversalBank.csv",
+                            "type": "file",
+                            "id": "1Bi-0H2YfKpplD6M6dWN0yG1BXyph20tn",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Universities.csv",
+                            "type": "file",
+                            "id": "1cFwb8K7DtKt7PSu7eCElU80BpGPTT1V9",
+                            "mimeType": "text/csv",
+                            "size": "312"
+                          },
+                          {
+                            "name": "._Utilities.csv",
+                            "type": "file",
+                            "id": "1Qttr4E8lYtPt3fCSLEENim2y4adWVF8q",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Veerhoven.csv",
+                            "type": "file",
+                            "id": "1RhMlcML8TipF9bG33YnsjQGGOUCj3moo",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Voter-Persuasion.csv",
+                            "type": "file",
+                            "id": "1MNlSCEvWk21t-HHad0xYVjWOCJUJXOFG",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._WalMartStock.csv",
+                            "type": "file",
+                            "id": "1pErnK6yMgs1S-6k-N_7LV9v1_Y19KOBh",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._WestRoxbury.csv",
+                            "type": "file",
+                            "id": "1UjA8ezxFTthNJQ-1yqVbznAl6v9ZOYe1",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          },
+                          {
+                            "name": "._Wine.csv",
+                            "type": "file",
+                            "id": "1YiRiZdIJWrIWWv2k0iR6rxG7d5dBkyTw",
+                            "mimeType": "text/csv",
+                            "size": "212"
+                          }
+                        ],
+                        "total_files": 58
+                      }
+                    ],
+                    "total_files": 59
+                  },
+                  {
+                    "name": "dmba",
+                    "type": "folder",
+                    "id": "1MSS0FcRJWRsjSh2gxNqaTX0S52C0FvUU",
+                    "children": [
+                      {
+                        "name": "accidents.csv",
+                        "type": "file",
+                        "id": "17bbc1hiwTP5sXMQjIvFALqy41OABj8sP",
+                        "mimeType": "text/csv",
+                        "size": "19287"
+                      },
+                      {
+                        "name": "accidentsFull.csv",
+                        "type": "file",
+                        "id": "1sJxlg-YmiSq9KC4zJneK0JUZEHKZ0l-c",
+                        "mimeType": "text/csv",
+                        "size": "2067217"
+                      },
+                      {
+                        "name": "accidentsnn.csv",
+                        "type": "file",
+                        "id": "1dACTIbAgVXwBFMnlk-TRUPWDZKdSDUXB",
+                        "mimeType": "text/csv",
+                        "size": "11038"
+                      },
+                      {
+                        "name": "Airfares.csv",
+                        "type": "file",
+                        "id": "1SPaAlqbn7UhVnD0GkslkL3ZdUx8IM7Pe",
+                        "mimeType": "text/csv",
+                        "size": "87183"
+                      },
+                      {
+                        "name": "Amtrak.csv",
+                        "type": "file",
+                        "id": "1T_GaAxbgGXkwoQ01tuj-b850HpH8lU6I",
+                        "mimeType": "text/csv",
+                        "size": "3338"
+                      },
+                      {
+                        "name": "ApplianceShipments.csv",
+                        "type": "file",
+                        "id": "1OYfSHGuNIUlxdqVwkrWhE1BQwyqlYsla",
+                        "mimeType": "text/csv",
+                        "size": "299"
+                      },
+                      {
+                        "name": "AustralianWines.csv",
+                        "type": "file",
+                        "id": "11UFYccXinJuIRXl5XIMuvppdSc8nBxbU",
+                        "mimeType": "text/csv",
+                        "size": "7199"
+                      },
+                      {
+                        "name": "AutoAndElectronics.zip",
+                        "type": "file",
+                        "id": "1fM-kCRvpLK8Z9I3ntZtynPhuO_sWGKjA",
+                        "mimeType": "application/zip",
+                        "size": "2207036"
+                      },
+                      {
+                        "name": "Bankruptcy.csv",
+                        "type": "file",
+                        "id": "1S9QB8tHcPlY4eMpIAuxO-s8MoIGAeoqe",
+                        "mimeType": "text/csv",
+                        "size": "17106"
+                      },
+                      {
+                        "name": "banks.csv",
+                        "type": "file",
+                        "id": "1V4_wFkiIMynowRkhTpnOlXTx2aw7kffH",
+                        "mimeType": "text/csv",
+                        "size": "461"
+                      },
+                      {
+                        "name": "BareggTunnel.csv",
+                        "type": "file",
+                        "id": "1t5LObhvlv4kyB8J-e87U6GTNAdR2Dhgk",
+                        "mimeType": "text/csv",
+                        "size": "14763"
+                      },
+                      {
+                        "name": "BathSoapHousehold.csv",
+                        "type": "file",
+                        "id": "1VHQUmjaJlrB9weJVj-neGEIdxvaE9TcJ",
+                        "mimeType": "text/csv",
+                        "size": "145993"
+                      },
+                      {
+                        "name": "bicup2006.csv",
+                        "type": "file",
+                        "id": "1ZDdnDvHsiY1E2Cu7hElMPj2tZITfefqx",
+                        "mimeType": "text/csv",
+                        "size": "27023"
+                      },
+                      {
+                        "name": "BostonHousing.csv",
+                        "type": "file",
+                        "id": "1rkpoVL65ZbEdRjnTbGTpAFXNlA-yMC_I",
+                        "mimeType": "text/csv",
+                        "size": "32881"
+                      },
+                      {
+                        "name": "CanadianWorkHours.csv",
+                        "type": "file",
+                        "id": "1rk6Ab7wOzzdiqdXkzysDr17sKTkooekq",
+                        "mimeType": "text/csv",
+                        "size": "391"
+                      },
+                      {
+                        "name": "CatalogCrossSell.csv",
+                        "type": "file",
+                        "id": "1BcX08cMqepVMNs6s7nTX8dKmWwlclMEu",
+                        "mimeType": "text/csv",
+                        "size": "143447"
+                      },
+                      {
+                        "name": "Cereals.csv",
+                        "type": "file",
+                        "id": "10XpDpHF-xI_EBcYM575yEXMhVYelLU36",
+                        "mimeType": "text/csv",
+                        "size": "5057"
+                      },
+                      {
+                        "name": "CharlesBookClub.csv",
+                        "type": "file",
+                        "id": "1WFNL3e1yfHEDmLVJ2PLWlgT84IfZfPFX",
+                        "mimeType": "text/csv",
+                        "size": "235900"
+                      },
+                      {
+                        "name": "Cosmetics.csv",
+                        "type": "file",
+                        "id": "1zgygwJy0pCvCMGu6nrOazunsNA6C0Nz0",
+                        "mimeType": "text/csv",
+                        "size": "33034"
+                      },
+                      {
+                        "name": "courserating.csv",
+                        "type": "file",
+                        "id": "17Tql8Fm-RM1dFBXo1Qfz4RjSsB-VxJpA",
+                        "mimeType": "text/csv",
+                        "size": "292"
+                      },
+                      {
+                        "name": "Coursetopics.csv",
+                        "type": "file",
+                        "id": "1OTSyC5HAaOzS4HzFRuQX_Lwc2F517WxE",
+                        "mimeType": "text/csv",
+                        "size": "6266"
+                      },
+                      {
+                        "name": "DepartmentStoreSales.csv",
+                        "type": "file",
+                        "id": "1kRRiHTzciirzPuiIRfoZvFV7IktXIHBi",
+                        "mimeType": "text/csv",
+                        "size": "247"
+                      },
+                      {
+                        "name": "drug.csv",
+                        "type": "file",
+                        "id": "195ae2osLJveQ6hnpGO4cAe6YwvtcJha_",
+                        "mimeType": "text/csv",
+                        "size": "4555"
+                      },
+                      {
+                        "name": "EastWestAirlinesCluster.csv",
+                        "type": "file",
+                        "id": "1BEMKXDAvyfQfQYoWgJBk8X5BTnBwlQvm",
+                        "mimeType": "text/csv",
+                        "size": "157170"
+                      },
+                      {
+                        "name": "EastWestAirlinesNN.csv",
+                        "type": "file",
+                        "id": "1efLD22uNqtwrLwROXjIrmpQkfwtjmQrU",
+                        "mimeType": "text/csv",
+                        "size": "219867"
+                      },
+                      {
+                        "name": "eBayAuctions.csv",
+                        "type": "file",
+                        "id": "1O7C3UxSOErcE1p4GsK3vqi8WhOvU1mVF",
+                        "mimeType": "text/csv",
+                        "size": "81440"
+                      },
+                      {
+                        "name": "eBayNetwork.csv",
+                        "type": "file",
+                        "id": "1jGC8zEI4wQ56yxVt05ArI8ngH1nl8K1o",
+                        "mimeType": "text/csv",
+                        "size": "5829"
+                      },
+                      {
+                        "name": "EbayTreemap.csv",
+                        "type": "file",
+                        "id": "158F1tVnsNLxdfdUbvO81EdUW_OSRSH7E",
+                        "mimeType": "text/csv",
+                        "size": "568146"
+                      },
+                      {
+                        "name": "Faceplate.csv",
+                        "type": "file",
+                        "id": "10EutHq20RvY9NZouOOS-xVi8N-XGkHTV",
+                        "mimeType": "text/csv",
+                        "size": "199"
+                      },
+                      {
+                        "name": "farm-ads.csv",
+                        "type": "file",
+                        "id": "1r9uIlYgJWmFXz-jEm533Vm93jy57g4Bz",
+                        "mimeType": "text/csv",
+                        "size": "9615712"
+                      },
+                      {
+                        "name": "FlightDelays.csv",
+                        "type": "file",
+                        "id": "1SBnrBBYRMZbfzaGkYflxLzwZYUVOASWg",
+                        "mimeType": "text/csv",
+                        "size": "135980"
+                      },
+                      {
+                        "name": "Fundraising.csv",
+                        "type": "file",
+                        "id": "1zmLjQ43IM1SuA3sXCm9tWnmykZkFl3Ct",
+                        "mimeType": "text/csv",
+                        "size": "227108"
+                      },
+                      {
+                        "name": "FutureFundraising.csv",
+                        "type": "file",
+                        "id": "1PRRCZ_jJi9hXAmfINvVqKEKKrmup4Lny",
+                        "mimeType": "text/csv",
+                        "size": "133136"
+                      },
+                      {
+                        "name": "gdp.csv",
+                        "type": "file",
+                        "id": "1g7v2Rnin-OVuZ4aLdc4H6hX_GexyvgdK",
+                        "mimeType": "text/csv",
+                        "size": "20729"
+                      },
+                      {
+                        "name": "GermanCredit.csv",
+                        "type": "file",
+                        "id": "1ulfOjegsrFdhJVu6BiysBk_uxNGwTSJ5",
+                        "mimeType": "text/csv",
+                        "size": "71996"
+                      },
+                      {
+                        "name": "Hair-Care-Product.csv",
+                        "type": "file",
+                        "id": "1b_5gIFQl46vHrOQZZHZa87GmwEAtqMDB",
+                        "mimeType": "text/csv",
+                        "size": "298840"
+                      },
+                      {
+                        "name": "LaptopSales.csv",
+                        "type": "file",
+                        "id": "18rZgdsxa2TKrrjg-eApWXSQzMJyjnsG9",
+                        "mimeType": "text/csv",
+                        "size": "26685770"
+                      },
+                      {
+                        "name": "LaptopSalesJanuary2008.csv",
+                        "type": "file",
+                        "id": "1TiTcChArp-jLEm80-XnK6nv9S0SAyoE0",
+                        "mimeType": "text/csv",
+                        "size": "803489"
+                      },
+                      {
+                        "name": "liftExample.csv",
+                        "type": "file",
+                        "id": "1Q4GvAgppQZsOIFA_Y_KIeaHGT85J48yf",
+                        "mimeType": "text/csv",
+                        "size": "227"
+                      },
+                      {
+                        "name": "NaturalGasSales.csv",
+                        "type": "file",
+                        "id": "1Yydj4TswZAf_eV55mrT9FMneLWykCqDh",
+                        "mimeType": "text/csv",
+                        "size": "266"
+                      },
+                      {
+                        "name": "NYPD_Motor_Vehicle_Collisions_1000.csv",
+                        "type": "file",
+                        "id": "1_BEsHAKtqLpJ18AcGumczL_Gww25bddQ",
+                        "mimeType": "text/csv",
+                        "size": "229583"
+                      },
+                      {
+                        "name": "ownerExample.csv",
+                        "type": "file",
+                        "id": "1miU-3r9aFQG-yq9ZeIpd10Q0FeIMhyu0",
+                        "mimeType": "text/csv",
+                        "size": "391"
+                      },
+                      {
+                        "name": "Pharmaceuticals.csv",
+                        "type": "file",
+                        "id": "1fg-S4W5Tpl0uBM_PuqnZAToGAY0gnDW_",
+                        "mimeType": "text/csv",
+                        "size": "1939"
+                      },
+                      {
+                        "name": "RidingMowers.csv",
+                        "type": "file",
+                        "id": "1FTqkcETAn7mDQoK-JOliE3w0g0jV_XZm",
+                        "mimeType": "text/csv",
+                        "size": "437"
+                      },
+                      {
+                        "name": "SC-US-students-GPS-data-2016.csv",
+                        "type": "file",
+                        "id": "1aFXf_3-UBJueYV4PAjVsqqej3g3knquB",
+                        "mimeType": "text/csv",
+                        "size": "30591"
+                      },
+                      {
+                        "name": "Sept11Travel.csv",
+                        "type": "file",
+                        "id": "1-lUdTuG2Kgvj-Mmk_NHEDSr64ax4Rqov",
+                        "mimeType": "text/csv",
+                        "size": "7269"
+                      },
+                      {
+                        "name": "ShampooSales.csv",
+                        "type": "file",
+                        "id": "1Njf_7_taOuCscDEaAXkrQMCaBs4SaIRK",
+                        "mimeType": "text/csv",
+                        "size": "515"
+                      },
+                      {
+                        "name": "SouvenirSales.csv",
+                        "type": "file",
+                        "id": "1ChW0qVdk4qA2Gp2hr6AjwYQc3GLB_RYE",
+                        "mimeType": "text/csv",
+                        "size": "1386"
+                      },
+                      {
+                        "name": "SP500.csv",
+                        "type": "file",
+                        "id": "1921drPK2p8Iu9ZgHXxY3iQOGkN84oOBD",
+                        "mimeType": "text/csv",
+                        "size": "1758"
+                      },
+                      {
+                        "name": "Spambase.csv",
+                        "type": "file",
+                        "id": "1E30gXdhMZo1Xzd_ssSg70Iv3cdPVXU3M",
+                        "mimeType": "text/csv",
+                        "size": "703288"
+                      },
+                      {
+                        "name": "SystemAdministrators.csv",
+                        "type": "file",
+                        "id": "1aD87HZZXrOFgveZG-6pMb9aXUs_TiVTt",
+                        "mimeType": "text/csv",
+                        "size": "797"
+                      },
+                      {
+                        "name": "Taxi-cancellation-case.csv",
+                        "type": "file",
+                        "id": "1ixLIuz094J9FZB38U7fQReRhpVgk6aHC",
+                        "mimeType": "text/csv",
+                        "size": "1034725"
+                      },
+                      {
+                        "name": "Tayko.csv",
+                        "type": "file",
+                        "id": "1Rjx3WKvf1g-d6wBiEgD8et-iezHvJJRV",
+                        "mimeType": "text/csv",
+                        "size": "120137"
+                      },
+                      {
+                        "name": "TinyData.csv",
+                        "type": "file",
+                        "id": "1pOAKfGCaQJYL0DzG6xASQ576U2kQuvoY",
+                        "mimeType": "text/csv",
+                        "size": "131"
+                      },
+                      {
+                        "name": "ToyotaCorolla.csv",
+                        "type": "file",
+                        "id": "1zYWXLhXTeXWnHoxtOimzGKWtDxgo7jKR",
+                        "mimeType": "text/csv",
+                        "size": "226784"
+                      },
+                      {
+                        "name": "ToysRUsRevenues.csv",
+                        "type": "file",
+                        "id": "1i-76n4P4z2R8E8poXoO-ZNvCmcU2-uEs",
+                        "mimeType": "text/csv",
+                        "size": "328"
+                      },
+                      {
+                        "name": "UniversalBank.csv",
+                        "type": "file",
+                        "id": "1kZ5ht7X_qa231J7WYrYt5pRVAE8ifsU_",
+                        "mimeType": "text/csv",
+                        "size": "211884"
+                      },
+                      {
+                        "name": "Universities.csv",
+                        "type": "file",
+                        "id": "1XIm-zxlaKi-iH-jfTLR29O6z1jCH_H3A",
+                        "mimeType": "text/csv",
+                        "size": "127017"
+                      },
+                      {
+                        "name": "Utilities.csv",
+                        "type": "file",
+                        "id": "1c24GkglmYylLN2LDX2JmJDBW4yMo1oCw",
+                        "mimeType": "text/csv",
+                        "size": "1077"
+                      },
+                      {
+                        "name": "Veerhoven.csv",
+                        "type": "file",
+                        "id": "118wSvIfApiFoO46fFwk93xH6iQTbhtEo",
+                        "mimeType": "text/csv",
+                        "size": "3394"
+                      },
+                      {
+                        "name": "Voter-Persuasion.csv",
+                        "type": "file",
+                        "id": "1W1PZ9gxQASWjhtpfcRvbpvNscVETDGgC",
+                        "mimeType": "text/csv",
+                        "size": "1846873"
+                      },
+                      {
+                        "name": "WalMartStock.csv",
+                        "type": "file",
+                        "id": "1MWM5O15Dy0CK8uVvAmHXokhCCrpWSEX8",
+                        "mimeType": "text/csv",
+                        "size": "4155"
+                      },
+                      {
+                        "name": "WestRoxbury.csv",
+                        "type": "file",
+                        "id": "10RlYrMhuX3bu7nfpnKvvMB_WWjXLEu6W",
+                        "mimeType": "text/csv",
+                        "size": "298238"
+                      },
+                      {
+                        "name": "Wine.csv",
+                        "type": "file",
+                        "id": "1rLg6mXyBuWNfUL5c-_8p3iKMUXI5YdRJ",
+                        "mimeType": "text/csv",
+                        "size": "11460"
+                      }
+                    ],
+                    "total_files": 64
+                  }
+                ],
+                "total_files": 123
+              }
+            ],
+            "total_files": 124
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1Wj9QWVk-e1Uqe9WD_-28_lCUFmJ9mKtP",
+            "children": [
+              {
+                "name": "CC842-MINERÍA_DE_DATOS.pdf",
+                "type": "file",
+                "id": "1_p1PoGJWOQnc8ePTB_nhni41NWjulQ9f",
+                "mimeType": "application/pdf",
+                "size": "289942"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 173
+      }
+    ],
+    "total_files": 173
+  }
+}

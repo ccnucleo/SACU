@@ -1,0 +1,161 @@
+{
+  "course_id": "CQ372",
+  "course_name": "Química_de_Coloides_y_Nanopartículas",
+  "id": "1-kvxOQ5Av8YvZonHo8nfnvtS1_P9_dZ9",
+  "scanned_at": "2026-12-19T23:46:04.492183+00:00",
+  "tree": {
+    "name": "Química_de_Coloides_y_Nanopartículas",
+    "type": "folder",
+    "id": "1-kvxOQ5Av8YvZonHo8nfnvtS1_P9_dZ9",
+    "children": [
+      {
+        "name": "CQ372_Química_de_Coloides_y_Nanopartículas",
+        "type": "folder",
+        "id": "1vgweV48c_c0E5l3Zcnp-prgPb_uICbk1",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1JzeKHtVg6ebgmjgzwSbav2EJmClDUDp5",
+            "children": [
+              {
+                "name": "Acerca_de_las_emulsiones.pdf",
+                "type": "file",
+                "id": "128-YMwuLWPFKVhzdbc1p5yyvfNaOAjAA",
+                "mimeType": "application/pdf",
+                "size": "752531"
+              },
+              {
+                "name": "Coagulación.pdf",
+                "type": "file",
+                "id": "1YtcgKIbBT-jTtmA0NqhQWupGZeR1D3DE",
+                "mimeType": "application/pdf",
+                "size": "428625"
+              },
+              {
+                "name": "P._Hiemenz,_(1997)._Principles_of_colloid_and_surface_chemistry._Marcel,_3th_edition.pdf",
+                "type": "file",
+                "id": "1uyi1DutRzR0XhKHSEj0AzW5dl94JaPMY",
+                "mimeType": "application/pdf",
+                "size": "46393601"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1C9Co4uff5-AZ0kZsWB6C4mHExPF42n8I",
+            "children": [
+              {
+                "name": "2021",
+                "type": "folder",
+                "id": "18r3ONxxbIR623jpacH-PjvJQJRgB8-WY",
+                "children": [
+                  {
+                    "name": "exparcial_-_fiqui4_-_2021_I.pdf",
+                    "type": "file",
+                    "id": "1a_sWgEew_C7C_GhWQzoNr9BQqHRz1ANO",
+                    "mimeType": "application/pdf",
+                    "size": "429368"
+                  },
+                  {
+                    "name": "exparcial_-_fiqui4_-_2021_II.pdf",
+                    "type": "file",
+                    "id": "1rm7T3BkOLCNNP_L4lrLqBRVI1Q4JG6S7",
+                    "mimeType": "application/pdf",
+                    "size": "458442"
+                  },
+                  {
+                    "name": "sol_-_exparcial_-_fiqui4_-_2021_I.pdf",
+                    "type": "file",
+                    "id": "1wb2R0Jv2ESd6_06K3bg4MP_l0mAJfUya",
+                    "mimeType": "application/pdf",
+                    "size": "619813"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1XwshfbNF98m0yO7YvEUURvg8Pqhf6EfU",
+                "children": [
+                  {
+                    "name": "exparcial_-_fiqui4_-_2022_I.pdf",
+                    "type": "file",
+                    "id": "1ElpTNGX_kJoPOGyMX9yxKL_8t9JF4XRe",
+                    "mimeType": "application/pdf",
+                    "size": "444020"
+                  },
+                  {
+                    "name": "sol_-_exparcial_-_fiqui4_-_2022_I.pdf",
+                    "type": "file",
+                    "id": "13HyRF3vE2OvpwrzIiWjGXNs-9_79-M3-",
+                    "mimeType": "application/pdf",
+                    "size": "612167"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1M4QYeYYalygyy6d8l_jV-kfyTpeZo4v5",
+                "children": [
+                  {
+                    "name": "exparcial_-_fiqui4_-_2023_I.pdf",
+                    "type": "file",
+                    "id": "1lfwSEwm1N-AbsJZ8qeKb7RnF_IrIPS5g",
+                    "mimeType": "application/pdf",
+                    "size": "273018"
+                  },
+                  {
+                    "name": "sol_-_exparcial_-_fiqui4_-_2023_I.pdf",
+                    "type": "file",
+                    "id": "1r9rB1XjKLEXhYNg-niPjU6-VZya_IDEB",
+                    "mimeType": "application/pdf",
+                    "size": "397744"
+                  },
+                  {
+                    "name": "Solucionario_Exámen_Final_2023-1.pdf",
+                    "type": "file",
+                    "id": "1xTPC4FljPU1xi_Bg7LNbiUF8jQIeoElc",
+                    "mimeType": "application/pdf",
+                    "size": "327717"
+                  },
+                  {
+                    "name": "solucionario_Exámen_susitutorio_2023-1.pdf",
+                    "type": "file",
+                    "id": "1gmsNe8dMDrNFfxzc5o72Wj3K0as4CGN_",
+                    "mimeType": "application/pdf",
+                    "size": "424960"
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1YaLrzPbNUdf_crOykNsiY7HWomWPXrAY",
+            "children": [
+              {
+                "name": "QUÍMICA_DE_COLOIDES_Y_NANOPARTÍCULAS.pdf",
+                "type": "file",
+                "id": "1vH3Bow3eRyDUZwF7zQ-1LNp3S-YOJ5V-",
+                "mimeType": "application/pdf",
+                "size": "369283"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 13
+      }
+    ],
+    "total_files": 13
+  }
+}

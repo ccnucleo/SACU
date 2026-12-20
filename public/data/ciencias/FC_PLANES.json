@@ -1,0 +1,92 @@
+{
+  "course_id": "FC_PLANES",
+  "course_name": "FC_Planes_de_Estudio",
+  "id": "15XcON2atpy69mKlIvef5Lj1OEvg_68il",
+  "scanned_at": "2026-12-19T23:20:39.553349+00:00",
+  "tree": {
+    "name": "FC_Planes_de_Estudio",
+    "type": "folder",
+    "id": "15XcON2atpy69mKlIvef5Lj1OEvg_68il",
+    "children": [
+      {
+        "name": "Bibliografia",
+        "type": "folder",
+        "id": "1irMovETxpN16kb39pXo9ugbhtiYhjKg2",
+        "children": [
+          {
+            "name": "Plan_de_estudios_2018_de_Ciencias_de_la_computación.pdf",
+            "type": "file",
+            "id": "1DXFTj32ZpofrNWAk5Hzfwe58rIiJtSWJ",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_de_estudios_2018_de_Física.pdf",
+            "type": "file",
+            "id": "1xOOoXYKdz89jIo3IOmHBBQAD-_D1nm2q",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_de_estudios_2018_de_Ingeniería_Física.pdf",
+            "type": "file",
+            "id": "1n7j8oyPgiYn_cnERrjqi_335UqYVjfoI",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_de_estudios_2018_de_Matemática.pdf",
+            "type": "file",
+            "id": "1EUxpjHDCAWdIoPjvyChXQQ0WVDT0T6GC",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_de_estudios_2018_de_Química.pdf",
+            "type": "file",
+            "id": "1EYquyMdn297VCs7K8fPiySQLnJEBT87w",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_resumido_(desactualizado)_de_la_escuela_de_Ingeniería_Física.pdf",
+            "type": "file",
+            "id": "1cCyvbFTjFCYTh_UizbDO1nMjx87BY31D",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_resumido_de_Ciencias_de_la_Computación.pdf",
+            "type": "file",
+            "id": "1W8Zz6C0JNrPywOuf32eFGh75LmbZbZB8",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_resumido_de_Física.pdf",
+            "type": "file",
+            "id": "10HWKW_tmdSOaBKpFnqwlh2sc64fkYeUs",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_resumido_de_Matemática.pdf",
+            "type": "file",
+            "id": "1SILAfY3TMJ-aFRTMuRtpEJo2ylGRSMXT",
+            "mimeType": "application/pdf",
+            "size": null
+          },
+          {
+            "name": "Plan_resumido_de_Química.pdf",
+            "type": "file",
+            "id": "14p-70WnqO0H4fgLnml2BU3481o_p0eMM",
+            "mimeType": "application/pdf",
+            "size": null
+          }
+        ],
+        "total_files": 10
+      }
+    ],
+    "total_files": 10
+  }
+}

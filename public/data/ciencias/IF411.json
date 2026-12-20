@@ -1,0 +1,59 @@
+{
+  "course_id": "IF411",
+  "course_name": "Mecánica_Cuántica",
+  "id": "17lLv8gKrluspbdCjnT1UYUsSdxV4WhOb",
+  "scanned_at": "2026-12-20T00:17:07.524159+00:00",
+  "tree": {
+    "name": "Mecánica_Cuántica",
+    "type": "folder",
+    "id": "17lLv8gKrluspbdCjnT1UYUsSdxV4WhOb",
+    "children": [
+      {
+        "name": "IF411_Mecánica_Cuántica",
+        "type": "folder",
+        "id": "1Aa_JJtGDIb_zw1__lIbzuYjApGQy5CYN",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1e1t9OLaTPuCxlHrtaI-OcEp0MDUkQeLE",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1kojo7k9hZ3Xgpqp28_-623hqmnj9adVF",
+            "children": [
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1bYB46yRwZWDQisilE5dW7VatsDgkAnuH",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "15m7Nh0qwLNg7Ms70vQ1ZpjUYOl3nDqQ1",
+            "children": [
+              {
+                "name": "MECÁNICA_CUÁNTICA.pdf",
+                "type": "file",
+                "id": "1yzDZPO8Z7M3Q5dCJokk7hhFvjiZCC960",
+                "mimeType": "application/pdf",
+                "size": "173643"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

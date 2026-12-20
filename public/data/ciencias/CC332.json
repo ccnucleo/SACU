@@ -1,0 +1,67 @@
+{
+  "course_id": "CC332",
+  "course_name": "Programación_Paralela",
+  "id": "1IVxpwVlbcRoHlQC3LwCcDEFCtcP3KSM2",
+  "scanned_at": "2026-12-19T23:57:06.501666+00:00",
+  "tree": {
+    "name": "Programación_Paralela",
+    "type": "folder",
+    "id": "1IVxpwVlbcRoHlQC3LwCcDEFCtcP3KSM2",
+    "children": [
+      {
+        "name": "CC332_Programación_Paralela",
+        "type": "folder",
+        "id": "1gNSFhVKRp0WBWZxYMJxfHhNhPk6F0I4d",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1gb_a29jjXBo94aJ3YiJ9RPAZvC1VDUHL",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1ryFOuUT3RJnw6fbMYBZgazlgZKOjI0Iy",
+            "children": [
+              {
+                "name": "2023-2",
+                "type": "folder",
+                "id": "1AbxK-iVeYC4lQ7S4GdgSsb292dgN_ioC",
+                "children": [
+                  {
+                    "name": "Examen_Final.pdf",
+                    "type": "file",
+                    "id": "1Nav0cffcd3Pb6_Zz2Dor6_9tggYrKSwi",
+                    "mimeType": "application/pdf",
+                    "size": "121503"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1cy6hPnmFFOC8e8tRgwg7aLLQ8wT07Rs0",
+            "children": [
+              {
+                "name": "CC332_Programación_Paralela.pdf",
+                "type": "file",
+                "id": "1qlgD84EuzWzm9rCaJ5qmEieysfnKBQFC",
+                "mimeType": "application/pdf",
+                "size": "145602"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

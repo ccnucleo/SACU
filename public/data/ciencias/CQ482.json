@@ -1,0 +1,37 @@
+{
+  "course_id": "CQ482",
+  "course_name": "Gestión_de_la_Calidad_de_Laboratorios",
+  "id": "1J8F3RvkC_SFFEfkya_0h9AHpycvj5LVE",
+  "scanned_at": "2026-12-19T23:43:47.511438+00:00",
+  "tree": {
+    "name": "Gestión_de_la_Calidad_de_Laboratorios",
+    "type": "folder",
+    "id": "1J8F3RvkC_SFFEfkya_0h9AHpycvj5LVE",
+    "children": [
+      {
+        "name": "CQ482_Gestión_de_la_Calidad_de_Laboratorios",
+        "type": "folder",
+        "id": "1JQOhz3ow5Nbxo8EY_pXcR-U7g6l7ZaP_",
+        "children": [
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1c7gxbHHw-00pRAMhdvkKOOkaaRcJWWji",
+            "children": [
+              {
+                "name": "GESTIÓN_DE_LA_CALIDAD_DE_LABORATORIOS.pdf",
+                "type": "file",
+                "id": "1e-VV4dNPTBwYzkHmkFzennF1rnuknHng",
+                "mimeType": "application/pdf",
+                "size": "330789"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

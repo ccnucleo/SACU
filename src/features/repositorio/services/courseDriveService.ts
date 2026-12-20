@@ -42,9 +42,14 @@ export interface DriveCourseData {
 // Memory cache to avoid re-fetching JSON of the same course in the same session
 const courseCache: Record<string, DriveCourseData> = {}
 
-export async function fetchDriveCourses(): Promise<DriveCourseInfo[]> {
+function getFacultyDataBasePath(faculty: string = 'sistemas'): string {
+  return !faculty || faculty === 'sistemas' ? '/data/courses' : `/data/${encodeURIComponent(faculty)}`
+}
+
+export async function fetchDriveCourses(faculty: string = 'sistemas'): Promise<DriveCourseInfo[]> {
+  const basePath = getFacultyDataBasePath(faculty)
   try {
-    const res = await fetch('/data/courses/index.json')
+    const res = await fetch(`${basePath}/index.json`)
     if (res.ok) {
       const data = await res.json()
       if (Array.isArray(data)) {
@@ -54,14 +59,15 @@ export async function fetchDriveCourses(): Promise<DriveCourseInfo[]> {
       }
     }
   } catch (e) {
-    console.warn('[SACU Static Data] Error al cargar /data/courses/index.json', e)
+    console.warn(`[SACU Static Data] Error al cargar ${basePath}/index.json`, e)
   }
   return []
 }
 
-export async function fetchDriveCatalogIndex(): Promise<DriveCatalogIndex | null> {
+export async function fetchDriveCatalogIndex(faculty: string = 'sistemas'): Promise<DriveCatalogIndex | null> {
+  const basePath = getFacultyDataBasePath(faculty)
   try {
-    const res = await fetch('/data/courses/index.json')
+    const res = await fetch(`${basePath}/index.json`)
     if (res.ok) {
       const data = await res.json()
       if (Array.isArray(data)) {
@@ -76,25 +82,27 @@ export async function fetchDriveCatalogIndex(): Promise<DriveCatalogIndex | null
       }
     }
   } catch (e) {
-    console.warn('[SACU Static Data] Error al cargar /data/courses/index.json', e)
+    console.warn(`[SACU Static Data] Error al cargar ${basePath}/index.json`, e)
   }
   return null
 }
 
-export async function fetchCourseDriveData(courseId: string): Promise<DriveCourseData> {
-  if (courseCache[courseId]) {
-    return courseCache[courseId]
+export async function fetchCourseDriveData(courseId: string, faculty: string = 'sistemas'): Promise<DriveCourseData> {
+  const cacheKey = `${faculty}:${courseId}`
+  if (courseCache[cacheKey]) {
+    return courseCache[cacheKey]
   }
 
+  const basePath = getFacultyDataBasePath(faculty)
   try {
-    const res = await fetch(`/data/courses/${encodeURIComponent(courseId)}.json`)
+    const res = await fetch(`${basePath}/${encodeURIComponent(courseId)}.json`)
     if (res.ok) {
       const data = await res.json()
-      courseCache[courseId] = data
+      courseCache[cacheKey] = data
       return data
     }
   } catch (e) {
-    console.warn(`[SACU Static Data] Error al cargar /data/courses/${courseId}.json`, e)
+    console.warn(`[SACU Static Data] Error al cargar ${basePath}/${courseId}.json`, e)
   }
 
   // Fallback si no existe el archivo específico

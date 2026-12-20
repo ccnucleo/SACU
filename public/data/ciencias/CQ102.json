@@ -1,0 +1,151 @@
+{
+  "course_id": "CQ102",
+  "course_name": "Química_Experimental",
+  "id": "1s0txqMXPDIzd6Oh4-TSFI9ccCjAm6bde",
+  "scanned_at": "2026-12-19T23:46:24.600956+00:00",
+  "tree": {
+    "name": "Química_Experimental",
+    "type": "folder",
+    "id": "1s0txqMXPDIzd6Oh4-TSFI9ccCjAm6bde",
+    "children": [
+      {
+        "name": "CQ102_Química_Experimental",
+        "type": "folder",
+        "id": "18mo-LHz3Xm82Auiby_9GkwGjU5acqU74",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1VvHRiP9WBh1bZMS7oPFSGoyV61uWJoms",
+            "children": [
+              {
+                "name": "Nomenclatura_UNI.doc",
+                "type": "file",
+                "id": "1XF66nAMRZVcL69FSeWUFttEWQ_jDTa23",
+                "mimeType": "application/msword",
+                "size": "87040"
+              },
+              {
+                "name": "P2._Uso_de_materiales.doc",
+                "type": "file",
+                "id": "1NwMGXiSRGZE-JIWFao1KmQR8TNA1P0DC",
+                "mimeType": "application/msword",
+                "size": "577024"
+              },
+              {
+                "name": "P3._Separación_de_mezclas_líquidas.docx",
+                "type": "file",
+                "id": "1e71tvYVCZjfPG3SmRUdU1Wzy-3hXh3_o",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "308239"
+              },
+              {
+                "name": "P3.Técnicas_de_Lab._Separación_de_mezclas_1.docx",
+                "type": "file",
+                "id": "1_nyEsipSHwp9suNXryJn7m0vuD9l5LAx",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "62975"
+              },
+              {
+                "name": "P4._Extracción_con_solventes.docx",
+                "type": "file",
+                "id": "1JCq4KcdZ3Vx4P_LELsbcqVQYVUtXMoK-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "61058"
+              },
+              {
+                "name": "P6.Soluciones-1.doc",
+                "type": "file",
+                "id": "1n3wzO0vffiyJ0TsYVQ3ymTkzo3jy4Fan",
+                "mimeType": "application/msword",
+                "size": "172544"
+              },
+              {
+                "name": "Soluciones_Liquidas.pdf",
+                "type": "file",
+                "id": "1DMUmLw8rY3TitDwyNxzRrZwouis9pQ_q",
+                "mimeType": "application/pdf",
+                "size": "202422"
+              },
+              {
+                "name": "VIDEOS",
+                "type": "folder",
+                "id": "1vZUHph_iqRJ1uz1CFHjkm_uw1L5Y__wq",
+                "children": [
+                  {
+                    "name": "Cleaning_Dirty_Chemistry_Glassware.mp4",
+                    "type": "file",
+                    "id": "1DLkd8-z7WjJcS_y0V21Kh2Rm3EPkaQQV",
+                    "mimeType": "video/mp4",
+                    "size": "101185279"
+                  },
+                  {
+                    "name": "How_to_choose_a_cleaning_solution.mp4",
+                    "type": "file",
+                    "id": "1YKsrmv5jLU7RGD3PFrg9mNlZrKmZktJc",
+                    "mimeType": "video/mp4",
+                    "size": "105125310"
+                  },
+                  {
+                    "name": "Laboratorio_N°1_Introducción_a_los_materiales_y_mediciones_-_Parte_1.mp4",
+                    "type": "file",
+                    "id": "1M5DpNUmjwomkn69vckydZUJULZkCMDPe",
+                    "mimeType": "video/mp4",
+                    "size": "33629221"
+                  },
+                  {
+                    "name": "Laboratorio_N°1_Introducción_a_los_materiales_y_mediciones_-_Parte_2.mp4",
+                    "type": "file",
+                    "id": "1WN-dHMyTMhBOCgy_yC_iDJEl55RPXkXN",
+                    "mimeType": "video/mp4",
+                    "size": "26848497"
+                  },
+                  {
+                    "name": "Prácticas_de_Química_Orgánica_I-_Sublimación.mp4",
+                    "type": "file",
+                    "id": "1xbvOuEBC4oPMinqfipEeXKAaz8oOan4g",
+                    "mimeType": "video/mp4",
+                    "size": "9024569"
+                  },
+                  {
+                    "name": "RECRISTALIZACION.mp4",
+                    "type": "file",
+                    "id": "1HGz6A7u7Ua0lHS4P94DezKRZqcVzpsxO",
+                    "mimeType": "video/mp4",
+                    "size": "31675266"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1Njq1q__wHDe6QkRRvUy_YiFkvjkLhrBr",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1tS2_hgK8qdLlNiukcxnzBk3JVUMiaw2h",
+            "children": [
+              {
+                "name": "QUÍMICA_EXPERIMENTAL.pdf",
+                "type": "file",
+                "id": "1ERCdCGID0TdFUxCKxu1KNmrHLc1pdvVc",
+                "mimeType": "application/pdf",
+                "size": "343876"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 14
+      }
+    ],
+    "total_files": 14
+  }
+}

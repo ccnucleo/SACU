@@ -1,0 +1,639 @@
+{
+  "course_id": "IF242",
+  "course_name": "Introducción_a_la_Metrología",
+  "id": "1l1MnKYso7BO9U30byIS6oHOdUD6H_eZ2",
+  "scanned_at": "2026-12-20T00:17:02.517040+00:00",
+  "tree": {
+    "name": "Introducción_a_la_Metrología",
+    "type": "folder",
+    "id": "1l1MnKYso7BO9U30byIS6oHOdUD6H_eZ2",
+    "children": [
+      {
+        "name": "IF242_Introducción_a_la_Metrología",
+        "type": "folder",
+        "id": "1Z5LThQc68lHLJbT3QGOJOH7optO-NYQa",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "17tzcWDXZFUhSNOIkrVRSCL_LuCbwptRj",
+            "children": [
+              {
+                "name": "Ajuste_por_minimos_cuadrados.pdf",
+                "type": "file",
+                "id": "1vB1o6vYWSqDEWX77uvjkxI4cSPWbPzo-",
+                "mimeType": "application/pdf",
+                "size": "1307493"
+              },
+              {
+                "name": "CLASES_24-2",
+                "type": "folder",
+                "id": "1wp_mMhhCoFdiiLqB03ILJnSMa6PrxizV",
+                "children": [
+                  {
+                    "name": "Sem01_-_Introduccion.pdf",
+                    "type": "file",
+                    "id": "121oLc0pzFuy-agzu6Qca3kAKLk1aZY2G",
+                    "mimeType": "application/pdf",
+                    "size": "2159747"
+                  },
+                  {
+                    "name": "sem02_-_Incertidumbres.pdf",
+                    "type": "file",
+                    "id": "1L0FUgZjP0bdVBze2RZnZarvRxdl2QcF_",
+                    "mimeType": "application/pdf",
+                    "size": "472626"
+                  },
+                  {
+                    "name": "sem03_-_FUNCIONES_ARBITRARIAS_DE_UNA_VARIABLE.pdf",
+                    "type": "file",
+                    "id": "16ygG7OP0TwU8AnN7UUe3q7E1D5Y7cdjL",
+                    "mimeType": "application/pdf",
+                    "size": "566970"
+                  },
+                  {
+                    "name": "sem04_-_ESTADISTICA.pdf",
+                    "type": "file",
+                    "id": "1VRSVd6l-8AYFTdeHQxizO-M3tiDkySzi",
+                    "mimeType": "application/pdf",
+                    "size": "1255634"
+                  },
+                  {
+                    "name": "sem05_-_Distribución_Normal.pdf",
+                    "type": "file",
+                    "id": "1YLbcG23L_jIVATYbVFzu7_GOXl8pU7Xo",
+                    "mimeType": "application/pdf",
+                    "size": "2186316"
+                  },
+                  {
+                    "name": "sem06_-_CRITERIO_DE_CHAUVENET.pdf",
+                    "type": "file",
+                    "id": "1FcXHULlGDufOICgSA5ErrWpvNVN0Gkvy",
+                    "mimeType": "application/pdf",
+                    "size": "298306"
+                  },
+                  {
+                    "name": "sem06_-_PROMEDIO_PONDERADO.pdf",
+                    "type": "file",
+                    "id": "1ODwGDAZgFcW_ChpMtcZ1m7ErscGHZ8t3",
+                    "mimeType": "application/pdf",
+                    "size": "276914"
+                  },
+                  {
+                    "name": "sem07_-_SEMINARIO_METROLOGIA.pdf",
+                    "type": "file",
+                    "id": "1mQWUsFBWCXA7hK8_rdOELZ9Mu57UkHy_",
+                    "mimeType": "application/pdf",
+                    "size": "750453"
+                  },
+                  {
+                    "name": "sem09_-_Ajuste_por_mínimos_cuadrados.pdf",
+                    "type": "file",
+                    "id": "1lAp-hpM-fp-XpHyvol889jlqrnbaGnU7",
+                    "mimeType": "application/pdf",
+                    "size": "1585776"
+                  },
+                  {
+                    "name": "sem09_-_Mìnimos_cuadrados-2024-1.pdf",
+                    "type": "file",
+                    "id": "1SveGvic1xfRw5W9SiQokFL4PYP3Yfmsh",
+                    "mimeType": "application/pdf",
+                    "size": "617895"
+                  },
+                  {
+                    "name": "sem10_-_COVARIANZA_Y_CORRELACIÓN-1.pdf",
+                    "type": "file",
+                    "id": "1vspOG2idcPgI9ZxV78uG1ZAL_5iOh6b6",
+                    "mimeType": "application/pdf",
+                    "size": "416610"
+                  },
+                  {
+                    "name": "sem10_-_COVARIANZA-CORRELACIÓN-2.pdf",
+                    "type": "file",
+                    "id": "1QHcfM0wK7Q3dzuT00Ci-cg71goRdFxkh",
+                    "mimeType": "application/pdf",
+                    "size": "518619"
+                  },
+                  {
+                    "name": "sem11_-_dirigida.pdf",
+                    "type": "file",
+                    "id": "1yDqZFxDWudeUju9LOymjysmM4kprNigw",
+                    "mimeType": "application/pdf",
+                    "size": "519853"
+                  },
+                  {
+                    "name": "sem11_-_DISTRIBUCIÓN_BINOMIAL.pdf",
+                    "type": "file",
+                    "id": "1tyFDeOcM4IYwJLoe3Higj02tGkBD1KVF",
+                    "mimeType": "application/pdf",
+                    "size": "356672"
+                  },
+                  {
+                    "name": "sem12_-_CHI_CUADRADO-2024.pdf",
+                    "type": "file",
+                    "id": "1MjFDFS_QiES01EYeh8NnGXhqLtizCoR3",
+                    "mimeType": "application/pdf",
+                    "size": "270945"
+                  },
+                  {
+                    "name": "sem12_-_PRACTICA_DIRIGIDA-soluciòn.pdf",
+                    "type": "file",
+                    "id": "1IWIgJ3FpLw4KxKMn3l4b_97eOFnh3G-5",
+                    "mimeType": "application/pdf",
+                    "size": "626863"
+                  },
+                  {
+                    "name": "sem12_-_PRACTICA_DIRIGIDA.pdf",
+                    "type": "file",
+                    "id": "1aa62vcNGUqs7OGll60zdy634L-f2GRfW",
+                    "mimeType": "application/pdf",
+                    "size": "498648"
+                  },
+                  {
+                    "name": "sem14_-_ASTM_D4254_00_E.pdf",
+                    "type": "file",
+                    "id": "1QES-OtJ-ZaJInD_B_yYt5kij9I9rtLFn",
+                    "mimeType": "application/pdf",
+                    "size": "4215241"
+                  },
+                  {
+                    "name": "sem14_-_NORMAS_ASTM.pdf",
+                    "type": "file",
+                    "id": "1p88gW4SYjaEyd4ipWbze9xwXD8oiQUhU",
+                    "mimeType": "application/pdf",
+                    "size": "1241970"
+                  }
+                ],
+                "total_files": 19
+              },
+              {
+                "name": "Semana-1.pdf",
+                "type": "file",
+                "id": "1_p5x_qG5TJQ84Cq6sijQOlM3wt2XfgKd",
+                "mimeType": "application/pdf",
+                "size": "2159747"
+              },
+              {
+                "name": "Semana-10-11.pdf",
+                "type": "file",
+                "id": "18fmHTBPlkSw-SUsw_8uQ7PJ9eQfsK9MN",
+                "mimeType": "application/pdf",
+                "size": "635499"
+              },
+              {
+                "name": "Semana-13.pdf",
+                "type": "file",
+                "id": "1oWVWmMYCVPHROEah2aj0ihbJNEPl8x2p",
+                "mimeType": "application/pdf",
+                "size": "1921930"
+              },
+              {
+                "name": "Semana-14.pdf",
+                "type": "file",
+                "id": "1YufGu7u1nJmGXun2_SRDVLoJXXk7h2kS",
+                "mimeType": "application/pdf",
+                "size": "387145"
+              },
+              {
+                "name": "Semana-15.pdf",
+                "type": "file",
+                "id": "14JRFEjW1xLqJMuZWto-3XQ_LM1m1HUa3",
+                "mimeType": "application/pdf",
+                "size": "43728"
+              },
+              {
+                "name": "Semana-2.pdf",
+                "type": "file",
+                "id": "1ttY4FUCppVmvTrXSs21TG3Zb6BVwOgLe",
+                "mimeType": "application/pdf",
+                "size": "1048198"
+              },
+              {
+                "name": "Semana-3.pdf",
+                "type": "file",
+                "id": "1jHKlstW1lWx7by5QSE-xYyqaYZWPC5bW",
+                "mimeType": "application/pdf",
+                "size": "782523"
+              },
+              {
+                "name": "Semana-4.pdf",
+                "type": "file",
+                "id": "1D9Gtp8PQ8rtv5S1VyDL55iG7s1brOeo9",
+                "mimeType": "application/pdf",
+                "size": "2031187"
+              },
+              {
+                "name": "Semana-5.pdf",
+                "type": "file",
+                "id": "10gD02X7gA2KyHE5s0vzcaen9fsE8ssXG",
+                "mimeType": "application/pdf",
+                "size": "1251916"
+              },
+              {
+                "name": "Semana-8.pdf",
+                "type": "file",
+                "id": "1cToBrLUIOtP8TOAzD1MXgu5KMD2ft2dG",
+                "mimeType": "application/pdf",
+                "size": "724976"
+              },
+              {
+                "name": "Semana-9-10.pdf",
+                "type": "file",
+                "id": "1HKncvd0KctNMA4RHdnd2C2t8HFxvPvAz",
+                "mimeType": "application/pdf",
+                "size": "1273309"
+              }
+            ],
+            "total_files": 31
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1dH4Lv5IiKmJjkPjvdwXy9jT92Lc9JeK8",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1jW2NpdrSz72A0hAc2XMKbqT5y6660VFS",
+                "children": [
+                  {
+                    "name": "IF242-EF-2021-2.pdf",
+                    "type": "file",
+                    "id": "1K17K09LD4sXbr2qIbSKZeFe7REVdRJHL",
+                    "mimeType": "application/pdf",
+                    "size": "680409"
+                  },
+                  {
+                    "name": "IF242-EP-2021-2",
+                    "type": "folder",
+                    "id": "1hhLdKiSBQPA9qVbDUFQdEp_ZANMseUpa",
+                    "children": [
+                      {
+                        "name": "IF242-EP-2021-2.pdf",
+                        "type": "file",
+                        "id": "1rseag4zododD9V8ycploez-Xe8CelUdn",
+                        "mimeType": "application/pdf",
+                        "size": "491136"
+                      },
+                      {
+                        "name": "PREGUNTA_3-EP-2021-2.xlsx",
+                        "type": "file",
+                        "id": "1t2MflljN7e_zaSkfDJktI6ZqhbTY8ZC4",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "9697"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "IF242-ES-2021-2.pdf",
+                    "type": "file",
+                    "id": "1px9kfE2B9Ccp8tSwnue-ON24c2-ymtR3",
+                    "mimeType": "application/pdf",
+                    "size": "647203"
+                  },
+                  {
+                    "name": "IF242-LAB1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1BoSmmiqh0L6_lTqb7Y1-yhmBRKdUSgFi",
+                    "mimeType": "application/pdf",
+                    "size": "1187540"
+                  },
+                  {
+                    "name": "IF242-LAB2-2021-2.pdf",
+                    "type": "file",
+                    "id": "1iwRJ43mNKTqpga-IDM2xSSadomu_JsmW",
+                    "mimeType": "application/pdf",
+                    "size": "411191"
+                  },
+                  {
+                    "name": "IF242-LAB3-2021-2.pdf",
+                    "type": "file",
+                    "id": "1Xda-VkPFJZ6xgSuzf-afZccW5kwKY_bb",
+                    "mimeType": "application/pdf",
+                    "size": "103072"
+                  },
+                  {
+                    "name": "IF242-PC1-2021-2",
+                    "type": "folder",
+                    "id": "1GQu0KyTxq8-aYRVcM71WAKq8KI2I2q8E",
+                    "children": [
+                      {
+                        "name": "PC-1A-IF242-2021-2.pdf",
+                        "type": "file",
+                        "id": "1Yu2Uc6GK7a2xPix66wwlixZdWIy5GILe",
+                        "mimeType": "application/pdf",
+                        "size": "134244"
+                      },
+                      {
+                        "name": "PC-1B-IF242-2021-2.pdf",
+                        "type": "file",
+                        "id": "1gOvu2ti2weexSp419OXXpSYqcBCetWAn",
+                        "mimeType": "application/pdf",
+                        "size": "104072"
+                      },
+                      {
+                        "name": "PC-1C-IF242-2021-2.pdf",
+                        "type": "file",
+                        "id": "1AThZMc-sr1m4FmrYyhhzAlD-P64UnIU5",
+                        "mimeType": "application/pdf",
+                        "size": "118534"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "IF242-PC2-2021-2",
+                    "type": "folder",
+                    "id": "1Ep520Yu89gAlDjgbq1HfQaKuLZdNJROh",
+                    "children": [
+                      {
+                        "name": "PC-2A-IF242-2.pdf",
+                        "type": "file",
+                        "id": "1HqTrkbdjTN1E2iFC1rVDjUZLf-Dc79d2",
+                        "mimeType": "application/pdf",
+                        "size": "487641"
+                      },
+                      {
+                        "name": "PC-2B-IF242-2.pdf",
+                        "type": "file",
+                        "id": "1Tg2WVMTpuzzGVluvKin_Gb2bVgjX0rNY",
+                        "mimeType": "application/pdf",
+                        "size": "487672"
+                      },
+                      {
+                        "name": "PC-2C-IF242-2.pdf",
+                        "type": "file",
+                        "id": "1lQDFP0A2Ds3iTzIWi7SkdT8ZuZh-MKvv",
+                        "mimeType": "application/pdf",
+                        "size": "486791"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "IF242-PC3-2021-2",
+                    "type": "folder",
+                    "id": "1bYOlnHnpA86Umkitp1nL5V4QFH521pxV",
+                    "children": [
+                      {
+                        "name": "datos_P4-PC-3_2021-2.xlsx",
+                        "type": "file",
+                        "id": "1MJE-ZseVB6WwXK2n_gXeHHy_62J3cKPo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "55757"
+                      },
+                      {
+                        "name": "IF242-PC3-2021-2.pdf",
+                        "type": "file",
+                        "id": "1mQExgVVzu2giF8EGjQYyiVvA-C9kVFAR",
+                        "mimeType": "application/pdf",
+                        "size": "123550"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "IF242-PC4-2021-2",
+                    "type": "folder",
+                    "id": "1Venai7uyhJzMiTQwQUqRvta0LE7me7gn",
+                    "children": [
+                      {
+                        "name": "IF242-PC4-2021-2.pdf",
+                        "type": "file",
+                        "id": "1k5dr0db6P7K-Wrfzvp7HVELvqz-t5vI6",
+                        "mimeType": "application/pdf",
+                        "size": "240074"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "IF242-PD-2021-2.pdf",
+                    "type": "file",
+                    "id": "1vmjhgycXg8mK8uGsALlLwntq0CqBfEJW",
+                    "mimeType": "application/pdf",
+                    "size": "202832"
+                  },
+                  {
+                    "name": "IF242-PE-2021-2.pdf",
+                    "type": "file",
+                    "id": "1g3vLZcFtg9eJMOKQAYqIFATY8S_oJZuG",
+                    "mimeType": "application/pdf",
+                    "size": "160432"
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "17c6zD2pO_YestrxerTqwcNoQBwvYzjzW",
+                "children": [
+                  {
+                    "name": "IF242_Ex._Final_2023-I.jpg",
+                    "type": "file",
+                    "id": "1qQXR8oFPVpHPefQxXUGhmGlk-vKKKyWW",
+                    "mimeType": "image/jpeg",
+                    "size": "179509"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1cIAutq_maMo1h-xr5kaDChRmgrZf2SlN",
+                "children": [
+                  {
+                    "name": "Ex._Final_metrologia_23-2.pdf",
+                    "type": "file",
+                    "id": "1aLQ2D-5qpgC2LwH0Lsz71_46oT4QSj_3",
+                    "mimeType": "application/pdf",
+                    "size": "975736"
+                  },
+                  {
+                    "name": "PC-3_METROLOGÍA_2023-2.pdf",
+                    "type": "file",
+                    "id": "1g8-ZQJOxu6FvfevINCuGhZDw3bi6Vu-m",
+                    "mimeType": "application/pdf",
+                    "size": "290407"
+                  },
+                  {
+                    "name": "prueba_de_entrada_metrologia_2023-2.pdf",
+                    "type": "file",
+                    "id": "1yAOxjlyLBKwEMx0XBA9dy2tlUFNV1hlW",
+                    "mimeType": "application/pdf",
+                    "size": "74137"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2024-I",
+                "type": "folder",
+                "id": "1nlIoW0So97F00W67prX8AxHUNzNfjlit",
+                "children": [
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "1mCE27ntVLMp2R9W0UuCf9cJdOmKI-mKY",
+                    "children": [
+                      {
+                        "name": "IF242_Ex._Final_2024-I.pdf",
+                        "type": "file",
+                        "id": "1gU1QzlwAD8uQCuCKIKdDn4LGidmJlCDN",
+                        "mimeType": "application/pdf",
+                        "size": "309860"
+                      },
+                      {
+                        "name": "IF242_Ex._Parcial_2024-I.pdf",
+                        "type": "file",
+                        "id": "1O8sqDlZMLLtuoUs4-E7bHf5XQLPPkVkC",
+                        "mimeType": "application/pdf",
+                        "size": "444363"
+                      },
+                      {
+                        "name": "IF242_Ex._Sustitutorio_2024-I.pdf",
+                        "type": "file",
+                        "id": "1MyYiTt3Dv8jWFqC0WufuW--CffIG1Pgj",
+                        "mimeType": "application/pdf",
+                        "size": "673810"
+                      },
+                      {
+                        "name": "solucion_IF242-EX-FINAL-2024-1.pdf",
+                        "type": "file",
+                        "id": "1usqyTugKQpOqHVsJv-uRyaut1-Wq8gZe",
+                        "mimeType": "application/pdf",
+                        "size": "123964"
+                      },
+                      {
+                        "name": "SOLUCIÓN_EXAMEN_PARCIAL_IF242_2024-1.pdf",
+                        "type": "file",
+                        "id": "15FefrvzKZFflQIkqjqiDUN8ieF4ft2TK",
+                        "mimeType": "application/pdf",
+                        "size": "114686"
+                      },
+                      {
+                        "name": "Solución_examen_sustitutorio_IF_242.pdf",
+                        "type": "file",
+                        "id": "1cw0GIdzWBXtUTKDG2qFcTZDFMGzX7v16",
+                        "mimeType": "application/pdf",
+                        "size": "148364"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "IF242_PC1_2024-I.pdf",
+                    "type": "file",
+                    "id": "1O3r6q0ZfUUgXZAmao2KT2s_-CvHRbCY5",
+                    "mimeType": "application/pdf",
+                    "size": "943233"
+                  },
+                  {
+                    "name": "IF242_PC2_2024-I.pdf",
+                    "type": "file",
+                    "id": "18_ezJ8pb6l7W_OyEvIwFuQEsAdAHrYKg",
+                    "mimeType": "application/pdf",
+                    "size": "350940"
+                  },
+                  {
+                    "name": "IF242_PC3_2024-I.pdf",
+                    "type": "file",
+                    "id": "1wP0h5y2oOLvXOs9Ws0wawKu5qhv2_eTR",
+                    "mimeType": "application/pdf",
+                    "size": "846087"
+                  },
+                  {
+                    "name": "IF242_PC4_2024-I.pdf",
+                    "type": "file",
+                    "id": "1uJ6NO1pEY0TGJgqAGCcZhjgX-4A9yx4q",
+                    "mimeType": "application/pdf",
+                    "size": "618377"
+                  },
+                  {
+                    "name": "LAB_1-METROLOGIA_2024-1_TODO.docx",
+                    "type": "file",
+                    "id": "1U7UjvBsYMw9o-ZlK3wXmX-Z6s41ZIb24",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1823579"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "2024-II",
+                "type": "folder",
+                "id": "12fxPtg_NVROw359RxY5RN0Vz_qjcfyZ5",
+                "children": [
+                  {
+                    "name": "IF242_Ex._Final_2024-II.pdf",
+                    "type": "file",
+                    "id": "1Ew_Jvl5qGjvIhIUaa3-uxXZqn98RX80E",
+                    "mimeType": "application/pdf",
+                    "size": "325428"
+                  },
+                  {
+                    "name": "IF242_Ex._Parcial_2024-II.pdf",
+                    "type": "file",
+                    "id": "1oZt-dRLFB3J1XqELEJrzjlaD1IFaJTax",
+                    "mimeType": "application/pdf",
+                    "size": "479474"
+                  },
+                  {
+                    "name": "IF242_PC1_2024-II.pdf",
+                    "type": "file",
+                    "id": "1obkaxCK4oVURZRpSnTzCWgOzaKInozY4",
+                    "mimeType": "application/pdf",
+                    "size": "937018"
+                  },
+                  {
+                    "name": "IF242_PC2_2024-II.pdf",
+                    "type": "file",
+                    "id": "1T_QytQN0uNMYua7dMhqHYhpqQJJZJjN9",
+                    "mimeType": "application/pdf",
+                    "size": "874796"
+                  },
+                  {
+                    "name": "IF242_PC3_2024-II.pdf",
+                    "type": "file",
+                    "id": "1Frur1eIn_LaTZwGCiatbDARzlzD2HKlM",
+                    "mimeType": "application/pdf",
+                    "size": "909534"
+                  },
+                  {
+                    "name": "IF242_PC4_2024-II.pdf",
+                    "type": "file",
+                    "id": "1PRmVQK_eZg5UcUKG0iuLWMuZIE3ZEKvR",
+                    "mimeType": "application/pdf",
+                    "size": "1013442"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 39
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1JxtnFGYKqyhDrUHJykQ0S2Ny4GJkdK1O",
+            "children": [
+              {
+                "name": "INTRODUCCIÓN_A_LA_METROLOGÍA.pdf",
+                "type": "file",
+                "id": "1ycy6kAHM8tWwLdM7Bus3TbA8dnTegTMG",
+                "mimeType": "application/pdf",
+                "size": "519960"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 71
+      }
+    ],
+    "total_files": 71
+  }
+}

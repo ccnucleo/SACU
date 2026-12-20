@@ -1,0 +1,124 @@
+{
+  "course_id": "CC431",
+  "course_name": "Computación_Gráfica",
+  "id": "1ysPFwlqfkjK-y5HpNiE2rOvytT3vkWS1",
+  "scanned_at": "2026-12-19T23:49:20.559429+00:00",
+  "tree": {
+    "name": "Computación_Gráfica",
+    "type": "folder",
+    "id": "1ysPFwlqfkjK-y5HpNiE2rOvytT3vkWS1",
+    "children": [
+      {
+        "name": "CC431_Computación_Gráfica",
+        "type": "folder",
+        "id": "1kNj7p_t4fYmnZfTLLynbtR-9PvIXww5u",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1kVIy9UC2skXIc42yX0ztCNVlGx5VlQRZ",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1YRLHKXWj4iZOHnolzC4sLUiIQPinhbbM",
+            "children": [
+              {
+                "name": "2022-2",
+                "type": "folder",
+                "id": "1f45LLiy-a3YT2G61HhnJ1Bjys5HNK9v_",
+                "children": [
+                  {
+                    "name": "PC3.pdf",
+                    "type": "file",
+                    "id": "1T9RRNBX6Biu4y_YqNyVCj7wACSB_n3If",
+                    "mimeType": "application/pdf",
+                    "size": "1241491"
+                  },
+                  {
+                    "name": "PC3_Computacion_Gráfica.ipynb",
+                    "type": "file",
+                    "id": "1B6MSTVteCGNgb44-21kADvmJysY1WHrg",
+                    "mimeType": "application/octet-stream",
+                    "size": "858472"
+                  },
+                  {
+                    "name": "PC4.txt",
+                    "type": "file",
+                    "id": "1upm4UP2_foC1ujBAJhZ_ZUCc-xNK7lcg",
+                    "mimeType": "text/plain",
+                    "size": "174"
+                  },
+                  {
+                    "name": "PC5.txt",
+                    "type": "file",
+                    "id": "1GJ1KRxDFEVRYeW70Ma1ZGCwJD7tZmRTu",
+                    "mimeType": "text/plain",
+                    "size": "405"
+                  },
+                  {
+                    "name": "Práctica_Calificada_1.ipynb",
+                    "type": "file",
+                    "id": "18U8ZUu5r0KA71CAs1fTcJz3YuByg_YVh",
+                    "mimeType": "application/octet-stream",
+                    "size": "468241"
+                  },
+                  {
+                    "name": "Práctica_Calificada_2.ipynb",
+                    "type": "file",
+                    "id": "1Lg3Uks8pEhxhCQW5LdVfIRblLmkEIxV4",
+                    "mimeType": "application/octet-stream",
+                    "size": "6040640"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1Oj5eeuOknjyQlp5yw3NxBIY7FqFMUbLf",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1X8N37eKLvVc71bRw2TH9fCwKnv4DIrd_",
+            "children": [
+              {
+                "name": "Computer_Graphics_Programming_Scott-Gordon.pdf",
+                "type": "file",
+                "id": "13yYeAke4-QhNmltPbob-j1vJr3SyZxox",
+                "mimeType": "application/pdf",
+                "size": "39819391"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1MirjEKq5-12WXgH3o54BfoDwbqF-UMVa",
+            "children": [
+              {
+                "name": "CC431_Computación_Gráfica.pdf",
+                "type": "file",
+                "id": "1pF_yNKGTCyXNZBzyGl9GxL95FGTOP6xc",
+                "mimeType": "application/pdf",
+                "size": "39122"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 8
+      }
+    ],
+    "total_files": 8
+  }
+}

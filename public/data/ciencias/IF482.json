@@ -1,0 +1,674 @@
+{
+  "course_id": "IF482",
+  "course_name": "Introducción_a_la_Ciencia_e_Ingeniería_de_los_Materiales",
+  "id": "1tjyeHsLLTX5pvqPWyObul1kTAmIcNIyV",
+  "scanned_at": "2026-12-20T00:16:16.659845+00:00",
+  "tree": {
+    "name": "Introducción_a_la_Ciencia_e_Ingeniería_de_los_Materiales",
+    "type": "folder",
+    "id": "1tjyeHsLLTX5pvqPWyObul1kTAmIcNIyV",
+    "children": [
+      {
+        "name": "IF482_Introducción_a_la_Ciencia_e_Ingeniería_de_los_Materiales",
+        "type": "folder",
+        "id": "1DcwG-7iffv6uM_Kn1Ewf-J-CxESURp4H",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1tZMcByfnmVy1Q_3gfD_kHI0KVGiPJxOA",
+            "children": [
+              {
+                "name": "Ciencia_e_Ingeniería_de_Materiales_-_Donald_R._Askeland,_7ma_Edición_[www.libreriaingeniero.com].pdf",
+                "type": "file",
+                "id": "17XaMwUEEku7vwqIH5F41mzwZoeQAWzb3",
+                "mimeType": "application/pdf",
+                "size": "16043530"
+              },
+              {
+                "name": "Ciencia-e-Ingenieria-de-Los-Materiales-Callister.pdf",
+                "type": "file",
+                "id": "1n-_DFRKyh47SVZCkpd_s_DUeDdbbN2oY",
+                "mimeType": "application/pdf",
+                "size": "26046640"
+              },
+              {
+                "name": "kupdf.net_ciencia-e-ingenieria-de-los-materiales-callister-7ed-solucionario.pdf",
+                "type": "file",
+                "id": "1eDFoDbxyBT4a_G1DUYTMwrO_1IW3QWh7",
+                "mimeType": "application/pdf",
+                "size": "41858158"
+              },
+              {
+                "name": "Laboratorio_1",
+                "type": "folder",
+                "id": "1JDxlRgth73Bs6sqy2K6a42-YW3S5zunS",
+                "children": [
+                  {
+                    "name": "anderson.mtd",
+                    "type": "file",
+                    "id": "1oEotYYJ5b2vImsKiamWcDAIh-_Zw5iZ1",
+                    "mimeType": "application/octet-stream",
+                    "size": "1296589"
+                  },
+                  {
+                    "name": "DifracciónCabello.jpg",
+                    "type": "file",
+                    "id": "1-DajqBe_L7fKid2AUjBhpjDeCHU8JpV7",
+                    "mimeType": "image/jpeg",
+                    "size": "19499"
+                  },
+                  {
+                    "name": "DifracciónCD.jpg",
+                    "type": "file",
+                    "id": "1WOn6WsYqe7mx6XY9ouw7aEWATKmufoLW",
+                    "mimeType": "image/jpeg",
+                    "size": "7409"
+                  },
+                  {
+                    "name": "DispersiónCD.jpg",
+                    "type": "file",
+                    "id": "19udSTxFA6L1-tFocxF3waA2QigKpzCWu",
+                    "mimeType": "image/jpeg",
+                    "size": "16571"
+                  },
+                  {
+                    "name": "DispersiónPrisma.jpg",
+                    "type": "file",
+                    "id": "1gz45PnMWjIl8f7-hUaqWY6sytPdZ_ZVr",
+                    "mimeType": "image/jpeg",
+                    "size": "9348"
+                  },
+                  {
+                    "name": "Lab_DRX_(1)",
+                    "type": "folder",
+                    "id": "1ocKMi4NTcrQ3ozpnUDc8-bLCXL5Sdg-P",
+                    "children": [
+                      {
+                        "name": "anderson.brml",
+                        "type": "file",
+                        "id": "1xMWCz9UcABZ_-lUP_FcG0gaKrlC7_Z81",
+                        "mimeType": "application/x-zip",
+                        "size": "485586"
+                      },
+                      {
+                        "name": "anderson.raw",
+                        "type": "file",
+                        "id": "1vE5yzhpElD6W5xiYlvJjn4dv71_Vfsd5",
+                        "mimeType": "image/x-raw",
+                        "size": "7587"
+                      },
+                      {
+                        "name": "anderson.xy",
+                        "type": "file",
+                        "id": "1nEn9omY4_FCoefeJvgEdIOyimJKrSxVf",
+                        "mimeType": "application/octet-stream",
+                        "size": "31010"
+                      },
+                      {
+                        "name": "mineral.brml",
+                        "type": "file",
+                        "id": "144IfXMYgCANV3VPFOrryKH968Aus_oXJ",
+                        "mimeType": "application/x-zip",
+                        "size": "484941"
+                      },
+                      {
+                        "name": "mineral.raw",
+                        "type": "file",
+                        "id": "1Nr1xGly7UsqEmraKUpchlfVWRvaASxQz",
+                        "mimeType": "image/x-raw",
+                        "size": "7587"
+                      },
+                      {
+                        "name": "mineral.xy",
+                        "type": "file",
+                        "id": "1VfILx7BqQKuVizMUg9X4UowQTrb3nTHs",
+                        "mimeType": "application/octet-stream",
+                        "size": "30325"
+                      },
+                      {
+                        "name": "oxido_de_cobre_2.brml",
+                        "type": "file",
+                        "id": "1PE_dlA-x-aCqsQTp9fIFi2XqI0Y1_VrR",
+                        "mimeType": "application/x-zip",
+                        "size": "485552"
+                      },
+                      {
+                        "name": "oxido_de_cobre_2.raw",
+                        "type": "file",
+                        "id": "1XLJihFx6-yzm7OndTMefrXwQSCdsEfKd",
+                        "mimeType": "image/x-raw",
+                        "size": "7587"
+                      },
+                      {
+                        "name": "oxido_de_cobre_2.xy",
+                        "type": "file",
+                        "id": "1PEQxP0Z4OXd0QME4dHsqr9kTDu3uEBsC",
+                        "mimeType": "application/octet-stream",
+                        "size": "31768"
+                      },
+                      {
+                        "name": "oxido_de_ti.brml",
+                        "type": "file",
+                        "id": "1govh9bhZz1_ifpIMkeHL1yeCYKdILcEF",
+                        "mimeType": "application/x-zip",
+                        "size": "484807"
+                      },
+                      {
+                        "name": "oxido_de_ti.raw",
+                        "type": "file",
+                        "id": "1Kry2CRpDMZYrKq4-MflD4knaf1U_uPA4",
+                        "mimeType": "image/x-raw",
+                        "size": "7587"
+                      },
+                      {
+                        "name": "oxido_de_ti.xy",
+                        "type": "file",
+                        "id": "1SSXVLlA6uK12EOxnWpMACfzziP1SN0MR",
+                        "mimeType": "application/octet-stream",
+                        "size": "30070"
+                      },
+                      {
+                        "name": "tierra.brml",
+                        "type": "file",
+                        "id": "1ZNv4B0cWuT0WP8lxDpdQygGIdintS8im",
+                        "mimeType": "application/x-zip",
+                        "size": "485028"
+                      },
+                      {
+                        "name": "tierra.raw",
+                        "type": "file",
+                        "id": "1BYOQ7ovqQUnUHTzwry6CR84FNjPuZLCC",
+                        "mimeType": "image/x-raw",
+                        "size": "7587"
+                      },
+                      {
+                        "name": "tierra.xy",
+                        "type": "file",
+                        "id": "17ZZ3SAUM4Is3CpZIQ7duRq52N9BsUEE_",
+                        "mimeType": "application/octet-stream",
+                        "size": "30344"
+                      }
+                    ],
+                    "total_files": 15
+                  },
+                  {
+                    "name": "Lab_DRX_(1).zip",
+                    "type": "file",
+                    "id": "1rQ5dHs8x1FCXsen1XU2EctNzWcrOmLmh",
+                    "mimeType": "application/zip",
+                    "size": "2445145"
+                  },
+                  {
+                    "name": "Match!TiO2.png",
+                    "type": "file",
+                    "id": "1TK0CsTVy2cgsUsiiyIFRYRpg_Tuz20sD",
+                    "mimeType": "image/png",
+                    "size": "100934"
+                  },
+                  {
+                    "name": "MuestraLlena.png",
+                    "type": "file",
+                    "id": "1cfcbl0K3Pqn1wdK1GldDdj1WQgPrfDPK",
+                    "mimeType": "image/png",
+                    "size": "14244"
+                  },
+                  {
+                    "name": "MuestraVacía.png",
+                    "type": "file",
+                    "id": "1FigRiMQIgdXrCHRjhCH4ZAaXJ2V0M5vG",
+                    "mimeType": "image/png",
+                    "size": "11906"
+                  },
+                  {
+                    "name": "TiO2-exp.png",
+                    "type": "file",
+                    "id": "1B5GFR66h4VgPdP9KtmNmOt3thS4l7teJ",
+                    "mimeType": "image/png",
+                    "size": "1442999"
+                  },
+                  {
+                    "name": "TiO2-teo.png",
+                    "type": "file",
+                    "id": "1m4Cc2mN_FplkjI3W7f7pUC1sLn92LHJW",
+                    "mimeType": "image/png",
+                    "size": "24879"
+                  },
+                  {
+                    "name": "TiO2.csv",
+                    "type": "file",
+                    "id": "1Ci4qPVYEXAiwCZBNNCpQ-m9dJordOQOL",
+                    "mimeType": "text/csv",
+                    "size": "1050"
+                  }
+                ],
+                "total_files": 27
+              },
+              {
+                "name": "Laboratorio_2",
+                "type": "folder",
+                "id": "15yypNBTgymaxnf_Gy55nXur4axOcwCgu",
+                "children": [
+                  {
+                    "name": "Informe2-Orrego-Rios.docx",
+                    "type": "file",
+                    "id": "15eeEn8Ic6Ogb0QSUqUSVT5GC2VHUZ8EI",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "3926931"
+                  },
+                  {
+                    "name": "Informe2-Orrego-Rios.pdf",
+                    "type": "file",
+                    "id": "13fkgEdM1oSl-iLEfq0Ur7G2NE_PXjH0p",
+                    "mimeType": "application/pdf",
+                    "size": "528849"
+                  },
+                  {
+                    "name": "materiales_ensayos_de_traccion.xlsx",
+                    "type": "file",
+                    "id": "13i0VRi2kET7Z87_3kstO4wpZWx6rGo2c",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "60578"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Laboratorio_3",
+                "type": "folder",
+                "id": "1oo53UVH7jx6lYtl0uKYsSgz5b1E5UK30",
+                "children": [
+                  {
+                    "name": "Informe3_Orrego-Ríos.docx",
+                    "type": "file",
+                    "id": "1S3GCHpA7qyTIVnGVZQQ5eXlwTwquw0wm",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "9181325"
+                  },
+                  {
+                    "name": "Informe3_Orrego-Ríos.pdf",
+                    "type": "file",
+                    "id": "1MTJ5VJdPHcANMUG2ys1FMiMS4Oq7KaZW",
+                    "mimeType": "application/pdf",
+                    "size": "988567"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Laboratorio_4",
+                "type": "folder",
+                "id": "17s7-ekp3BKdN8KovyeaJWnChxW_nzz1p",
+                "children": [
+                  {
+                    "name": "8.en.es.pdf",
+                    "type": "file",
+                    "id": "1ULl1IHiKngqx5xeYKMbmkabqsBZ7hI-R",
+                    "mimeType": "application/pdf",
+                    "size": "370493"
+                  },
+                  {
+                    "name": "8.pdf",
+                    "type": "file",
+                    "id": "1VMUntiK2WPegZJQdw85jtVzTN2ECc4m9",
+                    "mimeType": "application/pdf",
+                    "size": "299510"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_1",
+                "type": "folder",
+                "id": "1WIcjbwCYLLgf_1BWrGltuL4-oBpgUZls",
+                "children": [
+                  {
+                    "name": "cmcap0.pdf",
+                    "type": "file",
+                    "id": "1AXOCzpdQACWNceQAu8pJ2P6WcRao80Jk",
+                    "mimeType": "application/pdf",
+                    "size": "3817319"
+                  },
+                  {
+                    "name": "cmcap1.pdf",
+                    "type": "file",
+                    "id": "1h-xlbeNlPDo38wmI14cc0ngJz_5A48MM",
+                    "mimeType": "application/pdf",
+                    "size": "1358085"
+                  },
+                  {
+                    "name": "cmcap2.pdf",
+                    "type": "file",
+                    "id": "1_4PtHLeEgy9ges8cEsPTWqyysDNh6yHQ",
+                    "mimeType": "application/pdf",
+                    "size": "1292663"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1DAL7OoCJQgB7lY6Ss-z376IpOlYPNOiG",
+                "children": [
+                  {
+                    "name": "cmCap10.pdf",
+                    "type": "file",
+                    "id": "1H7yyZvhIaqb8DvZvIMxJFwcw9sGcgq1J",
+                    "mimeType": "application/pdf",
+                    "size": "1893625"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_11",
+                "type": "folder",
+                "id": "1bBMKIIRQBn9sS3mPQQCZau-dI_UcQMF_",
+                "children": [
+                  {
+                    "name": "Chap11.pdf",
+                    "type": "file",
+                    "id": "1tlADbhOuWhaYB9N15jJNkhKG_D-RIDxx",
+                    "mimeType": "application/pdf",
+                    "size": "1329571"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1TXz15gFfnAK5_eQ16P5OPQ0DBHa3ox-R",
+                "children": [
+                  {
+                    "name": "2processing.pdf",
+                    "type": "file",
+                    "id": "1GOGDl56itMvPSRoBgK-yoTPKOX_EcxmE",
+                    "mimeType": "application/pdf",
+                    "size": "711183"
+                  },
+                  {
+                    "name": "Callister_ch12-1_ZC.pdf",
+                    "type": "file",
+                    "id": "1Z7YDQoNFuMsjFS7LHA-EnoknXaV482-3",
+                    "mimeType": "application/pdf",
+                    "size": "935055"
+                  },
+                  {
+                    "name": "Callister_ch12-2_ZC.pdf",
+                    "type": "file",
+                    "id": "1dCZIBURJrcHxAzw9pvIyHg-qa1jFEA7N",
+                    "mimeType": "application/pdf",
+                    "size": "401941"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "15cc25tzZ7l9AEm6hwiNhYfStu46HBhKT",
+                "children": [
+                  {
+                    "name": "Ch14-polymers.pdf",
+                    "type": "file",
+                    "id": "1u8tL-u8uPKXZ3ZLwCdoU2QB-gC3qyqx1",
+                    "mimeType": "application/pdf",
+                    "size": "561193"
+                  },
+                  {
+                    "name": "Chapter15.pdf",
+                    "type": "file",
+                    "id": "1mVkoVu-JQB7TJN5b0g9GscwogLxx23nt",
+                    "mimeType": "application/pdf",
+                    "size": "2084501"
+                  },
+                  {
+                    "name": "Chapter16.pdf",
+                    "type": "file",
+                    "id": "1d1uO7pfe-xz5j9RcNfXSafw75-4loxzQ",
+                    "mimeType": "application/pdf",
+                    "size": "1788816"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_14",
+                "type": "folder",
+                "id": "1VOeC24RMRzGdLc_M9X9TpUU6qX4ehahV",
+                "children": [
+                  {
+                    "name": "Composite.pdf",
+                    "type": "file",
+                    "id": "1PVYLbmPBwAUdJeqybRd0lxOMCFakxehT",
+                    "mimeType": "application/pdf",
+                    "size": "2032922"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_2",
+                "type": "folder",
+                "id": "1wRpkyUXXH6fwPVpbj2-PQAFLo9SVJS7C",
+                "children": [
+                  {
+                    "name": "DRX-Intro_Cap3_1.pdf",
+                    "type": "file",
+                    "id": "1-iaGN70hSRu6Hq0BpPUTw7M48hvU5RWN",
+                    "mimeType": "application/pdf",
+                    "size": "1333672"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_3",
+                "type": "folder",
+                "id": "1AQFbOirDee2yNO-vkurCEHMu1bqpViTx",
+                "children": [
+                  {
+                    "name": "DRX-Fundamentos_de_Cristalografia_2_Cap3.pdf",
+                    "type": "file",
+                    "id": "1KHP2P2Zl2DiXrljRYKAmOpT_yDmVd0-o",
+                    "mimeType": "application/pdf",
+                    "size": "1345794"
+                  },
+                  {
+                    "name": "DRX-Teoria_de_difraccion_3_Cap3.pdf",
+                    "type": "file",
+                    "id": "1O6tic3wEbkbnMmku_xTvv47dzGMRojwh",
+                    "mimeType": "application/pdf",
+                    "size": "1364875"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_4",
+                "type": "folder",
+                "id": "1YIJbBVQQ0Q9aR11wtr7LKlHFGPO9XUVO",
+                "children": [
+                  {
+                    "name": "DRX-3-Calister.pdf",
+                    "type": "file",
+                    "id": "1nxEQ7R6crEK9Z7Z-9h7BJfzghIX0YC26",
+                    "mimeType": "application/pdf",
+                    "size": "835051"
+                  },
+                  {
+                    "name": "DRX-Instrumentacion_4_Ca3.pdf",
+                    "type": "file",
+                    "id": "1EC2Xvf0AMY3qzqdrCGGZb2uUzWSmxx5G",
+                    "mimeType": "application/pdf",
+                    "size": "638611"
+                  },
+                  {
+                    "name": "DRX-Teoria_de_difraccion_3_Cap3.pdf",
+                    "type": "file",
+                    "id": "1F7aYUT5Zhpbogj2QUXfZtH0vS7xTSPVA",
+                    "mimeType": "application/pdf",
+                    "size": "1362587"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_5",
+                "type": "folder",
+                "id": "1_-6r7ZQDIAOfy_uXDWUbzLFQjxqb3wjF",
+                "children": [
+                  {
+                    "name": "cmcap4.pdf",
+                    "type": "file",
+                    "id": "1-Jj7DgKNsU6HiznrrJfu26IbOFDtQ5as",
+                    "mimeType": "application/pdf",
+                    "size": "3147525"
+                  },
+                  {
+                    "name": "cmcap5.pdf",
+                    "type": "file",
+                    "id": "1rPwKrI798ZV6fVKARKS2KQVgvTS7mfLi",
+                    "mimeType": "application/pdf",
+                    "size": "1225884"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_6",
+                "type": "folder",
+                "id": "1RnpkFfxnocemOhnGgM2XUNs3xeYFzZwu",
+                "children": [
+                  {
+                    "name": "cmcap6.pdf",
+                    "type": "file",
+                    "id": "1opt9XidbwqDTqqEaePmJh23kB5dTZR1l",
+                    "mimeType": "application/pdf",
+                    "size": "984575"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_7",
+                "type": "folder",
+                "id": "1P5tlOiF5bGg1NQgQsPyyL_a_9BgPIGKu",
+                "children": [
+                  {
+                    "name": "cmcap7.pdf",
+                    "type": "file",
+                    "id": "1ugHR_-Rpsf3rmMWtTNT6VOSrd6uqxCJO",
+                    "mimeType": "application/pdf",
+                    "size": "1605428"
+                  },
+                  {
+                    "name": "cmcap8.pdf",
+                    "type": "file",
+                    "id": "1lJAMOlTcl5pVfBMLe9aMfPPjoLkHUpFZ",
+                    "mimeType": "application/pdf",
+                    "size": "1418837"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_9",
+                "type": "folder",
+                "id": "1cZVNILJXvcfmwwbCiH1W2m7Zt1f5Y_MA",
+                "children": [
+                  {
+                    "name": "cmcap9.pdf",
+                    "type": "file",
+                    "id": "1dY5W0QMEXL4_OUi7I3t5lfTDiS7j0XG9",
+                    "mimeType": "application/pdf",
+                    "size": "1395491"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 61
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1E1S94e7Z9iWUvH-hOWucIjw3fMN-EH8O",
+            "children": [
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "157LGsvapQxJ4i2PFpcw2T_YAiXRS7f3S",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "EF_2022_I.pdf",
+                "type": "file",
+                "id": "10UJ4UafPGPT_EVrNUguSff3_5Bvrgmia",
+                "mimeType": "application/pdf",
+                "size": "490168"
+              },
+              {
+                "name": "Examen_Final_Orrego.docx",
+                "type": "file",
+                "id": "1HZTs9Dwcx6FbGogaGZx9MUOSprwvbJk-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1160814"
+              },
+              {
+                "name": "Examen_Final_Orrego.pdf",
+                "type": "file",
+                "id": "1E2RyOA4gIpCOkcE4IJrXrYdT-MPUbDT2",
+                "mimeType": "application/pdf",
+                "size": "601739"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1CaCVJqduTW-oChT8jKU1zAnNv5Ntyie-",
+            "children": [
+              {
+                "name": "William_D._Callister,_David_G._Rethwisch_-_Materials_Science_and_Engineering_An_Introduction-Wiley_(2013).pdf",
+                "type": "file",
+                "id": "1aDGoBpf5y_6Sqcsb4jGsMXmKn6cf-sK6",
+                "mimeType": "application/pdf",
+                "size": "47880992"
+              },
+              {
+                "name": "Willian_D._Callister,_Jr._-_Introduccion_a_la_Ciencia_e_Ingenieria_de_los_Materiales_(Spanish).pdf",
+                "type": "file",
+                "id": "1uiy-h3Qlkpd34AgvpqAlbdv7c8xu_ehz",
+                "mimeType": "application/pdf",
+                "size": "51643448"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1greatSJrws89RA99DdFKrGduhziuHN0j",
+            "children": [
+              {
+                "name": "INTRODUCCIÓN_A_LA_CIENCIA_E_INGENIERÍA_DE_MATERIALES.pdf",
+                "type": "file",
+                "id": "1DQERr-K7ePDxKYwPGMZHvNhzh8tEXex-",
+                "mimeType": "application/pdf",
+                "size": "151640"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 67
+      }
+    ],
+    "total_files": 67
+  }
+}

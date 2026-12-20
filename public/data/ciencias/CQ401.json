@@ -1,0 +1,51 @@
+{
+  "course_id": "CQ401",
+  "course_name": "Microbiología",
+  "id": "1vppTNnTRLyxygz8zLyJNXF47D6L3-m9l",
+  "scanned_at": "2026-12-19T23:44:55.348552+00:00",
+  "tree": {
+    "name": "Microbiología",
+    "type": "folder",
+    "id": "1vppTNnTRLyxygz8zLyJNXF47D6L3-m9l",
+    "children": [
+      {
+        "name": "CQ401_Microbiología",
+        "type": "folder",
+        "id": "1aFfHIEkJtp8jiNir8bpQwF8wM9lyB_7M",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1-cMdtMe-l7f9pEClnKBxpZBV8niRRDfp",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_pasados",
+            "type": "folder",
+            "id": "1gWO6uPtTmrZdhRepLiu-3CtBkbEDLc8o",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "15f_dglejlW6hC1j6Ci94NsumRDDIdZFo",
+            "children": [
+              {
+                "name": "MICROBIOLOGÍA.pdf",
+                "type": "file",
+                "id": "1DuTuyEw2ZptEHshmocWln25MnjUmIz8R",
+                "mimeType": "application/pdf",
+                "size": "290935"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

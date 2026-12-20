@@ -1,0 +1,37 @@
+{
+  "course_id": "CQ511",
+  "course_name": "Diseño_Organizacional_y_Seguridad_en_el_Laboratorio",
+  "id": "1DlLzE_7To2zsBeJB6CYgKQ-ErlmkmI1F",
+  "scanned_at": "2026-12-19T23:43:18.829172+00:00",
+  "tree": {
+    "name": "Diseño_Organizacional_y_Seguridad_en_el_Laboratorio",
+    "type": "folder",
+    "id": "1DlLzE_7To2zsBeJB6CYgKQ-ErlmkmI1F",
+    "children": [
+      {
+        "name": "CQ511_Diseño_Organizacional_y_Seguridad_en_el_Laboratorio",
+        "type": "folder",
+        "id": "1-4A1_mGCAADvkdF0llZoqpCIPsY61i5_",
+        "children": [
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1W3hLZeRLhFaOTvsX-VX4gp0GvWrOcGfg",
+            "children": [
+              {
+                "name": "DISEÑO_ORGANIZACIONAL_Y_SEGURIDAD_EN_EL_LABORATORIO.pdf",
+                "type": "file",
+                "id": "1wcV9vEqU6oOJ2TGHpLSz7pMMg857vWz6",
+                "mimeType": "application/pdf",
+                "size": "329089"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

@@ -1,0 +1,2236 @@
+{
+  "course_id": "CC211",
+  "course_name": "Programación_Orientada_a_Objetos",
+  "id": "1ukx0-UWeUZot2yD7df178vyYH5Vx_17T",
+  "scanned_at": "2026-12-19T23:57:00.424971+00:00",
+  "tree": {
+    "name": "Programación_Orientada_a_Objetos",
+    "type": "folder",
+    "id": "1ukx0-UWeUZot2yD7df178vyYH5Vx_17T",
+    "children": [
+      {
+        "name": "CC211_Programación_Orientada_a_Objetos",
+        "type": "folder",
+        "id": "1OQX5fk87Am9c2pANrTsyCfDp73PJs4KS",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1WgBRy4a9zf0SFjKd34C_i21rbNBudaOo",
+            "children": [
+              {
+                "name": "Semana_01_Introducción_al_paradigma_orientado_a_objetos",
+                "type": "folder",
+                "id": "1RT-scVxcJZamhQzNrYuB_ZI9F5JJJaCX",
+                "children": [
+                  {
+                    "name": "GestióndelCiclo.pdf",
+                    "type": "file",
+                    "id": "1bTRhEV7GMNI3PjECOx-Zl_2TYKAO8g5-",
+                    "mimeType": "application/pdf",
+                    "size": "86457"
+                  },
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1rC8-lK9vKAAjp1b8FZI7Vut1fgu3_bLz",
+                    "children": [
+                      {
+                        "name": "MigrarC-Java.pdf",
+                        "type": "file",
+                        "id": "1aRKzzGhQH_o9BVmfLYHKKp7quAf-7tTe",
+                        "mimeType": "application/pdf",
+                        "size": "48432"
+                      },
+                      {
+                        "name": "UMLBasico.pdf",
+                        "type": "file",
+                        "id": "1AeDszbIfni3K_rhozUQy8WxLdeUgXWWJ",
+                        "mimeType": "application/pdf",
+                        "size": "379866"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1FjtEwKfvUV65Rlph1nbGwiOEKZVmJKB3",
+                    "children": [
+                      {
+                        "name": "00Conceptos_POO.pdf",
+                        "type": "file",
+                        "id": "1NVwG07nFkT2vjt3xD27Qx3IZM_g72odt",
+                        "mimeType": "application/pdf",
+                        "size": "148246"
+                      },
+                      {
+                        "name": "01Programacion_Secuencial.pdf",
+                        "type": "file",
+                        "id": "1KMiHj4eA5jmigajEWFbdaqo5nCJA4q78",
+                        "mimeType": "application/pdf",
+                        "size": "145603"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_02_Fundamentos_de_POO",
+                "type": "folder",
+                "id": "1WQdos0vs8rTTO47mWb0ygZ79mgUt4dmA",
+                "children": [
+                  {
+                    "name": "Datos",
+                    "type": "folder",
+                    "id": "1zdwd47gsmIXdu1aBRoEOKtqecIxGdZaY",
+                    "children": [
+                      {
+                        "name": "00Datos.pdf",
+                        "type": "file",
+                        "id": "1VGfRoS4Eyqel0dCEfwrswBvdWo8gThbS",
+                        "mimeType": "application/pdf",
+                        "size": "66295"
+                      },
+                      {
+                        "name": "00Practica.pdf",
+                        "type": "file",
+                        "id": "1rTiTurbKGvrKLtz2qsr8mfFrp5VdrfO5",
+                        "mimeType": "application/pdf",
+                        "size": "26141"
+                      },
+                      {
+                        "name": "Factura1App.java",
+                        "type": "file",
+                        "id": "1G3K1RxBjOCEEFZTiRXVnXrEEDMnooUaW",
+                        "mimeType": "text/x-java",
+                        "size": "1001"
+                      },
+                      {
+                        "name": "Factura2App.java",
+                        "type": "file",
+                        "id": "1lxr_4sXkx__MpHIVqhCzo1v7dZEcaDFn",
+                        "mimeType": "text/x-java",
+                        "size": "1614"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Estructuras",
+                    "type": "folder",
+                    "id": "1pYpilDUY9cZdtV2PDtaSCOANGxQKazD4",
+                    "children": [
+                      {
+                        "name": "01Estructuras.pdf",
+                        "type": "file",
+                        "id": "1aPDfp3vlLkIO21ewNTHBR_619g6CCP1T",
+                        "mimeType": "application/pdf",
+                        "size": "73642"
+                      },
+                      {
+                        "name": "01Practica.pdf",
+                        "type": "file",
+                        "id": "1VQmrjGtAh_laaRVuwg_Vq7cKz13NnQ50",
+                        "mimeType": "application/pdf",
+                        "size": "55839"
+                      },
+                      {
+                        "name": "C0.java",
+                        "type": "file",
+                        "id": "1p85-ukjYkM9XGU3sXHQ9xq1rxIH0eXF7",
+                        "mimeType": "text/x-java",
+                        "size": "2237"
+                      },
+                      {
+                        "name": "C1.java",
+                        "type": "file",
+                        "id": "1BOgrDlvQvKV1eL8swbUdKn0oCGZbWP_F",
+                        "mimeType": "text/x-java",
+                        "size": "1010"
+                      },
+                      {
+                        "name": "C2.java",
+                        "type": "file",
+                        "id": "1YfuVn6hvO8XZD488CbILJP0TuWi-NP50",
+                        "mimeType": "text/x-java",
+                        "size": "570"
+                      },
+                      {
+                        "name": "C3.java",
+                        "type": "file",
+                        "id": "1-WOHe38u2NeHm56Mg82oh_LOqndtpUC6",
+                        "mimeType": "text/x-java",
+                        "size": "920"
+                      },
+                      {
+                        "name": "C4.java",
+                        "type": "file",
+                        "id": "1gNxDIsamKEj7EqXaeHXv0VGCffUiGhqX",
+                        "mimeType": "text/x-java",
+                        "size": "693"
+                      },
+                      {
+                        "name": "C5.java",
+                        "type": "file",
+                        "id": "197GwicwhXqfDu2MhdanRZ_KNh9RPRX1A",
+                        "mimeType": "text/x-java",
+                        "size": "380"
+                      },
+                      {
+                        "name": "C6.java",
+                        "type": "file",
+                        "id": "12OTUZuv9yzIxT7w89kn-t3o8CKKgDbem",
+                        "mimeType": "text/x-java",
+                        "size": "924"
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "Semana_03_Clases",
+                "type": "folder",
+                "id": "1yiRL4jzFSNUoAwsnR0IzbA_Fw5uySpE8",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1EVfws-XqBAv0ahdCVRHbBCPqzeLVwKKU",
+                    "children": [
+                      {
+                        "name": "00Practica.pdf",
+                        "type": "file",
+                        "id": "1oOUF9Z2uq_yLszD5d9BQp9egcAtujvdH",
+                        "mimeType": "application/pdf",
+                        "size": "33829"
+                      },
+                      {
+                        "name": "01Alumno.pdf",
+                        "type": "file",
+                        "id": "1GbqACai0iFpUQaPrqMitzfG_22ujGFBE",
+                        "mimeType": "application/pdf",
+                        "size": "64822"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1-nwitupGVlSG8s8m41tGXA4xL3zLSBJC",
+                    "children": [
+                      {
+                        "name": "00Clases.pdf",
+                        "type": "file",
+                        "id": "1XVWBNNcWoEbXcRz9YCWvCvwEugxM9kZF",
+                        "mimeType": "application/pdf",
+                        "size": "145248"
+                      },
+                      {
+                        "name": "Producto.java",
+                        "type": "file",
+                        "id": "1KbDxUh2hsovXpHGWkVipV8ja6bv3dg6u",
+                        "mimeType": "text/x-java",
+                        "size": "852"
+                      },
+                      {
+                        "name": "ProductoDB.java",
+                        "type": "file",
+                        "id": "1Wvygf79iBj6yLtCCikrZqmV_ay-rcuXu",
+                        "mimeType": "text/x-java",
+                        "size": "613"
+                      },
+                      {
+                        "name": "TiendaApp.java",
+                        "type": "file",
+                        "id": "1W_dOM45Dfh2h4mtHcAyoNSIdtEEl04A3",
+                        "mimeType": "text/x-java",
+                        "size": "1117"
+                      },
+                      {
+                        "name": "Validator.java",
+                        "type": "file",
+                        "id": "10YSNq4U0FpNEE5D3TdwerspVGvwJ-5pe",
+                        "mimeType": "text/x-java",
+                        "size": "2499"
+                      },
+                      {
+                        "name": "Venta.java",
+                        "type": "file",
+                        "id": "17SPjsfmkVdSfdp4qrej2GqqeoHMUclYs",
+                        "mimeType": "text/x-java",
+                        "size": "723"
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "Semana_04_Herencia",
+                "type": "folder",
+                "id": "1pwJ97RV5nZJfvViXP0pgQyZwl2HgmFx8",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1EZFBXMSSJD-nc6rXim1vyaAYyt76mLDb",
+                    "children": [
+                      {
+                        "name": "00PracticaHerencia.pdf",
+                        "type": "file",
+                        "id": "1GqZ6AmnRi8KjYDPg5GEDYPa67YJzm2Nv",
+                        "mimeType": "application/pdf",
+                        "size": "34634"
+                      },
+                      {
+                        "name": "C1a.java",
+                        "type": "file",
+                        "id": "1MUDjxCNu0r-fPOBlQBxNLMAs3f5S2M03",
+                        "mimeType": "text/x-java",
+                        "size": "412"
+                      },
+                      {
+                        "name": "C1b.java",
+                        "type": "file",
+                        "id": "1qNzgAImUriyp0zJeV7DcrJuKg-k-xCmB",
+                        "mimeType": "text/x-java",
+                        "size": "511"
+                      },
+                      {
+                        "name": "C1c.java",
+                        "type": "file",
+                        "id": "1r2sF_H4PPi60N2InAICYmr5ZEn0b7VpJ",
+                        "mimeType": "text/x-java",
+                        "size": "377"
+                      },
+                      {
+                        "name": "C1d.java",
+                        "type": "file",
+                        "id": "1sxc2l9fTVwVh34Bmh9GfVNz4LtMKaD2Q",
+                        "mimeType": "text/x-java",
+                        "size": "322"
+                      },
+                      {
+                        "name": "C2App.java",
+                        "type": "file",
+                        "id": "1GG1Ol5_3fsn6Aqk_FzXANFdjgVRZoIhH",
+                        "mimeType": "text/x-java",
+                        "size": "835"
+                      },
+                      {
+                        "name": "C3App.java",
+                        "type": "file",
+                        "id": "1Yk4DY-ddmzTmXZ411ZkHDFADEyT4N13h",
+                        "mimeType": "text/x-java",
+                        "size": "379"
+                      },
+                      {
+                        "name": "C4App.java",
+                        "type": "file",
+                        "id": "1PZm80-CuIzRkKvxZSzG_RYAs9gW7cWMx",
+                        "mimeType": "text/x-java",
+                        "size": "346"
+                      },
+                      {
+                        "name": "C5App.java",
+                        "type": "file",
+                        "id": "1-XClIXo7Zd6e6XI88XLOLxPAWBAnNYkj",
+                        "mimeType": "text/x-java",
+                        "size": "1234"
+                      },
+                      {
+                        "name": "C6Instance.java",
+                        "type": "file",
+                        "id": "1JN-pGRhMWnRu3JWn92nGC0b3t7dwlHNA",
+                        "mimeType": "text/x-java",
+                        "size": "907"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1U8LFYsGzI_KC81v688fR2U05C1rTwHUi",
+                    "children": [
+                      {
+                        "name": "00Herencia.pdf",
+                        "type": "file",
+                        "id": "10DTuGDKGln_aSmnQ1dxwt3PQqt4wxVFw",
+                        "mimeType": "application/pdf",
+                        "size": "113202"
+                      },
+                      {
+                        "name": "ProductoApp.java",
+                        "type": "file",
+                        "id": "1u6B4_DozId_lav0Z9xBfKFZhr60dAGbF",
+                        "mimeType": "text/x-java",
+                        "size": "3584"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "Semana_05_Interfaces",
+                "type": "folder",
+                "id": "1rcOIxG_TKsXGGwLAVd-i7tVh5w5iZYe8",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1NyAuwM_CPdM0wZ3_ORvGmnActpOs4g4f",
+                    "children": [
+                      {
+                        "name": "00Repaso.pdf",
+                        "type": "file",
+                        "id": "1WuCCQAdyim7Xrgo63LRbRFBHymZF-_G9",
+                        "mimeType": "application/pdf",
+                        "size": "48274"
+                      },
+                      {
+                        "name": "01PracticaInterface.pdf",
+                        "type": "file",
+                        "id": "11lfDhYNZsaXY-wKwsoZluSj0mdm7GJcK",
+                        "mimeType": "application/pdf",
+                        "size": "26292"
+                      },
+                      {
+                        "name": "02PracticaInterface.pdf",
+                        "type": "file",
+                        "id": "1B4UIimxgQKP03I5YFFaoI_GU5j68ATnU",
+                        "mimeType": "application/pdf",
+                        "size": "26835"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1QURwdPBF40Zzl8Pp2XOHePvzY0ABsIkX",
+                    "children": [
+                      {
+                        "name": "00Interfaces.pdf",
+                        "type": "file",
+                        "id": "1_u73aLNRJdijz8AHaCeuQ-s2U8pddZMu",
+                        "mimeType": "application/pdf",
+                        "size": "171180"
+                      },
+                      {
+                        "name": "00ProductoMantApp.java",
+                        "type": "file",
+                        "id": "1ekUp0Rq8xsXnQL1XUmzAinjvbK2-SBHe",
+                        "mimeType": "text/x-java",
+                        "size": "7435"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_06_Arreglos_y_colecciones",
+                "type": "folder",
+                "id": "1Oll9QmcO3VWOcXerXwBcQsAj8NL77zsC",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1wzs_UCDco4xklXabmGzwdXjz_d2fiwuo",
+                    "children": [
+                      {
+                        "name": "00ArreglosColecciones.pdf",
+                        "type": "file",
+                        "id": "1sFv_ABtXFXfW55JAb5g9Bp1yHMR7oFoI",
+                        "mimeType": "application/pdf",
+                        "size": "60099"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1B19cZFPBeK_iebi1OvydOF9_dHQmD4j_",
+                    "children": [
+                      {
+                        "name": "00Arreglos.pdf",
+                        "type": "file",
+                        "id": "1_2ETnO5H_0ucJHFo14CL9vMSd-AvfOD6",
+                        "mimeType": "application/pdf",
+                        "size": "53882"
+                      },
+                      {
+                        "name": "00Colecciones.pdf",
+                        "type": "file",
+                        "id": "1iGnqYuONpBqnHBVsRHn5DCscr5pFPgNL",
+                        "mimeType": "application/pdf",
+                        "size": "100145"
+                      },
+                      {
+                        "name": "AFacturaApp.java",
+                        "type": "file",
+                        "id": "19-n0Lobmx4Su7wn9PUwktosNRJBR72Bl",
+                        "mimeType": "text/x-java",
+                        "size": "6639"
+                      },
+                      {
+                        "name": "BFacturaApp.java",
+                        "type": "file",
+                        "id": "1SY3PNj8wbn1Tt_eEh9j1PqzXpaPqndwt",
+                        "mimeType": "text/x-java",
+                        "size": "5690"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_07_Excepciones",
+                "type": "folder",
+                "id": "1oXxsMZL50nxbZEU2mzIKw1FDyjj98Tn7",
+                "children": [
+                  {
+                    "name": "Práctica.pdf",
+                    "type": "file",
+                    "id": "11Ak0SuRTOlpRBYobBHVwNVHap4ZWn80Y",
+                    "mimeType": "application/pdf",
+                    "size": "21606"
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1_1vXKKAfXAjorLsTlDZ-CF_5j3hwYFl_",
+                    "children": [
+                      {
+                        "name": "00Excepciones.pdf",
+                        "type": "file",
+                        "id": "1EOgUk1thE-X6LlmXRnulOFqoZyTvcKa6",
+                        "mimeType": "application/pdf",
+                        "size": "160345"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_09_Fechas,_Strings_y_Archivos",
+                "type": "folder",
+                "id": "1ksuhVtpSjWr7h3iMbARgqzYa_xpKBq7Y",
+                "children": [
+                  {
+                    "name": "Practica_Pago.pdf",
+                    "type": "file",
+                    "id": "1n6Fwc4flgLJoIEV0ZoVWNKu2ZJyN9LZA",
+                    "mimeType": "application/pdf",
+                    "size": "32380"
+                  },
+                  {
+                    "name": "Practica_ProductoActulizarApp.pdf",
+                    "type": "file",
+                    "id": "1xNradlC1Poi_A-aWxjwXFOPdQpV3A8yM",
+                    "mimeType": "application/pdf",
+                    "size": "27434"
+                  },
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1QO5VGfxGaRIXCZF_qieZ_2t_tgM5WlXq",
+                    "children": [
+                      {
+                        "name": "p1.txt",
+                        "type": "file",
+                        "id": "1Vq2sCAjEI5Ie_tZL2GiFm7fOhErRRgLu",
+                        "mimeType": "text/plain",
+                        "size": "90"
+                      },
+                      {
+                        "name": "p2.txt",
+                        "type": "file",
+                        "id": "19zyXQY-AzKA7NtsOhOTwzTr6MyQR5AjP",
+                        "mimeType": "text/plain",
+                        "size": "54"
+                      },
+                      {
+                        "name": "Pago.pdf",
+                        "type": "file",
+                        "id": "1mFoz-gn0EPlYHDr0CAz-YIhfG9PssLvu",
+                        "mimeType": "application/pdf",
+                        "size": "32380"
+                      },
+                      {
+                        "name": "PagoAppA.java",
+                        "type": "file",
+                        "id": "1d4UGrIoPU8FikK_gcX1JN0fNHxORCQz9",
+                        "mimeType": "text/x-java",
+                        "size": "6216"
+                      },
+                      {
+                        "name": "PagoAppB.java",
+                        "type": "file",
+                        "id": "10xcPh5ltHqttQprbCotEu0aVYT6IWDbY",
+                        "mimeType": "text/x-java",
+                        "size": "6428"
+                      },
+                      {
+                        "name": "Practica_Dirigida.pdf",
+                        "type": "file",
+                        "id": "1TPi1oGnZSyJpIE9L5yMz_fbyg1m1S19Q",
+                        "mimeType": "application/pdf",
+                        "size": "27807"
+                      },
+                      {
+                        "name": "ProductMaintApp.java",
+                        "type": "file",
+                        "id": "1egXcClcI3tgqOPvhufUgIwkiVNwyw4fD",
+                        "mimeType": "text/x-java",
+                        "size": "8213"
+                      },
+                      {
+                        "name": "ProductoActulizarApp.java",
+                        "type": "file",
+                        "id": "18PBVmUxjVlP4yai2QappZ-52MFnlRWY2",
+                        "mimeType": "text/x-java",
+                        "size": "1734"
+                      },
+                      {
+                        "name": "ProductoActulizarApp.pdf",
+                        "type": "file",
+                        "id": "1Zcsz8XmixcuV6xyIqBBhG60b5Bd4S9bX",
+                        "mimeType": "application/pdf",
+                        "size": "27400"
+                      },
+                      {
+                        "name": "Rand4App.java",
+                        "type": "file",
+                        "id": "1YOG6MWs2RBoc-SWsmD56QacDG8Qi36rN",
+                        "mimeType": "text/x-java",
+                        "size": "1398"
+                      },
+                      {
+                        "name": "SolApp.java",
+                        "type": "file",
+                        "id": "1OUQqJ_gRr5sFGyIKLbxgsTH3fhYfyHsq",
+                        "mimeType": "text/x-java",
+                        "size": "1017"
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1oq8hmOKA0i9i5dkNV2e_DWVEdPXZQ_7j",
+                    "children": [
+                      {
+                        "name": "00Archivos.pdf",
+                        "type": "file",
+                        "id": "1DEc0dofT_dHJJ8XBu4iHUkUaI-mBudog",
+                        "mimeType": "application/pdf",
+                        "size": "254513"
+                      },
+                      {
+                        "name": "00FechasCadenas.pdf",
+                        "type": "file",
+                        "id": "1bnbROfMHKWKQFp2FqEuVSvKfPIQeas-D",
+                        "mimeType": "application/pdf",
+                        "size": "71869"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "Semana_10_Patrones",
+                "type": "folder",
+                "id": "1UQkjno8OLcTGO6FyDCfEVoR_sRGZbaEU",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1kmuel9tfSR1-yKGr7VDw4q19loCWyrxK",
+                    "children": [
+                      {
+                        "name": "OpApp1.java",
+                        "type": "file",
+                        "id": "1p2psrzbVHm_fBLUrdC8hD0o0GySmaKQZ",
+                        "mimeType": "text/x-java",
+                        "size": "4131"
+                      },
+                      {
+                        "name": "OpApp2.java",
+                        "type": "file",
+                        "id": "1L3EqDGZi9thr4hElDR_a0vUtcWIgk_R6",
+                        "mimeType": "text/x-java",
+                        "size": "5525"
+                      },
+                      {
+                        "name": "OpApp3.java",
+                        "type": "file",
+                        "id": "17SKVgq3iBPdWQ2Iksks2xAifL0ZMA7_l",
+                        "mimeType": "text/x-java",
+                        "size": "6252"
+                      },
+                      {
+                        "name": "Patrones.pdf",
+                        "type": "file",
+                        "id": "1eJi7DQIHIRFsafwbhIQ2hZuLfYi-IYkN",
+                        "mimeType": "application/pdf",
+                        "size": "41977"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1JHaoisOO4Kr356Q8vUCUfGMGgGv0yQpu",
+                    "children": [
+                      {
+                        "name": "01Delegacion.java",
+                        "type": "file",
+                        "id": "1bbpuPtTZ-NZGHNhxzeE2a94mP6v_dkO8",
+                        "mimeType": "text/x-java",
+                        "size": "514"
+                      },
+                      {
+                        "name": "01Patrones.pdf",
+                        "type": "file",
+                        "id": "1RTdou97dAVD92HwWuIGB7nkYnzjFe6OI",
+                        "mimeType": "application/pdf",
+                        "size": "217246"
+                      },
+                      {
+                        "name": "02Patrones.pdf",
+                        "type": "file",
+                        "id": "17loBngzLB_lnKPepANuByHQ73z3TZzaM",
+                        "mimeType": "application/pdf",
+                        "size": "4769627"
+                      },
+                      {
+                        "name": "02Utilities.java",
+                        "type": "file",
+                        "id": "1A2v7CpZMcsg0XDdPzEFWqFbEzjZRZfHq",
+                        "mimeType": "text/x-java",
+                        "size": "814"
+                      },
+                      {
+                        "name": "03Marker.java",
+                        "type": "file",
+                        "id": "1bDj7s7PYtZDzYndcrOln3acIgiu5pBiA",
+                        "mimeType": "text/x-java",
+                        "size": "544"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Semana_11_Utilitarios",
+                "type": "folder",
+                "id": "1FI3RnpDTetASna5PnzeMO-fIG_8_c1yZ",
+                "children": [
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1KyofOhDGKYkdVTATWoFQ18EtbXRssPJV",
+                    "children": [
+                      {
+                        "name": "00Netbeans.pdf",
+                        "type": "file",
+                        "id": "1ulolKuLn8p7ZAsTiQKVLwuuMuOOsvDmX",
+                        "mimeType": "application/pdf",
+                        "size": "845007"
+                      },
+                      {
+                        "name": "01Depurar.pdf",
+                        "type": "file",
+                        "id": "1d1wTBH6CnmW-bQwV-QZVTmj1--F1EAsL",
+                        "mimeType": "application/pdf",
+                        "size": "431929"
+                      },
+                      {
+                        "name": "02Utilitarios.pdf",
+                        "type": "file",
+                        "id": "1VYztukyHCScLhZSqwVtQCxlvAIfqHcvs",
+                        "mimeType": "application/pdf",
+                        "size": "294644"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_12_GUI",
+                "type": "folder",
+                "id": "1v2kFsc775K08ouhsHm_zPX5Sx13cs7It",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1AD2wV1l95MzlwWEwR69eIDTaqKZ21X1U",
+                    "children": [
+                      {
+                        "name": "00Practica.pdf",
+                        "type": "file",
+                        "id": "1kcw-IUA0SIaKN0zofGoJKFGJOQIwpgmo",
+                        "mimeType": "application/pdf",
+                        "size": "142304"
+                      },
+                      {
+                        "name": "4OpeGUI.zip",
+                        "type": "file",
+                        "id": "1nJyVqRsXszFQX4a5BCqe7l4_aQrBzKfi",
+                        "mimeType": "application/zip",
+                        "size": "7323"
+                      },
+                      {
+                        "name": "4OPTerminal.zip",
+                        "type": "file",
+                        "id": "1T2FZYTtHm8tbQYZot_iuy8yPsPs0k7GE",
+                        "mimeType": "application/zip",
+                        "size": "7383"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1-o6veLpkq35iTM7jyVU9C8Z4WzfCmd0O",
+                    "children": [
+                      {
+                        "name": "01GUI.pdf",
+                        "type": "file",
+                        "id": "1m8suY63Ox9kjbDHlA9McoRMH2RlrU27A",
+                        "mimeType": "application/pdf",
+                        "size": "1181544"
+                      },
+                      {
+                        "name": "valorFuturo.zip",
+                        "type": "file",
+                        "id": "13zkKBiVabMcyDQr_ZC8wNNW6nE2WfqDl",
+                        "mimeType": "application/zip",
+                        "size": "7531"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_13_Componentes_GUI",
+                "type": "folder",
+                "id": "1fuXd2ZxIih6gX5D2ugwkFboSn3ckZo4-",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "1cnprMqOlaUACDnHkt0MSOS_PXcsSkxNw",
+                    "children": [
+                      {
+                        "name": "01PagoApp.pdf",
+                        "type": "file",
+                        "id": "1WarO6Mz6htBH197dvt-kl5UOc2K9UNYM",
+                        "mimeType": "application/pdf",
+                        "size": "143730"
+                      },
+                      {
+                        "name": "02MenuApp.pdf",
+                        "type": "file",
+                        "id": "1q25hhRlGMkGU6HHMTFWXO3FO9uDJ3UUC",
+                        "mimeType": "application/pdf",
+                        "size": "268091"
+                      },
+                      {
+                        "name": "03TraductorDiseño.pdf",
+                        "type": "file",
+                        "id": "1aLO5hG8pL05Kj18sz4wwKCA4CLJesRtJ",
+                        "mimeType": "application/pdf",
+                        "size": "200488"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Teoría",
+                    "type": "folder",
+                    "id": "1NDHrfXx_K-inc5LgGG1qNuJDFrlhOnTr",
+                    "children": [
+                      {
+                        "name": "00Componentes.pdf",
+                        "type": "file",
+                        "id": "1e-OY_xd0-gh2n0vnM0yJuKGpEMfSH8m6",
+                        "mimeType": "application/pdf",
+                        "size": "257908"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Semana_15_Practicas",
+                "type": "folder",
+                "id": "1ju9Ural9BveBhlNdx08jzyBSgurpACY4",
+                "children": [
+                  {
+                    "name": "Práctica",
+                    "type": "folder",
+                    "id": "13z3nLqx2sihGsEo9suBtNKsSNFbBmue2",
+                    "children": [
+                      {
+                        "name": "00Practica.pdf",
+                        "type": "file",
+                        "id": "1wX-xk0ciGB08ICtn4L2uVfT4khJ9S6kC",
+                        "mimeType": "application/pdf",
+                        "size": "142304"
+                      },
+                      {
+                        "name": "01PagoApp.pdf",
+                        "type": "file",
+                        "id": "1NwIYEu7XaP5lOGBFt74e9tjvFr_RLw8e",
+                        "mimeType": "application/pdf",
+                        "size": "143730"
+                      },
+                      {
+                        "name": "01PagoApp.zip",
+                        "type": "file",
+                        "id": "1Qt1LoEqO894OPHOMQZ5JrIwE5EkQuoVZ",
+                        "mimeType": "application/zip",
+                        "size": "10072"
+                      },
+                      {
+                        "name": "02MenuApp.pdf",
+                        "type": "file",
+                        "id": "1oRRZ7Un040ZZt__QWa-j1hy_JHn-3CRo",
+                        "mimeType": "application/pdf",
+                        "size": "268040"
+                      },
+                      {
+                        "name": "03TraductorDiseño.pdf",
+                        "type": "file",
+                        "id": "1okRtf7khkvRDvrAOiO-6kO0XKWgVMgSe",
+                        "mimeType": "application/pdf",
+                        "size": "200488"
+                      },
+                      {
+                        "name": "4OPGUI.zip",
+                        "type": "file",
+                        "id": "11hAS8xvRcJ4K9_TWtJnLUywvr3rhUTCp",
+                        "mimeType": "application/zip",
+                        "size": "21709"
+                      },
+                      {
+                        "name": "calculoFinanciero.zip",
+                        "type": "file",
+                        "id": "160ZDhSNPxcVTNh3j9N5jRFtvRbXG2uJc",
+                        "mimeType": "application/zip",
+                        "size": "7539"
+                      },
+                      {
+                        "name": "menuApp.zip",
+                        "type": "file",
+                        "id": "1Jcmbb7Vk8sighh5AVTONFW2TH6qIIAt1",
+                        "mimeType": "application/zip",
+                        "size": "25256"
+                      }
+                    ],
+                    "total_files": 8
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 94
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1hDbbTZqPGTl_7UrmLs-TPsQbazMZ6rwb",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1zOgY_E4r_qvuzsfCwYBuqxR9ohBhz7kF",
+                "children": [
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "10mZhf21cxmt6a1GbMHexanHudGVK2AH0",
+                    "children": [
+                      {
+                        "name": "Final.pdf",
+                        "type": "file",
+                        "id": "11gWjoz_usmOiOIFqRlxg-kDayh6vBr5R",
+                        "mimeType": "application/pdf",
+                        "size": "301094"
+                      },
+                      {
+                        "name": "PerezChandler20200605H.zip",
+                        "type": "file",
+                        "id": "1Ize5GjKqyp6z07dRNbug64AwDaiIX4Vb",
+                        "mimeType": "application/zip",
+                        "size": "59937"
+                      },
+                      {
+                        "name": "productosVenta",
+                        "type": "folder",
+                        "id": "1hgGNi-f29TZeGQomfjnUgugN6ikwIcjZ",
+                        "children": [
+                          {
+                            "name": "build",
+                            "type": "folder",
+                            "id": "1UL0HJsSEnODYmrUMZIJr90NAAWzrrEEm",
+                            "children": [
+                              {
+                                "name": "built-jar.properties",
+                                "type": "file",
+                                "id": "1ZcTREmlM2bZUSQnVESeOyWxkJ5ciUUUj",
+                                "mimeType": "application/octet-stream",
+                                "size": "82"
+                              },
+                              {
+                                "name": "classes",
+                                "type": "folder",
+                                "id": "1UhaDPgnkUoJ5S3kZktV49pM1NYANXmnI",
+                                "children": [
+                                  {
+                                    "name": "dataBase",
+                                    "type": "folder",
+                                    "id": "16GhAn1rb_RAsyPM8IiBU9rAB-f1PFRZB",
+                                    "children": [
+                                      {
+                                        "name": "DAOFactory.class",
+                                        "type": "file",
+                                        "id": "1_NHyhQiJnBlOMEDqxgsPBrqvnwylDJVK",
+                                        "mimeType": "application/java",
+                                        "size": "453"
+                                      },
+                                      {
+                                        "name": "ProductoTextFile.class",
+                                        "type": "file",
+                                        "id": "1s2VaCpPAPXoAHwQTcoJjUJbqOM4TYK5D",
+                                        "mimeType": "application/java",
+                                        "size": "4923"
+                                      }
+                                    ],
+                                    "total_files": 2
+                                  },
+                                  {
+                                    "name": "frames",
+                                    "type": "folder",
+                                    "id": "1o1E1NDmz3AxiSV900TsvI317gQxU-oVn",
+                                    "children": [
+                                      {
+                                        "name": "ProductoVentaApp$1.class",
+                                        "type": "file",
+                                        "id": "1uz4UYXoZiyis-abdWVLVx4ZCFlbIf-YD",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$10.class",
+                                        "type": "file",
+                                        "id": "1PjslV7LeTR-GxFTwLo2iy8UeCHmOQA-i",
+                                        "mimeType": "application/java",
+                                        "size": "557"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$2.class",
+                                        "type": "file",
+                                        "id": "1h11FMDvyoeznDkjFON6KYAXdQBt5TjpK",
+                                        "mimeType": "application/java",
+                                        "size": "756"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$3.class",
+                                        "type": "file",
+                                        "id": "1rCx7K1dD4mPsXVcmwyrQ45s4xs58uzZL",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$4.class",
+                                        "type": "file",
+                                        "id": "1dEn4GttYICm7XlglRr2SMFA1AYYHdFSo",
+                                        "mimeType": "application/java",
+                                        "size": "860"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$5.class",
+                                        "type": "file",
+                                        "id": "14N9qWrvBkcQrhMjoKDRHxBsCYK63d8W8",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$6.class",
+                                        "type": "file",
+                                        "id": "11Ue0HwuE6kE_slXdB2zg7YsuU08Lw5Lv",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$7.class",
+                                        "type": "file",
+                                        "id": "12daKKiizISyukS1Zt2v1-0VDLEXKeLRw",
+                                        "mimeType": "application/java",
+                                        "size": "756"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$8.class",
+                                        "type": "file",
+                                        "id": "1io9jjsU7kJCNBV6ikhS3qahI5YFuQhfZ",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp$9.class",
+                                        "type": "file",
+                                        "id": "15koFrKd58WHyyTrOmsd7aNChV7V4WTQ3",
+                                        "mimeType": "application/java",
+                                        "size": "789"
+                                      },
+                                      {
+                                        "name": "ProductoVentaApp.class",
+                                        "type": "file",
+                                        "id": "1ADvfrugytUrb0lIcaJKi1W5sM_5OKjg0",
+                                        "mimeType": "application/java",
+                                        "size": "14561"
+                                      }
+                                    ],
+                                    "total_files": 11
+                                  },
+                                  {
+                                    "name": "negocio",
+                                    "type": "folder",
+                                    "id": "1bLU8mX3hfrl1Yn6UrES0NdV66_D3Nu0p",
+                                    "children": [
+                                      {
+                                        "name": "Producto.class",
+                                        "type": "file",
+                                        "id": "1-aOKbFqpqaUE_YdDmhkggOmKvaCSNTtf",
+                                        "mimeType": "application/java",
+                                        "size": "1652"
+                                      },
+                                      {
+                                        "name": "ProductoConstantes.class",
+                                        "type": "file",
+                                        "id": "1gq-h4-b4rT2313kILRAMYzTNAZCO1qXF",
+                                        "mimeType": "application/java",
+                                        "size": "218"
+                                      },
+                                      {
+                                        "name": "ProductoDAO.class",
+                                        "type": "file",
+                                        "id": "1BqcvZBkZrcy1A6VWWwjKeRdsQvKqlchP",
+                                        "mimeType": "application/java",
+                                        "size": "205"
+                                      },
+                                      {
+                                        "name": "ProductoReader.class",
+                                        "type": "file",
+                                        "id": "1Tp9aall540I2MFUOqbtp-PBCMAAteT8g",
+                                        "mimeType": "application/java",
+                                        "size": "295"
+                                      },
+                                      {
+                                        "name": "ProductoWriter.class",
+                                        "type": "file",
+                                        "id": "1w_3MlakaVzgltePn0al7oRzI1UJ3V6ds",
+                                        "mimeType": "application/java",
+                                        "size": "243"
+                                      }
+                                    ],
+                                    "total_files": 5
+                                  },
+                                  {
+                                    "name": "vista",
+                                    "type": "folder",
+                                    "id": "1A67Zi8Xqjvf-IaaOwvtCVq6b_cnjytZ_",
+                                    "children": [
+                                      {
+                                        "name": "SwingValidator.class",
+                                        "type": "file",
+                                        "id": "1JxdDCFvg049b8S_fN6CQIcl7I4tdIQM_",
+                                        "mimeType": "application/java",
+                                        "size": "2030"
+                                      }
+                                    ],
+                                    "total_files": 1
+                                  }
+                                ],
+                                "total_files": 19
+                              }
+                            ],
+                            "total_files": 20
+                          },
+                          {
+                            "name": "build.xml",
+                            "type": "file",
+                            "id": "1O2MMm1mLrK5lWMsM3MuGZmkfTRTjgdfz",
+                            "mimeType": "text/xml",
+                            "size": "3554"
+                          },
+                          {
+                            "name": "lib",
+                            "type": "folder",
+                            "id": "1XQE5I5fQoes16HEAuNixX47TPG-PQSw5",
+                            "children": [
+                              {
+                                "name": "unknown",
+                                "type": "folder",
+                                "id": "1HIN0vlTLufyEC4hxQaQXd9qPZsrnC8Kk",
+                                "children": [
+                                  {
+                                    "name": "binary",
+                                    "type": "folder",
+                                    "id": "1JZFf-sKou8o3t9fJEPafA3667StDXVxA",
+                                    "children": [
+                                      {
+                                        "name": "AbsoluteLayout",
+                                        "type": "folder",
+                                        "id": "1xUiqy3mXO3XLgYU_aAxWLH43eYNliN66",
+                                        "children": [
+                                          {
+                                            "name": "SNAPSHOT",
+                                            "type": "folder",
+                                            "id": "1CtUX5klJddi30he69owK_JHyGABrNQ3O",
+                                            "children": [
+                                              {
+                                                "name": "AbsoluteLayout-SNAPSHOT.jar",
+                                                "type": "file",
+                                                "id": "1Gdn9EzlTh2KfIUi8ypx8dOOON9pGIipg",
+                                                "mimeType": "application/java-archive",
+                                                "size": "10195"
+                                              }
+                                            ],
+                                            "total_files": 1
+                                          }
+                                        ],
+                                        "total_files": 1
+                                      }
+                                    ],
+                                    "total_files": 1
+                                  }
+                                ],
+                                "total_files": 1
+                              }
+                            ],
+                            "total_files": 1
+                          },
+                          {
+                            "name": "manifest.mf",
+                            "type": "file",
+                            "id": "1Q9reKBTFvzKxgI3DrUNe_EpbE0mjNAPN",
+                            "mimeType": "application/octet-stream",
+                            "size": "85"
+                          },
+                          {
+                            "name": "nbproject",
+                            "type": "folder",
+                            "id": "1I2NWwHlwL7q4f1KRcHMPhf0eAZO8C9HC",
+                            "children": [
+                              {
+                                "name": "build-impl.xml",
+                                "type": "file",
+                                "id": "1E5jJReUH87xUA5dvfdS_TOLiSt5ouy0I",
+                                "mimeType": "text/xml",
+                                "size": "98945"
+                              },
+                              {
+                                "name": "genfiles.properties",
+                                "type": "file",
+                                "id": "14jaCgX0x96byUf4dFExAY9XaMCHcnARn",
+                                "mimeType": "application/octet-stream",
+                                "size": "469"
+                              },
+                              {
+                                "name": "private",
+                                "type": "folder",
+                                "id": "1tcd1cw0EAAi4ey6Wn2_X6aaoDiJrjcII",
+                                "children": [
+                                  {
+                                    "name": "private.properties",
+                                    "type": "file",
+                                    "id": "15C5b4b9tAbJWd043WlHLR1MVaIxSLYj9",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "95"
+                                  },
+                                  {
+                                    "name": "private.xml",
+                                    "type": "file",
+                                    "id": "12ZBEpOdNnQQjHBt8gFFVV8fJqGRppGvR",
+                                    "mimeType": "text/xml",
+                                    "size": "661"
+                                  }
+                                ],
+                                "total_files": 2
+                              },
+                              {
+                                "name": "project.properties",
+                                "type": "file",
+                                "id": "1S57JShloSVZkTy6dLdgHa_F8Wlz9KhV1",
+                                "mimeType": "application/octet-stream",
+                                "size": "2675"
+                              },
+                              {
+                                "name": "project.xml",
+                                "type": "file",
+                                "id": "1RhkBNc8HH65ziQOHI_tpbEaZUUMg8Zwx",
+                                "mimeType": "text/xml",
+                                "size": "507"
+                              }
+                            ],
+                            "total_files": 6
+                          },
+                          {
+                            "name": "productos1.txt",
+                            "type": "file",
+                            "id": "1peiFXbhDBitfQ2WqmlxgR5FvoaweHMk7",
+                            "mimeType": "text/plain",
+                            "size": "59"
+                          },
+                          {
+                            "name": "productos2.txt",
+                            "type": "file",
+                            "id": "1uLg7zEKLLROjqhdDJ6qFxEfUAU9shrxd",
+                            "mimeType": "text/plain",
+                            "size": "71"
+                          },
+                          {
+                            "name": "src",
+                            "type": "folder",
+                            "id": "1M1ei90Sjh9y78eG_hvRuuOp-cmg9gYgv",
+                            "children": [
+                              {
+                                "name": "dataBase",
+                                "type": "folder",
+                                "id": "1X1tyyMIhUMd0ez1axuv1HChwrgsFGC2L",
+                                "children": [
+                                  {
+                                    "name": "DAOFactory.java",
+                                    "type": "file",
+                                    "id": "1MdZHmUHaQ96RUfuoW0VEXEodREygvFVS",
+                                    "mimeType": "text/x-java",
+                                    "size": "212"
+                                  },
+                                  {
+                                    "name": "ProductoTextFile.java",
+                                    "type": "file",
+                                    "id": "1RtRc70rrIfhPO9FbgjtWMwUPlQuPqeX_",
+                                    "mimeType": "text/x-java",
+                                    "size": "3524"
+                                  }
+                                ],
+                                "total_files": 2
+                              },
+                              {
+                                "name": "frames",
+                                "type": "folder",
+                                "id": "1gDLU9HbpdAe-iTeaqZ0Sq7M3PcT8bwWX",
+                                "children": [
+                                  {
+                                    "name": "ProductoVentaApp.form",
+                                    "type": "file",
+                                    "id": "1NpQBbTSJ4Bm8D7SoSia4AaxEvcV6d79p",
+                                    "mimeType": "text/xml",
+                                    "size": "16599"
+                                  },
+                                  {
+                                    "name": "ProductoVentaApp.java",
+                                    "type": "file",
+                                    "id": "1RFBk1ekXYLZiY26KwDYc-xy70_xcFsu0",
+                                    "mimeType": "text/x-java",
+                                    "size": "19564"
+                                  }
+                                ],
+                                "total_files": 2
+                              },
+                              {
+                                "name": "negocio",
+                                "type": "folder",
+                                "id": "1swjFBx-XxbwnRBD03bBbD4TVTViD3t88",
+                                "children": [
+                                  {
+                                    "name": "Producto.java",
+                                    "type": "file",
+                                    "id": "1Zr7o5kRS8uvOGl-TuqLfScXmgGrlTGVa",
+                                    "mimeType": "text/x-java",
+                                    "size": "1327"
+                                  },
+                                  {
+                                    "name": "ProductoConstantes.java",
+                                    "type": "file",
+                                    "id": "1Yg4dsUjhLzycEu0-2GxoZPBOruo1z2XI",
+                                    "mimeType": "text/x-java",
+                                    "size": "296"
+                                  },
+                                  {
+                                    "name": "ProductoDAO.java",
+                                    "type": "file",
+                                    "id": "1Dj7w3FcQx3j42OUyybwuDutCFkTtb6fq",
+                                    "mimeType": "text/x-java",
+                                    "size": "293"
+                                  },
+                                  {
+                                    "name": "ProductoReader.java",
+                                    "type": "file",
+                                    "id": "1Asfp7TKDZlGhOgg7xNVLEMyquhohmrBn",
+                                    "mimeType": "text/x-java",
+                                    "size": "346"
+                                  },
+                                  {
+                                    "name": "ProductoWriter.java",
+                                    "type": "file",
+                                    "id": "1_OTgSzUA-cDweA-LGcNLNHZBpIs1kde7",
+                                    "mimeType": "text/x-java",
+                                    "size": "204"
+                                  }
+                                ],
+                                "total_files": 5
+                              },
+                              {
+                                "name": "vista",
+                                "type": "folder",
+                                "id": "1opFfl5CrwPUsYO3_GEWrKilmxWtGb76c",
+                                "children": [
+                                  {
+                                    "name": "SwingValidator.java",
+                                    "type": "file",
+                                    "id": "19a_ZxDI0JThDqcyAbgZSP_yFTDPMCOWQ",
+                                    "mimeType": "text/x-java",
+                                    "size": "1464"
+                                  }
+                                ],
+                                "total_files": 1
+                              }
+                            ],
+                            "total_files": 10
+                          }
+                        ],
+                        "total_files": 41
+                      }
+                    ],
+                    "total_files": 43
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1ApKZ8SXZQMVkgCjIYMwBUyoMA5yF7oSE",
+                    "children": [
+                      {
+                        "name": "PacientesApp.java",
+                        "type": "file",
+                        "id": "1pZ7n-GrPxvEmV4hwIxg0qPCGjSyfGe5C",
+                        "mimeType": "text/x-java",
+                        "size": "3124"
+                      },
+                      {
+                        "name": "Parcial.pdf",
+                        "type": "file",
+                        "id": "1-9z69QCG7vkzArF4pGBNw7ETKrO1xftc",
+                        "mimeType": "application/pdf",
+                        "size": "64471"
+                      },
+                      {
+                        "name": "PerezChandler20200605H.zip",
+                        "type": "file",
+                        "id": "1RGPZLUwnQzPb9JtifPpBIg0ZjoRW5576",
+                        "mimeType": "application/zip",
+                        "size": "1019"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1gQ35-RNN3464ExYCI3WTgsLuHSEagI_k",
+                    "children": [
+                      {
+                        "name": ".vs",
+                        "type": "folder",
+                        "id": "1OY9kTIXHqOp24Gh6rK5WgQxEI1cWOCwP",
+                        "children": [
+                          {
+                            "name": "PC1",
+                            "type": "folder",
+                            "id": "19_iCOPvBHl_gZznkm1cXK_ghySlucaXK",
+                            "children": [
+                              {
+                                "name": "v16",
+                                "type": "folder",
+                                "id": "1rSJp0B38fuEgFQ9lqgAu6CEyyjuDZwar",
+                                "children": [
+                                  {
+                                    "name": ".suo",
+                                    "type": "file",
+                                    "id": "1Ak1VBZ1S7nCyXutgri3QRVnZ_h_G8fw8",
+                                    "mimeType": "application/msword",
+                                    "size": "14336"
+                                  }
+                                ],
+                                "total_files": 1
+                              }
+                            ],
+                            "total_files": 1
+                          },
+                          {
+                            "name": "slnx.sqlite",
+                            "type": "file",
+                            "id": "1m5eQrf3nWzQrskoOLF0cIu377g3qnn0R",
+                            "mimeType": "application/octet-stream",
+                            "size": "90112"
+                          },
+                          {
+                            "name": "VSWorkspaceState.json",
+                            "type": "file",
+                            "id": "1ka1j1808hC5i3bBoptUz4CDPwW-yC_Uv",
+                            "mimeType": "application/json",
+                            "size": "78"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "C1.java",
+                        "type": "file",
+                        "id": "1mERR_vU-lrwwa6zwzf_NFNX_1twCcDUr",
+                        "mimeType": "text/x-java",
+                        "size": "906"
+                      },
+                      {
+                        "name": "C2.java",
+                        "type": "file",
+                        "id": "1rkqGbzxkjK2YNldITvHwlV_3CK_VdaND",
+                        "mimeType": "text/x-java",
+                        "size": "1440"
+                      },
+                      {
+                        "name": "C3.java",
+                        "type": "file",
+                        "id": "1u-gSAPm8PBPYOpZZ5ssNX9x3SQYSKe17",
+                        "mimeType": "text/x-java",
+                        "size": "1822"
+                      },
+                      {
+                        "name": "pc1.pdf",
+                        "type": "file",
+                        "id": "1SQzL_VCPpFXAaw52pW_7mhvm76tkeNze",
+                        "mimeType": "application/pdf",
+                        "size": "82365"
+                      },
+                      {
+                        "name": "PerezChandler20200605H.zip",
+                        "type": "file",
+                        "id": "1dgILjdKmDeRumcnMkDM0a2LpVpkc2ZTw",
+                        "mimeType": "application/zip",
+                        "size": "1931"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1z_t12vvqSlohLC6x5-k5OFUDM_tijD_S",
+                    "children": [
+                      {
+                        "name": "CarreraApp.java",
+                        "type": "file",
+                        "id": "1XTNqfv7okxAGb6Ev107Gal6qPTFsWaRa",
+                        "mimeType": "text/x-java",
+                        "size": "1700"
+                      },
+                      {
+                        "name": "pc2.pdf",
+                        "type": "file",
+                        "id": "1dz0AKWTHFU8EmwkH6TCAHyJ4aY8k4AV7",
+                        "mimeType": "application/pdf",
+                        "size": "76934"
+                      },
+                      {
+                        "name": "PerezChandler20200605H.zip",
+                        "type": "file",
+                        "id": "1YCUcXjVwoIhHw_Hcvhs_qdaDvAq93YtG",
+                        "mimeType": "application/zip",
+                        "size": "748"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "17LOzuS99wPW2-P7N29B0yH5rhBeL_cdr",
+                    "children": [
+                      {
+                        "name": "P1",
+                        "type": "folder",
+                        "id": "1oAlySuxNfQzouzfxI_9AjR2fGFU2Chpz",
+                        "children": [
+                          {
+                            "name": "producto.txt",
+                            "type": "file",
+                            "id": "13wsPbo1Au9fdJB0BONfGZTxmfOwo_-z5",
+                            "mimeType": "text/plain",
+                            "size": "140"
+                          },
+                          {
+                            "name": "Producto1App.java",
+                            "type": "file",
+                            "id": "16c0jCg5ptVgqQZGhF6I6UVpTbxtPIY15",
+                            "mimeType": "text/x-java",
+                            "size": "1926"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "P2",
+                        "type": "folder",
+                        "id": "1oJpbHbxYh7CwDuxaXFEmYYoBsiGwxlNt",
+                        "children": [
+                          {
+                            "name": "p1.txt",
+                            "type": "file",
+                            "id": "1xA-uns5qha021XT8-sCPehVyZreMU2Zv",
+                            "mimeType": "text/plain",
+                            "size": "126"
+                          },
+                          {
+                            "name": "p2.txt",
+                            "type": "file",
+                            "id": "1h5TIVRO2S08hTKnrGssd-eI38GBkiOOF",
+                            "mimeType": "text/plain",
+                            "size": "133"
+                          },
+                          {
+                            "name": "Producto2App.java",
+                            "type": "file",
+                            "id": "1i0b1FF_ii5wqcF5t9bFzFuPU4qYxc5Fa",
+                            "mimeType": "text/x-java",
+                            "size": "2432"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "PerezChandler20200605H.zip",
+                        "type": "file",
+                        "id": "1HretanpbVLLotzZLXkZJWj7vF-Laq7Nz",
+                        "mimeType": "application/zip",
+                        "size": "2525"
+                      },
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1Vq6Wwesoa4OSd5cqUOKEcFmA4Y1LvTDX",
+                        "mimeType": "application/pdf",
+                        "size": "66308"
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 64
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "15hV8KzHfogkfUWZsEM0a7ulHZBFmeCBO",
+                "children": [
+                  {
+                    "name": "Examen_Exploratorio",
+                    "type": "folder",
+                    "id": "1RcpopHAnKrsqN-vcdpyR_1v1tmyU_LJC",
+                    "children": [
+                      {
+                        "name": "CC211-PE-2022-1_SOL",
+                        "type": "folder",
+                        "id": "1F7SyZTW6G2wKgAxGLwXGvUKsQG1-YxqC",
+                        "children": [
+                          {
+                            "name": "1.c",
+                            "type": "file",
+                            "id": "1Rt_OAzixHGG5mYpEzqR_hwIsDCvO3P8g",
+                            "mimeType": "text/x-csrc",
+                            "size": "540"
+                          },
+                          {
+                            "name": "2.c",
+                            "type": "file",
+                            "id": "1qOympM8tW-Jiyl-XLenza4WIltAi5Bu3",
+                            "mimeType": "text/x-csrc",
+                            "size": "801"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "CC211-PE-2022-1.pdf",
+                        "type": "file",
+                        "id": "1OVEaokzOkppv7GzZZh9u_W97OBwzCyxd",
+                        "mimeType": "application/pdf",
+                        "size": "70498"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1hkqBqUYiKYR_3_j7QeEFb2fkRNtPufxx",
+                    "children": [
+                      {
+                        "name": "CC211-EF-2022-1-SOL.pdf",
+                        "type": "file",
+                        "id": "1Y9GXX9Qo4pWLGzBIGaUZjfA00hPQgP76",
+                        "mimeType": "application/pdf",
+                        "size": "132129"
+                      },
+                      {
+                        "name": "CC211-EF-2022-1-SOL.zip",
+                        "type": "file",
+                        "id": "1e4hdjnZMC3MsSHfHAYL-RTvB1_MUa77n",
+                        "mimeType": "application/zip",
+                        "size": "22527"
+                      },
+                      {
+                        "name": "CC211-EF-2022-1.pdf",
+                        "type": "file",
+                        "id": "1gEiWxKlEBjJaysl4A8FSPkjsKQs4EKBR",
+                        "mimeType": "application/pdf",
+                        "size": "139901"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1Bl8_fTetAUgKAQ_vurB5K8n1EZzu5ilM",
+                    "children": [
+                      {
+                        "name": "CC211-EP-2022-1-SOL",
+                        "type": "folder",
+                        "id": "1iLIPOvz0VlznyNEpO-F4vfEaIaWUSzV5",
+                        "children": [
+                          {
+                            "name": "ListaApp.java",
+                            "type": "file",
+                            "id": "1JnLuEhS31qXY7qDWMAgSoKOdWTSJV1JZ",
+                            "mimeType": "text/x-java",
+                            "size": "3183"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "CC211-EP-2022-1-SOL.pdf",
+                        "type": "file",
+                        "id": "16M85Z_DotzQxjWq8m70d88p0D8xODOum",
+                        "mimeType": "application/pdf",
+                        "size": "83379"
+                      },
+                      {
+                        "name": "CC211-EP-2022-1.pdf",
+                        "type": "file",
+                        "id": "1ZwDkbjI83EzbWm07hupMwlcUccAbjHH-",
+                        "mimeType": "application/pdf",
+                        "size": "105607"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC_01",
+                    "type": "folder",
+                    "id": "1BDCmTxBk8_P9-RsJ6BkGhKyf_8KOsrQq",
+                    "children": [
+                      {
+                        "name": "CC211-PC1-2022-1_SOL",
+                        "type": "folder",
+                        "id": "1GKYg86LqPmFdtZc6PY3PPLVm199Goajp",
+                        "children": [
+                          {
+                            "name": "C1.java",
+                            "type": "file",
+                            "id": "1aQjB29i9B3uEhnEq9QR0DIfpv9R9734v",
+                            "mimeType": "text/x-java",
+                            "size": "592"
+                          },
+                          {
+                            "name": "C2.java",
+                            "type": "file",
+                            "id": "13kcuXWMddaIGVX05ojY0s1Hv1P2fR7Wj",
+                            "mimeType": "text/x-java",
+                            "size": "784"
+                          },
+                          {
+                            "name": "C3.java",
+                            "type": "file",
+                            "id": "1rhnrRD5tyI4ebBTS09jU2fvvyK0KVgMf",
+                            "mimeType": "text/x-java",
+                            "size": "1482"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "CC211-PC1-2022-1-SOL.pdf",
+                        "type": "file",
+                        "id": "1mJGop2A1ExvntS5PTCSqHgbI1LgbSJmV",
+                        "mimeType": "application/pdf",
+                        "size": "88188"
+                      },
+                      {
+                        "name": "CC211-PC1-2022-1.pdf",
+                        "type": "file",
+                        "id": "1BoSL3_04JOH-E4ZWt_EZOsq368G7LRD6",
+                        "mimeType": "application/pdf",
+                        "size": "118228"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "PC_02",
+                    "type": "folder",
+                    "id": "1LB9fad5_P_267hU9FK2YPMlH1N1U0QBB",
+                    "children": [
+                      {
+                        "name": "CC211-PC2-2022-1_SOL",
+                        "type": "folder",
+                        "id": "1DbjemxgZXqSWQOwvCGFGAC1xbDZrFhAR",
+                        "children": [
+                          {
+                            "name": "Libro.java",
+                            "type": "file",
+                            "id": "1pkHww39DgByl7FhBf0YFq4wj6YCgCTUK",
+                            "mimeType": "text/x-java",
+                            "size": "769"
+                          },
+                          {
+                            "name": "MiCarroApp.java",
+                            "type": "file",
+                            "id": "1-PM0THTL5dlnUd8K8DLr8KPkHPvz0FET",
+                            "mimeType": "text/x-java",
+                            "size": "1840"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "CC211-PC2-2022-1-SOL.pdf",
+                        "type": "file",
+                        "id": "1l8s6dInnmBhFg7jD2N3GwBVQMkFvfqo_",
+                        "mimeType": "application/pdf",
+                        "size": "118630"
+                      },
+                      {
+                        "name": "CC211-PC2-2022-1.pdf",
+                        "type": "file",
+                        "id": "1lQU4t9_ggdAXtKlAYqSa4ymzUABOTXzy",
+                        "mimeType": "application/pdf",
+                        "size": "116493"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC_04",
+                    "type": "folder",
+                    "id": "1wQvvQJXSVdmz9kjrle3VzcgPE_Xbuq2H",
+                    "children": [
+                      {
+                        "name": "CC211-PC4-2022-1_SOL",
+                        "type": "folder",
+                        "id": "1z0RwfxTJA-DiqRFrgzkgORRVpWynWvrm",
+                        "children": [
+                          {
+                            "name": "ListaApp1.java",
+                            "type": "file",
+                            "id": "1bXhK66SnqZohWJq126i15EImxxl8hBLE",
+                            "mimeType": "text/x-java",
+                            "size": "3523"
+                          },
+                          {
+                            "name": "ListaApp2.java",
+                            "type": "file",
+                            "id": "1E3sY_z76pHUzQIxOiaumGhqBm7Jr9Y0M",
+                            "mimeType": "text/x-java",
+                            "size": "4119"
+                          }
+                        ],
+                        "total_files": 2
+                      },
+                      {
+                        "name": "CC211-PC4-2022-1-SOL.pdf",
+                        "type": "file",
+                        "id": "12B7y9iy8G2x8Vym6kfrOMP5FSBhWNZ4v",
+                        "mimeType": "application/pdf",
+                        "size": "118630"
+                      },
+                      {
+                        "name": "CC211-PC4-2022-1.pdf",
+                        "type": "file",
+                        "id": "1djafNGoOwrJAFh-DesqrN1XTQGmr5YZ3",
+                        "mimeType": "application/pdf",
+                        "size": "109428"
+                      },
+                      {
+                        "name": "ListaApp.java",
+                        "type": "file",
+                        "id": "1kM-vNwDPpip2ULnlXsDGRFF7oVq-JYiE",
+                        "mimeType": "text/x-java",
+                        "size": "3109"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Sustitutorio",
+                    "type": "folder",
+                    "id": "1bidl9OroI3-JV6l5eignoAVtrUPxrArJ",
+                    "children": [
+                      {
+                        "name": "CC211-ES-2022-1-SOL.zip",
+                        "type": "file",
+                        "id": "1WCHal3vNkxopWDFj3xF8ywELmZ7h1_j9",
+                        "mimeType": "application/zip",
+                        "size": "25513"
+                      },
+                      {
+                        "name": "CC211-ES-2022-1.pdf",
+                        "type": "file",
+                        "id": "1hMHRzT-Cr_LBV-ZIkhukPGvpUBG1TFHY",
+                        "mimeType": "application/pdf",
+                        "size": "130331"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1MXFdI5kPIbFF-_2oMGS9a4o07fbUzCHo",
+                "children": [
+                  {
+                    "name": "FINAL",
+                    "type": "folder",
+                    "id": "1gPR_UJhMfoivQW_ToOcEH4N4j3nSJhOV",
+                    "children": [
+                      {
+                        "name": "fin.zip",
+                        "type": "file",
+                        "id": "1-28_4TBwCU1J-HmMTKT3x9Oc5YKMfhYX",
+                        "mimeType": "application/zip",
+                        "size": "24716"
+                      },
+                      {
+                        "name": "inicio.zip",
+                        "type": "file",
+                        "id": "1h83afmoA87mt8mJn6ik5ICiX8NXD7dJd",
+                        "mimeType": "application/zip",
+                        "size": "25722"
+                      },
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1M2NjdYKILLW3dYkE5oVqVGy8l7-uhIi8",
+                        "mimeType": "application/pdf",
+                        "size": "268411"
+                      },
+                      {
+                        "name": "Respuestas.pdf",
+                        "type": "file",
+                        "id": "1QzuUf-HI5hY6bzES8lrU7nmMYWt469rK",
+                        "mimeType": "application/pdf",
+                        "size": "157430"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PARCIAL",
+                    "type": "folder",
+                    "id": "10rfP4YTnTEoYyATrNoam-uYbxIQDyGaN",
+                    "children": [
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1IkvLHgyzXcWPD-JeIf746CKiiczzS0kr",
+                        "mimeType": "application/pdf",
+                        "size": "108343"
+                      },
+                      {
+                        "name": "VotarApp.java",
+                        "type": "file",
+                        "id": "1OswZp0loJvM6BAW5C7BO4M9RpwZQDFH0",
+                        "mimeType": "text/x-java",
+                        "size": "4573"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1rY9CxD3kspK3NAhaAQDnzEDYPbHlCMyA",
+                    "children": [
+                      {
+                        "name": "Compra.java",
+                        "type": "file",
+                        "id": "19h6_g-eerLGODGZjmyYOm04fIprRcaEF",
+                        "mimeType": "text/x-java",
+                        "size": "896"
+                      },
+                      {
+                        "name": "Conjeturas.java",
+                        "type": "file",
+                        "id": "1e5zSF2yJvg_k9Li9vc0LXax2L-wLjVO5",
+                        "mimeType": "text/x-java",
+                        "size": "1266"
+                      },
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1KoiKOUaj926nlHeJHUWSL6DO9MEPgIWw",
+                        "mimeType": "application/pdf",
+                        "size": "115818"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1mksS5arqlKmKYud-E_moJJ8oJpIGr9mE",
+                    "children": [
+                      {
+                        "name": "CasaApp1.java",
+                        "type": "file",
+                        "id": "1h9miLmJOtGtc8TbsLujaEB_eOi7OhY6g",
+                        "mimeType": "text/x-java",
+                        "size": "864"
+                      },
+                      {
+                        "name": "CasaApp2.java",
+                        "type": "file",
+                        "id": "195tQa0B6ibkbFyowGh42vFGW7SqjGpEe",
+                        "mimeType": "text/x-java",
+                        "size": "1033"
+                      },
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1aYF3yBzDXzSi_oACOTfbx04WvLa5dhZF",
+                        "mimeType": "application/pdf",
+                        "size": "117790"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "1exiVcWemLr0l-RUSP1-eD2Sc1eEJIhIv",
+                    "children": [
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "11g5yZ99xwQZ8pkWtkK0jwA4SNWVuJSgz",
+                        "mimeType": "application/pdf",
+                        "size": "106071"
+                      },
+                      {
+                        "name": "ProdMantApp.java",
+                        "type": "file",
+                        "id": "19yuQ_CikHC6mN7j0pK0xzGiUrKGdT5ui",
+                        "mimeType": "text/x-java",
+                        "size": "2032"
+                      },
+                      {
+                        "name": "PruebaAdapter.java",
+                        "type": "file",
+                        "id": "1tYltMWKF3O2c4nrpbr-Sdf_TDbodrLuL",
+                        "mimeType": "text/x-java",
+                        "size": "674"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SUSTITUTORIO",
+                    "type": "folder",
+                    "id": "1opW-5SHi7NU8sI4tO1iUBgLtqfQ1h8lJ",
+                    "children": [
+                      {
+                        "name": "Final.zip",
+                        "type": "file",
+                        "id": "1Z7sHqU90ujwQDbitVREDlGNfS-CfE-pJ",
+                        "mimeType": "application/zip",
+                        "size": "26649"
+                      },
+                      {
+                        "name": "inicio.zip",
+                        "type": "file",
+                        "id": "1XyETHheF64UZMsG2TqJx0CxV9psjlcP_",
+                        "mimeType": "application/zip",
+                        "size": "24716"
+                      },
+                      {
+                        "name": "Preguntas.pdf",
+                        "type": "file",
+                        "id": "1Mi--u9OHxz7N_T7ew2Gd6MM1u4JSB5ok",
+                        "mimeType": "application/pdf",
+                        "size": "243610"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "2024-II",
+                "type": "folder",
+                "id": "15ZIVkkxBm1NzIMaRLVX9Fgr9Byi-cUwd",
+                "children": [
+                  {
+                    "name": "Parcial,_Final_y_Sustitutorio",
+                    "type": "folder",
+                    "id": "14GGM2Uy4mmOPdKGQaIHr0jsLjqSBT6Yf",
+                    "children": [
+                      {
+                        "name": "08Sustitutorio.zip",
+                        "type": "file",
+                        "id": "1TIFZuf3W8S7XeYC-FCutjxgPXLHGN65x",
+                        "mimeType": "application/zip",
+                        "size": "526968"
+                      },
+                      {
+                        "name": "Ex._Final_-_POO.pdf",
+                        "type": "file",
+                        "id": "1EumItwTw_QqLsa3MTAQ5azllXVHrzFBH",
+                        "mimeType": "application/pdf",
+                        "size": "215864"
+                      },
+                      {
+                        "name": "Ex._Parcial_-_POO.pdf",
+                        "type": "file",
+                        "id": "1TJCPfs47oEdT58hmStDncpUIBx_yINXo",
+                        "mimeType": "application/pdf",
+                        "size": "123563"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prácticas_Calificadas",
+                    "type": "folder",
+                    "id": "1pjXbhmcnkb12hNNhuBcYH_A6yeIpcIjA",
+                    "children": [
+                      {
+                        "name": "AVISO.txt",
+                        "type": "file",
+                        "id": "1Jqb3I5VMDkTFlWfJOYcCgJuW4DyC0QEt",
+                        "mimeType": "text/plain",
+                        "size": "35"
+                      },
+                      {
+                        "name": "PC_01-_POO.pdf",
+                        "type": "file",
+                        "id": "1_Tf4Jliv9PXiN6sAkd905vWFz3_Hqbfu",
+                        "mimeType": "application/pdf",
+                        "size": "116378"
+                      },
+                      {
+                        "name": "PC_02-POO.pdf",
+                        "type": "file",
+                        "id": "1qLH7LZ3tEpIrvgDTNQMvIdWQk7yMV7Te",
+                        "mimeType": "application/pdf",
+                        "size": "121256"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 113
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1PLwpak_7v59KMZo3jR7vtgdhBan0tnb1",
+            "children": [
+              {
+                "name": "Genetic_Algorithms_in_Java_Basics.pdf",
+                "type": "file",
+                "id": "1-cXXusnuY5yetkWf_5mrUD8_LLZLNgXT",
+                "mimeType": "application/pdf",
+                "size": "2160238"
+              },
+              {
+                "name": "Murach_sJavaProgramming.pdf",
+                "type": "file",
+                "id": "1fAabZ03Bn_USjrSEjzY6fa5arLNMzJXm",
+                "mimeType": "application/pdf",
+                "size": "123825616"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Syllabus",
+            "type": "folder",
+            "id": "12pYTz6KSOzbidb1rk8nFNzt2PEf5soCi",
+            "children": [
+              {
+                "name": "CC211SilaboCalendarizado2022-1.pdf",
+                "type": "file",
+                "id": "1pZFM-HwTHa6H0AY4qSlW0t8YuphlzyTS",
+                "mimeType": "application/pdf",
+                "size": "73419"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 210
+      }
+    ],
+    "total_files": 210
+  }
+}

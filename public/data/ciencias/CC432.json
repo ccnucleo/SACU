@@ -1,0 +1,218 @@
+{
+  "course_id": "CC432",
+  "course_name": "Robótica",
+  "id": "1zK8DTdVv3j5P9dGz_ty86bpSsyf7i4tQ",
+  "scanned_at": "2026-12-19T23:57:18.364509+00:00",
+  "tree": {
+    "name": "Robótica",
+    "type": "folder",
+    "id": "1zK8DTdVv3j5P9dGz_ty86bpSsyf7i4tQ",
+    "children": [
+      {
+        "name": "CC432_Robótica",
+        "type": "folder",
+        "id": "1DGPhJcmbRh4WDy4xhC_renhTlVsBd8uB",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1mClc-ZqPRCx-RZwxSgr4kUfHVaUJOvSu",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Exámenes_Pasados",
+            "type": "folder",
+            "id": "1jhk7FJxybY1Y73AqoqEO9GBYpf8n8elT",
+            "children": [
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1Ml1Q6EgqmQf_vKcAa3P9lvvMhgAAnKXA",
+                "children": [
+                  {
+                    "name": "examen.pdf",
+                    "type": "file",
+                    "id": "1fH0zso0tTP4IBgWKgzISWYqTXMtTeyIH",
+                    "mimeType": "application/pdf",
+                    "size": "174547"
+                  },
+                  {
+                    "name": "PC1.pdf",
+                    "type": "file",
+                    "id": "16ChRH025itlS8k5fD7gRYU_fExEcu6zH",
+                    "mimeType": "application/pdf",
+                    "size": "290646"
+                  },
+                  {
+                    "name": "PC2.pdf",
+                    "type": "file",
+                    "id": "1qWa92SIxUcWpPNWtgklaeM8_Wu2Ea2dB",
+                    "mimeType": "application/pdf",
+                    "size": "90511"
+                  },
+                  {
+                    "name": "pc3.pdf",
+                    "type": "file",
+                    "id": "1W3m66cIILBmklo06qoXojGNsEyBzGvEh",
+                    "mimeType": "application/pdf",
+                    "size": "107862"
+                  },
+                  {
+                    "name": "pc3b.pdf",
+                    "type": "file",
+                    "id": "1ePfxBPHB2mxHOI2NQFmuU5mdniPDqPH1",
+                    "mimeType": "application/pdf",
+                    "size": "73496"
+                  },
+                  {
+                    "name": "pc4.pdf",
+                    "type": "file",
+                    "id": "1A3dlCuskqYzX4bA4qnQ4aJOgl8Cdv1v0",
+                    "mimeType": "application/pdf",
+                    "size": "97971"
+                  },
+                  {
+                    "name": "pc4b.pdf",
+                    "type": "file",
+                    "id": "1-j2JYzqIX6d8rtQj6a-OvE8FGq_Vd18R",
+                    "mimeType": "application/pdf",
+                    "size": "32217"
+                  },
+                  {
+                    "name": "pc5.pdf",
+                    "type": "file",
+                    "id": "1MyCMFycVk9nxb_HYFgBoDsdqtZs2OF5z",
+                    "mimeType": "application/pdf",
+                    "size": "87784"
+                  },
+                  {
+                    "name": "pc5b.pdf",
+                    "type": "file",
+                    "id": "1J81BLi3n1HCRGOqOffLqXqVf6CpsFDrk",
+                    "mimeType": "application/pdf",
+                    "size": "32148"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1a2emcItYMPLCvLLEfAps-6o3a64OMUkw",
+                "children": [
+                  {
+                    "name": "CC432-PC1-2022-2.pdf",
+                    "type": "file",
+                    "id": "1VCef8xUBoj3sTRVLTn3mTHQ0I2ULPDg8",
+                    "mimeType": "application/pdf",
+                    "size": "668533"
+                  },
+                  {
+                    "name": "CC432-PC2-2022-2.pdf",
+                    "type": "file",
+                    "id": "1amG5WFpeaczPbcFGGXUEYOEcLucOXXIR",
+                    "mimeType": "application/pdf",
+                    "size": "693429"
+                  },
+                  {
+                    "name": "CC432-PC3-2022-2.png",
+                    "type": "file",
+                    "id": "1yVjHmeBdAaSNOd3p1LEBc7Y9lSVo8Tsn",
+                    "mimeType": "image/png",
+                    "size": "41692"
+                  },
+                  {
+                    "name": "CC432-PC4-2022-2.png",
+                    "type": "file",
+                    "id": "1sgvdP0-_S1AFXcPPQgodQbqNWbFWWyf0",
+                    "mimeType": "image/png",
+                    "size": "82383"
+                  },
+                  {
+                    "name": "Final",
+                    "type": "folder",
+                    "id": "1Xky68PFtklRfFRMrb3Aqa537UYBK2uD3",
+                    "children": [
+                      {
+                        "name": "Pregunta.png",
+                        "type": "file",
+                        "id": "1Lw-dcFt1QrYxqOT49gGim9f8YUKZgcVm",
+                        "mimeType": "image/png",
+                        "size": "50325"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Parcial",
+                    "type": "folder",
+                    "id": "1P71aejg7PTTmnlfjjyG74y8WFVl3_pSJ",
+                    "children": [
+                      {
+                        "name": "Pregunta.png",
+                        "type": "file",
+                        "id": "1Z5UgdR-o47hZMhR1awklWgKnhkIK7mm9",
+                        "mimeType": "image/png",
+                        "size": "50476"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sustituorio",
+                    "type": "folder",
+                    "id": "1903VNH4G7OjR-G2tMAqUzi8zb9E7ewq4",
+                    "children": [
+                      {
+                        "name": "Pregunta.png",
+                        "type": "file",
+                        "id": "1tF2Sx6f44Oob7U58xJHTGm84RcGRFSIe",
+                        "mimeType": "image/png",
+                        "size": "65352"
+                      },
+                      {
+                        "name": "ReconocerVoz.py",
+                        "type": "file",
+                        "id": "11yyuNR4usQ_JlQR5nnE1_i9imvrOSACy",
+                        "mimeType": "text/x-python",
+                        "size": "843"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1b-5zWIf6o4ckOzT3iItRu4P3Pejqq9zj",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 17
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1e_8BPKkK5CnDF1A9afZB8rjlf4fP1zyL",
+            "children": [
+              {
+                "name": "CC432_Robotica.pdf",
+                "type": "file",
+                "id": "1oCDBTBELJ2IPCNxSyD974hR_fNz3WiND",
+                "mimeType": "application/pdf",
+                "size": "142994"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 18
+      }
+    ],
+    "total_files": 18
+  }
+}

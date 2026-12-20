@@ -1,0 +1,965 @@
+{
+  "course_id": "CF3F3",
+  "course_name": "Física_Moderna",
+  "id": "148upHGJZWR6okwdCfL5LXJGBceGNAgfH",
+  "scanned_at": "2026-12-20T00:02:38.705011+00:00",
+  "tree": {
+    "name": "Física_Moderna",
+    "type": "folder",
+    "id": "148upHGJZWR6okwdCfL5LXJGBceGNAgfH",
+    "children": [
+      {
+        "name": "CF3F3_Física_Moderna",
+        "type": "folder",
+        "id": "1jrdLFyIN-TAlbVXqdfDI_P8cw8ueFK19",
+        "children": [
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "16lwxTanoEedZnTvGDQq_KLesiPdgwzWG",
+            "children": [
+              {
+                "name": "CURSO_DE_FÍSICA_MODERNA.pdf",
+                "type": "file",
+                "id": "1sDqxRGmQ28E_9gcAjNb28nLpEGem4ZHp",
+                "mimeType": "application/pdf",
+                "size": "59794553"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Examenes_Pasados",
+            "type": "folder",
+            "id": "18b97KJr5krKMxs77TPUDFvva6ABDJrRs",
+            "children": [
+              {
+                "name": "2021-I",
+                "type": "folder",
+                "id": "1to5mV9O_718Tz1lFV_oVUq5S-pi5irAl",
+                "children": [
+                  {
+                    "name": "Final20211.pdf",
+                    "type": "file",
+                    "id": "15P-9nLg57RLGHie9Lhb6lCtCz8QK07HU",
+                    "mimeType": "application/pdf",
+                    "size": "81058"
+                  },
+                  {
+                    "name": "Parcial20211.pdf",
+                    "type": "file",
+                    "id": "1q-xWqrUBoHAM99AZEzMU2U0KtX2iR288",
+                    "mimeType": "application/pdf",
+                    "size": "98951"
+                  },
+                  {
+                    "name": "PC_1_-_Fisica_Moderna_2021-1.pdf",
+                    "type": "file",
+                    "id": "1weBzyrL70tTYtIBPWH9dFslUxeOZ3tn2",
+                    "mimeType": "application/pdf",
+                    "size": "153693"
+                  },
+                  {
+                    "name": "PC_3_-_Fisica_Moderna_2021-1.pdf",
+                    "type": "file",
+                    "id": "1IVrygP-Nu82boCRgxr0-qx9fcgPA-3rA",
+                    "mimeType": "application/pdf",
+                    "size": "113420"
+                  },
+                  {
+                    "name": "PC_6_-_Fisica_Moderna_2021-1.pdf",
+                    "type": "file",
+                    "id": "1uIjzzUh_DMX3CM6CXnfo_k7gqMZ3IsW1",
+                    "mimeType": "application/pdf",
+                    "size": "108062"
+                  },
+                  {
+                    "name": "PC_8_-_Fisica_Moderna_2021-1.pdf",
+                    "type": "file",
+                    "id": "1Aj2ba3zmCGBKSnBfgafaKrlU7vCeBX6B",
+                    "mimeType": "application/pdf",
+                    "size": "337202"
+                  },
+                  {
+                    "name": "PC2moderna21_1_(1).pdf",
+                    "type": "file",
+                    "id": "1PWg7oyUQOSjbsxT1TywarVcFIdTiaYBb",
+                    "mimeType": "application/pdf",
+                    "size": "216734"
+                  },
+                  {
+                    "name": "PC4moderna21_1_(2)_(1).pdf",
+                    "type": "file",
+                    "id": "1gluDNwxm1Zd88HA-su__XlkTrXXpOp90",
+                    "mimeType": "application/pdf",
+                    "size": "199511"
+                  },
+                  {
+                    "name": "PC5moderna21_1_(1).pdf",
+                    "type": "file",
+                    "id": "1ZSKk5AReznEy39umhUXrxW5CQgpPlZ_c",
+                    "mimeType": "application/pdf",
+                    "size": "180981"
+                  },
+                  {
+                    "name": "PC7moderna21_1_(2).pdf",
+                    "type": "file",
+                    "id": "1lISYNo0jMWEOipOzMCw_Avk2JUiAjQJN",
+                    "mimeType": "application/pdf",
+                    "size": "215103"
+                  },
+                  {
+                    "name": "SOLUCIONARIOS_2021-1",
+                    "type": "folder",
+                    "id": "17lMhGOPO8MykJH8qyU40JcQxd-zj2BQ_",
+                    "children": [
+                      {
+                        "name": "Final20211-Sol.pdf",
+                        "type": "file",
+                        "id": "1T5D3MFU6WtDfPvBxicLsErLV-ajjsXUU",
+                        "mimeType": "application/pdf",
+                        "size": "755134"
+                      },
+                      {
+                        "name": "Parcial20211_-_solucionario.pdf",
+                        "type": "file",
+                        "id": "1GE0hxV7r4gscmBUti-XpQeVO02vDCVh0",
+                        "mimeType": "application/pdf",
+                        "size": "104056"
+                      },
+                      {
+                        "name": "PC3_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1ZM5D6hz6r5HnYtRnQs6J1eer4N6iumYQ",
+                        "mimeType": "application/pdf",
+                        "size": "200009"
+                      },
+                      {
+                        "name": "PC6_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1sZd7FwoxrdVBzyS7DEdJkC7IzA-TboYt",
+                        "mimeType": "application/pdf",
+                        "size": "229963"
+                      },
+                      {
+                        "name": "PC8_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1uSUNtuRzOmrJKhQWSjroxdmx9lI-ceLi",
+                        "mimeType": "application/pdf",
+                        "size": "356086"
+                      },
+                      {
+                        "name": "Solucionario_pc1.pdf",
+                        "type": "file",
+                        "id": "1mRijqd06QxOuANm3PLqTRsW5z54g4qLm",
+                        "mimeType": "application/pdf",
+                        "size": "189716"
+                      },
+                      {
+                        "name": "Solucionario_pc2_(1)_(2).pdf",
+                        "type": "file",
+                        "id": "1sVN108RJG2yOVDGSSQMPGLkFkmfyCbis",
+                        "mimeType": "application/pdf",
+                        "size": "478464"
+                      },
+                      {
+                        "name": "Solucionario_pc5.pdf",
+                        "type": "file",
+                        "id": "1S9qUqn8DTRghLCZ43oEKQX2IztjrZU2r",
+                        "mimeType": "application/pdf",
+                        "size": "1041094"
+                      },
+                      {
+                        "name": "Solucionario_pc7_(1)_(2).pdf",
+                        "type": "file",
+                        "id": "1YP7c6tYvqodpCiQFMPtJZ0wHYAHlIsIW",
+                        "mimeType": "application/pdf",
+                        "size": "162203"
+                      },
+                      {
+                        "name": "soluionarioPRÁCTICACALIFICADAN°2FÍSICAIII14MAYO.pdf",
+                        "type": "file",
+                        "id": "1MQfqxi_zXjvnCP4STx4q0r0h-ndhucbB",
+                        "mimeType": "application/pdf",
+                        "size": "1337487"
+                      },
+                      {
+                        "name": "Susti20211_sol.pdf",
+                        "type": "file",
+                        "id": "1Qm3a6ldH4JcCNXjnzRfORu1_F9oQRgfx",
+                        "mimeType": "application/pdf",
+                        "size": "542864"
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "Susti20211.pdf",
+                    "type": "file",
+                    "id": "1PLYKSCRYaLrscyv0xM2MNLeQvhvsBL-O",
+                    "mimeType": "application/pdf",
+                    "size": "120638"
+                  }
+                ],
+                "total_files": 22
+              },
+              {
+                "name": "2021-II",
+                "type": "folder",
+                "id": "1ZRaqHScfIWkVZiRcQQXeguauBI7061aC",
+                "children": [
+                  {
+                    "name": "Final20212-examen.pdf",
+                    "type": "file",
+                    "id": "1a0tn7ZfU8hKQARsdHY_57ZP-_gPAM6y7",
+                    "mimeType": "application/pdf",
+                    "size": "117203"
+                  },
+                  {
+                    "name": "Parcial20212.pdf",
+                    "type": "file",
+                    "id": "1jOSA-u_E3XiCgb_ItsRNhRzYziHyBb_X",
+                    "mimeType": "application/pdf",
+                    "size": "70503"
+                  },
+                  {
+                    "name": "PC1moderna21_2_(1).pdf",
+                    "type": "file",
+                    "id": "1xzoK-ZtXjrFSKi1O3ywCGq1XYB9HIYUD",
+                    "mimeType": "application/pdf",
+                    "size": "227391"
+                  },
+                  {
+                    "name": "PC2moderna21_2_(4).pdf",
+                    "type": "file",
+                    "id": "19H1XbttCz4eR6vmkWffXs7X5AjA8mbb0",
+                    "mimeType": "application/pdf",
+                    "size": "309584"
+                  },
+                  {
+                    "name": "PC3moderna21_2.pdf",
+                    "type": "file",
+                    "id": "1nJCFaaS0jLUZQerPmu1FSrX7wEOm-baq",
+                    "mimeType": "application/pdf",
+                    "size": "251013"
+                  },
+                  {
+                    "name": "PC4moderna21_2.pdf",
+                    "type": "file",
+                    "id": "1iMgbtEZzUzcJ_6TdlSnGotZJKXyONByI",
+                    "mimeType": "application/pdf",
+                    "size": "221531"
+                  },
+                  {
+                    "name": "PC5moderna21_2.pdf",
+                    "type": "file",
+                    "id": "1vrSR8VWT5-WCDn2N8xKLrivPZ_-6kMcp",
+                    "mimeType": "application/pdf",
+                    "size": "234041"
+                  },
+                  {
+                    "name": "PC6moderna21_2.pdf",
+                    "type": "file",
+                    "id": "1kPu3bxtWNGru0aGpH7LUbdnWYQsQJA_N",
+                    "mimeType": "application/pdf",
+                    "size": "238338"
+                  },
+                  {
+                    "name": "PC7moderna21_2_.pdf",
+                    "type": "file",
+                    "id": "1lTeFusKXK56uTMcP44a3qxgZ-X4zsMRk",
+                    "mimeType": "application/pdf",
+                    "size": "263233"
+                  },
+                  {
+                    "name": "PC8moderna21_2.pdf",
+                    "type": "file",
+                    "id": "1BMB-XBkbpq-TkaXmo62vAHpv7cM1vz9U",
+                    "mimeType": "application/pdf",
+                    "size": "175654"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2022-I",
+                "type": "folder",
+                "id": "1vFsW9p4LuNH2bSsoo4205syTUjORkGtC",
+                "children": [
+                  {
+                    "name": "CF3F3-EF-2022-1.pdf",
+                    "type": "file",
+                    "id": "1bXlmA_F7aLljMRhCvbyHm6DT5Q2pOLCe",
+                    "mimeType": "application/pdf",
+                    "size": "76979"
+                  },
+                  {
+                    "name": "CF3F3-PC1-2022-1.pdf",
+                    "type": "file",
+                    "id": "15b-mslk8SyLQppbLzXOm1DwfZdilk7Fg",
+                    "mimeType": "application/pdf",
+                    "size": "396019"
+                  },
+                  {
+                    "name": "CF3F3-PC2-2022-1.pdf",
+                    "type": "file",
+                    "id": "1xFsCEAvz_p6npyFZ_j8qEhGaCTQYmWzd",
+                    "mimeType": "application/pdf",
+                    "size": "145175"
+                  },
+                  {
+                    "name": "CF3F3-PC3-2022-1.pdf",
+                    "type": "file",
+                    "id": "1aBlv-OQZMYqu72F5ZTbZlD-AL7B7kafL",
+                    "mimeType": "application/pdf",
+                    "size": "75540"
+                  },
+                  {
+                    "name": "CF3F3-PC4-2022-1.pdf",
+                    "type": "file",
+                    "id": "1gnMoz9DhkR6Hsi3sSI8MUm3CEseMNTJJ",
+                    "mimeType": "application/pdf",
+                    "size": "73066"
+                  },
+                  {
+                    "name": "CF3F3-PC5-2022-1.pdf",
+                    "type": "file",
+                    "id": "1NNdo-jZhfn5NOwx82DjI_D67v_Uwc1Bi",
+                    "mimeType": "application/pdf",
+                    "size": "86646"
+                  },
+                  {
+                    "name": "CF3F3-PC6-2022-1.pdf",
+                    "type": "file",
+                    "id": "19JYit2iV5FK9_kuRrj448UMlTk2KEOiq",
+                    "mimeType": "application/pdf",
+                    "size": "87723"
+                  },
+                  {
+                    "name": "CF3F3-PC7-2022-1.pdf",
+                    "type": "file",
+                    "id": "1wUvffJQCPEPt9aeL6dnX55SPRvSyqGKQ",
+                    "mimeType": "application/pdf",
+                    "size": "75637"
+                  },
+                  {
+                    "name": "CF3F3-PC8-2022-1.pdf",
+                    "type": "file",
+                    "id": "1gN9-Cl9QNluwhOmDuZN836K-3N_cWouB",
+                    "mimeType": "application/pdf",
+                    "size": "83328"
+                  },
+                  {
+                    "name": "CF3F3-PE-2022-1.pdf",
+                    "type": "file",
+                    "id": "1lR4dpWOcUexuVUl4h3JM7qsDAuZqGAnp",
+                    "mimeType": "application/pdf",
+                    "size": "436382"
+                  },
+                  {
+                    "name": "SOLUCIONARIO",
+                    "type": "folder",
+                    "id": "1m5YEc-tNvOj4Nqqk6wGKbKduP9dqjICt",
+                    "children": [
+                      {
+                        "name": "SOL-PC1-CF3F3-2022-1.pdf",
+                        "type": "file",
+                        "id": "1QUY852dS0tvF3f5F94G4jYxN1DdXQrrQ",
+                        "mimeType": "application/pdf",
+                        "size": "416432"
+                      },
+                      {
+                        "name": "SOL-PC2-CF3F3-2022-1.pdf",
+                        "type": "file",
+                        "id": "1DVX1I0L5gMhVC_amw6Mgtz7oMG8n62M7",
+                        "mimeType": "application/pdf",
+                        "size": "2103296"
+                      },
+                      {
+                        "name": "SOL-PC3-CF3F3-2022-1.pdf",
+                        "type": "file",
+                        "id": "19zW_ALMO2FFJ3Xj-SvJZA2LGD13t7G59",
+                        "mimeType": "application/pdf",
+                        "size": "1663374"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "2022-II",
+                "type": "folder",
+                "id": "1m3nB9K1wVP0ckVAD-mzeFAUApbxJ1dOn",
+                "children": [
+                  {
+                    "name": "CF3F3-EP-2022-2.pdf",
+                    "type": "file",
+                    "id": "1a4Q2Kcu-MXVEfmMRhqywy53LrNz1rfLT",
+                    "mimeType": "application/pdf",
+                    "size": "96520"
+                  },
+                  {
+                    "name": "CF3F3-PC1-2020-2.pdf",
+                    "type": "file",
+                    "id": "1PnvmjtLsnhAM3WRgv8vk7FEctmiKOrvf",
+                    "mimeType": "application/pdf",
+                    "size": "214063"
+                  },
+                  {
+                    "name": "CF3F3-PC2-2020-2.pdf",
+                    "type": "file",
+                    "id": "19cWnGRaWNlc8LOfIVn_4k872RCFduLWh",
+                    "mimeType": "application/pdf",
+                    "size": "236496"
+                  },
+                  {
+                    "name": "CF3F3-PC3-2020-2.pdf",
+                    "type": "file",
+                    "id": "1GW6_RKcZPWZ9Zwe5b81HG8z6nYy-fqa6",
+                    "mimeType": "application/pdf",
+                    "size": "249726"
+                  },
+                  {
+                    "name": "CF3F3-PC4-2020-2.pdf",
+                    "type": "file",
+                    "id": "1Eondz35Ahxt1CBn4cjRri1Dcu2J2RYwX",
+                    "mimeType": "application/pdf",
+                    "size": "200993"
+                  },
+                  {
+                    "name": "CF3F3-PC5-2020-2.pdf",
+                    "type": "file",
+                    "id": "1dBcNu8BNlzf4JTNGOEpHLVn4S2QmPAh7",
+                    "mimeType": "application/pdf",
+                    "size": "909566"
+                  },
+                  {
+                    "name": "CF3F3-PC7-2020-2.pdf",
+                    "type": "file",
+                    "id": "1-P1UeRoQUVlhQGhQvOFoCD12XI8NFmHC",
+                    "mimeType": "application/pdf",
+                    "size": "174278"
+                  },
+                  {
+                    "name": "CF3F3-PC8-2020-2.pdf",
+                    "type": "file",
+                    "id": "1Om-WpTvR_eikeauRvFreZR8b_PAyjBgl",
+                    "mimeType": "application/pdf",
+                    "size": "234043"
+                  },
+                  {
+                    "name": "SOLUCIONARIO",
+                    "type": "folder",
+                    "id": "1VYsMloCyrYBzCNg6aifZ4Tqieyx6YkFM",
+                    "children": [
+                      {
+                        "name": "SOL-EF-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1bA1hRXo_fC-mnG4j0AuGdlLO6L1X4zub",
+                        "mimeType": "application/pdf",
+                        "size": "558756"
+                      },
+                      {
+                        "name": "SOL-EP-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1AEbNYGD-yzFJx5txFGnZVqu2_etqrV0X",
+                        "mimeType": "application/pdf",
+                        "size": "1921970"
+                      },
+                      {
+                        "name": "SOL-PC1-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "10XSOSfrvRZm-w-1f3N6BKhTqQlvaPlIj",
+                        "mimeType": "application/pdf",
+                        "size": "130634"
+                      },
+                      {
+                        "name": "SOL-PC2-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1ETnlDl4bE1n_dLTI5nyieGRGf359wb-C",
+                        "mimeType": "application/pdf",
+                        "size": "139726"
+                      },
+                      {
+                        "name": "SOL-PC3-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1Wz3bXaUCHSCO7mxMKf8l_vHrm6mJCydo",
+                        "mimeType": "application/pdf",
+                        "size": "135563"
+                      },
+                      {
+                        "name": "SOL-PC4-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1hhqzoPMR32FZFRYTta9KVwC0MVKwag2H",
+                        "mimeType": "application/pdf",
+                        "size": "191472"
+                      },
+                      {
+                        "name": "SOL-PC8-CF3F3-2022-2.pdf",
+                        "type": "file",
+                        "id": "1G5prZLOS_-t8W9m1GK75LuF7K-lgBvgh",
+                        "mimeType": "application/pdf",
+                        "size": "379290"
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "2023-I",
+                "type": "folder",
+                "id": "1aQX9Td-qt6LcRHpg4qn9-YO21kWl7YiU",
+                "children": [
+                  {
+                    "name": "CF3F3_Ex._Final_2023-I.pdf",
+                    "type": "file",
+                    "id": "16g38u8BDtXl_OExBJbmxMUulkmMbJfuX",
+                    "mimeType": "application/pdf",
+                    "size": "235177"
+                  },
+                  {
+                    "name": "CF3F3_Ex._Parcial_2023-I.pdf",
+                    "type": "file",
+                    "id": "12DEwmW6_zKLGtTXNFaKnik2zQCxo2SXG",
+                    "mimeType": "application/pdf",
+                    "size": "1301206"
+                  },
+                  {
+                    "name": "CF3F3_Labo_1_2023-I.pdf",
+                    "type": "file",
+                    "id": "1OOCICWIt1APcKe6L62E2A9i4-r9h78K0",
+                    "mimeType": "application/pdf",
+                    "size": "117262"
+                  },
+                  {
+                    "name": "CF3F3_Labo_2,3_2023-I.pdf",
+                    "type": "file",
+                    "id": "1g1KOr89OJ1O79C3wFr7HBuSYloyUC1Bf",
+                    "mimeType": "application/pdf",
+                    "size": "110310"
+                  },
+                  {
+                    "name": "CF3F3_Labo_4_2023-I.pdf",
+                    "type": "file",
+                    "id": "1VMyO156fnlznL1_WcnQdtsId2jliN7qA",
+                    "mimeType": "application/pdf",
+                    "size": "141140"
+                  },
+                  {
+                    "name": "CF3F3_PC1_2023-I.pdf",
+                    "type": "file",
+                    "id": "1m9k0hsJJs25K9ZPJj8GXt5Z6R8bdKkLt",
+                    "mimeType": "application/pdf",
+                    "size": "76480"
+                  },
+                  {
+                    "name": "CF3F3_PC2_2023-I.pdf",
+                    "type": "file",
+                    "id": "1FNUA0_DZxRq2s_KOPE4xhhvk7XR8_lur",
+                    "mimeType": "application/pdf",
+                    "size": "168049"
+                  },
+                  {
+                    "name": "CF3F3_PC3_2023-I.pdf",
+                    "type": "file",
+                    "id": "1DjSekcDZ4xiz4mCfk6q8hrDZzJJTHhbA",
+                    "mimeType": "application/pdf",
+                    "size": "165655"
+                  },
+                  {
+                    "name": "CF3F3_PC4_2023-I.pdf",
+                    "type": "file",
+                    "id": "1aCK7Io88WXttxweOCjz_4AKgA1hL4-Wp",
+                    "mimeType": "application/pdf",
+                    "size": "307636"
+                  },
+                  {
+                    "name": "CF3F3_PC5_2023-I.pdf",
+                    "type": "file",
+                    "id": "1SIlZ4rjW4G8N9g3wtJhgBlT1lMPkx8BS",
+                    "mimeType": "application/pdf",
+                    "size": "196527"
+                  },
+                  {
+                    "name": "CF3F3_PC6_2023-I.pdf",
+                    "type": "file",
+                    "id": "1EGnsjn1kV42wz4CxCEMgO2BOPwWLl1hl",
+                    "mimeType": "application/pdf",
+                    "size": "209056"
+                  },
+                  {
+                    "name": "CF3F3_PC7_2023-I.pdf",
+                    "type": "file",
+                    "id": "10TtDRoXDFs-N3mNv90TXx2QM7-kqEigu",
+                    "mimeType": "application/pdf",
+                    "size": "149258"
+                  },
+                  {
+                    "name": "CF3F3_PC8_2023-I.pdf",
+                    "type": "file",
+                    "id": "1hgVLxRmfJEl2Kuy3vriNefSGo6ZySnPv",
+                    "mimeType": "application/pdf",
+                    "size": "26754"
+                  },
+                  {
+                    "name": "CF3F3_Prueba_de_entrada_2023-I.pdf",
+                    "type": "file",
+                    "id": "1R2S5LoQrD4rwYuph1bwGMYInApJL63eP",
+                    "mimeType": "application/pdf",
+                    "size": "197465"
+                  },
+                  {
+                    "name": "CF3F3_Sol._Ex._Final_2023-I.pdf",
+                    "type": "file",
+                    "id": "1EWAI2xJNVVW8-lcd-Fz-Fb287MYUAe1p",
+                    "mimeType": "application/pdf",
+                    "size": "427496"
+                  },
+                  {
+                    "name": "CF3F3_Sol._Ex._Parcial_2023-I.pdf",
+                    "type": "file",
+                    "id": "1UyhnekuTRWrFqmitQ1cfxPjx6JfYnvVj",
+                    "mimeType": "application/pdf",
+                    "size": "629415"
+                  },
+                  {
+                    "name": "Sobre_los_solucionarios.txt",
+                    "type": "file",
+                    "id": "1cVVfvX8gC3vuclcIDLAtBOk3a9Ytul2N",
+                    "mimeType": "text/plain",
+                    "size": "169"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "2023-II",
+                "type": "folder",
+                "id": "1t3LJ94-va3nXUiZ_qoeQpawamw2wiqzc",
+                "children": [
+                  {
+                    "name": "Exámenes_2023-II",
+                    "type": "folder",
+                    "id": "1y62iQZWkR4tdN1rJiHsFFt1CDv5S49pk",
+                    "children": [
+                      {
+                        "name": "CF3F3_Examen_Final_2023-II.pdf",
+                        "type": "file",
+                        "id": "18zE-8CLqLZVXCJLgVidukp1sjEfaU6kh",
+                        "mimeType": "application/pdf",
+                        "size": "96975"
+                      },
+                      {
+                        "name": "CF3F3_Examen_Parcial_2023-II.pdf",
+                        "type": "file",
+                        "id": "1uqYaH_g7y5i-5bQOibzbWssnkkkgXzV5",
+                        "mimeType": "application/pdf",
+                        "size": "255423"
+                      },
+                      {
+                        "name": "CF3F3_Solucionario_Examen_Final_2023-II.pdf",
+                        "type": "file",
+                        "id": "1Agp09zVDfPW7v8nVPomhQdDPZujZKNy3",
+                        "mimeType": "application/pdf",
+                        "size": "276181"
+                      },
+                      {
+                        "name": "CF3F3_Solucionario_Examen_Parcial_2023-II.pdf",
+                        "type": "file",
+                        "id": "1evFOr0CvZ9o_FBi2ZJHbW-7OgfX0nDF7",
+                        "mimeType": "application/pdf",
+                        "size": "153416"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prácticas_Calificadas_2023-II",
+                    "type": "folder",
+                    "id": "1LmwK82_nZKyJjMakJPhPxkxkgQhYj2J1",
+                    "children": [
+                      {
+                        "name": "CF3F3_PC1_2023-II.pdf",
+                        "type": "file",
+                        "id": "1ME7s7-XPcyNvA-0KMg8qbuYl_LC5qLeV",
+                        "mimeType": "application/pdf",
+                        "size": "303870"
+                      },
+                      {
+                        "name": "CF3F3_PC2_2023-II.pdf",
+                        "type": "file",
+                        "id": "1UXInWiT4o8wA-zj29FUEhXjOtQSJMzMP",
+                        "mimeType": "application/pdf",
+                        "size": "320614"
+                      },
+                      {
+                        "name": "CF3F3_PC3_2023-II.pdf",
+                        "type": "file",
+                        "id": "1dJ93YaiAwqDaS-WkW3vhohjIPnfRwaJJ",
+                        "mimeType": "application/pdf",
+                        "size": "150031"
+                      },
+                      {
+                        "name": "CF3F3_PC4_2023-II.pdf",
+                        "type": "file",
+                        "id": "1N1gGor1Qod_XcsuG5rxux-A06ZekGVAO",
+                        "mimeType": "application/pdf",
+                        "size": "156555"
+                      },
+                      {
+                        "name": "CF3F3_PC5_2023-II.pdf",
+                        "type": "file",
+                        "id": "1bz4xYNVgwfKwQCEqDOKvosoBZIyxI9uv",
+                        "mimeType": "application/pdf",
+                        "size": "290660"
+                      },
+                      {
+                        "name": "CF3F3_PC6_2023-II.pdf",
+                        "type": "file",
+                        "id": "1uBsxlpcDrldwtQdojE7Sz87nYmXno7u5",
+                        "mimeType": "application/pdf",
+                        "size": "841695"
+                      },
+                      {
+                        "name": "CF3F3_PC7_2023-II.pdf",
+                        "type": "file",
+                        "id": "1FKeiDz-3U2SYuMafOkdn02ZoCR4hRRBG",
+                        "mimeType": "application/pdf",
+                        "size": "249747"
+                      },
+                      {
+                        "name": "CF3F3_PC8_2023-II.pdf",
+                        "type": "file",
+                        "id": "17nUkYKQHjsGgE_BI3jKeu_cu5w4hkOxH",
+                        "mimeType": "application/pdf",
+                        "size": "476013"
+                      }
+                    ],
+                    "total_files": 8
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "2024-I_(PENDIENTE)",
+                "type": "folder",
+                "id": "1T7-QIpBIyoQTFgPylPQHuZBjM-ZQlH8j",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2024-II",
+                "type": "folder",
+                "id": "1ql_lPLIaKLm-G8NORAcbNkqqUE2LGhyP",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2025-I",
+                "type": "folder",
+                "id": "1x5knn5FrXzaKTx1oHVSNeMO8vVpwEsZe",
+                "children": [
+                  {
+                    "name": "Exámenes",
+                    "type": "folder",
+                    "id": "12diuwlwyFO77CD7XWIL2JcKSaNN14g1J",
+                    "children": [
+                      {
+                        "name": "FINAL.pdf",
+                        "type": "file",
+                        "id": "1xLy_JWryVXLFXbjsW9oGiCKNNZOp1IuS",
+                        "mimeType": "application/pdf",
+                        "size": "251732"
+                      },
+                      {
+                        "name": "PARCIAL.pdf",
+                        "type": "file",
+                        "id": "1NvJ1c5o9-SomZG7m5Kp3l7N7ZjTXX18H",
+                        "mimeType": "application/pdf",
+                        "size": "47552"
+                      },
+                      {
+                        "name": "Solucionarios",
+                        "type": "folder",
+                        "id": "1tNoJcYa4GXv3ciOK1MsUI5_9x_3sqGZs",
+                        "children": [
+                          {
+                            "name": "FINAL_(Solucionario).pdf",
+                            "type": "file",
+                            "id": "1X5RCy74CUnbfB1fNueBJz5oqjQ38O5pH",
+                            "mimeType": "application/pdf",
+                            "size": "104863"
+                          },
+                          {
+                            "name": "PARCIAL_(Solucionario).pdf",
+                            "type": "file",
+                            "id": "1HwYMoi4AH7a4uKHoKoZea_EKjDI4OEZa",
+                            "mimeType": "application/pdf",
+                            "size": "103780"
+                          },
+                          {
+                            "name": "SUSTI_(Solucionario).pdf",
+                            "type": "file",
+                            "id": "1KDkWB0ZzJ9StHmiwhpcjfkHQOzvo6tlw",
+                            "mimeType": "application/pdf",
+                            "size": "67540"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "SUSTI.pdf",
+                        "type": "file",
+                        "id": "103SzPtpwzs13t_o_t4V6KJGKeMx5NL5Z",
+                        "mimeType": "application/pdf",
+                        "size": "53399"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Laboratorios",
+                    "type": "folder",
+                    "id": "122pb8gGeNguqZl1HtP6NpodGTqqXiLRW",
+                    "children": [
+                      {
+                        "name": "Laboratorio_1.pdf",
+                        "type": "file",
+                        "id": "1YV3QtKSYwbbOFaqWRuFNigiKXY3930fw",
+                        "mimeType": "application/pdf",
+                        "size": "336461"
+                      },
+                      {
+                        "name": "Laboratorio_2.pdf",
+                        "type": "file",
+                        "id": "1NSVWRGLuzTeYAHzxyBPQYVWUb3OWkLZL",
+                        "mimeType": "application/pdf",
+                        "size": "565323"
+                      },
+                      {
+                        "name": "Laboratorio_3.pdf",
+                        "type": "file",
+                        "id": "1Wq-mMRUg4P32eUgVZF5k-RNqoK4TB5lZ",
+                        "mimeType": "application/pdf",
+                        "size": "467982"
+                      },
+                      {
+                        "name": "Laboratorio_4.pdf",
+                        "type": "file",
+                        "id": "1iaTRvt9erjiv2WVHwQfQUSFaWw3D0OsI",
+                        "mimeType": "application/pdf",
+                        "size": "192766"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prácticas_Calificadas",
+                    "type": "folder",
+                    "id": "19iMDKoZQrRQnLaMeFmmMydLwRUovTIsR",
+                    "children": [
+                      {
+                        "name": "PRUEBA_DE_ENTRADA.pdf",
+                        "type": "file",
+                        "id": "1PfIwU2GuYcYu7jP9YXPvbUvapQZAMNUY",
+                        "mimeType": "application/pdf",
+                        "size": "33144"
+                      },
+                      {
+                        "name": "Práctica_Calificada_1.pdf",
+                        "type": "file",
+                        "id": "10vGFQEIXw920-vOktOyvU9DFsGM5_tRH",
+                        "mimeType": "application/pdf",
+                        "size": "90519"
+                      },
+                      {
+                        "name": "Práctica_Calificada_2.pdf",
+                        "type": "file",
+                        "id": "1k2rieHKju1URy6HAv_oc-3f-ChTZfDF9",
+                        "mimeType": "application/pdf",
+                        "size": "84774"
+                      },
+                      {
+                        "name": "Práctica_Calificada_3.pdf",
+                        "type": "file",
+                        "id": "12maegfWLkyhxt09xW2ZqGHHWSfoXhhUy",
+                        "mimeType": "application/pdf",
+                        "size": "749985"
+                      },
+                      {
+                        "name": "Práctica_Calificada_4.pdf",
+                        "type": "file",
+                        "id": "1UKCeuNf93yvV_pmFj9zxU6HJujqkUM33",
+                        "mimeType": "application/pdf",
+                        "size": "282357"
+                      },
+                      {
+                        "name": "Práctica_Calificada_5.pdf",
+                        "type": "file",
+                        "id": "1sFEjm9F4xU6bp8CaDPkG834EOxJTZISG",
+                        "mimeType": "application/pdf",
+                        "size": "530758"
+                      },
+                      {
+                        "name": "Práctica_Calificada_6.pdf",
+                        "type": "file",
+                        "id": "1hrT0dUCl59I0xyy8A6LavdgmALvxdSQR",
+                        "mimeType": "application/pdf",
+                        "size": "74394"
+                      },
+                      {
+                        "name": "Práctica_Calificada_7.pdf",
+                        "type": "file",
+                        "id": "1uZOajan3AA1IBg22gnJ-vLn8Qu65x0qm",
+                        "mimeType": "application/pdf",
+                        "size": "500499"
+                      },
+                      {
+                        "name": "Práctica_Calificada_8.pdf",
+                        "type": "file",
+                        "id": "1xJf2oLEr66j6NvKQbfk008DF_nOw4mrx",
+                        "mimeType": "application/pdf",
+                        "size": "501720"
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 19
+              }
+            ],
+            "total_files": 108
+          },
+          {
+            "name": "Física_Moderna-CF3F3_apuntes_by_Alejandra.pdf",
+            "type": "file",
+            "id": "1BlSFgnW2TON0QY_Snb3_zhntuVD7j_d8",
+            "mimeType": "application/pdf",
+            "size": "129785966"
+          },
+          {
+            "name": "Syllabu",
+            "type": "folder",
+            "id": "1ymTO2wPWR31m-W9583Ctx-Naz_ltD3VW",
+            "children": [
+              {
+                "name": "FISICA_MODERNA.pdf",
+                "type": "file",
+                "id": "10_r-WoavenO62UtArB0fu6QjWOr979tI",
+                "mimeType": "application/pdf",
+                "size": "318631"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 111
+      }
+    ],
+    "total_files": 111
+  }
+}
