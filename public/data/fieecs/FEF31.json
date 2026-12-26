@@ -1,0 +1,2230 @@
+{
+  "course_id": "FEF31",
+  "course_name": "Matemática_Financiera",
+  "id": "1uUlweu_5GEpYx-ZMincyMw059a_4_Zh2",
+  "scanned_at": "2026-12-26T08:11:59.027Z",
+  "tree": {
+    "name": "Matemática_Financiera",
+    "type": "folder",
+    "id": "1uUlweu_5GEpYx-ZMincyMw059a_4_Zh2",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1EJuExIh2u9Urb2AxWav-fPIpi5epTVLc",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1FtY9s7QTRk3M7mvZTTuklahZ9fcbM_6X",
+            "children": [
+              {
+                "name": "AbetSilaboMatematica.docx",
+                "type": "file",
+                "id": "1B-KORq-EBcXnEhyg5JBb8I8JcorwmI6v",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "73632"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "18ortPSfY68TCr7GSvL9uhGjEvJzigAym",
+            "children": [
+              {
+                "name": "Sustitutorio_19-1.docx",
+                "type": "file",
+                "id": "1yV6fIGoClIhK9bmRdUBYBwTmNaq1mcYa",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55423"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "CLASES",
+            "type": "folder",
+            "id": "1trV5cAYG4cLH633BpBTUACQdfwSrSgmr",
+            "children": [
+              {
+                "name": "7.-_Gradientes.ppt",
+                "type": "file",
+                "id": "17LHRxqpTI52nxhf5qSTCpZn5dR5ENo3Y",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "267264"
+              },
+              {
+                "name": "2.-_Interés_Compuesto.ppt",
+                "type": "file",
+                "id": "1PK3gUf0jxpdjY3PbSc1rRCp3Nwr0JUm1",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "145920"
+              },
+              {
+                "name": "1.-_Interés_Simple.ppt",
+                "type": "file",
+                "id": "1D2BaprS0-W6DxkNBLAf7tjSrr5bYNP-w",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "244224"
+              },
+              {
+                "name": "8.-_Amortización.ppt",
+                "type": "file",
+                "id": "1PefO91PXW7-IR1vki5mm_NUJg1mLd52t",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "760832"
+              },
+              {
+                "name": "6.-_Anualidades_Perpetuas.ppt",
+                "type": "file",
+                "id": "1z1BWWCXxSmN5pA7dPLoA8RLy2A-qj5pV",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "193024"
+              },
+              {
+                "name": "5.-_Anualidades.ppt",
+                "type": "file",
+                "id": "1HKRWDecuxlcpvDGcc4QK5qi4lWxj1tw9",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "305664"
+              },
+              {
+                "name": "4.-_Tasas.ppt",
+                "type": "file",
+                "id": "1B6bcTH38lVL8DPEDd1RTY5MYZOjnuV8f",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "258560"
+              },
+              {
+                "name": "3.-_Descuento.ppt",
+                "type": "file",
+                "id": "1kJ9moXjvp65BLu82a2r9g0QxrLSVjAyP",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "261632"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1IATwrmu1scKl7MEo0i9IL9LJVzFv0eCP",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "15FOyPE56zeSidt6yLrjdkeLckzn0zzPl",
+                "children": [
+                  {
+                    "name": "final_MF.xlsx",
+                    "type": "file",
+                    "id": "1LqdicP3jmOzlpHRWcp1QI6pQqc6sCW7j",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "1725021"
+                  },
+                  {
+                    "name": "FINAL_DE_MATEMATICA_FINANCIERA.pdf",
+                    "type": "file",
+                    "id": "1SRIh5yewhXKH2atWBiEoY9gwROC_OQSX",
+                    "mimeType": "application/pdf",
+                    "size": "809265"
+                  },
+                  {
+                    "name": "Examen_Final_2607.docx",
+                    "type": "file",
+                    "id": "16vJ_SZAUz0s0MOS6HbidXXRjh4JSUKi2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "59810"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Final.jpeg",
+                "type": "file",
+                "id": "1mwx07mvc5vzK7i3lVDu-lrf-lrWdEW2Z",
+                "mimeType": "image/jpeg",
+                "size": "170555"
+              },
+              {
+                "name": "Final.jpeg",
+                "type": "file",
+                "id": "1bNHoF2nv-yzjt5enAfToeaUEsLhaf4vI",
+                "mimeType": "image/jpeg",
+                "size": "122727"
+              },
+              {
+                "name": "Final_18-2.pdf",
+                "type": "file",
+                "id": "1vZEBpdjr2UoTRQDEZdVgRxBdVy-dlmPA",
+                "mimeType": "application/pdf",
+                "size": "1087226"
+              },
+              {
+                "name": "Final_19-2.docx",
+                "type": "file",
+                "id": "1pp0NOFA5C2cfqB0ivGQns9UHtEnHeZfV",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "56579"
+              },
+              {
+                "name": "Final_19-1.docx",
+                "type": "file",
+                "id": "1IbwkblCv3GpZ8bz55UckNZK9KktoYydv",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55103"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1I91uD3rB_3sqci114YL_WmI5-URDN_m1",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "19ae0Nyhwu_ttUmmjKJM7h_5CFj4fS6hn",
+                "children": [
+                  {
+                    "name": "Parcial_MF.xlsx",
+                    "type": "file",
+                    "id": "1DwmLWHwhvdLwuCOWzfvaxas8I6liTSRY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "24055"
+                  },
+                  {
+                    "name": "EXAMEN_PARCIAL_DE_MATEMATICA_FINANCIERA.pdf",
+                    "type": "file",
+                    "id": "1i5Rdx7LVsY7Kf0OutlbGvdU53dor58q9",
+                    "mimeType": "application/pdf",
+                    "size": "105928"
+                  },
+                  {
+                    "name": "Examen_Parcial_31052021_(1).docx",
+                    "type": "file",
+                    "id": "1BELgJQYoek9Wpg2RIo-lHOHx71Ej_8Ii",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "602908"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Parcial_18-2.pdf",
+                "type": "file",
+                "id": "1HSb5ema5ad6HqCSVryQUJnKn1qGoC9oo",
+                "mimeType": "application/pdf",
+                "size": "1602409"
+              },
+              {
+                "name": "Parcial.pdf",
+                "type": "file",
+                "id": "1AjGM3hBwPEu4o0bcoTnCZaEi57CPbEK3",
+                "mimeType": "application/pdf",
+                "size": "1315469"
+              },
+              {
+                "name": "Parcial_16-2.pdf",
+                "type": "file",
+                "id": "1vg_IcUee_KRgIQ6PP7Q7q96VDYlggoLE",
+                "mimeType": "application/pdf",
+                "size": "781579"
+              },
+              {
+                "name": "Parcial_19-1.docx",
+                "type": "file",
+                "id": "1xIhWkIacLArobFIpAsnJVSTIE-Q8hYXv",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55481"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1HzP7eZUsQmnmpd3P3wG5hkIfIAHzq84Y",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1OZQivtLa70UErxXCJ4wtO76SR9C-y-kM",
+                "children": [
+                  {
+                    "name": "PC3.xlsx",
+                    "type": "file",
+                    "id": "1WXBsDNs-Hwg8sKpf13VwE7-zu7lOXnRo",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "19794"
+                  },
+                  {
+                    "name": "PC2.xlsx",
+                    "type": "file",
+                    "id": "1TvweEBYDQNQ6Liaoe8iEnaXd3-9d6nOv",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "21469"
+                  },
+                  {
+                    "name": "PC1_MF.xlsx",
+                    "type": "file",
+                    "id": "10eamAN5mIGYM8IAbVcu4RfCNInqdgYI6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "20856"
+                  },
+                  {
+                    "name": "TERCERA_PRACTICA_CALIFICADA_DE_MATEMATICA_FINANCIERA.pdf",
+                    "type": "file",
+                    "id": "1fdeTmR1A4Kd04gZf26rNjGchGZdws1tD",
+                    "mimeType": "application/pdf",
+                    "size": "219333"
+                  },
+                  {
+                    "name": "SEGUNDA_PRACTICA_CALIFICADA_DE_MATEMATICA_FINANCIERA.pdf",
+                    "type": "file",
+                    "id": "1HN6ypaFJrW0syuIdIX53b9sq5kU52uyl",
+                    "mimeType": "application/pdf",
+                    "size": "102338"
+                  },
+                  {
+                    "name": "PRIMERA_PC_DE_MATEMATICA_FINANCIERA.pdf",
+                    "type": "file",
+                    "id": "1YcxRSE9cTrl9TvLMNnlrQx11GJGjMH_e",
+                    "mimeType": "application/pdf",
+                    "size": "105722"
+                  },
+                  {
+                    "name": "4ta_PC_1307_(1).docx",
+                    "type": "file",
+                    "id": "1YPwOyuqLI-gCSUp0et6twfRJDffInsHu",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "58121"
+                  },
+                  {
+                    "name": "1er_Practica_Calificada_2704_(1).docx",
+                    "type": "file",
+                    "id": "1AMIjk7nvmy3fLQdSz3NY_h1uZ4hyTRxL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "57341"
+                  },
+                  {
+                    "name": "2da_PC_2405_(1).docx",
+                    "type": "file",
+                    "id": "1aZrxRCYwhexlNukJtsWQupQwvdXY3OG7",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "54855"
+                  },
+                  {
+                    "name": "3er_PC_2806_(2).docx",
+                    "type": "file",
+                    "id": "1C2cAZ3h9ZdIMrvYfRTCI9a0j5GDVLx4T",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "58451"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "2da_Practica_Calificada_20-1.docx",
+                "type": "file",
+                "id": "1h-iekfk14nC4FffST1ZVwlRIfdgE1KVa",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55471"
+              },
+              {
+                "name": "3era_PC_20-1.docx",
+                "type": "file",
+                "id": "1EjA4TqsEqTMRc9S9PIfSOZkHnqBbUyBO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55418"
+              },
+              {
+                "name": "4ta_PC_20-1.docx",
+                "type": "file",
+                "id": "1XvSn1IQAdqUf0lITRxew4f3YplL8DVHg",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "56255"
+              },
+              {
+                "name": "4ta_Practica_Domiciliaria_20-1.docx",
+                "type": "file",
+                "id": "1kzR-w1lm-5hwU4ZT_J15Z6U_ELlyrzUJ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "20279"
+              },
+              {
+                "name": "2da_PC_18-2.pdf",
+                "type": "file",
+                "id": "1kSac8itehLuum-Wh9cfzj8F5xmo9Wtb4",
+                "mimeType": "application/pdf",
+                "size": "1967670"
+              },
+              {
+                "name": "4ta_PC_18-2.pdf",
+                "type": "file",
+                "id": "17THRx2YONzgTPNMPOzrLQolZMm4pzdIG",
+                "mimeType": "application/pdf",
+                "size": "1132513"
+              },
+              {
+                "name": "3ra_PC_2.pdf",
+                "type": "file",
+                "id": "1cDZju9p2DnGmToSQXGxrNUdotIrTarf5",
+                "mimeType": "application/pdf",
+                "size": "1025438"
+              },
+              {
+                "name": "3ra_PC.pdf",
+                "type": "file",
+                "id": "1A_6cCAFVE4dy2wbOh65nbobXJZU-Jnh_",
+                "mimeType": "application/pdf",
+                "size": "739834"
+              },
+              {
+                "name": "Practica_Dirigida_3.pdf",
+                "type": "file",
+                "id": "1dFWZOwyZ14Q98wreaPLPa4uWrajLTqmU",
+                "mimeType": "application/pdf",
+                "size": "776752"
+              },
+              {
+                "name": "3ra_PC_18-2.pdf",
+                "type": "file",
+                "id": "1_87jlzQ5OS_z55tFqdbm-ktjauuW4R1K",
+                "mimeType": "application/pdf",
+                "size": "1202659"
+              },
+              {
+                "name": "1ra_PC_18-2.pdf",
+                "type": "file",
+                "id": "1CKUg19jfEUKsrwkKBaeKT8a-hiCWc3AB",
+                "mimeType": "application/pdf",
+                "size": "1015051"
+              },
+              {
+                "name": "1er_PC_20-1.docx",
+                "type": "file",
+                "id": "1lyzQ3MK09wdMNItat8Ny1zszh_c-XwaB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53889"
+              },
+              {
+                "name": "4ta_PC_19-2_.png",
+                "type": "file",
+                "id": "1730dm6IeVheJxu9rrqo6x8AO-FCTR5zx",
+                "mimeType": "image/png",
+                "size": "1140938"
+              },
+              {
+                "name": "1ra_PC_19-2_(A).docx",
+                "type": "file",
+                "id": "1G-EtKPDHXIJGHfEiYKzM6xiagmcFJBXf",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52695"
+              },
+              {
+                "name": "1ra_PC_19-2(B).docx",
+                "type": "file",
+                "id": "16X-oKzEqfCxzuOhNKf8gMSGJf_C4DOpI",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "50599"
+              },
+              {
+                "name": "3ra_PC_19-1.docx",
+                "type": "file",
+                "id": "1avAxTFNrwDLKc4o4FHykbA7Uqx7Nm0x-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54667"
+              },
+              {
+                "name": "1ra_PC_19-1.docx",
+                "type": "file",
+                "id": "1XDHvLbZ2CM6x3vYWz2b4DY2U5ciZukBg",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "51411"
+              },
+              {
+                "name": "2da_PC_19-1.docx",
+                "type": "file",
+                "id": "1thgfsblXCv5LvAl5w9IR6ScLCBTIHcdY",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53846"
+              }
+            ],
+            "total_files": 28
+          }
+        ],
+        "total_files": 53
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "14tXWVbkrI8neQ_uZMlZjPOiS_9pKPU45",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1Hv6Fdwmj7kY2asIa66t0uRLjheEvwMGU",
+            "children": [
+              {
+                "name": "Prof._Rojas",
+                "type": "folder",
+                "id": "16EEcJvo-fFUHjsnjgswlJK2HVqczW2gS",
+                "children": [
+                  {
+                    "name": "material2020-2",
+                    "type": "folder",
+                    "id": "1i-X_LB5lng2FQwc9I1dlsVbqzGWTJHl5",
+                    "children": [
+                      {
+                        "name": "Separata_virtual_VDT.pdf",
+                        "type": "file",
+                        "id": "1fHwJCL6tFKZUbQTN04q6qqpirVNqOQ1t",
+                        "mimeType": "application/pdf",
+                        "size": "1915364"
+                      },
+                      {
+                        "name": "SESION_1_MF_JUEVES_26_DE_NOVIEMBRE_DEL_2020_FORMULARIO_DE_MATEMÁTICAS_FINANCIERAS_(1)_(2).docx",
+                        "type": "file",
+                        "id": "1PmC3Ntfs5CqfgidVcGsflAbfKuWiHnmY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "15504"
+                      },
+                      {
+                        "name": "SEPARATA_RESUMEN_DE_MAF.pdf",
+                        "type": "file",
+                        "id": "1sdwNV4xOSwusl3GXGT29jEnOIOB7bUdb",
+                        "mimeType": "application/pdf",
+                        "size": "570520"
+                      },
+                      {
+                        "name": "LIBRO_ROJAS_GALLO_Ejemplos_de_interés_simple.pdf",
+                        "type": "file",
+                        "id": "1MTZIOeJ_rL3t4ghg1vod4uky_RPFITzC",
+                        "mimeType": "application/pdf",
+                        "size": "484239"
+                      },
+                      {
+                        "name": "DINAMICA_DE_LA_MATEMATICA_FINANCIERA.docx",
+                        "type": "file",
+                        "id": "1th4Bd78fZ16Q_g6nqkTFULgVlozDxhQK",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "27103"
+                      },
+                      {
+                        "name": "CLASE_2_y_3_MF_FIA_FIEECS_UNI_UNIDAD_II_(1).pptx",
+                        "type": "file",
+                        "id": "1c5clxWDkpPnfRIu7nl8y8dxyyNofEi7A",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "71197"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "LIBRO_ROJAS_GALLO_Ejemplos_de_interés_simple_(1).pdf",
+                    "type": "file",
+                    "id": "1pWaCtm4-LYSGOArsDWcZruf0FzAJw0CJ",
+                    "mimeType": "application/pdf",
+                    "size": "484239"
+                  },
+                  {
+                    "name": "Separata_virtual_VDT_(1).pdf",
+                    "type": "file",
+                    "id": "1HBkDO92ljPRcgXejXO_qHQNdSg3eEILq",
+                    "mimeType": "application/pdf",
+                    "size": "1915364"
+                  },
+                  {
+                    "name": "SEPARATA_BONOS_SBS_Valorizacion_instrumentos.pdf",
+                    "type": "file",
+                    "id": "1BTAKpViH-b_3upta-jzuATO4WMudAAgx",
+                    "mimeType": "application/pdf",
+                    "size": "1461871"
+                  },
+                  {
+                    "name": "Separata_de_interés_compuesto_(1).pdf",
+                    "type": "file",
+                    "id": "1LBGkWB5n6hr7VII6EH8k-wkolpv155NT",
+                    "mimeType": "application/pdf",
+                    "size": "5413288"
+                  },
+                  {
+                    "name": "SEPARATA_RESUMEN_DE_MAF_(1).pdf",
+                    "type": "file",
+                    "id": "1GsyKPlM1NOW67a1qi3482CuOa4N3WZmd",
+                    "mimeType": "application/pdf",
+                    "size": "570520"
+                  },
+                  {
+                    "name": "formulas-tarjeta-de-credito-calculo-de-pagos.pdf",
+                    "type": "file",
+                    "id": "1JC0Gjpfk3IzbIXhEzNMoX_UoIZ8SFQ6y",
+                    "mimeType": "application/pdf",
+                    "size": "287850"
+                  },
+                  {
+                    "name": "SEPARATA_DE_ANUALIDADES_(1).pdf",
+                    "type": "file",
+                    "id": "1bsTt93PkMo2UCyMA-t40kmE_CbFXTR8Y",
+                    "mimeType": "application/pdf",
+                    "size": "176544"
+                  },
+                  {
+                    "name": "CAJA_CUZCO_FORMULAS_CASOS_(1).pdf",
+                    "type": "file",
+                    "id": "1vFBs2RyKh4pIloNwNgRd8Z30qsLdYtl8",
+                    "mimeType": "application/pdf",
+                    "size": "653371"
+                  },
+                  {
+                    "name": "BANCO_FORMULAS.pdf",
+                    "type": "file",
+                    "id": "1lgk95DdyJwKeQO8fF6-tPqq8zFsAfbJ7",
+                    "mimeType": "application/pdf",
+                    "size": "317251"
+                  },
+                  {
+                    "name": "van-tir.ppt",
+                    "type": "file",
+                    "id": "1o4R_kvWaEjnPayzyso7glQJKqPUbAMT2",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1727488"
+                  }
+                ],
+                "total_files": 16
+              },
+              {
+                "name": "Prof._Rodriguez",
+                "type": "folder",
+                "id": "1Cm6aGxS-0L88My7UVqMJSOIQFVCfj8pC",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1-YfGpLTgKu-5NvltDZzSJTBrX3jOW8kl",
+                    "children": [
+                      {
+                        "name": "CLASE_02122020.xlsx",
+                        "type": "file",
+                        "id": "10mQmwszlKgEwJhzz8yaH00DLKn_v9QPo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "41506"
+                      },
+                      {
+                        "name": "3.2.-_IC_-_SOLUCION_27112020_(2).xlsx",
+                        "type": "file",
+                        "id": "1v__vKweu3L-s3rBrx9rdQqD1Bpyrdo_u",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "173008"
+                      },
+                      {
+                        "name": "VAUE_2020-2.xlsx",
+                        "type": "file",
+                        "id": "150Xg8GHUt0_xv1S2DiO7fKLITBbFh83q",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "11074"
+                      },
+                      {
+                        "name": "XI_Sol_VAUE.xls",
+                        "type": "file",
+                        "id": "1N8zqoaxh0MACrFnaz0CbpcB23gAF-rQY",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "88576"
+                      },
+                      {
+                        "name": "2.6_ASE_5_VAUE.doc",
+                        "type": "file",
+                        "id": "1IrojsPrQ6Fz9cpIy5TwxI1s9i-LQ5q4K",
+                        "mimeType": "application/msword",
+                        "size": "971776"
+                      },
+                      {
+                        "name": "CLASE-FINAL_MF.xlsx",
+                        "type": "file",
+                        "id": "15aXY8CccnRsP0yPLqYLrNZdI1aLuSlZl",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "18496"
+                      },
+                      {
+                        "name": "clase_final13062017.docx",
+                        "type": "file",
+                        "id": "1XR1XaXEoDBgIbZ-xI-YWhPX6SxkibHL_",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "14182"
+                      },
+                      {
+                        "name": "depreciacion_tablas_26012021.xlsx",
+                        "type": "file",
+                        "id": "1tQcMEnT10AJBjGyJFKsn0OuaypEPzplV",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "21402"
+                      },
+                      {
+                        "name": "descartes.pdf",
+                        "type": "file",
+                        "id": "1MJpOAE7KM4e2CZLd6Ra2oA2DJ25RdEtY",
+                        "mimeType": "application/pdf",
+                        "size": "196749"
+                      },
+                      {
+                        "name": "EJERCICIOS_VAN-TIR_25082020.doc",
+                        "type": "file",
+                        "id": "1Y82JZiz-H9-H1Ns1nEpc459a9Xq_vKOa",
+                        "mimeType": "application/msword",
+                        "size": "76800"
+                      },
+                      {
+                        "name": "EJERCICIOS_VAN-TIR_25082020.xls",
+                        "type": "file",
+                        "id": "1oF6fvWK-vBqCIa_i_gqcNfnv0l51PeT8",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "84480"
+                      },
+                      {
+                        "name": "INDICADORES_DE_RENTABILIDAD_DE_PROYECTOS_25082020.pptx",
+                        "type": "file",
+                        "id": "11byvyvf9G5Ncz_HdV-x1XbAvjLUFRfwT",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "657851"
+                      },
+                      {
+                        "name": "Depreciacion.ppt",
+                        "type": "file",
+                        "id": "17T3JbYGTVgniBB0FIf66P4lzB9dx74g4",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "239616"
+                      },
+                      {
+                        "name": "NO_ORTOXO_18082020.xlsx",
+                        "type": "file",
+                        "id": "1U51Rhq9tsp2JmwypgEGUhFE-7MXNacFC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "29734"
+                      },
+                      {
+                        "name": "1.-_Clase_con_prepagos_MARTES_19012021.xlsx",
+                        "type": "file",
+                        "id": "1iIWvPJQqmZgWnONhEVO5KwzNtpk439gv",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "11784"
+                      },
+                      {
+                        "name": "Clase_AMORTIZACION_19012021.pptx",
+                        "type": "file",
+                        "id": "1eD6QUT2crlvHYFSW9cInStmd7r3PS4Ni",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "149181"
+                      },
+                      {
+                        "name": "Clase_AMORTIZACION_12012021.pptx",
+                        "type": "file",
+                        "id": "1Op1lKyVZcipCJfFenlccU4wzbS_8wt8E",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "69932"
+                      },
+                      {
+                        "name": "FORMULAS_08072020.docx",
+                        "type": "file",
+                        "id": "1pdTJhwyJ1c2nfLhyQJUFtny08m7m0rw0",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "92804"
+                      },
+                      {
+                        "name": "CAP_VIII_Bonos_EJERCICIOS.doc",
+                        "type": "file",
+                        "id": "16to0H8qoVXk-IfQ2RSsnfIcms7iqBcak",
+                        "mimeType": "application/msword",
+                        "size": "46080"
+                      },
+                      {
+                        "name": "ppt_VALORACION_DE_BONOS.pptx",
+                        "type": "file",
+                        "id": "1MOjYw1svCqWgzNSDh_kg7tQsA12GuHEW",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "720210"
+                      },
+                      {
+                        "name": "CAP_VIII_-_VALORAC_DE_BONOS_TEORI.doc",
+                        "type": "file",
+                        "id": "1zzW7oC-3Qy4CfvxBb5Cquj55bTDY-hMZ",
+                        "mimeType": "application/msword",
+                        "size": "52224"
+                      },
+                      {
+                        "name": "RENTA_TIPO_PC_RESUELTO.xlsx",
+                        "type": "file",
+                        "id": "1ZTPmg8UU_yGrtTJATUYyECpNGVM2_L_U",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "14045"
+                      },
+                      {
+                        "name": "RENTAS_victor_07072020_(1).xls",
+                        "type": "file",
+                        "id": "1XFWJHIdxmly7YVhl_Xf0GSRU3ZPHS9g2",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "641024"
+                      },
+                      {
+                        "name": "RENTAS_victor_0707202-doc_(1).doc",
+                        "type": "file",
+                        "id": "1YXTkdwnaPXheUFokJc_2lpqi46s4-0xt",
+                        "mimeType": "application/msword",
+                        "size": "28672"
+                      },
+                      {
+                        "name": "tipos_de_rentas_clase_14072020.xlsx",
+                        "type": "file",
+                        "id": "1VpSNXJQE4f3zzcKCh6SV2Mlh-cvJlS_K",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "15455"
+                      },
+                      {
+                        "name": "RENTA_TIPO_PC.xlsx",
+                        "type": "file",
+                        "id": "1i0kiscaNMFHrPRnMK-C8QQxFt9HIEU9H",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "10578"
+                      },
+                      {
+                        "name": "factores_11032018.xlsx",
+                        "type": "file",
+                        "id": "1cJGRnyFNV4BV37VVF9004cn02NqlFpW2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "19777"
+                      },
+                      {
+                        "name": "FORMULAS_08072020.docx",
+                        "type": "file",
+                        "id": "1dDJrC7B-DfjcMBEtrRVfY7hIpMB1Cl6N",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "92804"
+                      },
+                      {
+                        "name": "RENTAS_victor_0707202-doc.doc",
+                        "type": "file",
+                        "id": "1patERfU2OSTlypPzluTDkiG4lh_2Gn5X",
+                        "mimeType": "application/msword",
+                        "size": "28672"
+                      },
+                      {
+                        "name": "RENTAS_victor_07072020.xls",
+                        "type": "file",
+                        "id": "1FZdqiBLM8Nbl3U_catUiC-JtxEaOYudi",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "641024"
+                      },
+                      {
+                        "name": "6.-_ANUALIDAD_O_RENTA-30102020.pptx",
+                        "type": "file",
+                        "id": "1AOK4lr5FFcT5CtOs0KvnC5kZ75OzJUQo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1219686"
+                      },
+                      {
+                        "name": "DEUDA_IC_de_clase_27112020.xlsx",
+                        "type": "file",
+                        "id": "1AxeJQaw-iet_r5U62j4a9mjx7eK2XmEO",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "13590"
+                      },
+                      {
+                        "name": "IC_-_LIMPIO_27112020.xlsx",
+                        "type": "file",
+                        "id": "1WAWYPuWZAXI4B-pjFduqxfIS-8duCySz",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "122434"
+                      },
+                      {
+                        "name": "3.1.-INTERES_COMPUESTO.pptx",
+                        "type": "file",
+                        "id": "1vH5Fkouhn_Fxz4mc17w5hKcQN_9fOt6k",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "661888"
+                      },
+                      {
+                        "name": "TAREA_INT_COMP_15-05-2020.doc",
+                        "type": "file",
+                        "id": "19S06VPVgbTT2P1D56brHnNxmefB_8T5c",
+                        "mimeType": "application/msword",
+                        "size": "38400"
+                      },
+                      {
+                        "name": "INTERES_COMPUESTO_VICTOR_15-05-2020.xls",
+                        "type": "file",
+                        "id": "1X1Dm1tRwJ2XPiSFd27PY4Z2SF2Khn10x",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "143872"
+                      },
+                      {
+                        "name": "Interes_Compuesto_-_Tarea_-.xlsx",
+                        "type": "file",
+                        "id": "1sIOG9BXuyVnfs0EXtgiZOQZNqWbWIOBo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "25697"
+                      },
+                      {
+                        "name": "DESARROLLO_PPT_IS.xlsx",
+                        "type": "file",
+                        "id": "1HMYEJech6JifYbU2pTXC75us6KUXlKKi",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "63386"
+                      },
+                      {
+                        "name": "CLASE_04052020centrum.xls",
+                        "type": "file",
+                        "id": "1cHK9fcZSU5O7PhO_XRNhqLSfdZJOMibT",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "119808"
+                      },
+                      {
+                        "name": "CLASE_04052020.doc",
+                        "type": "file",
+                        "id": "1ExCnk2NFukTRSA1RWBqACEinHhxwKHpY",
+                        "mimeType": "application/msword",
+                        "size": "37376"
+                      },
+                      {
+                        "name": "MANUAL_DE_EXCEL_FINANCIERO.pdf",
+                        "type": "file",
+                        "id": "15lh0xUOiKATUSTkwtqSgNMHuj-Z0Ur21",
+                        "mimeType": "application/pdf",
+                        "size": "4778078"
+                      },
+                      {
+                        "name": "INTERES_SIMPLE_TAREA_1_PROPUESTO.doc",
+                        "type": "file",
+                        "id": "1YUM2tpJUvYpGcTWt_0r7XpmZ4loeOQ5X",
+                        "mimeType": "application/msword",
+                        "size": "55296"
+                      },
+                      {
+                        "name": "2.-_Interes_Simple_10112020.pptx",
+                        "type": "file",
+                        "id": "11ebTiT0NVHKmDwAeiHHoQ3T7bJW82V9s",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "10514838"
+                      }
+                    ],
+                    "total_files": 43
+                  },
+                  {
+                    "name": "SyllabusMF_2020_(2).pdf",
+                    "type": "file",
+                    "id": "1oApskFm46N83JKkaFnyiOgrhCjpTaajl",
+                    "mimeType": "application/pdf",
+                    "size": "235495"
+                  },
+                  {
+                    "name": "9.Gradiente",
+                    "type": "folder",
+                    "id": "1ciRftXdbabHdguNpm3Hu6HfRCCHzR_5m",
+                    "children": [
+                      {
+                        "name": "PROGRESION_GEOMETRICA",
+                        "type": "folder",
+                        "id": "1_5DRTDFpLRMppOpFpUqLn4r55qEXXLVS",
+                        "children": [
+                          {
+                            "name": "EJEMPLO.xlsx",
+                            "type": "file",
+                            "id": "1pmRCS7oGQorKaUtZyQng3bd9Oa_t6eIT",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "22566"
+                          },
+                          {
+                            "name": "RENTAS_VARIABLES_EN_PROG_GEOM_MAT.doc",
+                            "type": "file",
+                            "id": "1ot2ecwuj2g1kiBD6MYId-fNllmWymahV",
+                            "mimeType": "application/msword",
+                            "size": "52224"
+                          },
+                          {
+                            "name": "MAT_FIN_10_RENTAS_EN_PROG_GEOMET_2014_EN_ULIMA.ppt",
+                            "type": "file",
+                            "id": "1Xzp2qaROEiuvAWutkPcmyL_PhYy9jGqq",
+                            "mimeType": "application/vnd.ms-powerpoint",
+                            "size": "744448"
+                          },
+                          {
+                            "name": "MAT_FIN_10_RENTAS_EN_PROG_GEOMET.ppt",
+                            "type": "file",
+                            "id": "1lCJwAgvPXI9sCgtukmXjLEI0Ns0TgZC7",
+                            "mimeType": "application/vnd.ms-powerpoint",
+                            "size": "392704"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "PROGRESION_ARITMETICA",
+                        "type": "folder",
+                        "id": "16lvBwYtMEFVyPD10_LlXbdSnh177jBmo",
+                        "children": [
+                          {
+                            "name": "EJEMPLO.xlsx",
+                            "type": "file",
+                            "id": "1XjMAK7YvFo5bS_Q0xcepCX8xEahsiAGQ",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "19102"
+                          },
+                          {
+                            "name": "RENTAS_VARIABLES_EN_PROGRESION_ARITMETICA.doc",
+                            "type": "file",
+                            "id": "1X5cTgqKbE_Cx4-GFvgm-_IWw5_HKevsT",
+                            "mimeType": "application/msword",
+                            "size": "60928"
+                          },
+                          {
+                            "name": "RENTAS_EN_PROG_ARIT.ppt",
+                            "type": "file",
+                            "id": "1DfFCgOtbiRJ7crWdd_QTJ3J0O05Uy3h2",
+                            "mimeType": "application/vnd.ms-powerpoint",
+                            "size": "1159168"
+                          },
+                          {
+                            "name": "MAT_FIN_9_RENTAS_EN_PROG_ARIT.ppt",
+                            "type": "file",
+                            "id": "1QxLNwa4E169MTkotcf2pjheRTnKDttbM",
+                            "mimeType": "application/vnd.ms-powerpoint",
+                            "size": "3610112"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "8.Introducción_a_la_Evaluación_de_Proyectos",
+                    "type": "folder",
+                    "id": "1od7RfaJma2PvPyNyYAX9H9W0lSKcA1Vo",
+                    "children": [
+                      {
+                        "name": "Copia_de_CLASE-10062019.xlsx",
+                        "type": "file",
+                        "id": "1jYUw6vFKtAT9JDd0L_Ij6sQ28t-J6_6x",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "15613"
+                      },
+                      {
+                        "name": "clase_final.docx",
+                        "type": "file",
+                        "id": "1QOdricoeI-k2M_aT0cwQyHuaG3QWzXaG",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12200"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "7.Rentabilidad",
+                    "type": "folder",
+                    "id": "1GtJreVw0meByJ-_CPjVCWwS1BvI2Xg0g",
+                    "children": [
+                      {
+                        "name": "PROBLEMA_Y_EJERCICIOS",
+                        "type": "folder",
+                        "id": "1kiFY63pphi9yeVO71Oa4EqbmM_D3piWg",
+                        "children": [
+                          {
+                            "name": "EJERCICIOS.xlsx",
+                            "type": "file",
+                            "id": "1S7fUb4A1drltOuDAGIXYrzqFmiHJsCZ_",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "16580"
+                          },
+                          {
+                            "name": "VAUE.xlsx",
+                            "type": "file",
+                            "id": "14FKayVHoc92W18D-rGbWfWcwC_4FXG9d",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "12134"
+                          },
+                          {
+                            "name": "XIII_VAN-TIR_mas_ejercici.doc",
+                            "type": "file",
+                            "id": "1p74At888qH4WVvg03aeGVfZ99jpk_leA",
+                            "mimeType": "application/msword",
+                            "size": "76800"
+                          },
+                          {
+                            "name": "X_VICTOR_SOL_VAN-TIR.xls",
+                            "type": "file",
+                            "id": "1aLQ2faPrCNET5gBgo3GnTg_kCTSlfatM",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "84480"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "INDICADORES_DE_RENTABILIDAD_DE_PROYECTOS2.pptx",
+                        "type": "file",
+                        "id": "1cnqok9vFKJs0SOv16OVhWy9EgOoUvrxU",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "594186"
+                      },
+                      {
+                        "name": "clase_final.docx",
+                        "type": "file",
+                        "id": "1nFrZ68rENxLMBqGvPsQyStRb6fi5MVMg",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "13923"
+                      },
+                      {
+                        "name": "TIR.xlsx",
+                        "type": "file",
+                        "id": "1GxSugzr7X8RklfjfF_yQZpLW68q5s6KY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "18308"
+                      },
+                      {
+                        "name": "clase.doc",
+                        "type": "file",
+                        "id": "1-B4pqqvrs4xGp1OnBfN5Eag8S3EJG9cf",
+                        "mimeType": "application/msword",
+                        "size": "111616"
+                      },
+                      {
+                        "name": "descartes.pdf",
+                        "type": "file",
+                        "id": "1oT2Yh5g4yNPuyXWtaHLukBt65MOHaY92",
+                        "mimeType": "application/pdf",
+                        "size": "196749"
+                      },
+                      {
+                        "name": "INDICADORES_DE_RENTABILIDAD_DE_PROYECTOS.pptx",
+                        "type": "file",
+                        "id": "10NrE3DtPKXcG2c9v6q1YlVf-dolM_sQy",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "209497"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "6.Depreciación",
+                    "type": "folder",
+                    "id": "13XwbUUpnIaqwmfLqyioZDNnOERZBMdBB",
+                    "children": [
+                      {
+                        "name": "depreciacion_tablas_26012021.xlsx",
+                        "type": "file",
+                        "id": "1OHnY_NRywk-_K9ODl8WK4VByhCGla34X",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "21402"
+                      },
+                      {
+                        "name": "EJEMPLO",
+                        "type": "folder",
+                        "id": "1s76you10FdKmmsDemh8k78fNITkssQB5",
+                        "children": [
+                          {
+                            "name": "CLASE_16.xls",
+                            "type": "file",
+                            "id": "1wpAGxGZCw0pyPo40l7vmFGl39fAMl4ol",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "49152"
+                          },
+                          {
+                            "name": "DEPRECIACION.xlsx",
+                            "type": "file",
+                            "id": "1Wn0aN0kP4O0OvlR_lXna20X7-Kn9S7Un",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "24738"
+                          },
+                          {
+                            "name": "metodos_de_depreciacion.xls",
+                            "type": "file",
+                            "id": "1U0Ya5755-uwFUtKGG0ib9bzp1MY9roCS",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "40448"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "CUADROSdepreciacion.doc",
+                        "type": "file",
+                        "id": "1wPrjeVlPQoVY8p8AXCeGE6_UgxrGijcG",
+                        "mimeType": "application/msword",
+                        "size": "51712"
+                      },
+                      {
+                        "name": "Depreciacion24102016.ppt",
+                        "type": "file",
+                        "id": "1ltqRM-a4Etl4koZDNzWxFpQ7v6siZ6B2",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "245760"
+                      },
+                      {
+                        "name": "TEORIA_depreciacion.doc",
+                        "type": "file",
+                        "id": "1KjKTjYZ4DQfbdKCPaDaQ2ZdOE2z60AiU",
+                        "mimeType": "application/msword",
+                        "size": "68096"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "5.Amortización",
+                    "type": "folder",
+                    "id": "1n7Ps0Te2cIWJroYQuB2ilPibWyLdzH7f",
+                    "children": [
+                      {
+                        "name": "NO_ORTOXO_18082020.xlsx",
+                        "type": "file",
+                        "id": "1t-t03NCaskEDwbaPGqGfKmbv-heBWcC2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "29734"
+                      },
+                      {
+                        "name": "AMORTIZACION.pptx",
+                        "type": "file",
+                        "id": "1UifRAHl_FrUBH0fTFC6xW20S8mQEgC2I",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "74702"
+                      },
+                      {
+                        "name": "EJEMPLO",
+                        "type": "folder",
+                        "id": "12c3lvpp0S1F_6HS1AP8E-64LrJc6VprU",
+                        "children": [
+                          {
+                            "name": "ejemplito_para_ponderar.xlsx",
+                            "type": "file",
+                            "id": "1NE3J1SYejn2Zc4ARUnpiRMPkhbjkWoSu",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "22935"
+                          },
+                          {
+                            "name": "Libro1.xlsx",
+                            "type": "file",
+                            "id": "19YzVe5BpJl2A8Oi4GBzq5U3sLb8KSul1",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "20524"
+                          },
+                          {
+                            "name": "Sistemas_Amortizacion.xls",
+                            "type": "file",
+                            "id": "1R0AVj8cfYj5glaZhb2raDOgvG0oqjcBC",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "42496"
+                          },
+                          {
+                            "name": "HOY.xlsx",
+                            "type": "file",
+                            "id": "1FOqIr8UNEGT5nwzeDmIEenLLYSQkUsKD",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "24040"
+                          },
+                          {
+                            "name": "AMORT_-_copia.xlsx",
+                            "type": "file",
+                            "id": "1rjLaz9wT9R2hJCmVKzybmAxjG8LLoZ3U",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "14266"
+                          },
+                          {
+                            "name": "PROBLEMAS.xlsx",
+                            "type": "file",
+                            "id": "1dvVbBB4y3t8ZE0WQhWwEpaVI4Ab_m5Jk",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "29215"
+                          },
+                          {
+                            "name": "CLASE_14.xlsx",
+                            "type": "file",
+                            "id": "1gBFz27XNUIldNTsfgJTxlxgRXebJcPNH",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "26155"
+                          },
+                          {
+                            "name": "AMORTIZACION_13052019.xlsx",
+                            "type": "file",
+                            "id": "1nQS5rFfjs0F0HxYE2GwEJlAyP6w_yTzN",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "22723"
+                          },
+                          {
+                            "name": "CLASE_13.xlsx",
+                            "type": "file",
+                            "id": "1ehvJwtIY28jx7dXIidf7UsOBkfO3jwXa",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "12003"
+                          }
+                        ],
+                        "total_files": 9
+                      },
+                      {
+                        "name": "7.-_AMORTIZACION.pptx",
+                        "type": "file",
+                        "id": "1f1jh32GR5FqT5W6soGvHiKKEd9cHgeh5",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "468479"
+                      }
+                    ],
+                    "total_files": 12
+                  },
+                  {
+                    "name": "4.Rentas_perpetuas",
+                    "type": "folder",
+                    "id": "1r4TZwRGIazFW3iVnLnuLklNPIsrhYbZp",
+                    "children": [
+                      {
+                        "name": "CLASE_12.xlsx",
+                        "type": "file",
+                        "id": "1NlCu5W6TR-Nkw0rSb6edWeTqxJz9TOza",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "13819"
+                      },
+                      {
+                        "name": "rentas_perpetuas.doc",
+                        "type": "file",
+                        "id": "1Z1jw7wsY6ZGOTUkbv2asUGdrT9lEylv4",
+                        "mimeType": "application/msword",
+                        "size": "276480"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "3.Rentas",
+                    "type": "folder",
+                    "id": "1XMCqya3ru--yJzOa8P_R3mOfXtykVmIP",
+                    "children": [
+                      {
+                        "name": "RENTAS_victor_0707202-doc.doc",
+                        "type": "file",
+                        "id": "1rX0onJzlqnnogoRVlAR9uVX_gIH8i9ST",
+                        "mimeType": "application/msword",
+                        "size": "28672"
+                      },
+                      {
+                        "name": "RENTAS_victor_07072020.xls",
+                        "type": "file",
+                        "id": "1jOdkV_mNhTq31fDDyGNpjlayk_2PCTdz",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "641024"
+                      },
+                      {
+                        "name": "Rentas_diferidas_y_adelantadas",
+                        "type": "folder",
+                        "id": "1FgAj-VWLszIFZ0JBHNPfgrXt1E3z6v7n",
+                        "children": [
+                          {
+                            "name": "RENTA_TIPO_PC.xlsx",
+                            "type": "file",
+                            "id": "1VRo-1cO8I4r-SaMLWnvKSFCuYewWuDKd",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10578"
+                          },
+                          {
+                            "name": "RENTAS_victor_0707202-doc_(1).doc",
+                            "type": "file",
+                            "id": "1CSPSm38TZqRCqJXr30oux4J5Zcqfg02x",
+                            "mimeType": "application/msword",
+                            "size": "28672"
+                          },
+                          {
+                            "name": "RENTAS_victor_07072020_(1).xls",
+                            "type": "file",
+                            "id": "1V19WwrGslhq5KKC5I2e9_gl0NNfs0ujU",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "641024"
+                          },
+                          {
+                            "name": "tipos_de_rentas_clase_14072020.xlsx",
+                            "type": "file",
+                            "id": "1RwjwafwCwnOth5OkJAryWisEiG4NS0W-",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "15455"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "EJEMPLOS",
+                        "type": "folder",
+                        "id": "1hXqY6Ob6uMptk9_8b4XywMzuhNk3fnvW",
+                        "children": [
+                          {
+                            "name": "EJEMPLO_2_.xlsx",
+                            "type": "file",
+                            "id": "13Au5LMeADeA_7bjUq3IkNNYSBPAB6a1a",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "12154"
+                          },
+                          {
+                            "name": "EJEMPLO_1.xlsx",
+                            "type": "file",
+                            "id": "1llbMQOai1HNyLoDSJbXWUmQSpSMHMoeE",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "11095"
+                          },
+                          {
+                            "name": "EJEMPLO_4.xlsx",
+                            "type": "file",
+                            "id": "1rs-RUGSX0kW3wIkEITyd5yZnhY3blTyv",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "21817"
+                          },
+                          {
+                            "name": "EJEMPLO_3.xlsx",
+                            "type": "file",
+                            "id": "1f1NDOOCNIr2xt8knCGaGO8b6Kozzb-9F",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "13051"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "TASA",
+                        "type": "folder",
+                        "id": "1I-qfBPciFS0O5UE2GuiJ39jNCuzxPvB8",
+                        "children": [
+                          {
+                            "name": "CLASE_8.xlsx",
+                            "type": "file",
+                            "id": "1rP3WmXxLgT4mVmqjKLUcfZg7qYwRkVQD",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "11408"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "PROBLEMA_Y_SOLUCION",
+                        "type": "folder",
+                        "id": "1SLzAd9T0z3l9V5OhK6SFVTBMNPt4EoIA",
+                        "children": [
+                          {
+                            "name": "SOLUCION_1_CLASE.xlsx",
+                            "type": "file",
+                            "id": "1tV-1pAny-ZaGfp_sOWD8xZF8wV9670sc",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "15255"
+                          },
+                          {
+                            "name": "SOLUCION_1_VR.xls",
+                            "type": "file",
+                            "id": "128Qg40gThrZREd9NM6UjNLkvwWV881lw",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "640512"
+                          },
+                          {
+                            "name": "PREGUNTA_1.doc",
+                            "type": "file",
+                            "id": "1-vE4L56no9haheDgBUxLyW9AiKREcOmv",
+                            "mimeType": "application/msword",
+                            "size": "28160"
+                          },
+                          {
+                            "name": "PREGUNTA_2.docx",
+                            "type": "file",
+                            "id": "1opjOgYW_qHSRW77rnoq7_5GENouz9Mkn",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "16123"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "6.-_ANUALIDAD_O_RENTA-25102016.pptx",
+                        "type": "file",
+                        "id": "1fWPF9-xJv83oSqT2YkeQf5Q8TtsQIrLo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1133298"
+                      }
+                    ],
+                    "total_files": 16
+                  },
+                  {
+                    "name": "2.Interes_Compuesto",
+                    "type": "folder",
+                    "id": "1GAQI3hcUxn-CPH3ZM6rpJGCpEfuailRd",
+                    "children": [
+                      {
+                        "name": "PROBLEMAAS_Y_SOLUCION",
+                        "type": "folder",
+                        "id": "1jgjKP4N33BzUiLB2U1ikaW3o-V-cRhzz",
+                        "children": [
+                          {
+                            "name": "1",
+                            "type": "folder",
+                            "id": "19PW-xR5dj_2oLT_Bw2iwIwPWNgPxs7mw",
+                            "children": [
+                              {
+                                "name": "INTERES_COMPUESTO_VICTOR_21-08-16.xls",
+                                "type": "file",
+                                "id": "11sZ-83Pxf3SbjNefZKwmV7Nq6T67qP13",
+                                "mimeType": "application/vnd.ms-excel",
+                                "size": "144384"
+                              },
+                              {
+                                "name": "TAREA_INT_COMP_21-08-2016.doc",
+                                "type": "file",
+                                "id": "1v5XGk01qzVqFkqae2s3b01P5cisKODt4",
+                                "mimeType": "application/msword",
+                                "size": "37888"
+                              }
+                            ],
+                            "total_files": 2
+                          },
+                          {
+                            "name": "2",
+                            "type": "folder",
+                            "id": "1G7Xa-l9WwQrba4iQb4j3APIDCQt4Rjid",
+                            "children": [
+                              {
+                                "name": "4.-_Interes_Compuesto02042019.xlsx",
+                                "type": "file",
+                                "id": "1ICAk0BsJ15hUurNRHv2itC0PgyiQieFd",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "124553"
+                              },
+                              {
+                                "name": "CLASE_1.0.xlsx",
+                                "type": "file",
+                                "id": "1lNmBInU-ML3tFzpmbV4h88Mfzmy-NE0s",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "72917"
+                              },
+                              {
+                                "name": "3.-_Interes_Compuestovr_-_Concepto_-_PROPUESTO15102016.xlsx",
+                                "type": "file",
+                                "id": "181gAzmNHxWbS7BefQcYaE9m2wMCRzBV0",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "120427"
+                              },
+                              {
+                                "name": "CLASE_4.xlsx",
+                                "type": "file",
+                                "id": "1SyBbBwMgW50jMW2KmeC2DHw1pSBEIaA_",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "19316"
+                              }
+                            ],
+                            "total_files": 4
+                          },
+                          {
+                            "name": "libro_vento.doc",
+                            "type": "file",
+                            "id": "1WaYAhEH2zTJqbw0hpA7WFAEs6Usn7FT9",
+                            "mimeType": "application/msword",
+                            "size": "197120"
+                          }
+                        ],
+                        "total_files": 7
+                      },
+                      {
+                        "name": "PROBLEMAS_CON_RESPUESTA",
+                        "type": "folder",
+                        "id": "1a10uzPxmaeVFB3P0Xz6himsQ1DjmQ9UW",
+                        "children": [
+                          {
+                            "name": "CLASE_IS-_0209-20019SOLUCION.xlsx",
+                            "type": "file",
+                            "id": "1oGmX381XtAaOijqWjsu5fEevH4wnu1e3",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "110159"
+                          },
+                          {
+                            "name": "Interes_Compuesto_-_Tarea_-_LIMPIO.xlsx",
+                            "type": "file",
+                            "id": "13JjsghIW_iQlZJHKqCXuLOR--9suhs4T",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "27717"
+                          },
+                          {
+                            "name": "Interes_Compuesto_-_Tarea_-_LIMPIO(1).xlsx",
+                            "type": "file",
+                            "id": "1Fj542RmZVn0yvawB2xiraGjozV747xyb",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "27717"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "2.xlsx",
+                        "type": "file",
+                        "id": "1kpz5u6rXliEDyG0zKotdYa-Vpio6jGvE",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "123901"
+                      },
+                      {
+                        "name": "INT_SIMPLE_VS_INT_COMP.xls",
+                        "type": "file",
+                        "id": "1XHdjzmw6YDm8oWcoEHQp6hY1Sk9KAjOD",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "89600"
+                      },
+                      {
+                        "name": "3.-INTERES_COMPUESTO.pptx",
+                        "type": "file",
+                        "id": "1VVB8EhkRBD4JnBn90tD7I-BlowdeJEPA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "647363"
+                      }
+                    ],
+                    "total_files": 13
+                  },
+                  {
+                    "name": "1.Interes_Simple",
+                    "type": "folder",
+                    "id": "1OBAhcNQnJN0HnyTEbYV3DPqXwUYPuiFS",
+                    "children": [
+                      {
+                        "name": "interes_SIMPLE....FIECS.pptx",
+                        "type": "file",
+                        "id": "1rlCChsjTMhLeuYlMR28bS1l2dbPPcAR6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "962996"
+                      },
+                      {
+                        "name": "PROBLEMA_Y_SOLUCIÓN",
+                        "type": "folder",
+                        "id": "1zmCwUMkkR56C4mlBrf6cS---Seb6wgDn",
+                        "children": [
+                          {
+                            "name": "1.xlsx",
+                            "type": "file",
+                            "id": "1U0LCarhQ6qnSmmjjy0CZaaiuucNCzg_I",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "61498"
+                          },
+                          {
+                            "name": "SOLUCIÓN.xls",
+                            "type": "file",
+                            "id": "1auZqsW_2eENT2IPsbuW-fCH2kn-U8cqS",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "124416"
+                          },
+                          {
+                            "name": "PROBLEMAS.doc",
+                            "type": "file",
+                            "id": "1Zbxudz9F0aJjLGMyze57H3DRmmIreiDt",
+                            "mimeType": "application/msword",
+                            "size": "35840"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "PROBLEMAS",
+                        "type": "folder",
+                        "id": "1knWT-MTklC40sSde5HSk2oGTlU94XVsG",
+                        "children": [
+                          {
+                            "name": "TAREA_IS_31-09-11.doc",
+                            "type": "file",
+                            "id": "1muw1b3jDL-Pt9NizFB2Ws6KGiA9uxObb",
+                            "mimeType": "application/msword",
+                            "size": "59904"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "EJEMPLOS",
+                        "type": "folder",
+                        "id": "13fZy-A6bjuoSKLRKFTUKhR_ulyKCNd3Y",
+                        "children": [
+                          {
+                            "name": "VS.xlsx",
+                            "type": "file",
+                            "id": "13kmenCBHQc1AZ3eLLdfMiC0FXtUsBMZs",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10743"
+                          },
+                          {
+                            "name": "EJEMPLO.xlsx",
+                            "type": "file",
+                            "id": "1uwjds7SZRIBdhgVkniz8OalbmRsnm7tl",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10033"
+                          },
+                          {
+                            "name": "SOLUCION_05042016.xlsx",
+                            "type": "file",
+                            "id": "15O9qUVt3k0PHanoBzNCgBBYnKKoXOpu7",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10224"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "Interes_Simple_-_Tarea_1_CEPS.xlsx",
+                        "type": "file",
+                        "id": "1BoPi4NrUnJvvdXL8OHxNpr3OwjR28dIh",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "37919"
+                      },
+                      {
+                        "name": "2.-_CALCULOS_FINANCIEROS_BASICOS131102016.pptx",
+                        "type": "file",
+                        "id": "1vK6o_Nn54K5y-UGMCyW6bpRCKKGbIc_6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "9593192"
+                      },
+                      {
+                        "name": "1.-_CONCEPTOS_BASICOS_11102016MODELO.pptx",
+                        "type": "file",
+                        "id": "1EyBGILD2jbS7EWkIChjKhkof4HLSTMjs",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1389655"
+                      },
+                      {
+                        "name": "graficos_de_IS.xls",
+                        "type": "file",
+                        "id": "1CL2JnLZ4kRIW1khMLyt_ii7YNsUcXXk7",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "17408"
+                      }
+                    ],
+                    "total_files": 12
+                  }
+                ],
+                "total_files": 126
+              }
+            ],
+            "total_files": 142
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1oT0SbWgXF3oXxkiGvTGQR2P-tLKJ3ecy",
+            "children": [
+              {
+                "name": "SEPARATA_DE_ANUALIDADES.pdf",
+                "type": "file",
+                "id": "1SxpZFzMUkGIsK2O1G9B9_NL5t3VM61mc",
+                "mimeType": "application/pdf",
+                "size": "176544"
+              },
+              {
+                "name": "formulas-tarjeta-de-credito-calculo-de-pagos.pdf",
+                "type": "file",
+                "id": "1TmgEpyTjg4vv0MXh_81FK7yuM3VsjyJf",
+                "mimeType": "application/pdf",
+                "size": "287850"
+              },
+              {
+                "name": "matematica-financiera-simplificada.pdf",
+                "type": "file",
+                "id": "1wSUJdi7pwI-lxfVtjNskR1hkpDT8tveZ",
+                "mimeType": "application/pdf",
+                "size": "374789"
+              },
+              {
+                "name": "Matemática_Financiera_-_Libro_Recomendado.pdf",
+                "type": "file",
+                "id": "14zROyDvJv1iRUmkL8nS9Vu0XkRjhibub",
+                "mimeType": "application/pdf",
+                "size": "1780485"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "15j6mhtSysh736jngw-Cf8Vnm6j4PbcOW",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1cWxPWWcvzdstxamP-ePZmb4hPYVSGlbd",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1lD4C5Kimmnboae3qaxQdjXYk4cRmHQNd",
+                    "children": [
+                      {
+                        "name": "PC4_22-1.pdf",
+                        "type": "file",
+                        "id": "1XDwidpoOQ4JSsM7HQXBcXDoJrjXkFlJN",
+                        "mimeType": "application/pdf",
+                        "size": "749872"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1A2twEpd-f-komvoUpLbLggnOpGjxW15D",
+                    "children": [
+                      {
+                        "name": "4ta_pc-2020-2.xlsx",
+                        "type": "file",
+                        "id": "1dqKOnxKj6lhh7ESgSlBFXB5ssQmvCvH9",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "133861"
+                      },
+                      {
+                        "name": "CUARTAS_PRACTICAS_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1rPbG1ErHMhHdUgYVjSFi8_cDPCYsONLA",
+                        "mimeType": "application/pdf",
+                        "size": "6640543"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "16bVAuthHCdzLNLjJQWtyrqzcXH8cjiGj",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1Mxtd-nBN3cDXowNSImZHI-X707k4SEvJ",
+                    "children": [
+                      {
+                        "name": "PC3_MF_2022-1.pdf",
+                        "type": "file",
+                        "id": "1jQ3OdTviplBO_ExVE1Z47WcFxcXir76v",
+                        "mimeType": "application/pdf",
+                        "size": "157466"
+                      },
+                      {
+                        "name": "3PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1CNJNrI6GYdwG4N44RVGKebbvy9JlgnWi",
+                        "mimeType": "application/pdf",
+                        "size": "237142"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "11sFPe1bBqEO8FYlAwJSt7eOdS8EwaBYl",
+                    "children": [
+                      {
+                        "name": "3era_Pc_-_2020-2",
+                        "type": "folder",
+                        "id": "1Z1sg9cARWQYhS_fx9m5O_m8Uir4TI7Jw",
+                        "children": [
+                          {
+                            "name": "Pregunta_4_pc_3_2020-2_.xlsx",
+                            "type": "file",
+                            "id": "1a5DNoBCiH5OSoRTb5SLWQVqaZD1dHjN7",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "23702"
+                          },
+                          {
+                            "name": "Pregunta_3_pc_3.xlsx",
+                            "type": "file",
+                            "id": "1lkQ0vA_aui_FiW6JMk-_VXCIRDDWGcYj",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "17282"
+                          },
+                          {
+                            "name": "Pregunta_2_pc_3_2020-2_.xlsx",
+                            "type": "file",
+                            "id": "1hhR0g-a3Fxg44H1npBpgMZ2MO2VeDn1n",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "11749"
+                          },
+                          {
+                            "name": "Pregunta_1_pc_3_2020-2.xlsx",
+                            "type": "file",
+                            "id": "1Jjsx7kMNuJKR5HYPnYZKrnDJGzBFkkgI",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10418"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1e6zamvuYnwPrSF_KzP8yyBI83q7p5_Gl",
+                        "mimeType": "application/pdf",
+                        "size": "3601452"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1Al1_e3ZzSsQPTGgV4zF94JeFUxTB-JCg",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_MATEMATICA_FINANCIERA_ROJAS.pdf",
+                        "type": "file",
+                        "id": "126oB2mQByN_uVOzqKwLv-A69JMUuY4Uc",
+                        "mimeType": "application/pdf",
+                        "size": "100152"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1xIJ1IuZw-i-aN4oSFUPMYnQ-KMeBQaSA",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1CCzKpOH9fPZfWeU7D1MYlllfykmWsFT9",
+                    "children": [
+                      {
+                        "name": "2PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1PsNdSgIccMEIWkSGJC3hhkgGRy631I7N",
+                        "mimeType": "application/pdf",
+                        "size": "263067"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1GYgj8vFzV2UopAGeHTLeURFj7oi_3IjR",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MATEMATICA_FINANCIERA_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1adjqze5A0Iwe_Qt0dUPoNklNZfFvAaMp",
+                        "mimeType": "application/pdf",
+                        "size": "173391"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1LVw_VGRGkYoqtnCB_R_p4vwwYD7ODsSv",
+                    "children": [
+                      {
+                        "name": "Trabajo_de_investigación_N°2.pdf",
+                        "type": "file",
+                        "id": "1BrXSY3gCe5OvZQWCgG2e7vJMaGO5tdLv",
+                        "mimeType": "application/pdf",
+                        "size": "4471034"
+                      },
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1HpYo3ElYfdqN6ZzgpmHOrC1di-8OX5U1",
+                        "mimeType": "application/pdf",
+                        "size": "5471276"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Sanchez",
+                    "type": "folder",
+                    "id": "13xNo8H8DITpbKF4y28twa7W6RKxfKcUl",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_MATEFI_SANCHEZ.pdf",
+                        "type": "file",
+                        "id": "1r-hFVPFQsqnk_4S0q1j1kYD08ayu4pMK",
+                        "mimeType": "application/pdf",
+                        "size": "114492"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "1er_PC",
+                "type": "folder",
+                "id": "1K6RwfgnmjC4wejvyoyOQpSTJWQHEtDUd",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1LKXRanLkShRCBt8lGFWCdD39yqVksjHu",
+                    "children": [
+                      {
+                        "name": "1PC_21-2",
+                        "type": "file",
+                        "id": "1o3Wjihca2Qkiz7-NdBYkMeYjk3wANmFv_NBjPyOTi4s",
+                        "mimeType": "application/vnd.google-apps.document",
+                        "size": "1024"
+                      },
+                      {
+                        "name": "1PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1SQ-hB4tmvVlymc_55jT9fI3jJ1a5gr0Z",
+                        "mimeType": "application/pdf",
+                        "size": "460241"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1uCFVFCbvlenhAAlSumYcl2LdSQ8zmhJF",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MATEMATICA_FINANCIERA_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1nN380o000EqvR4Sw5_sN6uPNGwCQMXmY",
+                        "mimeType": "application/pdf",
+                        "size": "286999"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1BP4IkM8dcP3zRRwk48jifPtcopCSapWq",
+                    "children": [
+                      {
+                        "name": "Trabajo_1_-PC_1.docx",
+                        "type": "file",
+                        "id": "1vHdbITVZpjQZr-DKdUR4XXaZUh0z2A-B",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "633450"
+                      },
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1kGnh3qq-wgYo5ndiags9o_MAWXnKmyxH",
+                        "mimeType": "application/pdf",
+                        "size": "15907460"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 21
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1arsb7r-MWh_uZChG4rnyoIvZmV_dARa5",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1qubcijHpOx4ZdPoWaTsmSc_V-gn53EYA",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1qeN15l5ebK-aGpvicmoC3F_I2A9CTBHJ",
+                    "children": [
+                      {
+                        "name": "Examen_Sustitutorio_22-1.pdf",
+                        "type": "file",
+                        "id": "13aRDrn2jeOsPASypMF-4e3gey3UjAJ38",
+                        "mimeType": "application/pdf",
+                        "size": "87207"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1y9dFxG7nA6w8CAyhfN6KoX5HySrYIBH5",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1W9XBZfijMXyAFw1pBPQDYKjLbV2cpz20",
+                        "mimeType": "application/pdf",
+                        "size": "127969"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1mO9meVVXjdd15azmgOEqyZiYGVt82qW8",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1L0aHeKuM77s5g9Rx4sDrje6WNN1uBqqb",
+                    "children": [
+                      {
+                        "name": "Examen_Final_-_2022_I.pdf",
+                        "type": "file",
+                        "id": "17U-IHp9VqKjOUMCK3Hjyp-C2qqnJp129",
+                        "mimeType": "application/pdf",
+                        "size": "273583"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1BVvCaEXkXOJG0QLs5idxFLxHZskFFpxC",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MATEMATICA_FINANCIERA_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1aVfcmRt-Wk6eiWNe18hW8XQsBd0PY-QS",
+                        "mimeType": "application/pdf",
+                        "size": "1020186"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1U6EfztL1T3b1hs6SBSh9UpioPCFueCfc",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1fNbLvu-GDPP-vjhucgH_CG10DZYT9-Rb",
+                        "mimeType": "application/pdf",
+                        "size": "5717375"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1YjDjZNCShtB0sq4g4NqKwVin_gqZEeKJ",
+                "children": [
+                  {
+                    "name": "Prof._Ponce",
+                    "type": "folder",
+                    "id": "1OWYFWI3Haty0rxq-4c5bMxWqukBpb90F",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial_22-1.pdf",
+                        "type": "file",
+                        "id": "1OE-uQhJhW48oXj2zo8PQWxynnpKs9S-r",
+                        "mimeType": "application/pdf",
+                        "size": "708297"
+                      },
+                      {
+                        "name": "EX._PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "15XcJmda8uovOxlcHJVQvConX27b4dZEB",
+                        "mimeType": "application/pdf",
+                        "size": "249150"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1In6aZ5aoDzuUtStC8HYTNLa2uPvgM3ml",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MATEMATICA_FINANCIERA_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1sJ5bqku9OAYT2LlwuCxXwGqL85SJdyeQ",
+                        "mimeType": "application/pdf",
+                        "size": "242361"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "10nZthQgXzB33-AGK47jB9j5WkxGPEdB6",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MATEFI_PAREDES.pdf",
+                        "type": "file",
+                        "id": "1HjPwuf_u71hNbXqChjx3j4R_tJgbXkIj",
+                        "mimeType": "application/pdf",
+                        "size": "1483905"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sanchez",
+                    "type": "folder",
+                    "id": "1d3y-hppX4jLmjigNeENjyXq6zWg2PmT8",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MATEFI_SANCHEZ.pdf",
+                        "type": "file",
+                        "id": "1vUu2cNCJivqo-TJlkwL1z_etAbN2-As4",
+                        "mimeType": "application/pdf",
+                        "size": "471809"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1yvQL8xmK9p3PgSeJjjjP8uZcAKpSFq67",
+                    "children": [
+                      {
+                        "name": "Parcial_Mate_Financiera.xlsx",
+                        "type": "file",
+                        "id": "1EBUhCbHIq9BOFbByefX75_dfAuI27sjd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "202777"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_MATEMATICA_FINANCIERA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1V6_rFCy0Tp_1R4g7z4SFKquwBAqbDr2H",
+                        "mimeType": "application/pdf",
+                        "size": "13460856"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 12
+          }
+        ],
+        "total_files": 179
+      }
+    ],
+    "total_files": 232
+  }
+}

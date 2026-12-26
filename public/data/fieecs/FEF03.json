@@ -1,0 +1,160 @@
+{
+  "course_id": "FEF03",
+  "course_name": "Planes_de_Negocios",
+  "id": "1bFBUv1iZaXmR99CWzN3nXmmSsK3MtzLc",
+  "scanned_at": "2026-12-26T08:08:37.973Z",
+  "tree": {
+    "name": "Planes_de_Negocios",
+    "type": "folder",
+    "id": "1bFBUv1iZaXmR99CWzN3nXmmSsK3MtzLc",
+    "children": [
+      {
+        "name": "Planes_de_Negocios",
+        "type": "folder",
+        "id": "18BQavJdJMAi2kpeh7mX4t5u4LeAA4hr_",
+        "children": [
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1k059zO0H3pWggqeO068_TsoTTl-ibGzq",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1dIgqYmd5h5-NcLAqrP3SDZfuwAU7fLm8",
+                "children": [
+                  {
+                    "name": "Prof._Macavilca",
+                    "type": "folder",
+                    "id": "1LxmpMc-HnAk7inXxMeG_yDLVsD1Cn18q",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_PLANES_NEGOCIOS_MACAVILCA.pdf",
+                        "type": "file",
+                        "id": "1ojEQ9vqwIVSG0eAFgDcaQ3LEsmWRGh97",
+                        "mimeType": "application/pdf",
+                        "size": "4290062"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "19aXacsc5hFJxLP8IWIZ8aaGRPA1opXjz",
+                "children": [
+                  {
+                    "name": "Prof._Macavilca",
+                    "type": "folder",
+                    "id": "1wK2fe8ShkVbJLgsxYawXAiPOxvQh1xed",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_PLANES_NEGOCIOS_MACAVILCA.pdf",
+                        "type": "file",
+                        "id": "18t67nwPuYjljw4wNFb1QymYpji-3Cnfa",
+                        "mimeType": "application/pdf",
+                        "size": "2138830"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1oZNRDdyZBAXTiFvf_Rsd8fH9PsqDOd5h",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1RZpcvyzJknHnszKKV_kLZre7JSzmVqRg",
+                "children": [
+                  {
+                    "name": "Prof._Macavilca",
+                    "type": "folder",
+                    "id": "1xJfhDDoswYoPhDiKnvQPORGpk50iO2iK",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PRACTICAS_PLANES_NEGOCIOS_MACAVILCA.pdf",
+                        "type": "file",
+                        "id": "1PldOpEBHoyXR0YU81WQlkWoYGbWcxPuY",
+                        "mimeType": "application/pdf",
+                        "size": "2344217"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1UkCsycqEWw1EYAeDMNYDOF92jjNiWR_t",
+                "children": [
+                  {
+                    "name": "Prof._Macavilca",
+                    "type": "folder",
+                    "id": "15PWBYO_GLNfdOhrgkX5eB5OkEvUSQyLl",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_PLANES_NEGOCIOS_MACAVILCA.pdf",
+                        "type": "file",
+                        "id": "1ErLWjzzLM0k4z01aHdka8btI0dSqsXHn",
+                        "mimeType": "application/pdf",
+                        "size": "2458956"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1_KJfiBI5sPLnPWTL21uF4F7Ack_LN6ac",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1WXdSTVGfv8udwwmGSUlds1oZoP1GK0SH",
+                "children": [
+                  {
+                    "name": "Prof._Macavilca",
+                    "type": "folder",
+                    "id": "15Z7GQeiTIYIhdpa1jy01NLnNwAViI_g9",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_PLANES_NEGOCIOS_MACAVILCA.pdf",
+                        "type": "file",
+                        "id": "1neTU715pykzLf-PlixNDqM261hTXd9Bt",
+                        "mimeType": "application/pdf",
+                        "size": "2225357"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

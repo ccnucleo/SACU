@@ -1,0 +1,822 @@
+{
+  "course_id": "FSE22",
+  "course_name": "Estadística_Aplicada_I",
+  "id": "1UF6eYb6Kh_u3xfXAM1ICp6NgtRpfZvY5",
+  "scanned_at": "2026-12-26T08:11:12.802Z",
+  "tree": {
+    "name": "Estadística_Aplicada_I",
+    "type": "folder",
+    "id": "1UF6eYb6Kh_u3xfXAM1ICp6NgtRpfZvY5",
+    "children": [
+      {
+        "name": "Estadística_Aplicada_1",
+        "type": "folder",
+        "id": "127IXkOB2a64i9gS3lPhpEEtb6rORyNsm",
+        "children": [
+          {
+            "name": "SILABO_ESTADISTICA_APLICADA_I.pdf",
+            "type": "file",
+            "id": "1ZqvdkKzI0CSTiFE_Q0fQ7esv3iAtFJSI",
+            "mimeType": "application/pdf",
+            "size": "179645"
+          },
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1_qERi61DHpCgMf2PDiEvugsbBhFrzAsC",
+            "children": [
+              {
+                "name": "Prof._Quiroz",
+                "type": "folder",
+                "id": "1oWh8Uxr5PLEcJeYaI5YrmmUwliCJVSpa",
+                "children": [
+                  {
+                    "name": "TEMA_11-_DISTRIBUCIONES_CONTINUAS-EXPONENCIAL-NORMAL_(1).ppt",
+                    "type": "file",
+                    "id": "1-7YhFcHRnmxUkRNDNJ0o_y71rj3B8yAc",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "734208"
+                  },
+                  {
+                    "name": "TEMA_10-_DISTRIBUCION_HIPERGEOMETRICA.ppt",
+                    "type": "file",
+                    "id": "13nwNwweeI-4rBn7HSwPouXqfKl62vms3",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "252416"
+                  },
+                  {
+                    "name": "TEMA_9-_DISTRIBUCION_POISON..ppt",
+                    "type": "file",
+                    "id": "1FtkiWxmINqmK_nepbD2KJ4Wbk2r01wm1",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "4125696"
+                  },
+                  {
+                    "name": "TEMA_8-VARIABLES_ALEATORIAS..pdf",
+                    "type": "file",
+                    "id": "1ymIygNbcdVXDluqmTBayKKRltC8BQW4J",
+                    "mimeType": "application/pdf",
+                    "size": "624909"
+                  },
+                  {
+                    "name": "TEMA_8-_DISTRIBUCION_BINOMIAL.ppt",
+                    "type": "file",
+                    "id": "15zrY4qBsr3E0V_k3gVlepJZszS1eh5If",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1252864"
+                  },
+                  {
+                    "name": "TEMA_7-_CALCULO_DE_PROBABILIDADES..pdf",
+                    "type": "file",
+                    "id": "197oXz4_GEy-RiYjUydgYIObUj1342CpA",
+                    "mimeType": "application/pdf",
+                    "size": "942373"
+                  },
+                  {
+                    "name": "TEMA_6_-_NUMEROS_INDICES.pdf",
+                    "type": "file",
+                    "id": "1mnHb-kZnemfFOz8zSunPIR6FvtuWloJf",
+                    "mimeType": "application/pdf",
+                    "size": "1143519"
+                  },
+                  {
+                    "name": "TEMA_5-_ESTADISTICA_BIVARIADA-REGRESION_Y_CORRELACION.ppt",
+                    "type": "file",
+                    "id": "1Fb3Qrtu1RsHZ0YyIrCnipS5X3AcvyXza",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "4046848"
+                  },
+                  {
+                    "name": "TEMA_4-MEDIDAS_ESTADISTICAS.ppt",
+                    "type": "file",
+                    "id": "1wUENc2IUlc1ibnkxstFkV5lZkVi1Lazu",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1448960"
+                  },
+                  {
+                    "name": "TEMA_3_-_REPRESENTACION_DE_LA_INFORMACIÓN..pdf",
+                    "type": "file",
+                    "id": "188tfEFsp_OmRfmzc04g7IL-3nfnwEPlI",
+                    "mimeType": "application/pdf",
+                    "size": "910466"
+                  },
+                  {
+                    "name": "TEMA_2-_METODOS_Y_TECNICAS_DE_RECOLECCION..pdf",
+                    "type": "file",
+                    "id": "1bVIlRYPH7Uh7kPm27YmJ54-AbQODdnMX",
+                    "mimeType": "application/pdf",
+                    "size": "467078"
+                  },
+                  {
+                    "name": "TEMA_1-INTRODUCCION._a_la_estadistica_descriptiva.pdf",
+                    "type": "file",
+                    "id": "1DeSRrC4IfchVaUC_gOEoGpUfqH310zzW",
+                    "mimeType": "application/pdf",
+                    "size": "735428"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "Prof._Diaz",
+                "type": "folder",
+                "id": "1lQHMEeGgq8banJ6lKr1JaTFQux4besQc",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1wykJ9i1IZq34IIfujSEgOrsFx5ZcyrvC",
+                    "children": [
+                      {
+                        "name": "antes_del_parcial",
+                        "type": "file",
+                        "id": "1SpFmgJTA1dCZye9ZHU_D1pIYOiiFf35UfGaMv0OJvE4",
+                        "mimeType": "application/vnd.google-apps.document",
+                        "size": "112394"
+                      },
+                      {
+                        "name": "antes_del_parcial.pdf",
+                        "type": "file",
+                        "id": "1rO2C3IM1YR0QWKNhkEOBuGx7u130I9iq",
+                        "mimeType": "application/pdf",
+                        "size": "730557"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Guía_7_estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1NdPnAfN14P7WJCvWY8OHKG9n4vQOC-Uv",
+                    "mimeType": "application/pdf",
+                    "size": "111499"
+                  },
+                  {
+                    "name": "Guía_6_estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1zTHdVNlaU20R9gExhnspvElgf385ESIj",
+                    "mimeType": "application/pdf",
+                    "size": "214353"
+                  },
+                  {
+                    "name": "Guía_5_estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "16jxBZVYaXLWH3jitJQTxtztWiKVQmAHh",
+                    "mimeType": "application/pdf",
+                    "size": "281128"
+                  },
+                  {
+                    "name": "Guía_4_Estadística_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1XGfyb8ME1nlCNLcXVOfuha2gksYy6wR4",
+                    "mimeType": "application/pdf",
+                    "size": "32102"
+                  },
+                  {
+                    "name": "Guía_3_Estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1EfQ1oGuXIrYmxLPYHbAkrkaHgtXAUJjw",
+                    "mimeType": "application/pdf",
+                    "size": "218367"
+                  },
+                  {
+                    "name": "Guía_2_Estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1Tpjgn162H255VpPTDbiri5zwdxIZ5wTk",
+                    "mimeType": "application/pdf",
+                    "size": "422512"
+                  },
+                  {
+                    "name": "Guía_1_estadistica_Aplicada_I.pdf",
+                    "type": "file",
+                    "id": "1CblJQgV4TYIk0410Nb1jQFLdlI1iCQoA",
+                    "mimeType": "application/pdf",
+                    "size": "309156"
+                  },
+                  {
+                    "name": "Teoría_Díaz_Estadística_1.xlsx",
+                    "type": "file",
+                    "id": "1bza9yHlxuePJy2vaf2Vt0Df9rSEKaQ0t",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "380229"
+                  },
+                  {
+                    "name": "PROBLEMAS_SOBRE_VARIABLES_ALEATORIAS_(1).pdf",
+                    "type": "file",
+                    "id": "1Vp0X26aU_Ua7ynopW_gn_qNWTb7oV4zS",
+                    "mimeType": "application/pdf",
+                    "size": "217390"
+                  },
+                  {
+                    "name": "PROBABILIDAD_DE_UN_SUCESO_(1).pdf",
+                    "type": "file",
+                    "id": "15hS9m-1Sg1eSht9G2JR0y9YjM2jNBr0q",
+                    "mimeType": "application/pdf",
+                    "size": "283689"
+                  },
+                  {
+                    "name": "NÚMEROS_ÍNDICES_(1).pdf",
+                    "type": "file",
+                    "id": "1CHVe7PJF1IKChAsbjQK3KuXP6hvvtkKj",
+                    "mimeType": "application/pdf",
+                    "size": "126805"
+                  },
+                  {
+                    "name": "estadistica_page-0051.jpg",
+                    "type": "file",
+                    "id": "1whtfMRbW3ILVRroeAPdsshskfXU5Z5xE",
+                    "mimeType": "image/jpeg",
+                    "size": "663599"
+                  },
+                  {
+                    "name": "estadistica_page-0049.jpg",
+                    "type": "file",
+                    "id": "1wkN8sS0mDeGzq6Q4NlWNN43yPFvT0BzP",
+                    "mimeType": "image/jpeg",
+                    "size": "800341"
+                  },
+                  {
+                    "name": "estadistica_page-0050.jpg",
+                    "type": "file",
+                    "id": "148ZZWkqZHgNhEhHSur1fMCcZxjOGJIcq",
+                    "mimeType": "image/jpeg",
+                    "size": "698525"
+                  },
+                  {
+                    "name": "estadistica_page-0015.jpg",
+                    "type": "file",
+                    "id": "1rd4ukj0Q1MvvT1KgWCogrtAxSipTHeqm",
+                    "mimeType": "image/jpeg",
+                    "size": "737568"
+                  },
+                  {
+                    "name": "estadistica_page-0014.jpg",
+                    "type": "file",
+                    "id": "1JZcrFB0hkSkVpCaBM471oFB_7NLjVbLY",
+                    "mimeType": "image/jpeg",
+                    "size": "819510"
+                  },
+                  {
+                    "name": "estadistica_page-0017.jpg",
+                    "type": "file",
+                    "id": "1g6JbXwxmLOtVYIgxtuBvUNGeMG3mPQ1E",
+                    "mimeType": "image/jpeg",
+                    "size": "533779"
+                  },
+                  {
+                    "name": "estadistica_page-0016.jpg",
+                    "type": "file",
+                    "id": "15NI5q41FAZnjMR23leJk4njb5BfqbyuM",
+                    "mimeType": "image/jpeg",
+                    "size": "818523"
+                  },
+                  {
+                    "name": "estadistica_page-0011.jpg",
+                    "type": "file",
+                    "id": "1-OyUjmk5RwfVft8NScDH4YUdlAFzxrWC",
+                    "mimeType": "image/jpeg",
+                    "size": "989941"
+                  },
+                  {
+                    "name": "estadistica_page-0012.jpg",
+                    "type": "file",
+                    "id": "16IEcf4Sa_F5TRdGWN6y-43vEt40nwa2W",
+                    "mimeType": "image/jpeg",
+                    "size": "840281"
+                  },
+                  {
+                    "name": "estadistica_page-0013.jpg",
+                    "type": "file",
+                    "id": "1tgT_ysSO6Cy_xy9BffEG6wrwVnVppMaJ",
+                    "mimeType": "image/jpeg",
+                    "size": "877572"
+                  }
+                ],
+                "total_files": 23
+              }
+            ],
+            "total_files": 35
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1Hvxy0DaG5s60-sGogAxr6mFVqaHn-Lj7",
+            "children": [
+              {
+                "name": "Estadística_Descriptiva_e_Inferencial_Manuel_Cordova.pdf",
+                "type": "file",
+                "id": "1E54IqnvIvn7UNUmPwZ3xiNM4hrLy4Gv9",
+                "mimeType": "application/pdf",
+                "size": "137489727"
+              },
+              {
+                "name": "LibroAE_pag_INICIO_102.pdf",
+                "type": "file",
+                "id": "1oVibifWMt4USD3Lj-eKgKOn4y8ZN8M3l",
+                "mimeType": "application/pdf",
+                "size": "3317536"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1FgBBv1kh-UU68lBSxfsobgPVXX3pYQdC",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1y6UYFg8lG4eqPM0UD4_LYL7AHTb1vq8H",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1FOfumEPeDcgu_qhNEvG_IeyIKuGvoiDM",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_ESTADISTICA1_CERDA.pdf",
+                        "type": "file",
+                        "id": "1L5er9uHUV4bVWA8qdxUM4L_GIlwrLxZ9",
+                        "mimeType": "application/pdf",
+                        "size": "1070054"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1YTKTYO2qOCCZlyzm79iTKxsAL0d6giK8",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_2022-1.pdf",
+                        "type": "file",
+                        "id": "1U02Z5JD9bhFBdQWve21_xywRNdMs3Jzj",
+                        "mimeType": "application/pdf",
+                        "size": "201575"
+                      },
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_ESTADISTICA1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "16S8IozdmE77KJaJMENdtRGLJu_uxXKPn",
+                        "mimeType": "application/pdf",
+                        "size": "4169802"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1pTBLf3s69kGCZoyi7wjCTKJ-t5YVMiDh",
+                "children": [
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1JTpbFNPJA-W71YQdLcaNNdzp1nuYlqwK",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_ESTADISTICA1_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1_Ouk-rzh4_2Iuz3PatWTrbGfr1gXcnDi",
+                        "mimeType": "application/pdf",
+                        "size": "1786798"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1tS5Ke6g5C-ye4yjJOb3L1eg8jN2ijhVj",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_ESTA1_CERDA.pdf",
+                        "type": "file",
+                        "id": "14p3PJMQW_z8V3rrLJUY6hQWg671J0a6i",
+                        "mimeType": "application/pdf",
+                        "size": "985340"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1NVTyaHuJIaSVSTbuJ62AKeRMT5sNLg7e",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_ESTA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1Pf51d6yepOWLJKSNi4VZL2Wgig1ZKIxm",
+                        "mimeType": "application/pdf",
+                        "size": "11751523"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1w32vUHVusAaRxArzHjH31SUmFoMWlPG9",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_2022-1.pdf",
+                        "type": "file",
+                        "id": "18bfS4gU817YPOn5FX9lN82z5AU1BqJzx",
+                        "mimeType": "application/pdf",
+                        "size": "277764"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL.pdf",
+                        "type": "file",
+                        "id": "1-TPhoWtkghq6GumoY7bkVlaiaVdSA3VB",
+                        "mimeType": "application/pdf",
+                        "size": "58442"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_ESTA1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "1PPpVI71aMWA4Iw1sh7Onp0720LiFwhT1",
+                        "mimeType": "application/pdf",
+                        "size": "20354095"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1_1VERPCXm3TLZeyXdSyH2fsA0EKcIG-X",
+                "children": [
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1PltoIlrabRQE4aXgcKJAXBc5cphuToS6",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_ESTADISTICA1_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1OahUiboGpQQzZw1szLoyJP_KmVvC8_G7",
+                        "mimeType": "application/pdf",
+                        "size": "972428"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1z7HAJXjkbwo6ax6NSvdIw5ZiCB8uk2un",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_ESTADÍSTICA_APLICADA_I.pdf",
+                        "type": "file",
+                        "id": "1qr7k6tbHiyv52VY_DNOe3aBrb2cmxyjJ",
+                        "mimeType": "application/pdf",
+                        "size": "107689"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_ESTADÍSTICA_1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "1WypE3YejMEGZKz1WvHgxq6mhvK3zJXuz",
+                        "mimeType": "application/pdf",
+                        "size": "4630568"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1I3p5eaSLaT3bMKXj8ucJXlrUSuIuBhDQ",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_ESTADISTICA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1Fb1af5mQ5MucuC4zKi-w4gf_wr4BWoMq",
+                        "mimeType": "application/pdf",
+                        "size": "1813088"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1SxwPz3IiMhT6Pr5ErvggR0yILE3dOlWM",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1mmpkD4n0UoIoXngzd5WvfwqgoWLIp376",
+                "children": [
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1ISJbpPsNk5RoWpEZsCKoCybTBivRJG4Y",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_ESTADISTICA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1uKNFLAMo748Y739vARXJmcyNL2wP3XaO",
+                        "mimeType": "application/pdf",
+                        "size": "2060054"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "16vR2RMxEKdagAXTnNARpqFQiKHQw06r5",
+                    "children": [
+                      {
+                        "name": "4ta_PRACTICA_CALIFICADA_2022-1.pdf",
+                        "type": "file",
+                        "id": "1c7Jm15je8PQ46IdPNw65_irJzD_TO2iS",
+                        "mimeType": "application/pdf",
+                        "size": "189336"
+                      },
+                      {
+                        "name": "4PC_ESTADÍSTICA_APLICADA_I.pdf",
+                        "type": "file",
+                        "id": "1hl1imTdTSEXmXSprUDXAS0PCcoxFceTV",
+                        "mimeType": "application/pdf",
+                        "size": "111370"
+                      },
+                      {
+                        "name": "CUARTAS_PCS_ESTADÍSTICA_1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "1TLHEQIoRqNtaJBNPvhAvkliIwFaww1EX",
+                        "mimeType": "application/pdf",
+                        "size": "3005643"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1O6R4bMs0jcPzkDpYR4Ryrmb2cEsNsQBL",
+                "children": [
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "14RdzwcPkzIjWGpKkkkX0Oz3inD8j5UAi",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_ESTADISTICA1_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1hG3DjCFeWYb9zb4CH9RHqBlxrb23Gn6a",
+                        "mimeType": "application/pdf",
+                        "size": "1130976"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rita",
+                    "type": "folder",
+                    "id": "1bfSxr4a0OINPopAW9j3Z2WaF7w-gMa_S",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_ESTADISTICA1_RITA.pdf",
+                        "type": "file",
+                        "id": "1Cvu8fKCp8GrGBwczIf0gpASGg56kY86c",
+                        "mimeType": "application/pdf",
+                        "size": "3766577"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1u31zfEu266Jh0Z48vf-HuQd1HIWZ7cTt",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_ESTADISTICA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1ZpKTpU56_dxiVyMCqJMi_ukE-m6RFtWV",
+                        "mimeType": "application/pdf",
+                        "size": "6766379"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1hVvfJOMCSADped6rTmzVr_lBesnyZT8G",
+                    "children": [
+                      {
+                        "name": "3ra_PRACTICA_CALIFICADA_2022-1.pdf",
+                        "type": "file",
+                        "id": "1K5m7FiUl1tpwwVgKdMjIC-TOViuaL6Ny",
+                        "mimeType": "application/pdf",
+                        "size": "266622"
+                      },
+                      {
+                        "name": "3PC_ESTADISTICA_APLICADA_I.pdf",
+                        "type": "file",
+                        "id": "1rXhYyouD0uMzjSsY4D7mGrAi_lr_m3g8",
+                        "mimeType": "application/pdf",
+                        "size": "104177"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_ESTADÍSTICA_1_DÍAZ.pdf",
+                        "type": "file",
+                        "id": "1M1y40kK_WteXwxq0v7hW1cPTY0K2HoOS",
+                        "mimeType": "application/pdf",
+                        "size": "13593424"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1DUeFDeAkaK7OLFSyURFJrdtxby90eN33",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1GI8_6HtsLvLYsHXU6ag1N9YVnqqB-2Qr",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_ESTA1_CERDA.pdf",
+                        "type": "file",
+                        "id": "1d8MIp8Yc6gGlyE7a7A8vp_vngVYOnqHw",
+                        "mimeType": "application/pdf",
+                        "size": "5387802"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1XlGfqJikjF5Ia9ynYSLwHZRovEeuLjKw",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_ESTADISTICA1_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1upWmieATfH4AuBfgfqizpZe0HVSu3Y_P",
+                        "mimeType": "application/pdf",
+                        "size": "910355"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1L1lNdMyOxmmByK9tFw18SHsMe0csy6wt",
+                    "children": [
+                      {
+                        "name": "2da_PRACTICA_CALIFICADA_2022-1.pdf",
+                        "type": "file",
+                        "id": "1RrTk9URuOG4sVBPNqKYSLncEApwsWWPr",
+                        "mimeType": "application/pdf",
+                        "size": "272468"
+                      },
+                      {
+                        "name": "2PC.pdf",
+                        "type": "file",
+                        "id": "1noEyqI3jg5p2Ke7zLGsVuoNy61iDeFSZ",
+                        "mimeType": "application/pdf",
+                        "size": "113634"
+                      },
+                      {
+                        "name": "SEGUNDAS_PCS_ESTA1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "173bOwTj77WS2FpQtzi43d4ysSA7lwlr0",
+                        "mimeType": "application/pdf",
+                        "size": "17654350"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1tvmUCHtv0hDxtsu0WDKuvotjJpSQsG_Y",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_ESTA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1pOdpNJXukdDFMuhyupUbyUMLAIliZW7F",
+                        "mimeType": "application/pdf",
+                        "size": "9468671"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "15FeyPSPID08CnZqO2K7LvejgOzn3JHYT",
+                "children": [
+                  {
+                    "name": "Prof._Machicao",
+                    "type": "folder",
+                    "id": "1IEyartNmsZAYDe5nE16szF-EUki4atpR",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_ESTA1_MACHICAO.pdf",
+                        "type": "file",
+                        "id": "1Hc6x-lqDbcY4ApNSfT_2c8gabExkRmhq",
+                        "mimeType": "application/pdf",
+                        "size": "6274038"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1Nwv6RKEBB4oTas7Y9JNE1qddlegUaZNT",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_ESTA1_CERDA.pdf",
+                        "type": "file",
+                        "id": "1iVgFzwyGc4aKOEOHnmoSCLLcH4Jb2eBE",
+                        "mimeType": "application/pdf",
+                        "size": "10507527"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1dE0N9axUCjpxM-ahzuRiX0dtY-Aqth0e",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_ESTADISTICA1_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1qudiYjQlnIj_P6JagoDhKXNIpeSwG48E",
+                        "mimeType": "application/pdf",
+                        "size": "2156460"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Diaz",
+                    "type": "folder",
+                    "id": "1jU0QzY0jm5W1NNLbfPHCoObR7YWF4NIs",
+                    "children": [
+                      {
+                        "name": "1PC_ESTADISTICA_APLICADA_I.pdf",
+                        "type": "file",
+                        "id": "19NuxBx7kUpPvLL3RD3ol17Mg6Askhhgc",
+                        "mimeType": "application/pdf",
+                        "size": "61429"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_ESTA1_DIAZ.pdf",
+                        "type": "file",
+                        "id": "156sLQNylO2_ANS5uw6o0gxKiK4B20dtT",
+                        "mimeType": "application/pdf",
+                        "size": "19036888"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 21
+          }
+        ],
+        "total_files": 72
+      }
+    ],
+    "total_files": 72
+  }
+}

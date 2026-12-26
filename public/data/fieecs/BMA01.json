@@ -1,0 +1,1717 @@
+{
+  "course_id": "BMA01",
+  "course_name": "Cálculo_Diferencial",
+  "id": "1scksJCE7ydcQz5kHgTrzGsVULLYHldhz",
+  "scanned_at": "2026-12-26T08:15:29.660Z",
+  "tree": {
+    "name": "Cálculo_Diferencial",
+    "type": "folder",
+    "id": "1scksJCE7ydcQz5kHgTrzGsVULLYHldhz",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1Cw7_KJY5fW1-kNbz1X6gv-sKyA9np7uf",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1NRWvXkx46SRMb4ZDcM9zV-E7sKtu9uQD",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "17sSmeYx10D7jx4LOujU8cZFqEhmilYDg",
+                "children": [
+                  {
+                    "name": "Silabo-Cálculo_Diferencial_(1).pdf",
+                    "type": "file",
+                    "id": "12BAvEywvaFlLbXOi6C5JBZBpdlnSkpai",
+                    "mimeType": "application/pdf",
+                    "size": "98824"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "1NzSGwGPemfTySHT2qzUZjJEQP56WfMNp",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1WhyUMBJLSblyVOQwqMaB7UVHGaXuvfZD",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1GsHJN8gKBOhocDI01lU-Mh8ZkkmdX32G",
+                "children": [
+                  {
+                    "name": "Calculo_d_e_Stewart.pdf",
+                    "type": "file",
+                    "id": "1k4NGHg4PtGTrErPkmrs-UIinVZbwJGv9",
+                    "mimeType": "application/pdf",
+                    "size": "29461682"
+                  },
+                  {
+                    "name": "Calculo_difrencial_e_integral_._Conceptos_y_contextos_Stewart_4th.pdf",
+                    "type": "file",
+                    "id": "1Rc3UeL9Bk3Zq0KPe06E6ToVAYIL-dxnz",
+                    "mimeType": "application/pdf",
+                    "size": "19896140"
+                  },
+                  {
+                    "name": "Calculo_de_Thomas.pdf",
+                    "type": "file",
+                    "id": "13yOvaRG4NCjX3jqrrmJDXxizxo0D_9L1",
+                    "mimeType": "application/pdf",
+                    "size": "8798723"
+                  },
+                  {
+                    "name": "[Purcell,Varberg,Rigdon]Calculo.pdf",
+                    "type": "file",
+                    "id": "1R1hnuAeSL91ABnVeAGDF0045UwqpXB7k",
+                    "mimeType": "application/pdf",
+                    "size": "8315254"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Coordenadas_polares.pdf",
+                "type": "file",
+                "id": "1ymt_k_xM4E5YbesVeIFAZs1o8m89edKP",
+                "mimeType": "application/pdf",
+                "size": "139183"
+              },
+              {
+                "name": "Clase_practica_de_Prob_de_Optimizacion.pdf",
+                "type": "file",
+                "id": "1OI9X3Hf4ZTyCxJ23YiCkV5cSFYyoHxbM",
+                "mimeType": "application/pdf",
+                "size": "26845"
+              },
+              {
+                "name": "21_Problemas_de_optimizacion.ppt",
+                "type": "file",
+                "id": "1cw8u5iFVZ8yOQOW-d6_AFZx0Q2r-ltbz",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "479744"
+              },
+              {
+                "name": "19_Analisis_de_funciones.ppt",
+                "type": "file",
+                "id": "1_q_OkUEgUQ_WDEwzNF6EU0C2ZPFXKTTj",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "539136"
+              },
+              {
+                "name": "Formas_Indeterminadas.ppt",
+                "type": "file",
+                "id": "1NuV9MmSQeZM8ID88iGGQTBwGdZo5R1nn",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "448512"
+              },
+              {
+                "name": "14_Razones_de_cambio_relacionadas.ppt",
+                "type": "file",
+                "id": "14CVjWjscG5MR6z_sFzXk8dhuHWLBldJN",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "510464"
+              },
+              {
+                "name": "Clase_integral_para_el_EA-2020-1.pdf",
+                "type": "file",
+                "id": "1Dh5nT1MyqruUbPfLUUz7GOafn0Vwxjrm",
+                "mimeType": "application/pdf",
+                "size": "90303"
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1km9J2MAPhfFJpFCjx6wFF1D-RuJghqAE",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1yfe1bycSN8fjPRnTldlRZA0h28d7NjTL",
+                "children": [
+                  {
+                    "name": "EXAMEN_SUSTITUTORIO_-_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1vopbA1DAfHFaU13NbR17sOvwavUV-XsX",
+                    "mimeType": "application/pdf",
+                    "size": "391098"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Susti_20-1",
+                "type": "file",
+                "id": "1262QUa0l8nZwc0LYVyRCtp_5zPpFS4e_",
+                "mimeType": "application/pdf",
+                "size": "41539"
+              },
+              {
+                "name": "Susti_18-1",
+                "type": "file",
+                "id": "1RhZnXdToDpVNUUP4U0yLxqJicZEXKoqO",
+                "mimeType": "image/jpeg",
+                "size": "4580317"
+              },
+              {
+                "name": "Susti_19-1.jpeg",
+                "type": "file",
+                "id": "1IycigSuJYn4BbcmHlY7EN6Bf1XD7sLcM",
+                "mimeType": "image/jpeg",
+                "size": "70755"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1EvjHbVXnZIKrwKQ3QFjtFqQTwYBvyqqL",
+            "children": [
+              {
+                "name": "EF-2022-1.docx.pdf",
+                "type": "file",
+                "id": "1thol128C6TBQ_1rvyQwscfOwuMdU6tGV",
+                "mimeType": "application/pdf",
+                "size": "262666"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1WS_Zvq10Tjcs8rjv0_Ft710i7TXZYqCd",
+                "children": [
+                  {
+                    "name": "FINAL_CALCULO_DIFERENCIAL.docx",
+                    "type": "file",
+                    "id": "1yk6Q-swa6IbNmqarpWc9j9EElGyzO552",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "423464"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EF.jpg",
+                "type": "file",
+                "id": "1rMG2gEvex5BjvNp0ifRmdQiD3AmZCkf4",
+                "mimeType": "image/jpeg",
+                "size": "112047"
+              },
+              {
+                "name": "Final_18-1",
+                "type": "file",
+                "id": "1R3gGP_M1kNwEFB54_iiolA3or7geBP-O",
+                "mimeType": "image/jpeg",
+                "size": "4596024"
+              },
+              {
+                "name": "Final_19-1.pdf",
+                "type": "file",
+                "id": "10E82vUYr0YssTf2fVggcoBbHs2dsxDHg",
+                "mimeType": "application/pdf",
+                "size": "200301"
+              },
+              {
+                "name": "Final_19-2.jpeg",
+                "type": "file",
+                "id": "1UQee32QQAl9VEezGdSISIldd_3RqA5GT",
+                "mimeType": "image/jpeg",
+                "size": "55483"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1EvPMGZnL8g9VOB54gvDBjrOwvhfLE28Q",
+            "children": [
+              {
+                "name": "Parcial_2022-1-Solucionario.pdf",
+                "type": "file",
+                "id": "1OxtBd9D71KXvgv-QK7Qot1BMWzQEx2GA",
+                "mimeType": "application/pdf",
+                "size": "352996"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1MA3-wqpG_jkKgyA2DyBNPWW4It98VcQ5",
+                "children": [
+                  {
+                    "name": "EX_PARCIAL_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1ugWBKOyYBhZoXnxDeNFWTe9JWFQlITvz",
+                    "mimeType": "application/pdf",
+                    "size": "27746"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Parcial_18-1",
+                "type": "file",
+                "id": "1LQo2794Vxs0B19HbYE8GWolNunynkA7a",
+                "mimeType": "image/jpeg",
+                "size": "4231180"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1EoT5D7LO8hunvK2D2lA7hIT3j3K1fMsr",
+            "children": [
+              {
+                "name": "2pc_22-1.pdf",
+                "type": "file",
+                "id": "1hsoUmPSPSAh9H8NHXa-1fQ9IbZX5Icgz",
+                "mimeType": "application/pdf",
+                "size": "233384"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1KD_JgONv-RwfmVg8hvySdPNq1Dx1b4q-",
+                "children": [
+                  {
+                    "name": "PC5_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1ptUFlBrVN6X0w0--X0S_WJIJCR8bSMGt",
+                    "mimeType": "application/pdf",
+                    "size": "21508"
+                  },
+                  {
+                    "name": "PC4_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1HXl7Fmxq5T07tWjO1rGx4E1WAl2GCKLj",
+                    "mimeType": "application/pdf",
+                    "size": "42833"
+                  },
+                  {
+                    "name": "PC3_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "12F3_73gOfyT5fkrG2MXdk0tuIh0xxaHP",
+                    "mimeType": "application/pdf",
+                    "size": "110612"
+                  },
+                  {
+                    "name": "PC2_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1tgZLlEd9aG1vO4S8BAw44i0HACDODxy7",
+                    "mimeType": "application/pdf",
+                    "size": "247315"
+                  },
+                  {
+                    "name": "PC1_CALCULO_DIFERENCIAL.pdf",
+                    "type": "file",
+                    "id": "1AI4r9PnyuKLP6-4dvgQCITqGzT826LRA",
+                    "mimeType": "application/pdf",
+                    "size": "135833"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "5ta_PC_20-1(B)",
+                "type": "file",
+                "id": "112J852xyJ2VQVMv7XDCvaHAXWZGPMcTQ",
+                "mimeType": "application/pdf",
+                "size": "20401"
+              },
+              {
+                "name": "5ta_PC_20-1(A)",
+                "type": "file",
+                "id": "112aTWHBVX4S_5S0NGMEE4nJ9R1PdrF4v",
+                "mimeType": "application/pdf",
+                "size": "21269"
+              },
+              {
+                "name": "2da_PC_20-1(A)",
+                "type": "file",
+                "id": "11Em9iG1ugdj6001SuocRCrQq6yNTCXzY",
+                "mimeType": "application/pdf",
+                "size": "80301"
+              },
+              {
+                "name": "3ra_PC_20-1(A)",
+                "type": "file",
+                "id": "11CHOajNGSBDQ-clpWL5V_SNKn7h5Ve6f",
+                "mimeType": "application/pdf",
+                "size": "50668"
+              },
+              {
+                "name": "3ra_PC_03-2.jpg",
+                "type": "file",
+                "id": "1bo5szCWJHjzZtgOOxwsJ7ojqw2gM3x2R",
+                "mimeType": "image/jpeg",
+                "size": "89398"
+              },
+              {
+                "name": "4ta_PC.jpg",
+                "type": "file",
+                "id": "1q79bHavBugRbhKjyczgy1fFK_xfu7P9O",
+                "mimeType": "image/jpeg",
+                "size": "116461"
+              },
+              {
+                "name": "3ra_PC.jpg",
+                "type": "file",
+                "id": "1OEwa2-Dv2tUIlcRBpGlLprcyppw0dGGc",
+                "mimeType": "image/jpeg",
+                "size": "108261"
+              },
+              {
+                "name": "4ta_PC_18-2.jpg",
+                "type": "file",
+                "id": "1cYigERe8GdTYYiNiDAqAy9wh52LaVrwT",
+                "mimeType": "image/jpeg",
+                "size": "102760"
+              },
+              {
+                "name": "4ta_PC_alternativa.jpg",
+                "type": "file",
+                "id": "1-M0R_XQos2LzbNHPVovq26iRjw2ukuyM",
+                "mimeType": "image/jpeg",
+                "size": "83805"
+              },
+              {
+                "name": "4ta_PC_18-1",
+                "type": "file",
+                "id": "1Uf5PrkLB8TAXPPt7pIE8emmnj0eKS8OC",
+                "mimeType": "image/jpeg",
+                "size": "4584338"
+              },
+              {
+                "name": "3ra_PC_18-1",
+                "type": "file",
+                "id": "1EsW55n2lTtlQZm4yo56L10SKz4I3pMXx",
+                "mimeType": "image/jpeg",
+                "size": "4535668"
+              },
+              {
+                "name": "1ra_PC_18-1",
+                "type": "file",
+                "id": "1wwEAFqpTxiDc6ghDhVddSowFKDPPopVF",
+                "mimeType": "image/jpeg",
+                "size": "4173374"
+              },
+              {
+                "name": "3ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1H4z_odmNo87cZ7tc-3YajiNg0hLLBvgg",
+                "mimeType": "image/jpeg",
+                "size": "148148"
+              }
+            ],
+            "total_files": 19
+          }
+        ],
+        "total_files": 44
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1BPkq4iOeB8PODXyJji8r6y6-CZxarCPD",
+        "children": [
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "1vLkGvcvLWIIosOJvK3UGziG4GVADH3yf",
+            "children": [
+              {
+                "name": "Copia_de_Calculo_1_9na_Edición_Ron_Larson.pdf",
+                "type": "file",
+                "id": "1j0fbFIfzMFzDylf3en7cot9_cXAPnELg",
+                "mimeType": "application/pdf",
+                "size": "21317405"
+              },
+              {
+                "name": "Copia_de_Libro_de_Thomas.pdf",
+                "type": "file",
+                "id": "14hsZu49mKljQVAIAQwLylNf0YgAdz-vi",
+                "mimeType": "application/pdf",
+                "size": "32192644"
+              },
+              {
+                "name": "Copia_de_Libro_Calculo_Louis_Leithold_Septima_Edi.pdf",
+                "type": "file",
+                "id": "15q-VjPl9Og4E0V__82-Sn1m-mK1zR6D5",
+                "mimeType": "application/pdf",
+                "size": "40026337"
+              },
+              {
+                "name": "Copia_de_Bertsch,_Dal_Passo,_Giacomelli_-_Analisi_Matematica.pdf",
+                "type": "file",
+                "id": "1cExRVhgvJOep_7WeApeurwFO-EfNm6Jg",
+                "mimeType": "application/pdf",
+                "size": "84445661"
+              },
+              {
+                "name": "Copia_de_calculo_integral_MK.pdf",
+                "type": "file",
+                "id": "16EyEo2Ckjt57WYUkfWnNcZlX5guYRjpp",
+                "mimeType": "application/pdf",
+                "size": "57811180"
+              },
+              {
+                "name": "Copia_de_CalculointegraL_ECONOMIa.pdf",
+                "type": "file",
+                "id": "1CAs0HqLObdD7yVK98SU0-JehvQUm3IBW",
+                "mimeType": "application/pdf",
+                "size": "12060320"
+              },
+              {
+                "name": "Copia_de_Precálculo_8va_Edición_-_Ron_Larson.pdf",
+                "type": "file",
+                "id": "1uJccIdBTJ1U303NRfF-WfH9rgjcbyUCy",
+                "mimeType": "application/pdf",
+                "size": "87422534"
+              },
+              {
+                "name": "Copia_de_[Purcell,Varberg,Rigdon]_Calculo.pdf",
+                "type": "file",
+                "id": "10FPmkcmBCWa8bfuflNupx5qQiG3WawsV",
+                "mimeType": "application/pdf",
+                "size": "8315254"
+              },
+              {
+                "name": "Copia_de_Matematica._Calcolo_infinitesimale_e_algebra_lineare_by_Marco_Bramanti_Carlo_Pagani,_Sandro_Salsa_(z-lib.org).pdf",
+                "type": "file",
+                "id": "1MEQACZ3ChJULKBdqJZWSywAYN4cl3EVS",
+                "mimeType": "application/pdf",
+                "size": "84681539"
+              },
+              {
+                "name": "Copia_de_calculo_diferencial_MK.pdf",
+                "type": "file",
+                "id": "1gqIW5cP3tbeTqJ2H1MDIeoF-s_cxL8hs",
+                "mimeType": "application/pdf",
+                "size": "13675073"
+              },
+              {
+                "name": "Copia_de_Matematicas-Aplicadas-Jagdish-Arya-Ed5.pdf",
+                "type": "file",
+                "id": "1SMey4RauKaVEcr6lWB1Ads58pbocsoth",
+                "mimeType": "application/pdf",
+                "size": "4829109"
+              },
+              {
+                "name": "Copia_de_Calculo_en_una_variable_-_Claudio_Pita.pdf",
+                "type": "file",
+                "id": "1pvKfexMxIXAGA7kTstVF3y00i5f0zBme",
+                "mimeType": "application/pdf",
+                "size": "75797198"
+              },
+              {
+                "name": "Copia_de_Calculo_2._De_varias_variables_larson.pdf",
+                "type": "file",
+                "id": "1aQ5BbznfHBRvil14Vr9Rnkqke5lr79pG",
+                "mimeType": "application/pdf",
+                "size": "58511233"
+              },
+              {
+                "name": "Copia_de_Resumão_-_Cálculo_I.pdf",
+                "type": "file",
+                "id": "1bFLgeNLK6AHQZrtL9N_AE24JkFHw52TT",
+                "mimeType": "application/pdf",
+                "size": "1871674"
+              },
+              {
+                "name": "Copia_de_zill-d.g.-ecuaciones-diferenciales-con-aplicaciones-de-modelado-cengage-learning-2009_(2).pdf",
+                "type": "file",
+                "id": "1aqcuEPn5qbGg6THWQ1IFwcfbs8HWfY-s",
+                "mimeType": "application/pdf",
+                "size": "60582729"
+              },
+              {
+                "name": "[Purcell,Varberg,Rigdon]_Calculo.pdf",
+                "type": "file",
+                "id": "1SyA2oImBtzp2m8BnWYnfwvmx1vSt-YZs",
+                "mimeType": "application/pdf",
+                "size": "8315254"
+              },
+              {
+                "name": "CalculointegraL_ECONOMIa.pdf",
+                "type": "file",
+                "id": "1cQmCYZZ_LdXDJrwn-nsfUFmPju1VJvrn",
+                "mimeType": "application/pdf",
+                "size": "12060320"
+              },
+              {
+                "name": "zill-d.g.-ecuaciones-diferenciales-con-aplicaciones-de-modelado-cengage-learning-2009_(2).pdf",
+                "type": "file",
+                "id": "1v6FIA5WaaA3JbUCPm_emo0I-Kz0JO0dO",
+                "mimeType": "application/pdf",
+                "size": "60582729"
+              },
+              {
+                "name": "Matematica._Calcolo_infinitesimale_e_algebra_lineare_by_Marco_Bramanti_Carlo_Pagani,_Sandro_Salsa_(z-lib.org).pdf",
+                "type": "file",
+                "id": "1dbMRzgeJjFRkwp24e5BqcuueqK-uA78S",
+                "mimeType": "application/pdf",
+                "size": "84681539"
+              },
+              {
+                "name": "Bertsch,_Dal_Passo,_Giacomelli_-_Analisi_Matematica.pdf",
+                "type": "file",
+                "id": "1HRXtfolE9HPwhOk-kjXKwKuUHOcF4W1I",
+                "mimeType": "application/pdf",
+                "size": "84445661"
+              },
+              {
+                "name": "Libro_Calculo_Louis_Leithold_Septima_Edi.pdf",
+                "type": "file",
+                "id": "1Snz4bFQ_-44gE9hYMdaVoQK9KYyOHKcC",
+                "mimeType": "application/pdf",
+                "size": "40026337"
+              },
+              {
+                "name": "Matematicas-Aplicadas-Jagdish-Arya-Ed5.pdf",
+                "type": "file",
+                "id": "1YSBHcCtToeJh82gFF6EV8mtz9xv_fv62",
+                "mimeType": "application/pdf",
+                "size": "4829109"
+              },
+              {
+                "name": "calculo_integral_MK.pdf",
+                "type": "file",
+                "id": "1-hXO4UYwTzEe-oGMwSBt3iqFIt_XkjuD",
+                "mimeType": "application/pdf",
+                "size": "57811180"
+              },
+              {
+                "name": "calculo_diferencial_MK.pdf",
+                "type": "file",
+                "id": "10VYCNvl3h6MAHCUrXP5O4gRqnQOw1mNy",
+                "mimeType": "application/pdf",
+                "size": "13675073"
+              },
+              {
+                "name": "Calculo_2._De_varias_variables_larson.pdf",
+                "type": "file",
+                "id": "1Lty_ArwkgTNy2ER7Ih64KdqKVy_9cL6R",
+                "mimeType": "application/pdf",
+                "size": "58511233"
+              },
+              {
+                "name": "Resumão_-_Cálculo_I.pdf",
+                "type": "file",
+                "id": "1lCjnqe8PDHLkzXgwUD8F6LXWX5lxQGcp",
+                "mimeType": "application/pdf",
+                "size": "1871674"
+              },
+              {
+                "name": "Libro_de_Thomas.pdf",
+                "type": "file",
+                "id": "1v15Af-IhvLnU0MDXPKpVY65IrysN0L0i",
+                "mimeType": "application/pdf",
+                "size": "32192644"
+              },
+              {
+                "name": "Calculo_1_9na_Edición_Ron_Larson.pdf",
+                "type": "file",
+                "id": "1tFauqwNjSVJwRW3d0W0YUirRlvghG-L1",
+                "mimeType": "application/pdf",
+                "size": "21317405"
+              },
+              {
+                "name": "Calculo_en_una_variable_-_Claudio_Pita.pdf",
+                "type": "file",
+                "id": "126kzKrlHwZ6VSCUDjRg3MzmeCH0PLvwn",
+                "mimeType": "application/pdf",
+                "size": "75797198"
+              }
+            ],
+            "total_files": 29
+          },
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1Txfrpme6SnEyQ8PknkAC0PaJjNF_4PAh",
+            "children": [
+              {
+                "name": "Prof._Walter",
+                "type": "folder",
+                "id": "1T27r4XDSpbkrySYuKHjs6SFe-4G5sbII",
+                "children": [
+                  {
+                    "name": "Semana_15_Polinomio_de_Taylor.pdf",
+                    "type": "file",
+                    "id": "1bqKZXjlQjyhviEYOttJ1EknSPfiUlwmZ",
+                    "mimeType": "application/pdf",
+                    "size": "1714044"
+                  },
+                  {
+                    "name": "Semana_15_ecuaciones_paramétricas_larson.pdf",
+                    "type": "file",
+                    "id": "1n92UV1T359gAfVw_EEskYdezJGPaqfHi",
+                    "mimeType": "application/pdf",
+                    "size": "755806"
+                  },
+                  {
+                    "name": "Semana_15_ECUACIONES_PARAMÉTRIAS_THOMAS.pdf",
+                    "type": "file",
+                    "id": "1zNDmIryERqWj3bWFvkAsGpuX5v_C1N1b",
+                    "mimeType": "application/pdf",
+                    "size": "296375"
+                  },
+                  {
+                    "name": "Semana_14_Resolución_PC4_y_Teorema_de_la_función_inversa.pdf",
+                    "type": "file",
+                    "id": "15YEzyMRpWWbCrZGZ6myvLZoEb_4JIW-H",
+                    "mimeType": "application/pdf",
+                    "size": "1452159"
+                  },
+                  {
+                    "name": "Semana_13_Puntos_de_inflexión_y_Criterio_de_la_2da_derivada.pdf",
+                    "type": "file",
+                    "id": "10xrObHOGEiTKWwOaa7eWTBk5d4xZNyaw",
+                    "mimeType": "application/pdf",
+                    "size": "1610870"
+                  },
+                  {
+                    "name": "Semana_12_(2)_Ejercicios_del_criterio_de_la_1era_derivada_y_Concavidad.pdf",
+                    "type": "file",
+                    "id": "1haTocxI7n-Y5majRbUsfwaT1M6kPvL31",
+                    "mimeType": "application/pdf",
+                    "size": "2692572"
+                  },
+                  {
+                    "name": "Semana_12_(1)_Resolución_de_PC3_,_Monotonía_y_Criterio_de_la_1era_derivada.pdf",
+                    "type": "file",
+                    "id": "1VgDLsaLylr8zcJmlTLFG8jUw8qi4zqYK",
+                    "mimeType": "application/pdf",
+                    "size": "1625767"
+                  },
+                  {
+                    "name": "Semana_11(2)_Ejercicios_Teorema_de_valor_medio_y_Rolle.pdf",
+                    "type": "file",
+                    "id": "1k_od_KOYlruz_97Y9ZFK9mE-VX3cBPFx",
+                    "mimeType": "application/pdf",
+                    "size": "1209344"
+                  },
+                  {
+                    "name": "Semana_11_(3)_Regla_de_Hospitall_y_Extremos_de_una_función.pdf",
+                    "type": "file",
+                    "id": "1M0GKs4ChSgam8hz6NzudvQXcGlO1Dio9",
+                    "mimeType": "application/pdf",
+                    "size": "1096845"
+                  },
+                  {
+                    "name": "Semana_11_(1)_Razón_de_cambio_y_ejercicios.pdf",
+                    "type": "file",
+                    "id": "1lzSXSK7kCyIPxrHiH9BHfe0itDpy2QKC",
+                    "mimeType": "application/pdf",
+                    "size": "548397"
+                  },
+                  {
+                    "name": "Semana_10_Resolución_del_PARCIAL_(semana_9)_y_Diferenciales.pdf",
+                    "type": "file",
+                    "id": "1rQkDw85PvALQrTWBOSUaxpT7gWX2LM9q",
+                    "mimeType": "application/pdf",
+                    "size": "7812267"
+                  },
+                  {
+                    "name": "Semana_8_(2)_Derivación_implícita_y_logarítmica.pdf",
+                    "type": "file",
+                    "id": "17Lb6uZYufgWbEFMxozfIr6uq3WcRbj3i",
+                    "mimeType": "application/pdf",
+                    "size": "2948023"
+                  },
+                  {
+                    "name": "Semana_8_(1)_Resolución_de_PC2_y_Derivadas_trigonométricas.pdf",
+                    "type": "file",
+                    "id": "1B8VNsEMEf7vedFSQw3gvMUnJaabuSkFe",
+                    "mimeType": "application/pdf",
+                    "size": "1603733"
+                  },
+                  {
+                    "name": "Semana_7_(1)_La_derivada_definición.pdf",
+                    "type": "file",
+                    "id": "1o-48UtPBhlzVa8KCoXtJhsmP4NQf3Fao",
+                    "mimeType": "application/pdf",
+                    "size": "1270445"
+                  },
+                  {
+                    "name": "Semana_7_(2)_Propiedades_de_la_derivada.pdf",
+                    "type": "file",
+                    "id": "1JYu7bKNVskdYAjDKTDr3OgNpTTow2J84",
+                    "mimeType": "application/pdf",
+                    "size": "2546484"
+                  },
+                  {
+                    "name": "Semana_6_(2)_Ejercicios_continuidad_valor_intermedio.pdf",
+                    "type": "file",
+                    "id": "1wuZpvAdzgAhoAht5C6YZg_ltOwTuyqRD",
+                    "mimeType": "application/pdf",
+                    "size": "1019298"
+                  },
+                  {
+                    "name": "Semana_6_(1)_Asíntotas,_Continuidad_y_teoremas.pdf",
+                    "type": "file",
+                    "id": "1Q7kRiW-ED1MRTHUcUKWTnS43XtfJA1D1",
+                    "mimeType": "application/pdf",
+                    "size": "6167882"
+                  },
+                  {
+                    "name": "Semana_5_(2)_límites_infinitos.pdf",
+                    "type": "file",
+                    "id": "1TfjP5GczrEG7LIhlGbd4Nq7yabUKLEjA",
+                    "mimeType": "application/pdf",
+                    "size": "599858"
+                  },
+                  {
+                    "name": "Semana_5_(1)_límites_indeterminados.pdf",
+                    "type": "file",
+                    "id": "11l7110f-gARCzm4HJ7u5yXZGPObuiL_b",
+                    "mimeType": "application/pdf",
+                    "size": "1728076"
+                  },
+                  {
+                    "name": "Semana_4_límite_2_Definición_formal.pdf",
+                    "type": "file",
+                    "id": "1saD2lpaw7PsBd0wQagPlUnAcRoZA7OTg",
+                    "mimeType": "application/pdf",
+                    "size": "444948"
+                  },
+                  {
+                    "name": "Semana_3_(2)_límites_1._Intuición_de_límite.pdf",
+                    "type": "file",
+                    "id": "1S1sUDQDOBbn_gzDDTVuYFjG0zQTjauk1",
+                    "mimeType": "application/pdf",
+                    "size": "744646"
+                  },
+                  {
+                    "name": "Semana_3_(1)_Aplicaciones_de_funciones.pdf",
+                    "type": "file",
+                    "id": "1FMbTgjATqubPimy2zRDHNJRIzK3Dh49X",
+                    "mimeType": "application/pdf",
+                    "size": "282640"
+                  },
+                  {
+                    "name": "Semana_2_Funciones.pdf",
+                    "type": "file",
+                    "id": "12jQt8wi3ARVByKXr-Ki0aOQS2ym0NllZ",
+                    "mimeType": "application/pdf",
+                    "size": "818536"
+                  },
+                  {
+                    "name": "Semana_1_Presentación.pdf",
+                    "type": "file",
+                    "id": "1Qbi2oaim1vH3BdDOTgzhU4EbVDJKfqgL",
+                    "mimeType": "application/pdf",
+                    "size": "35286"
+                  }
+                ],
+                "total_files": 24
+              },
+              {
+                "name": "Prof._Alan",
+                "type": "folder",
+                "id": "1uZFtomgxqHlHvg6tePdpHc4DWxdErxbf",
+                "children": [
+                  {
+                    "name": "CUADERNO_ALAN.pdf",
+                    "type": "file",
+                    "id": "1915c08mRcmV06vHP65pDzzsaRO_JhY8Y",
+                    "mimeType": "application/pdf",
+                    "size": "32374009"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Prof._Jabo",
+                "type": "folder",
+                "id": "1fmvGRaAqNkHdMXDo7Z3ZBb8wfKmNsodM",
+                "children": [
+                  {
+                    "name": "Periodo_21-1_Jabo",
+                    "type": "folder",
+                    "id": "1KpGk6rRQqXyhG5lzLgs1INMgM9TSZmXx",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Derivada_y_diferencial.pdf",
+                    "type": "file",
+                    "id": "1q0FUXy_6ewCqN8S-NAHXloFEOdovz3Gl",
+                    "mimeType": "application/pdf",
+                    "size": "433280"
+                  },
+                  {
+                    "name": "Problemas_y_ejercicios_de_análisis_matemático.pdf",
+                    "type": "file",
+                    "id": "1uAzyBjlmIZp-Yc56_LWHlGfOpZGFvYk1",
+                    "mimeType": "application/pdf",
+                    "size": "51418723"
+                  },
+                  {
+                    "name": "Polinomios_de_Taylor.pdf",
+                    "type": "file",
+                    "id": "1Q67zS_pi6_MLgaAUWaz9auTkW_FJWIZo",
+                    "mimeType": "application/pdf",
+                    "size": "309657"
+                  },
+                  {
+                    "name": "1_Material_complementario_1.pdf",
+                    "type": "file",
+                    "id": "1xQJbeQ3XM1wQL4HfNKFO3-VQ-LWzPKYL",
+                    "mimeType": "application/pdf",
+                    "size": "218075"
+                  },
+                  {
+                    "name": "2_Material_complementario_2.pdf",
+                    "type": "file",
+                    "id": "1dj3BQrrwRBBTv6jNKhU_4l4BJWcM352U",
+                    "mimeType": "application/pdf",
+                    "size": "137832"
+                  },
+                  {
+                    "name": "3_Material_complementario_3.pdf",
+                    "type": "file",
+                    "id": "1lYZBvG9TVezzkmvBLJzygsZoZT1m_BVf",
+                    "mimeType": "application/pdf",
+                    "size": "490738"
+                  },
+                  {
+                    "name": "4_Material_complementario_4.pdf",
+                    "type": "file",
+                    "id": "1tYYNF5gNqWqQAYdjak5Oy8e_1lYJO7If",
+                    "mimeType": "application/pdf",
+                    "size": "407912"
+                  },
+                  {
+                    "name": "5_Material_complementario_5.pdf",
+                    "type": "file",
+                    "id": "1uAm-HG4tBte1xK_d7AMQZxIq_bPNtvLn",
+                    "mimeType": "application/pdf",
+                    "size": "188427"
+                  },
+                  {
+                    "name": "6_Material_complementario_6.pdf",
+                    "type": "file",
+                    "id": "1yXKubaOfWFvFLsHVCfwJfUAUuaU_bYdM",
+                    "mimeType": "application/pdf",
+                    "size": "456313"
+                  },
+                  {
+                    "name": "Regla_de_la_cadena_y_derivadas_paramétricas.pdf",
+                    "type": "file",
+                    "id": "1etWQoW-xuZ0jtMfIemA_WdBtuTA5atpi",
+                    "mimeType": "application/pdf",
+                    "size": "32723"
+                  }
+                ],
+                "total_files": 10
+              }
+            ],
+            "total_files": 35
+          },
+          {
+            "name": "Sílabo",
+            "type": "folder",
+            "id": "1cg4ukeU51uoLKXCn9LuFOACWxDVx_5Qa",
+            "children": [
+              {
+                "name": "Sílabo_-_UNIFIEECS_-_2021_-_1_-_PANDEMIA.pdf",
+                "type": "file",
+                "id": "1h-5cOiiSSQ0XBjz15DcfNdHXIoJu7Iht",
+                "mimeType": "application/pdf",
+                "size": "352616"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1L0Xe-Ps3uPRmw523psvwiFtlmqHnyYJf",
+            "children": [
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "18MD1q8z87DdqkZRA2cVmv2KFndTdCeha",
+                "children": [
+                  {
+                    "name": "Prof._Alan_Ysique",
+                    "type": "folder",
+                    "id": "1TLz7IZ8VBLQjr0hozFxSamg79LQGyUoe",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1TDes2drYvL0vxZ46Wf0hOSIUckKfz1Am",
+                        "mimeType": "application/pdf",
+                        "size": "1230165"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof.Walter_Ysique",
+                    "type": "folder",
+                    "id": "1mX3fbXVHKC-bG2hYcAkMA-3LDtK-wCNe",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_CALCULO_DIFERENCIAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1O7c_dJyrTYNL9hsKTxwDwC8qABURlYSN",
+                        "mimeType": "application/pdf",
+                        "size": "1662961"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof.Chung",
+                    "type": "folder",
+                    "id": "1RCpSUa5gvIDmhVa5sg50hpI9CT1ow3Ae",
+                    "children": [
+                      {
+                        "name": "1ERAS_PCS_MATEMATICA1_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1-0URCzipIniAqGsZNXUKQEuMwc8Xj0fc",
+                        "mimeType": "application/pdf",
+                        "size": "2759680"
+                      },
+                      {
+                        "name": "PRACTICA_DIRIGIDA",
+                        "type": "folder",
+                        "id": "1hwi1vLkR8LQI7sDMK0jsiVckhSZO-1Iz",
+                        "children": [
+                          {
+                            "name": "pc1_diferencial.pdf",
+                            "type": "file",
+                            "id": "11oUzZbAYJrI2-Xz7j0e3DpAhrZwMbGwz",
+                            "mimeType": "application/pdf",
+                            "size": "619242"
+                          },
+                          {
+                            "name": "PD01_Matemática_1_2017-1.pdf",
+                            "type": "file",
+                            "id": "1kIJCRxMOwpf7gFBEN2MkBWigQZEFYPxF",
+                            "mimeType": "application/pdf",
+                            "size": "266818"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof.Jabo",
+                    "type": "folder",
+                    "id": "1WW-vOQMCU-H37nMatqukkq5uaNpRHPke",
+                    "children": [
+                      {
+                        "name": "1ra_PC.pdf",
+                        "type": "file",
+                        "id": "1M6gLL7t16QOpWotAv9UiafXQ9_41wf7j",
+                        "mimeType": "application/pdf",
+                        "size": "539273"
+                      },
+                      {
+                        "name": "1pc_22-1.pdf",
+                        "type": "file",
+                        "id": "1dQYs1wG7pzdUOY_m5ijinbn7OmZ8Xf8M",
+                        "mimeType": "application/pdf",
+                        "size": "12800509"
+                      },
+                      {
+                        "name": "PRACTICA_DIRIGIDA",
+                        "type": "folder",
+                        "id": "1sR8ryvJ8ETSJtUA-RjY_n1lzKPtdSjBe",
+                        "children": [
+                          {
+                            "name": "1PC_21-2.pdf",
+                            "type": "file",
+                            "id": "1WjfI-xqf7vbCH-hV1WzvkpDHVsaHe7lW",
+                            "mimeType": "application/pdf",
+                            "size": "412588"
+                          },
+                          {
+                            "name": "Copy_of_PD01_Matemática_1_2017-1.pdf",
+                            "type": "file",
+                            "id": "1K4hHhcXvlfj0-8AdEE-79ySPM8bZDBO_",
+                            "mimeType": "application/pdf",
+                            "size": "266818"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "5ta_PC",
+                "type": "folder",
+                "id": "1fZeHDXEpKSI8RDa3QcQrmSxU0Ody9g9o",
+                "children": [
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1ZK3mjhkR2KWK2ZiKKtqDuqgjCHstvpaK",
+                    "children": [
+                      {
+                        "name": "5PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1LWq39l3YRQUg6jclHV3rEYjQVLl2gPQf",
+                        "mimeType": "application/pdf",
+                        "size": "379798"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1--QauMRzQ9qyxYz2m64OH396kd6DE2TM",
+                    "children": [
+                      {
+                        "name": "QUINTAS_PCS_CALCULO_DIFERENCIAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1hl9T0f18mpW6ub9ss7JlrTJVQHBu5QFu",
+                        "mimeType": "application/pdf",
+                        "size": "778661"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1oaccqLumlQ8nk4N4cRcTl6iQrYBlhjzs",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1HfsGZqLlaQcnFXeJAj3I4mzuE4iBuMhF",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1kfj6lnkeC8XGDHyB0PxY3c_jyfO5lH00",
+                        "mimeType": "application/pdf",
+                        "size": "184156"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1DXdI9fki69jZh_6FrigODeFcCfN6Dy0v",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_DIFERENCIAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1SBf7eNUPCz8X6PzsXLr98ODgOKcUt_H1",
+                        "mimeType": "application/pdf",
+                        "size": "3806481"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1NNc-aEtCl_kIOqn-_RGASOCIO5FJP56w",
+                    "children": [
+                      {
+                        "name": "4pc_22-1.pdf",
+                        "type": "file",
+                        "id": "1iIifPQouNarNSHGZuQQi_9Iqmlb6_wR1",
+                        "mimeType": "application/pdf",
+                        "size": "834134"
+                      },
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_DIFERENCIAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1tgfCHLHMkCEx6ivaY2J8Cy22j8E-DHi9",
+                        "mimeType": "application/pdf",
+                        "size": "10970759"
+                      },
+                      {
+                        "name": "Práctica_dirigida",
+                        "type": "folder",
+                        "id": "1gTk1p3F2wcFXeqbUhLMR2iutpWrRajht",
+                        "children": [
+                          {
+                            "name": "4PC_21-2.pdf",
+                            "type": "file",
+                            "id": "1wxJkM0bygiYxZsgxxi1N0VsoSIarnsas",
+                            "mimeType": "application/pdf",
+                            "size": "412669"
+                          },
+                          {
+                            "name": "PD04_Matemática_1_2017-1.pdf",
+                            "type": "file",
+                            "id": "1XROPGEA0qy1Ohjr3TEAEXTNPspMXgLRH",
+                            "mimeType": "application/pdf",
+                            "size": "229011"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1QkV-RbOYxQTY61UKMZOmIXzPJuErR8PY",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_DIFERENCIAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1o5YcGsSYFTYimuey5Gb0-lJP3mG5-M5X",
+                        "mimeType": "application/pdf",
+                        "size": "1287367"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1iKTR5nFRfcnPp4qRMvUGuSQgJtES8iE8",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1U9qlOw7_6IgnWmPZ0nFSzuE965RmuGIB",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1PZEm_zJdGTrMNzmOEfcdQrlQ0Za5Q-vy",
+                        "mimeType": "application/pdf",
+                        "size": "1169813"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1etZreha944R2UbdMLza_20NnJ7r4xO3L",
+                    "children": [
+                      {
+                        "name": "pc3_diferencial.pdf",
+                        "type": "file",
+                        "id": "1yft6pVLSFWoTsNGbca6bYnEjdSMIqnRc",
+                        "mimeType": "application/pdf",
+                        "size": "505257"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_DIFERENCIAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1rd_NuwHdnd88k0BVyJvzCDclikvDTQLs",
+                        "mimeType": "application/pdf",
+                        "size": "1538787"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1PuiZpRaVntj4oc6dz37SuJoncHS9VZ6S",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_DIFERENCIAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1pyW2Ie0oDCAdDbK7b_2CXHdU-TAs0VKI",
+                        "mimeType": "application/pdf",
+                        "size": "3427911"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1kBOxMSHVTglYj-n2hzLSzzYwUbAcwXV6",
+                    "children": [
+                      {
+                        "name": "3pc_22-1.pdf",
+                        "type": "file",
+                        "id": "1X8JiNIWkfsTGQ53PhYNAxOh9LIZ7wNGZ",
+                        "mimeType": "application/pdf",
+                        "size": "148048"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_DIFERENCIAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1Ow-MNuSaQXeAJxAMatuc_bWNTAT4fdwK",
+                        "mimeType": "application/pdf",
+                        "size": "16499885"
+                      },
+                      {
+                        "name": "Práctica_dirigida",
+                        "type": "folder",
+                        "id": "1Cf7qHV5gjyvLSXtoinlmMnqK0rTP2bm2",
+                        "children": [
+                          {
+                            "name": "3PC_21-2.pdf",
+                            "type": "file",
+                            "id": "14hFGH7YAJiFDuK9NloKp8KFNx7Jqr0cs",
+                            "mimeType": "application/pdf",
+                            "size": "1423063"
+                          },
+                          {
+                            "name": "PD03_Matemática_1_2017-1.pdf",
+                            "type": "file",
+                            "id": "1Tz-KYIWiQFwzu5GMVKI7MeBpP9ieR8Rr",
+                            "mimeType": "application/pdf",
+                            "size": "267578"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1hSEWyGmptg1ImTwxcEZN3yDint-4aZMG",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1h0cP0_pjIYd8HhMmOVbzViaw_ipzDXG3",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1jtCKs5m3R_-SwxWHeDBXGBH4CYmt2ZHy",
+                        "mimeType": "application/pdf",
+                        "size": "198149"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1dJWH2R8KyDHC3ZOrtKE2NqIiMjLAVc1Z",
+                    "children": [
+                      {
+                        "name": "2da_PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1pXzGYEHjaRpA6lTyfJsnh5ZsbBgawVhy",
+                        "mimeType": "application/pdf",
+                        "size": "571254"
+                      },
+                      {
+                        "name": "2DAS_PCS_MATEMATICA1_JABO.pdf",
+                        "type": "file",
+                        "id": "1_8ajogPN41axZOoJmnlfV2SnxU6SVi00",
+                        "mimeType": "application/pdf",
+                        "size": "6770178"
+                      },
+                      {
+                        "name": "Práctica_dirigida",
+                        "type": "folder",
+                        "id": "1Jx5woUCzEa5dlMGZvA0vCTKdK4hn8Pha",
+                        "children": [
+                          {
+                            "name": "2PC_21-2.pdf",
+                            "type": "file",
+                            "id": "1Q4i-oZV2WbR-HnA_s1u2ynMwTL5bx5UY",
+                            "mimeType": "application/pdf",
+                            "size": "385892"
+                          },
+                          {
+                            "name": "PD_N02_Matemática_1_2017-1.pdf",
+                            "type": "file",
+                            "id": "1mVtiZOQngqh_pHkQxzVnTnBs7nt9CgNG",
+                            "mimeType": "application/pdf",
+                            "size": "227527"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1Ajawv9g8EPUASW237OMDP-e0V6rdztlG",
+                    "children": [
+                      {
+                        "name": "pc2_diferencial.pdf",
+                        "type": "file",
+                        "id": "1HGoYlqG9HpEA3hHxPyJoR9aU1ZfNcEnl",
+                        "mimeType": "application/pdf",
+                        "size": "564794"
+                      },
+                      {
+                        "name": "2021-1",
+                        "type": "folder",
+                        "id": "1h33Kq76lOsz78SoW8DLG5CJa7FN8lpwn",
+                        "children": [
+                          {
+                            "name": "e3149261-9185-48f9-9ad2-c016dba31d05.jpg",
+                            "type": "file",
+                            "id": "19hHWHdyNRSvdAYNH0zgeOu7WxkKPJpvK",
+                            "mimeType": "image/jpeg",
+                            "size": "63120"
+                          },
+                          {
+                            "name": "8ad14b5d-88cb-4e73-820a-3e55dc136395.jpg",
+                            "type": "file",
+                            "id": "1zF5pdtdgaH3iIZRLW7CIv5z05CJqvhm3",
+                            "mimeType": "image/jpeg",
+                            "size": "56240"
+                          },
+                          {
+                            "name": "f5c17c6e-fe40-44b1-a894-8de2c35a88a0.jpg",
+                            "type": "file",
+                            "id": "1cSQSbjktDRX5Yb7h4hUsf7pFlUmiGs64",
+                            "mimeType": "image/jpeg",
+                            "size": "70486"
+                          },
+                          {
+                            "name": "2d298e05-c15b-4300-8ad4-d1d6e9b4497a.jpg",
+                            "type": "file",
+                            "id": "13ng6rVgAZXBC_ZCm6szIyneLS4yYrpSG",
+                            "mimeType": "image/jpeg",
+                            "size": "100671"
+                          },
+                          {
+                            "name": "0fff82ec-8bdf-496b-9fe3-0a752bd18612.jpg",
+                            "type": "file",
+                            "id": "1jhqQyLUDOLiuEELPDxoeFGucLpW9VbQ1",
+                            "mimeType": "image/jpeg",
+                            "size": "54645"
+                          },
+                          {
+                            "name": "35d7e777-3e5a-4a2c-9776-944a4e5c72c7.jpg",
+                            "type": "file",
+                            "id": "16Lk3QJ-LGClhZJJ9UJsqG8GKyvf2ozqI",
+                            "mimeType": "image/jpeg",
+                            "size": "36780"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "2DAS_PCS_MATEMATICA1_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1mWFtN8nx8lXBQtVczb3O22lkGLpBAnX5",
+                        "mimeType": "application/pdf",
+                        "size": "13299081"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1ZqtXCJmgsmEllXwVtu4eGleFkNShk0tG",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_CALCULO_INTEGRAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1wbkjXIimYD1sBJjOD8W9rvr7LdylFONu",
+                        "mimeType": "application/pdf",
+                        "size": "921660"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 14
+              }
+            ],
+            "total_files": 40
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1Z-TLRYuaWd3beCQx0wYyPe3ldGqnOZ20",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1unqMy3qLDuzdgVRxHO6roKSXxkMuzQO5",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1jQhFRg0yhaCKG7zrfeAumxUgousaiuoL",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTOROS_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1gIh6AqFPCRntJENJlcrGN4Qszha7AUvZ",
+                        "mimeType": "application/pdf",
+                        "size": "185593"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "15644c5TJSD8vjhg64TBi7BaXbG65zf-Q",
+                    "children": [
+                      {
+                        "name": "EX.SUSTITUTORIO_21-2.pdf",
+                        "type": "file",
+                        "id": "1yhHJF_ktf-_kYcEI9PqtB63thoD4UgJ7",
+                        "mimeType": "application/pdf",
+                        "size": "331984"
+                      },
+                      {
+                        "name": "Examen_Sustitutorio_de_Cálculo_Diferencial_2021-1.pdf",
+                        "type": "file",
+                        "id": "1VBSfgV8sBNNO6mpNHAGPqVjaBuJ-mTyb",
+                        "mimeType": "application/pdf",
+                        "size": "383619"
+                      },
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_CALCULO_DIFERENCIAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1JIzUmNcm3SkxiNCWp-Fc6gohJ4LQdr09",
+                        "mimeType": "application/pdf",
+                        "size": "1141699"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1BN2E_77zzTVSyik9SGbIkWxHTyUDJoRv",
+                    "children": [
+                      {
+                        "name": "Sustitutorio.pdf",
+                        "type": "file",
+                        "id": "1k4IUdAPgzWwR2r-19xi4Hk4op_eMhDjo",
+                        "mimeType": "application/pdf",
+                        "size": "257479"
+                      },
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_CALCULO_DIFERENCIAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "16csoIicEuoRSaDIv0Akcs8kCBpOEBeN8",
+                        "mimeType": "application/pdf",
+                        "size": "1226967"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1935GIDq6seAHyU2A8J6kptOn7pgC8YnF",
+                "children": [
+                  {
+                    "name": "Prof._Chung_ching",
+                    "type": "folder",
+                    "id": "1C2se1hBUhn8-ZI6DuV5XjMgOQrMU44h2",
+                    "children": [
+                      {
+                        "name": "EX.PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1s70d0KQsA3Ay4TSo6vpwLK2zaVZ5VuAd",
+                        "mimeType": "application/pdf",
+                        "size": "931688"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1V0i0fxMNzC-SUaripIwuxulziX_jSpMk",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MATEMATICA1_WALTER.pdf",
+                        "type": "file",
+                        "id": "1oFOuVQ9Gvcd79avOXOh0eL1hoMgyiAxQ",
+                        "mimeType": "application/pdf",
+                        "size": "2632696"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1pIO5Ph3CjovAmDC0uGoGAPrVwPPByUZ7",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_MATEMATICA1_ALAN.pdf",
+                        "type": "file",
+                        "id": "1X2vNMZyfEW0aKP4uZqN9Vv52-iUWM2ir",
+                        "mimeType": "application/pdf",
+                        "size": "1076996"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1QLkonAr-br7w_v5KabmdUXwEeGPO0lQ6",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial_22-1.pdf",
+                        "type": "file",
+                        "id": "19T9M6xh4CJZ3sTYdp8rEHjvGCDeVkeP9",
+                        "mimeType": "application/pdf",
+                        "size": "683603"
+                      },
+                      {
+                        "name": "EX.PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1V0IcRZoTmfpT54N4AwR52iFueNPeguH_",
+                        "mimeType": "application/pdf",
+                        "size": "473960"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL_MATEMATICA1_JABO.pdf",
+                        "type": "file",
+                        "id": "1neFmESVdGtt5EwgZ-CwlI9zMfoDfoUKT",
+                        "mimeType": "application/pdf",
+                        "size": "7807411"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1_32NNedycOPQo8wlBsLyMyzitIg3QmGI",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1hwuu_MdMEQ5Jit5NvxY9lP3XILiqqd77",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_CALCULO_DIFERENCIAL_ALAN.pdf",
+                        "type": "file",
+                        "id": "1uVpXVZ3o0d3bzkZ7r559yhc4zG6UtDiF",
+                        "mimeType": "application/pdf",
+                        "size": "188551"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1lmX-5tFqrJI5pu4BjrPg5DZBP8PTZMjY",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_CALCULO_DIFERENCIAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1I3NwU6X39aRwQ3YrOuo30lgslstZ3qMk",
+                        "mimeType": "application/pdf",
+                        "size": "1911833"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1ivmBt9_lIGCyrxwBJYfyM5oIVKBglf_0",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_CALCULO_DIFERENCIAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "19xn6b93NPFGML6_REqu40cVLdMcKkNXO",
+                        "mimeType": "application/pdf",
+                        "size": "5017590"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1Yb4jE_Zsplbmi0GvFMMBwvq2L1m4N-_r",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_22-1.pdf",
+                        "type": "file",
+                        "id": "1yxdMoGS1M1brvYeKv_JwZHrj2rt6WsXk",
+                        "mimeType": "application/pdf",
+                        "size": "281895"
+                      },
+                      {
+                        "name": "EX.FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1c_ijpEOrBUk1KyftyFE6TdS4HoeMlNCF",
+                        "mimeType": "application/pdf",
+                        "size": "398114"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_CALCULO_DIFERENCIAL_JABO.pdf",
+                        "type": "file",
+                        "id": "10NQ3_iC0YL_AvyHpYIsTLs_tatJGwLXj",
+                        "mimeType": "application/pdf",
+                        "size": "9957910"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 18
+          }
+        ],
+        "total_files": 123
+      }
+    ],
+    "total_files": 167
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "course_id": "FSE61",
+  "course_name": "Econometría_II",
+  "id": "17-wn7i3g2zpyQeT1WcS_Jgd0Hll0iayc",
+  "scanned_at": "2026-12-26T08:09:20.721Z",
+  "tree": {
+    "name": "Econometría_II",
+    "type": "folder",
+    "id": "17-wn7i3g2zpyQeT1WcS_Jgd0Hll0iayc",
+    "children": [
+      {
+        "name": "Econometría_2",
+        "type": "folder",
+        "id": "1b4HMpQapVwrpgEdYYAlKguJ6WoJl6pzb",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "10F4FMXomt8h9EvEnD4lh6CEccntrojBc",
+            "children": [
+              {
+                "name": "Prof._Caparo",
+                "type": "folder",
+                "id": "1mtunItoPlDaICreDcs-_a6nDi03g5QkT",
+                "children": [
+                  {
+                    "name": "laboEco2LTEstDP.py",
+                    "type": "file",
+                    "id": "1CRLCjqjdAnnevoNJq5qtuPZfqOB1q9LS",
+                    "mimeType": "text/x-python",
+                    "size": "1411"
+                  },
+                  {
+                    "name": "DatosdePanel_parte1_(2).R",
+                    "type": "file",
+                    "id": "1lXS-0zwOKeWYhapSN8MVcm5px9uUbkSE",
+                    "mimeType": "application/octet-stream",
+                    "size": "1825"
+                  },
+                  {
+                    "name": "Trabajos",
+                    "type": "folder",
+                    "id": "1VUcWcK1r_iHWapSAOEWIk_US6YDjiV4_",
+                    "children": [
+                      {
+                        "name": "Antes_del_Parcial",
+                        "type": "folder",
+                        "id": "1X-KzVwEp8BhTnnXG5iJXUfPpXaBbTf2w",
+                        "children": [
+                          {
+                            "name": "Principales_Indicadores_Económicos.pdf",
+                            "type": "file",
+                            "id": "1N1-3OtWLSkm2rTU0csIE5aRAxF4664wJ",
+                            "mimeType": "application/pdf",
+                            "size": "754145"
+                          },
+                          {
+                            "name": "Modelo_Credit_Scoring.pdf",
+                            "type": "file",
+                            "id": "1anGIjybT-bvErobq5QO-fYXL3__35wq2",
+                            "mimeType": "application/pdf",
+                            "size": "630825"
+                          },
+                          {
+                            "name": "La_curva_de_rendmiento.pdf",
+                            "type": "file",
+                            "id": "1PBSBsjU3XfwzHGpVxdorcZErsfHfJHu6",
+                            "mimeType": "application/pdf",
+                            "size": "714784"
+                          },
+                          {
+                            "name": "Determinantes_de_la_pobreza_en_el_Perú.pdf",
+                            "type": "file",
+                            "id": "1roWMpuyrbjUaVlLH1Q1yoZIICNekrlD3",
+                            "mimeType": "application/pdf",
+                            "size": "1133058"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "Despues_del_Parcial",
+                        "type": "folder",
+                        "id": "1B9IezKNZYBeME9Wr8rYMy73qJPDRF7NO",
+                        "children": [],
+                        "total_files": 0
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1au4t8FsT8Oee0NMFJmpk7atSfbQ7iZ64",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1HWZZDMJGcVZ82anO2TcHKNfgDxYY9NDy",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "15DekOgOZ32eYwafQRZg30UfJ8JzBik3m",
+                    "children": [
+                      {
+                        "name": "4taPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1Jw8jCbJmGOjN5AZ7R62ic18hbsfxuZGF",
+                        "mimeType": "application/pdf",
+                        "size": "229494"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "1iC3SMHIapgkQ4Qna3jJ5yct9dF38GEDb",
+                    "children": [],
+                    "total_files": 0
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1ZCULd5FYX7IjwmAqzZDcj8_GB2vTKWA4",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1pfCpBfrwmx1V35bq0RRTKzZdpj4R-9zl",
+                    "children": [
+                      {
+                        "name": "3raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1TKuNE7ChPGUoieHpzWj8AR2k3NZnL-Ao",
+                        "mimeType": "application/pdf",
+                        "size": "90089"
+                      },
+                      {
+                        "name": "3PC-ECON2-2021-I.pdf",
+                        "type": "file",
+                        "id": "1FhZX4kCQqQIQlok5Wh1XgEwa7qLvtVsV",
+                        "mimeType": "application/pdf",
+                        "size": "90089"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "13k4bMlT8h0AsHzHcD9ORitVjq7tR7DLb",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_ECONOMETRIA2_CAPARO.pdf",
+                        "type": "file",
+                        "id": "1ssr0ZShqtH_hc1C_swELo-Mvbwgd4cUG",
+                        "mimeType": "application/pdf",
+                        "size": "42563"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "11BYB4fm6YFwe1Vw15tlStokom_3eB2Ip",
+                "children": [
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "1V6lv64pYNmhOMRW5x90JcoALrKDvJeH0",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_ECONOMETRIA2_CAPARO.pdf",
+                        "type": "file",
+                        "id": "1Sjz1SGAKa02wLww-ptHM-059HvkYHKfN",
+                        "mimeType": "application/pdf",
+                        "size": "491924"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "11NGlN1SIqoR9T_A8ZI2U5ulFarYRubUt",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1kILUUHsBe8SCN-ntPbJBqxpqNE_wGxMH",
+                    "children": [
+                      {
+                        "name": "1raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "17y1j1kowv1j59fUJ3VpukIv_33A_Fhyi",
+                        "mimeType": "application/pdf",
+                        "size": "168849"
+                      },
+                      {
+                        "name": "PC1-ECON2-2021-I.pdf",
+                        "type": "file",
+                        "id": "11txhCcRp4_Nk0vv8GwXObB7aH8tusbGf",
+                        "mimeType": "application/pdf",
+                        "size": "168849"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "1J8rv_1Gzv7BiVumAeacUw95uRCzQF0pi",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_ECONOMETRIA2_CAPARO.pdf",
+                        "type": "file",
+                        "id": "1RRRluGhLS4Hzy5VApFRJp3UaL3-LehIe",
+                        "mimeType": "application/pdf",
+                        "size": "1980077"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1zsxuwmkM0tQPXm5UJq5NMWTNotcO9RUS",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "11N4YgkwGyG1pvGs-jk8XmfbXCO54HJOz",
+                "children": [
+                  {
+                    "name": "ES_Econometría_2_2016-1.pdf",
+                    "type": "file",
+                    "id": "1ccPpq9eVtsp7tYIrfoK7w4XLMGSyTzAy",
+                    "mimeType": "application/pdf",
+                    "size": "535833"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1KOisCofHjUU0pmh3eF-u2DUmV15Jp03c",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1wmbl2f_lkOYI9bJipFsCY6R7815vJjEs",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial-Econometria_2.pdf",
+                        "type": "file",
+                        "id": "1bNZ3mfql3AW8pgAk4rS77nFPE8DbfAt7",
+                        "mimeType": "application/pdf",
+                        "size": "688231"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "1i5EvMiIgQFg2qvrH1SoyfRPdYi2fcxQf",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_ECONOMETRIA2_CAPARO.pdf",
+                        "type": "file",
+                        "id": "1Y4bb_qkFyhAljBZEa1RaJ7cfYmQq8rIG",
+                        "mimeType": "application/pdf",
+                        "size": "2420802"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1v9356ccKxj8QmCXpAxQuJ0u1wLYOYlIn",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1Vsm149LsnNSOqBXZBM3yLhmdw-FDCRkm",
+                    "children": [
+                      {
+                        "name": "EX._FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1EOT08GdI2XgzfbR3TqdcO-YNE_UkJ-YT",
+                        "mimeType": "application/pdf",
+                        "size": "145319"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Caparo",
+                    "type": "folder",
+                    "id": "1MuZQ3cUDp4Qz49evkXFsk6u4BhRWo7x4",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_ECONOMETRIA2_CAPARO.pdf",
+                        "type": "file",
+                        "id": "1ozO7Jp3X43Qa5ORZH_2NZ6cYxWrRFK4y",
+                        "mimeType": "application/pdf",
+                        "size": "146930"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "10ULc_5tZ2UcrCWkfo3dH5Ukji3PH5vz3",
+            "children": [
+              {
+                "name": "Greene_Econometric_Analysis_7th_ed.pdf",
+                "type": "file",
+                "id": "1lL_VkAOqoopaGoxWSzrNX40fLqd9khpP",
+                "mimeType": "application/pdf",
+                "size": "6745091"
+              },
+              {
+                "name": "gujarati_Eco.pdf",
+                "type": "file",
+                "id": "13FAMvvwXKPO8Lyy2SjZMgtEdoEBS55Wz",
+                "mimeType": "application/pdf",
+                "size": "5131692"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 21
+      }
+    ],
+    "total_files": 21
+  }
+}

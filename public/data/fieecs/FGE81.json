@@ -1,0 +1,364 @@
+{
+  "course_id": "FGE81",
+  "course_name": "Gerencia_de_Proyectos",
+  "id": "1Jdk3HIMI30uea-Ez7b0l3d0bl7CAqF_C",
+  "scanned_at": "2026-12-26T08:11:34.653Z",
+  "tree": {
+    "name": "Gerencia_de_Proyectos",
+    "type": "folder",
+    "id": "1Jdk3HIMI30uea-Ez7b0l3d0bl7CAqF_C",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1lpkmRXJXfzO6KKXlBWE6GpauUH5L0pgA",
+        "children": [
+          {
+            "name": "Practicas",
+            "type": "folder",
+            "id": "1APS4Z8yAXDDpAvFFtCiiWcl-jyoRGfpa",
+            "children": [
+              {
+                "name": "E.FINAL_GERENCIA_DE_PROYECTOS.pdf",
+                "type": "file",
+                "id": "1rmZfu5ZLP_ehYdssKtDJGdl6iTlW7DhR",
+                "mimeType": "application/pdf",
+                "size": "176024"
+              },
+              {
+                "name": "Tercera_Practica_Calificada_de_Gerencia_de_Proyectos.pdf",
+                "type": "file",
+                "id": "1nEnYVKJmOLU8u6J-wsfWOtLgS5l2Q0WE",
+                "mimeType": "application/pdf",
+                "size": "547350"
+              },
+              {
+                "name": "Trabajo_4ta_Practica_Calificada.pdf",
+                "type": "file",
+                "id": "1UrlSf1d6_AxD17YYKl-sn3n8CNhID1nr",
+                "mimeType": "application/pdf",
+                "size": "457957"
+              },
+              {
+                "name": "EP_GERENCIA_DE_PROYECTOS.docx",
+                "type": "file",
+                "id": "16bewGlBYr_S5LaE6iYcdUiF4ksJS9nno",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "72629"
+              },
+              {
+                "name": "Prueba_de_Entrada_GP.pdf",
+                "type": "file",
+                "id": "1bR_ceOy__24HLHHGCTiuNBLSiaFJiKeZ",
+                "mimeType": "application/pdf",
+                "size": "130712"
+              },
+              {
+                "name": "SILABO.pdf",
+                "type": "file",
+                "id": "1VTKdVitXFeSdGR8vpc4J_SZSSl8bMSbb",
+                "mimeType": "application/pdf",
+                "size": "272838"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Libro",
+            "type": "folder",
+            "id": "1-KnCAaOUCk8Fv5UZFPXQ3il82lT0Y4ZE",
+            "children": [
+              {
+                "name": "PMBOK_6ta_Edicion_Espanol.pdf",
+                "type": "file",
+                "id": "1cvJMHFtI1UxczGe08ZRSph5hVAgGyoFw",
+                "mimeType": "application/pdf",
+                "size": "11256519"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Clases",
+            "type": "folder",
+            "id": "1vT4lkrFXrKIKVax6aQevqNdgSmCek5UF",
+            "children": [
+              {
+                "name": "Curva_S.Simulacion_de_Montecarlo.pdf",
+                "type": "file",
+                "id": "1QPyvq-ncaiNqcpwtSoX_h5D2qvaIKHLO",
+                "mimeType": "application/pdf",
+                "size": "403122"
+              },
+              {
+                "name": "Curva_S.pdf",
+                "type": "file",
+                "id": "1V2l34kZOPwwE_sAqfX8uGIOd8nb0__rh",
+                "mimeType": "application/pdf",
+                "size": "302109"
+              },
+              {
+                "name": "Presentación1-Gerencia_de_Proyectos.pdf",
+                "type": "file",
+                "id": "1guSWNlyBY_DqVAORrS37TJV4A1rCfHs9",
+                "mimeType": "application/pdf",
+                "size": "2976116"
+              },
+              {
+                "name": "10_GESTIÓN_DE_INTERESADOS.pdf",
+                "type": "file",
+                "id": "1vmJVHH0tEXHYiAW-PqbxbzJxFUj6VLO4",
+                "mimeType": "application/pdf",
+                "size": "1211232"
+              },
+              {
+                "name": "3_Gestión_de_Alcance.pdf",
+                "type": "file",
+                "id": "1BOE2DLCEow8_ScGJxM3Pw5VrncIFq4uf",
+                "mimeType": "application/pdf",
+                "size": "1086603"
+              },
+              {
+                "name": "6_GESTIÓN_DE_CALIDAD.pdf",
+                "type": "file",
+                "id": "1inZwRibl4-eZJ2Ttdv5sG4rTj_xQGXVD",
+                "mimeType": "application/pdf",
+                "size": "1245423"
+              },
+              {
+                "name": "8_Gestión_de_las_Comunicaciones.pdf",
+                "type": "file",
+                "id": "1a9FD1bZRrsTaIt_gCGrmCDOVBK9qwS6_",
+                "mimeType": "application/pdf",
+                "size": "1189283"
+              },
+              {
+                "name": "5_GESTIÓN_DE_LOS_COSTOS.pdf",
+                "type": "file",
+                "id": "13oZF9FoWJm30X3bD8R2Ls95WvbqD7MAi",
+                "mimeType": "application/pdf",
+                "size": "1389035"
+              },
+              {
+                "name": "7_GESTION_DE_RECURSOS.pdf",
+                "type": "file",
+                "id": "1R4ChboZ0uPJspf1uFKge1OVMDrynZb3Y",
+                "mimeType": "application/pdf",
+                "size": "1322016"
+              },
+              {
+                "name": "9_Gestión_de_los_Riesgos.pdf",
+                "type": "file",
+                "id": "1xFSgCKT-4zqEU66UFKWjGftWurYrQzVw",
+                "mimeType": "application/pdf",
+                "size": "1768036"
+              },
+              {
+                "name": "4_Gestión_de_Cronograma.pdf",
+                "type": "file",
+                "id": "1gLgowgulm7o1nl4jQ0jneSTTU1McyvcD",
+                "mimeType": "application/pdf",
+                "size": "1196501"
+              },
+              {
+                "name": "2_PMBOK_GRUPO_DE_PROCESOS.pdf",
+                "type": "file",
+                "id": "1y_L5TDyoC1BOQk67Faf3iPzCtB7hcgnQ",
+                "mimeType": "application/pdf",
+                "size": "1339958"
+              },
+              {
+                "name": "1_PMI.pdf",
+                "type": "file",
+                "id": "1NvUgxUgXjPFWDC-0AZ2K-Wktv_D7T7S-",
+                "mimeType": "application/pdf",
+                "size": "5608315"
+              },
+              {
+                "name": "Gerencia_de_Proyectos_Sesion_01.pdf",
+                "type": "file",
+                "id": "1ztNdlOTK0Tsu60zWtnPB2B26iQ5sjx35",
+                "mimeType": "application/pdf",
+                "size": "1755766"
+              }
+            ],
+            "total_files": 14
+          }
+        ],
+        "total_files": 21
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1PtHNu573i2YY-wADz_H3L__2YDEe7H3f",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1gr-pg9raTmtnGRoSsBzewSJ0VQLmQd6p",
+            "children": [
+              {
+                "name": "Examenes",
+                "type": "folder",
+                "id": "1vYbGB7B-eSqii7oybTTm4K31p_xB3A-K",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Teoria",
+                "type": "folder",
+                "id": "1BmA3FxXZRDPbgtkbdsBZUHQ5Qpc084z7",
+                "children": [
+                  {
+                    "name": "Reglamento_de_la_Ley_Nº_30225.pdf",
+                    "type": "file",
+                    "id": "1p_G3JyDFOISrgmfywPLcocGujf7TWN2t",
+                    "mimeType": "application/pdf",
+                    "size": "3787193"
+                  },
+                  {
+                    "name": "Reglamento_de_la_Ley_Nº_30225_(1).pdf",
+                    "type": "file",
+                    "id": "1SQslbxVcZubhanGNdhhzs9ZRO6G_kX9I",
+                    "mimeType": "application/pdf",
+                    "size": "3787193"
+                  },
+                  {
+                    "name": "Ley_30225_Ley_de_contrataciones.pdf",
+                    "type": "file",
+                    "id": "1yTEI0vrBoFqxoxwimoaDc0rvAYxCC1af",
+                    "mimeType": "application/pdf",
+                    "size": "4545831"
+                  },
+                  {
+                    "name": "Ley_30225_Ley_de_contrataciones_(1).pdf",
+                    "type": "file",
+                    "id": "10BRL2gHmTwOpJHz7ephICDd99RySrK3X",
+                    "mimeType": "application/pdf",
+                    "size": "4545831"
+                  },
+                  {
+                    "name": "Caso_de_compras_AVANCE.xlsx",
+                    "type": "file",
+                    "id": "1NunnUzaIZknCTK54Y2fkKnmgo_atJnmg",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "22954"
+                  },
+                  {
+                    "name": "Caso_de_compras_INICIAL.xlsx",
+                    "type": "file",
+                    "id": "1NF5kHf-F-vlV1aK_KOrxRwknV4xbELEx",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "19385"
+                  },
+                  {
+                    "name": "Ejemplo_de_proyecto_EDT_Organización.vsdx",
+                    "type": "file",
+                    "id": "1OcapGPRr7C3EdePkxSTugIwCJpmS1VQ3",
+                    "mimeType": "application/vnd.ms-visio.viewer",
+                    "size": "104985"
+                  },
+                  {
+                    "name": "Ejemplo_de_curva_S.mpp",
+                    "type": "file",
+                    "id": "115UmniN9hfydvLKABxMvw8o96opIuMOY",
+                    "mimeType": "application/vnd.ms-project",
+                    "size": "322048"
+                  },
+                  {
+                    "name": "Proyecto_seccion_K.xlsx",
+                    "type": "file",
+                    "id": "1b4l9sjoGJxNfJawDJD9pYdLS4P45GjNl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "17377"
+                  },
+                  {
+                    "name": "Proyecto_seccion_K.mpp",
+                    "type": "file",
+                    "id": "1ZH2skTrq6gWvWzyralVjS90ivqdbd7BC",
+                    "mimeType": "application/vnd.ms-project",
+                    "size": "325120"
+                  },
+                  {
+                    "name": "Gestion_de_Proyectos_UNI_9_10_11_PMBOK.pdf",
+                    "type": "file",
+                    "id": "1r6Z8v9TxbfxIh8kKsT2cJeTj0Tz4N-S_",
+                    "mimeType": "application/pdf",
+                    "size": "3218097"
+                  },
+                  {
+                    "name": "Proyecto_Edificio.mpp",
+                    "type": "file",
+                    "id": "14kH-dVaZ1LknK4OudKOwlHwvb62IcgCk",
+                    "mimeType": "application/vnd.ms-project",
+                    "size": "458752"
+                  },
+                  {
+                    "name": "PROYECTO_basico.mpp",
+                    "type": "file",
+                    "id": "1TSMSK6n5c7Hb5epELCAXif7ik7pdPi50",
+                    "mimeType": "application/vnd.ms-project",
+                    "size": "360448"
+                  },
+                  {
+                    "name": "Gestion_de_Proyectos_UNI_6_7_8_PMBOK.pdf",
+                    "type": "file",
+                    "id": "1mRYtYlggzfPe-z3zRtr4zwlvNpqDyCSL",
+                    "mimeType": "application/pdf",
+                    "size": "3069742"
+                  },
+                  {
+                    "name": "Caso_Construcción_de_Edificio.docx",
+                    "type": "file",
+                    "id": "1IYUHqiAdTT1jmK6YAC44_msC0Bbc2I7z",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25284"
+                  },
+                  {
+                    "name": "Gerencia_de_Proyectos_Cap_5_Final.pdf",
+                    "type": "file",
+                    "id": "1-3mWeZiTNvglq0y2qmsxBTjVREfJVfWY",
+                    "mimeType": "application/pdf",
+                    "size": "1038980"
+                  },
+                  {
+                    "name": "Gerencia_de_Proyectos_Cap_4_13.pdf",
+                    "type": "file",
+                    "id": "1Be9lP9y672iY57jHfmBk9j5Y4RZhC8Bo",
+                    "mimeType": "application/pdf",
+                    "size": "1742872"
+                  },
+                  {
+                    "name": "Trabajo_final_Ejemplo_2021-1.docx",
+                    "type": "file",
+                    "id": "1zV7RfYQbsYjUICo1h2v_TMH8PEWQw6xt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "123658"
+                  },
+                  {
+                    "name": "Semana_1_Gestion_de_proyectos.pdf",
+                    "type": "file",
+                    "id": "1nhJXeTzJ4ZCGo3qn3cPIfWB108AjogVK",
+                    "mimeType": "application/pdf",
+                    "size": "1052142"
+                  },
+                  {
+                    "name": "PMBOK_Guide_Sixth_Ed_SPANISH_.pdf",
+                    "type": "file",
+                    "id": "1gX74Z_OooyLf8YRU3D2z5UKVEngifvrl",
+                    "mimeType": "application/pdf",
+                    "size": "11439444"
+                  }
+                ],
+                "total_files": 20
+              }
+            ],
+            "total_files": 20
+          }
+        ],
+        "total_files": 20
+      }
+    ],
+    "total_files": 41
+  }
+}

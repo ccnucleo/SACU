@@ -1,0 +1,1256 @@
+{
+  "course_id": "BEG01",
+  "course_name": "Economía_General_I",
+  "id": "1ZMvfXUmgaIyrWdOA00X59lSEbDk9qVmi",
+  "scanned_at": "2026-12-26T08:14:08.644Z",
+  "tree": {
+    "name": "Economía_General_I",
+    "type": "folder",
+    "id": "1ZMvfXUmgaIyrWdOA00X59lSEbDk9qVmi",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1E8zQwJY_y8QbklqXX33v8wPMq6oEFhEG",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1MCFc9i8GDdbLU7fLV4R_T-8zHFxqc8NQ",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1lvcFfi7fW-IKe7I6XPliBhMnrvYcceWk",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1-ynM95VByUtURlW_Pl5ZE4sttHXuapX1",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1NsTysJNhc4UIYiUpAid8LwTdnlNIxLjg",
+                "children": [
+                  {
+                    "name": "Economía_General_-_SILABO.docx",
+                    "type": "file",
+                    "id": "1PQdILD4Iec80pyECaIzueISxlTLxmiia",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "65514"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Material_de_clase",
+                "type": "folder",
+                "id": "1DKbl4TBdafNKDrPPkalicyrX7w9dZfxu",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1Ue09oExNDrmPkof-PdrK6S9SV35unyBs",
+                "children": [
+                  {
+                    "name": "mankiw-principios-eco-ed6_(1).pdf",
+                    "type": "file",
+                    "id": "1hbYb5lWRbh_b9rAfHcgj3xYeu8z1xgPy",
+                    "mimeType": "application/pdf",
+                    "size": "15540750"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1HNJ-8JVRxRAHxQx38nFsPLulMBPqpQD3",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "17e8RXNV7_7e5PYhAE8Or9yc_nKVv6AOJ",
+                "children": [
+                  {
+                    "name": "Examen_Final.docx",
+                    "type": "file",
+                    "id": "1kfb8GgVH9VfluiJcpGcH4BrQ3_UX1Pkh",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "53645"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1HMNjKi3N9a7ussysQ7oQQMtfJP-tyb7I",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1FvytxjkbcARfBCUXu_Er68l9MVsvM75t",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Parcial_19-1.jpg",
+                "type": "file",
+                "id": "1CUzihAe3Xzy7hUuRcKrhZO73wmkLJJJP",
+                "mimeType": "image/jpeg",
+                "size": "943539"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1HIXisrO_vZJLDaOoiAGSgUQyA4DKi5mw",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1yEG4dL6s5ITKVlX8lXq3fgJdUNBXmPHK",
+                "children": [
+                  {
+                    "name": "4taPC_Tarea.docx",
+                    "type": "file",
+                    "id": "1R7G-oP2LhP-NxodNlirxH5Az8UYkuOsW",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "52410"
+                  },
+                  {
+                    "name": "4ta_PC_Para_no_presentes_en_clase.docx",
+                    "type": "file",
+                    "id": "1NP6FCoW-4byd4jsNFPTGE_emKFGyXXdV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "52197"
+                  },
+                  {
+                    "name": "3era_PC_Para_no_presentes_en_clase.docx",
+                    "type": "file",
+                    "id": "11kCg5Up8b35H4qXaj5mqmVHGtJuu1lih",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "50844"
+                  },
+                  {
+                    "name": "2da_PC_Teoría_Para_no_presentes_en_la_clase.docx",
+                    "type": "file",
+                    "id": "12KCB-G6Os07L_bbKcY4zrdIY8uTFUyez",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "54816"
+                  },
+                  {
+                    "name": "1era_PC_Todos.docx",
+                    "type": "file",
+                    "id": "1rO1xgPRdF5MfM4RO949sxARYxKbBmRGT",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "55002"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 5
+          }
+        ],
+        "total_files": 9
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1rR9rJ6nxkn5AUIHnbXW9qFRVlonjNX0s",
+        "children": [
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "17tZOlhS9AkLHAfGMvX35yL6r5-2wMEf_",
+            "children": [
+              {
+                "name": "3._Importa_el_déficil_en_cuenta_corriente.pdf",
+                "type": "file",
+                "id": "1NOKPc1WqjZhtayVA61mA3JNd6_od9kIQ",
+                "mimeType": "application/pdf",
+                "size": "139729"
+              },
+              {
+                "name": "reporte-de-inflacion-junio-2020.pdf",
+                "type": "file",
+                "id": "1RHJxhmI9qCJ5agh4ly7S5r2PVHBgFgyM",
+                "mimeType": "application/pdf",
+                "size": "10605144"
+              },
+              {
+                "name": "SALTAR_LOS_MUROS.pdf",
+                "type": "file",
+                "id": "1wcwGjAs_kr6292Hj8F7xB1eu_trqcHPQ",
+                "mimeType": "application/pdf",
+                "size": "538377"
+              },
+              {
+                "name": "recuperar_la_etica_en_la_economía.pdf",
+                "type": "file",
+                "id": "1dUPy1wXOM29QuJRhA4JnX6iMJigwjk7p",
+                "mimeType": "application/pdf",
+                "size": "632032"
+              },
+              {
+                "name": "Krugman2011economics_.pdf",
+                "type": "file",
+                "id": "1PD_vWMN0Zv_d9pT9lwv7Z0ytAss7EYlZ",
+                "mimeType": "application/pdf",
+                "size": "13895091"
+              },
+              {
+                "name": "Economia_con_aplicaciones_a_latinoameric.pdf",
+                "type": "file",
+                "id": "12FMYwc-RXYJxggjwgpN-yKbFRJsyaJvF",
+                "mimeType": "application/pdf",
+                "size": "26777357"
+              },
+              {
+                "name": "michael-parkin-economics-10th-edition-prentice-hall-2011.pdf",
+                "type": "file",
+                "id": "1o8C6NlYQFP4P3dUveemyzQrexUwylQsY",
+                "mimeType": "application/pdf",
+                "size": "20867639"
+              },
+              {
+                "name": "ECONOMIA_TEORIA_Y_POLITICA.pdf",
+                "type": "file",
+                "id": "1o-go2RM5VgF5C1EXNtTZ7OX5cuPBn2Aw",
+                "mimeType": "application/pdf",
+                "size": "4617305"
+              },
+              {
+                "name": "mankiw-principios-eco-ed6.pdf",
+                "type": "file",
+                "id": "1hkNy-aAcGv5MFLkMHaNf0V8Ns1kJ4yew",
+                "mimeType": "application/pdf",
+                "size": "16176670"
+              },
+              {
+                "name": "NICHOLSON.pdf.pdf",
+                "type": "file",
+                "id": "1cN_nI25o6zvjOUWY6SrpZY_0Bwb54b0n",
+                "mimeType": "application/pdf",
+                "size": "4373165"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1ckokXTB-Pc5lcQzTXY6Blu2Q_V9Z9Syh",
+            "children": [
+              {
+                "name": "Prof._Lopez_Chau",
+                "type": "folder",
+                "id": "1dRoPQuU14HjxYRAWIPltxZ0Bk5fnEyCM",
+                "children": [
+                  {
+                    "name": "SILABO_ECONOMIA_GENERAL_SECCION_L.docx",
+                    "type": "file",
+                    "id": "13NHKufYbsLaSylX3z4MF2MQyEUwlq-M6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "76373"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Prof._Cuentas",
+                "type": "folder",
+                "id": "1redsR10Fl055KpxlfgCzPAcVeTbOw4Un",
+                "children": [
+                  {
+                    "name": "BEG01_SÍLABO_2020.pdf",
+                    "type": "file",
+                    "id": "1ZmTX4EYwTgga8FU9m8Hng-Q7EEVjXwRH",
+                    "mimeType": "application/pdf",
+                    "size": "248517"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "11SMgFH8RLsuUP7iksdq-tNCJrvhELpi0",
+            "children": [
+              {
+                "name": "Prof._Lopez_Chau",
+                "type": "folder",
+                "id": "1qvG9O13-7iW-xn1sRca_pcRmOaVhXVT4",
+                "children": [
+                  {
+                    "name": "Soluciones_Economía_General.xlsx",
+                    "type": "file",
+                    "id": "10363gNXDWFdKMlvN0sHHTSAlaZ6gNb8j",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "50701"
+                  },
+                  {
+                    "name": "Ejercicios_Economía_General.pdf",
+                    "type": "file",
+                    "id": "1Mux6O9SduX1zOOQVvIz4USYS4n1HTZ1V",
+                    "mimeType": "application/pdf",
+                    "size": "209490"
+                  },
+                  {
+                    "name": "Crisis_de_Vanguardia_29_julio.pdf",
+                    "type": "file",
+                    "id": "1XsbZQkZYqyFrkwsJyGladHXb4Hi7GvMy",
+                    "mimeType": "application/pdf",
+                    "size": "468364"
+                  },
+                  {
+                    "name": "1)_Consenso_de_Washington_o_Consenso_de_BarcelonaFINAL19JUNIO.pdf",
+                    "type": "file",
+                    "id": "1UNzHeGMcjhAPIe6vRyXnkmGOMUQenSvx",
+                    "mimeType": "application/pdf",
+                    "size": "356468"
+                  },
+                  {
+                    "name": "Ppts",
+                    "type": "folder",
+                    "id": "1jZobjcJaVf6oY_BuRcNY0rH9zRtXVhtu",
+                    "children": [
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_7.pptx",
+                        "type": "file",
+                        "id": "1wLagI_WdJDnwx2dWQNf7o22cjZof87MA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "141737"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_1.pptx",
+                        "type": "file",
+                        "id": "1K0JaJcDpjpw59aTflFmmsqVMWNGhyyuw",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "188168"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_4.pptx",
+                        "type": "file",
+                        "id": "14_NSvUDPy3tMLgaTZZVYf7JC9f0DtQY9",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "191584"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_3.pptx",
+                        "type": "file",
+                        "id": "1YV2wLMJ2rSfuidJYRsltoWfoF0ezySqd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "154774"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_2.pptx",
+                        "type": "file",
+                        "id": "14AROPbdjQvPmvhbBERaKmsrupT8DSqyz",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "70976"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEECS_Semana_5.pptx",
+                        "type": "file",
+                        "id": "1iT_scDSqgU66-EcaA8YxWM4Ze1gHQp58",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "196161"
+                      },
+                      {
+                        "name": "PPT_ECONOMIA_GENERAL_-_FIEE_Semana_6.pptx",
+                        "type": "file",
+                        "id": "17ncYtjF4qnWqmC32peCX-vYNBNn3tJB3",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "134519"
+                      },
+                      {
+                        "name": "Indice_de_precios_-.pptx",
+                        "type": "file",
+                        "id": "11v_mkNNJAtnmVhSUYW23YX4FTDePKQU1",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "112560"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "Libros",
+                    "type": "folder",
+                    "id": "1IVbDSEH8TDfpfHslJHnEsrW--6jEBEoG",
+                    "children": [
+                      {
+                        "name": "Proyecto_de_nación_final_19-05.pdf",
+                        "type": "file",
+                        "id": "1CWwyPMolB3-3_sPY1aT0IdPkVHRgxoj9",
+                        "mimeType": "application/pdf",
+                        "size": "874913"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "18PK_0IaikWxeTqqKvaY9r3uxyUZBYGSv",
+                    "children": [
+                      {
+                        "name": "Semana_15._Cómo_pueden_ser_negativas_las_tasas_de_interés.pdf",
+                        "type": "file",
+                        "id": "1Kr3C1CDSdxplkz7ZQgBiQwK-NMtRzXPJ",
+                        "mimeType": "application/pdf",
+                        "size": "503331"
+                      },
+                      {
+                        "name": "Semana_13._Donde_Brilla_el_sol.pdf",
+                        "type": "file",
+                        "id": "1GoVJsELmWtG478FId_PVaEMLvL_edQ01",
+                        "mimeType": "application/pdf",
+                        "size": "700836"
+                      },
+                      {
+                        "name": "Semana_11._Importa_el_déficil_en_cuenta_corriente.pdf",
+                        "type": "file",
+                        "id": "1BJZrDC2A6zeIAN4eGVo2PoipVkcKN1df",
+                        "mimeType": "application/pdf",
+                        "size": "139729"
+                      },
+                      {
+                        "name": "Sem_10._Rebelde_Con_Causa.pdf",
+                        "type": "file",
+                        "id": "1dU9RGw3UycQEZ3eeVW8Vt3rxvlJ0iv6h",
+                        "mimeType": "application/pdf",
+                        "size": "190402"
+                      },
+                      {
+                        "name": "Sem_8._Utilizar_la_politica_fizcal_para_estimular_el_crecimiento.pdf",
+                        "type": "file",
+                        "id": "1HJd7ble5-TC4x686zMh2objlJ9H9ygW8",
+                        "mimeType": "application/pdf",
+                        "size": "170020"
+                      },
+                      {
+                        "name": "Sem_5._Un_nuevo_contrato_social.pdf",
+                        "type": "file",
+                        "id": "1pApwkxyZe4RNisNlIlmhYfotUhkiHQie",
+                        "mimeType": "application/pdf",
+                        "size": "466825"
+                      },
+                      {
+                        "name": "Sem_4._El_Neoliberalismo_-un_espejismo.pdf",
+                        "type": "file",
+                        "id": "13-aguJCsqBTxsdPFpQqb4_imKyvhcGPF",
+                        "mimeType": "application/pdf",
+                        "size": "375590"
+                      },
+                      {
+                        "name": "Sem_3._Cambios_en_las_tendencias.pdf",
+                        "type": "file",
+                        "id": "1hbr8wHvHfZ4Wv6ol5B3mfAmYAZgcHBoH",
+                        "mimeType": "application/pdf",
+                        "size": "446988"
+                      },
+                      {
+                        "name": "Sem_2._Recuperar_la_ética_en_la_economía.pdf",
+                        "type": "file",
+                        "id": "1zuLpNH_dftjBZxJ_fUxgt92KTfEnvs6a",
+                        "mimeType": "application/pdf",
+                        "size": "632032"
+                      },
+                      {
+                        "name": "Sem_1._La_Mano_Invisible_EL_PAÍS.pdf",
+                        "type": "file",
+                        "id": "1aJ266WtKsTk3PvrpWL1SKGtcSq1orHFz",
+                        "mimeType": "application/pdf",
+                        "size": "208838"
+                      },
+                      {
+                        "name": "Sem_1._Dilema_del_Prisionero.pdf",
+                        "type": "file",
+                        "id": "1flM3ffyC-90cFIkmWY7bvTpQJQ-hqC7D",
+                        "mimeType": "application/pdf",
+                        "size": "146557"
+                      },
+                      {
+                        "name": "Prosperidad_Falaz.docx",
+                        "type": "file",
+                        "id": "1-9X2ppoaCebpLTqXji-H9oCtR8k8JEIA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "27058"
+                      },
+                      {
+                        "name": "Piketty,Lagarde_y_Camdessus.docx",
+                        "type": "file",
+                        "id": "1UnSUHszhDLlRrh1qcfdZpgYcva0TEPHY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "49403"
+                      },
+                      {
+                        "name": "Falacias_de_la_Derecha_Extrema.docx",
+                        "type": "file",
+                        "id": "1mjuYTqT-lqRvgwx1mBZ512SWO_dKsih7",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "29137"
+                      },
+                      {
+                        "name": "Evitemos_la_Prosperidad_Superficial_original.docx",
+                        "type": "file",
+                        "id": "1usxaUW4BvwLIaoB2JFhkEFoTmPc5otQI",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "22363"
+                      },
+                      {
+                        "name": "Diversificación_Productiva.docx",
+                        "type": "file",
+                        "id": "1AYP3zu1uVBLMhG_vwuhE0iXliva_-KsV",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "24161"
+                      },
+                      {
+                        "name": "Coraje,justicia,_sabiduría_y_moderación.docx",
+                        "type": "file",
+                        "id": "1M7DdjtrY1cbRtwFuWSEJZwjJxzZlzzw0",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "30109"
+                      },
+                      {
+                        "name": "Capitalismo_Nacional_y_Capitalismo_Meteco_23_sept.docx",
+                        "type": "file",
+                        "id": "1isLlDyPfnnqfQlVQOrM4JA5eglOZlede",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "21587"
+                      }
+                    ],
+                    "total_files": 18
+                  }
+                ],
+                "total_files": 31
+              },
+              {
+                "name": "Prof._Pereyra",
+                "type": "folder",
+                "id": "1JWzvMdHPAh-g19qPaXeqDeHx-8ft2iYM",
+                "children": [
+                  {
+                    "name": "Ejercicios_y_problemas.pdf",
+                    "type": "file",
+                    "id": "1Xajbwuo2LQYblxW_6TVZbcEVnNyYr29E",
+                    "mimeType": "application/pdf",
+                    "size": "155932"
+                  },
+                  {
+                    "name": "Las_empresas_en_mercados_competitivos.pdf",
+                    "type": "file",
+                    "id": "19oK9u0UrylWjAnfzEEXDTyWwezGYpZ65",
+                    "mimeType": "application/pdf",
+                    "size": "407705"
+                  },
+                  {
+                    "name": "013mankiw10-costos_de_producción.pdf",
+                    "type": "file",
+                    "id": "1kK1gBc_dSTLtwc5ZHEvg_PqxJhfIs8Yp",
+                    "mimeType": "application/pdf",
+                    "size": "365450"
+                  },
+                  {
+                    "name": "Bienes_públicos.pdf",
+                    "type": "file",
+                    "id": "1-gyjh6BSEVHJWg3y28Uf9MblvrBKH4hm",
+                    "mimeType": "application/pdf",
+                    "size": "145240"
+                  },
+                  {
+                    "name": "Externalidades.pdf",
+                    "type": "file",
+                    "id": "1dRbsEiosn3AcLu5SaS8VcJ9LZGBqxyB0",
+                    "mimeType": "application/pdf",
+                    "size": "2338048"
+                  },
+                  {
+                    "name": "Comercio_internacional.pdf",
+                    "type": "file",
+                    "id": "15jkmX2hdHYaJBRo7p9bHpdz5iiz14rKv",
+                    "mimeType": "application/pdf",
+                    "size": "15288823"
+                  },
+                  {
+                    "name": "Costo_de_los_impuestos.pdf",
+                    "type": "file",
+                    "id": "1ygeXP_hEqcQVHdq63uhLfpc5Cx-fgV0A",
+                    "mimeType": "application/pdf",
+                    "size": "340218"
+                  },
+                  {
+                    "name": "Solucionario_de_preguntas_del_parcial.pdf",
+                    "type": "file",
+                    "id": "1mX1YjwdXL6zreAJfNc948K_wx70epTAp",
+                    "mimeType": "application/pdf",
+                    "size": "6833537"
+                  },
+                  {
+                    "name": "Práctica_Dirigida_Intro_Microeconomía_controles_de_precios.pdf",
+                    "type": "file",
+                    "id": "1pYvspTWhZ4CqmVXpv5qCEuPiKU-YhYOy",
+                    "mimeType": "application/pdf",
+                    "size": "2398379"
+                  },
+                  {
+                    "name": "oferta_demanda_y_políticas_del_gobierno_Mankiw_6.pdf",
+                    "type": "file",
+                    "id": "1oSVsrYGPT7i9EDkDlV3YUQzpYjyZgrlh",
+                    "mimeType": "application/pdf",
+                    "size": "404308"
+                  },
+                  {
+                    "name": "La_elasticidad_y_sus_aplicaciones_Mankiw_5.pdf",
+                    "type": "file",
+                    "id": "1xuzQnlbPHgoVOLdeDYNnYS5fH0VcoFwy",
+                    "mimeType": "application/pdf",
+                    "size": "234850"
+                  },
+                  {
+                    "name": "Las_fuerzas_del_mercado_Mankiw_4.pdf",
+                    "type": "file",
+                    "id": "1SNQ-v-bJ7PfQyB_sXZh1FnaXwzoEoMdn",
+                    "mimeType": "application/pdf",
+                    "size": "455571"
+                  },
+                  {
+                    "name": "Interdependencia_y_ganancias_del_comercio_Mankiw_3.pdf",
+                    "type": "file",
+                    "id": "1nQ4LLAIF8l8sjH7vnAQT-F_ZQC_RPt4l",
+                    "mimeType": "application/pdf",
+                    "size": "389542"
+                  },
+                  {
+                    "name": "Chapter_1_Ten_Principles_of_Economics.pdf",
+                    "type": "file",
+                    "id": "1wLMQ-bjFUGBmPLMEm000MHabXd5h-kLp",
+                    "mimeType": "application/pdf",
+                    "size": "2132687"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "Prof._Cuentas",
+                "type": "folder",
+                "id": "1XYZAARZ5Y4c-g6blufImWvWmPc-kfwvW",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1eiDEG_s0v4agUo6MH7E8V5mBRlnoB6BU",
+                    "children": [
+                      {
+                        "name": "1_conceps_C._FACTIBLE_y_PREF_Axs_y_Propieds..ppt.pdf",
+                        "type": "file",
+                        "id": "1ALqoRG8jvei6Rfqm68fsSI8xE5EmLqHc",
+                        "mimeType": "application/pdf",
+                        "size": "2002786"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Clase_08",
+                    "type": "folder",
+                    "id": "19Pc9T27PdxuBkrmpln5UT_nbjn7py1Ph",
+                    "children": [
+                      {
+                        "name": "Concepts_C._FACT_y_PREF_Axs_y_Props..ppsx",
+                        "type": "file",
+                        "id": "1MKNQWSRIy-pXwwLYJDMRPj6CBvc_kaR6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "365334"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Clase_07",
+                    "type": "folder",
+                    "id": "11ROdWNSNoU1XMzzzKnfBVdFwyPoTE5G8",
+                    "children": [
+                      {
+                        "name": "EXCEDENTES_Y_EF_SOCIAL-1.pdf",
+                        "type": "file",
+                        "id": "1kL_fK40Nk3Wxq9OdHvm1KSRnzpqof2BF",
+                        "mimeType": "application/pdf",
+                        "size": "741681"
+                      },
+                      {
+                        "name": "Elasticidad_D_-Análisis_Diagramático.pdf",
+                        "type": "file",
+                        "id": "1XYoeL0Eb8fgfoj8VpevTzroCa-F7pQEG",
+                        "mimeType": "application/pdf",
+                        "size": "628192"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Clase_05",
+                    "type": "folder",
+                    "id": "1W4cvSLUYP0f5ykiJRTG2Lo--QGLmlXUl",
+                    "children": [
+                      {
+                        "name": "04._La_elasticidad.ppsx",
+                        "type": "file",
+                        "id": "1bbsDymfjAMURp6phdGu2LnFEJ1b3o4Yu",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "2100072"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Clase_06",
+                    "type": "folder",
+                    "id": "1cqudaDSMRrKlkIY4lOKKwsEGmcjJFjMP",
+                    "children": [
+                      {
+                        "name": "Elasticidad_D_-Análisis_Diagramático.pdf",
+                        "type": "file",
+                        "id": "17qKeXiNlqs9_HvQJ-Q6xtjCiWyw6mX4_",
+                        "mimeType": "application/pdf",
+                        "size": "628192"
+                      },
+                      {
+                        "name": "Algunos_datos_de_la_elasticidad_precio.pptx",
+                        "type": "file",
+                        "id": "1kd7PV82MqeohdFRWKDeMbo32U2DPD5Tj",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "88621"
+                      },
+                      {
+                        "name": "Excedentes_y_eficiencia_social.ppsx",
+                        "type": "file",
+                        "id": "1GKSe9WUKNaLz73AjUAxb51TD3DsqKiD6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "125084"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Clase_04",
+                    "type": "folder",
+                    "id": "1FTPdURxG_T3CpIKaDC81X13Va7oogrRu",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Clase_03",
+                    "type": "folder",
+                    "id": "1cXXTF1Ih8uXnRdH_z3W1LJ8Nfzt8PpHf",
+                    "children": [
+                      {
+                        "name": "Principios_de_la_Economía_de_Mercado_(1).pdf",
+                        "type": "file",
+                        "id": "1xERWYEYkLrYNTphMA2pdj1f93whva0jz",
+                        "mimeType": "application/pdf",
+                        "size": "896277"
+                      },
+                      {
+                        "name": "03._Modelo_de_mercado_libre.ppsx",
+                        "type": "file",
+                        "id": "1OskSRPOHlkG_C4Uj0JSRrNj-o172INJ2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "2809609"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Clase_02",
+                    "type": "folder",
+                    "id": "1KvTMYgwEENKZ91AEmEdB5_sPHuyxYgUD",
+                    "children": [
+                      {
+                        "name": "03.2.Teoría_y_Modelos[Vers_Act].pdf",
+                        "type": "file",
+                        "id": "1xyQwv3QIFeckX1VskPHLmg_gharHby_u",
+                        "mimeType": "application/pdf",
+                        "size": "833032"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Clase_01",
+                    "type": "folder",
+                    "id": "1en_ujdXtvl8RrT5_EkmzaLd1041VH5Ol",
+                    "children": [
+                      {
+                        "name": "Presentación_Encuesta_1ª.pdf",
+                        "type": "file",
+                        "id": "1Bmwj22NeiaYZjUGYyzT6qpMbxVHXAYWH",
+                        "mimeType": "application/pdf",
+                        "size": "1400144"
+                      },
+                      {
+                        "name": "02_COMO_EMERGIÓ_EL_CAPITALISMO.ppsx",
+                        "type": "file",
+                        "id": "14e4jH-04s0econGHYhidonQKFNJPrke9",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "544242"
+                      },
+                      {
+                        "name": "01._Introduccion.ppsx",
+                        "type": "file",
+                        "id": "1Yws3I0qyVlr7JJ5wQNcvEXiDezOx4tOs",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                        "size": "4330256"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Clase_0",
+                    "type": "folder",
+                    "id": "1uGZHx9_GDk0OlLquSN9LdXeUWGZOaNFJ",
+                    "children": [
+                      {
+                        "name": "En_4_años_se_alcanzará.docx",
+                        "type": "file",
+                        "id": "19xwmll33wMHf7jWoMzgxdWiXiH0fF_Yg",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "16413"
+                      },
+                      {
+                        "name": "Apuro_por_reactivar.docx",
+                        "type": "file",
+                        "id": "1Nnx1-wsMthHFcDrfVUHQC9weKN-iIfnq",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "13939"
+                      },
+                      {
+                        "name": "Excedente_en_la_Economía.docx",
+                        "type": "file",
+                        "id": "10aB80Ocf3H73CiZbCkpq43lsvkk3yHfM",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "117258"
+                      },
+                      {
+                        "name": "Agricultura_y_excedente.docx",
+                        "type": "file",
+                        "id": "12vmBhmJj2SOUkbYAS76z5VokwS4Q4fn8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "193684"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Ejercicios",
+                    "type": "folder",
+                    "id": "1o5bFVtk0lE_0XnyHHansaOiA7mMfprUU",
+                    "children": [
+                      {
+                        "name": "Tareas_de_Microeconomía.docx",
+                        "type": "file",
+                        "id": "1dTNxYgSZKoR_KH8t7FirBc9yam7j0hGe",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "41363"
+                      },
+                      {
+                        "name": "Actividad_1-_competencia_perfecta.docx",
+                        "type": "file",
+                        "id": "1s9VowPh4PSXoJwfZLBuTScsg944iIeAN",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "141425"
+                      },
+                      {
+                        "name": "Solucionario_de_El_Modelo_Competitivo.pdf",
+                        "type": "file",
+                        "id": "15pkiJgVnxEzAchdlzte5vk_ZLK4333ns",
+                        "mimeType": "application/pdf",
+                        "size": "199394"
+                      },
+                      {
+                        "name": "Impuestos,_subsidios_y_excedentes.pdf",
+                        "type": "file",
+                        "id": "1GbG1EhMUdlpjJ7Cs6RLrX0Ezlafe3EvI",
+                        "mimeType": "application/pdf",
+                        "size": "109758"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Competencia_perfecta_.pdf",
+                    "type": "file",
+                    "id": "1iWAbboe14iflSN1QO50SkBWkfMDcbF-j",
+                    "mimeType": "application/pdf",
+                    "size": "1402801"
+                  },
+                  {
+                    "name": "Estructuras_del_mercado.pdf",
+                    "type": "file",
+                    "id": "1kCHRoy8WH_kSlwMWiKAVo_ui_ahzlI_T",
+                    "mimeType": "application/pdf",
+                    "size": "694523"
+                  },
+                  {
+                    "name": "Monopolio_regulado.pdf",
+                    "type": "file",
+                    "id": "1JZrrhH5q8km251gwHVx8qt66mHJ4iinh",
+                    "mimeType": "application/pdf",
+                    "size": "165750"
+                  },
+                  {
+                    "name": "Microeconomia_l.docx",
+                    "type": "file",
+                    "id": "11Qw4-I8DcURsBq0v_mAzdzDxuvOEIXbH",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "977542"
+                  },
+                  {
+                    "name": "Teoría_de_la_Oferta.ppsx",
+                    "type": "file",
+                    "id": "1Us8-TIQ83hXRngI7xqJJ43ANJXPoNa2F",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "872717"
+                  },
+                  {
+                    "name": "Producción,_Empleo_y_Distribución_en_la_EKC.ppsx",
+                    "type": "file",
+                    "id": "1k7tF2Ed6b7fpiyT1gJ_9ap6Oml1upLrc",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "127453"
+                  },
+                  {
+                    "name": "Producción_y_costos.ppsx",
+                    "type": "file",
+                    "id": "1QtMvq2dfwlks_gul6NfNY0QcAN2PJqW4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "337302"
+                  },
+                  {
+                    "name": "Economía_de_la_conducta.ppsx",
+                    "type": "file",
+                    "id": "1EQcd8BwGdPNzPGBd20WKSStwmfCkDXNz",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "51354"
+                  },
+                  {
+                    "name": "CEPLAN-FVillaran.pdf",
+                    "type": "file",
+                    "id": "1uzbcEHjcU1fLFltvXEa9JPe5HWUgbtJC",
+                    "mimeType": "application/pdf",
+                    "size": "627238"
+                  },
+                  {
+                    "name": "Demanda_individual.ppsx",
+                    "type": "file",
+                    "id": "1pJoK389YEhkiSXDBO5tl2OEpaCmSl9tM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "360287"
+                  },
+                  {
+                    "name": "Bienestar_y_eficiencia_social.ppsx",
+                    "type": "file",
+                    "id": "1vrg-8xoFcicCdWR8OuFBEOadw1rm3paf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "181886"
+                  },
+                  {
+                    "name": "Redistribución_del_ingreso.ppsx",
+                    "type": "file",
+                    "id": "1E1xzdHLxc-jfWVb41ZGKdIPAy4hs7W1m",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                    "size": "53468"
+                  },
+                  {
+                    "name": "Costes_sociales_de_la_tributacion_.pdf",
+                    "type": "file",
+                    "id": "13Cg3_3XO2V7zO6zw_-PbgYeujoZH3IZp",
+                    "mimeType": "application/pdf",
+                    "size": "509468"
+                  }
+                ],
+                "total_files": 35
+              }
+            ],
+            "total_files": 80
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "14grCXKG2xElYg2LaUqoW-G1UrzJqbDaq",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1DCpvtYcvPxccj0IW6pJH_M7BRhsI4-FY",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "1sHtNs6rVcNtOLasUnuY8i40eXToq4lGr",
+                    "children": [
+                      {
+                        "name": "EXF-EG2_2022-1.pdf",
+                        "type": "file",
+                        "id": "1_jUGsRTM20k5lwHT2-xhPZhyT-nFhiJT",
+                        "mimeType": "application/pdf",
+                        "size": "189022"
+                      },
+                      {
+                        "name": "EXFINAL-ECO_GI-2020-1_(1).docx",
+                        "type": "file",
+                        "id": "1XiSZA2ExOv6HRZ_IKakdVW2hfOYu9dTA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "42724"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1JmRQKtNThGFgcUX9peWipVpzt6og9rWH",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "1bVmaWSiDF-2CyP8q7R-xZCoDfxgLkvGL",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_ECO_22-1.pdf",
+                        "type": "file",
+                        "id": "1X5nBPn00ZAYRGaIJOSPBnhzy7zCuodIV",
+                        "mimeType": "application/pdf",
+                        "size": "480581"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Lopez_Chau",
+                    "type": "folder",
+                    "id": "1NcbnP_6b74VhbKrX5IvgqElSFxvoEGAH",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_ECONOMIA_GENERAL1_LOPEZCHAU.pdf",
+                        "type": "file",
+                        "id": "10MVZMvKjU6Be05lzjg9aAl9YErK_g0SF",
+                        "mimeType": "application/pdf",
+                        "size": "1374106"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1R7wb5Y19l-Iv8w-l_UrducWiuh1fte79",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "17kCMxz0K_SE05hoYHnePvJEN9gQQCa9G",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_ECONOMIA_GENERAL1_CUENTAS.pdf",
+                        "type": "file",
+                        "id": "12HzhgnltRLqteLY1zqhLselp2ACYzJ7V",
+                        "mimeType": "application/pdf",
+                        "size": "711753"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "ES_Economía_General_2019-2",
+                    "type": "file",
+                    "id": "1xwW2JOoFT-sGUGBpBrv1s8p3HzI4WK0Q",
+                    "mimeType": "image/jpeg",
+                    "size": "76800"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1oZgaaSo4DdLU4uOO_5JvOV7UPsCKSiPt",
+            "children": [
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1KmAVLB1e6hjyoSD_rkWHnL4luyXBKIz9",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "1NAtqM9FqwIUHnJ43H6KHthxh5aGRnVq9",
+                    "children": [
+                      {
+                        "name": "BEG_01-K_3º_PRC_22-1.pdf",
+                        "type": "file",
+                        "id": "1BwkwE4Q1ScvAe71-n1s_DSD6OSf9ckiz",
+                        "mimeType": "application/pdf",
+                        "size": "162400"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1hcsj0rS6hLONRmgg2sBksOWqPCX9qDJM",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "11cJDV4ktAYtepEKEhgf18tkhUiGSSZ7E",
+                    "children": [
+                      {
+                        "name": "2ª_PRÁCTICA_22-1.pdf",
+                        "type": "file",
+                        "id": "1O7FhghU5Y_kVWjITIOwwKchAUl40lwpC",
+                        "mimeType": "application/pdf",
+                        "size": "269596"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1K2jS3TdhQWfXnUt-IrGRDG-GZjV6uteQ",
+                "children": [
+                  {
+                    "name": "Prof._Lopez_Chau",
+                    "type": "folder",
+                    "id": "1JbK4n1PkQhLS_IWO6ygIXwFL9iLOTiSo",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_ECONOMIA_GENERAL1_LOPEZCHAU.pdf",
+                        "type": "file",
+                        "id": "1-YcmNSk94PZjg1cGT_vy_5LbrMYUo7vL",
+                        "mimeType": "application/pdf",
+                        "size": "1514188"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "1EIY9Q2ULF05ZVzSED7X8DvTv1hGNk7By",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_ECONOMIA_GENERAL1_CUENTAS.pdf",
+                        "type": "file",
+                        "id": "1fkwvAQPCoDzLKyXXm4zrcZkVuJfEyQ-Q",
+                        "mimeType": "application/pdf",
+                        "size": "3927286"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1T0EcL0F-yFamKeMxaHfhZIK7yQG8ZkW_",
+                "children": [
+                  {
+                    "name": "Prof._Cuentas",
+                    "type": "folder",
+                    "id": "1_4tmuvkl3viWUlSjdWVPixh5R7cZFqQB",
+                    "children": [
+                      {
+                        "name": "BEG01-K_2022-1_PC_N°1.pdf",
+                        "type": "file",
+                        "id": "1BL10r0BS8cO9dm0xBij2qapfrns3Rf5Y",
+                        "mimeType": "application/pdf",
+                        "size": "304174"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Lopez_Chau",
+                    "type": "folder",
+                    "id": "1UvC_crp2JZ9VxZNUlkj2aciHOqE9-kcU",
+                    "children": [
+                      {
+                        "name": "1ERAS_PCS_ECO1_LOPEZCHAU.pdf",
+                        "type": "file",
+                        "id": "1wqcy3B-hZbh6ThtzWMeZWnMjvlrMqrfF",
+                        "mimeType": "application/pdf",
+                        "size": "41426"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1P99ighOYQ-LCsv1ulVTdxR2zkHqHgTNp",
+            "children": [
+              {
+                "name": "principios_de_economía.pdf",
+                "type": "file",
+                "id": "1RK3GQDhiQblXvQqFXMKBZExNjPtjpYi4",
+                "mimeType": "application/pdf",
+                "size": "15596137"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 105
+      }
+    ],
+    "total_files": 114
+  }
+}

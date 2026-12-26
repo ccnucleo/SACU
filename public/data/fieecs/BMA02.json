@@ -1,0 +1,1458 @@
+{
+  "course_id": "BMA02",
+  "course_name": "Cálculo_Integral",
+  "id": "1V49yDFP4DvTrVwSw1o5jZ23sUNTILu3i",
+  "scanned_at": "2026-12-26T08:15:14.524Z",
+  "tree": {
+    "name": "Cálculo_Integral",
+    "type": "folder",
+    "id": "1V49yDFP4DvTrVwSw1o5jZ23sUNTILu3i",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1DyP05TxCNj6sAg6mEscZScMXkxkSceYV",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "18yqgmD_VwD30b1zwOhdQwWhI2cnPeQnK",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1PKPxV3cUSF3k03V5DFH51querfXLlfut",
+                "children": [
+                  {
+                    "name": "EX._SUSTITUTORIO.pdf",
+                    "type": "file",
+                    "id": "1y2Ab0FiOBaiwLz5_q0iCg7B1LiYZ0oYJ",
+                    "mimeType": "application/pdf",
+                    "size": "130054"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1LI3bdcjYqQyDdZUzwuDs5qg--ZGMFKzi",
+                "children": [
+                  {
+                    "name": "EXAMEN_SUSTITUTORIO_CÁLCULO_INTEGRAL_2021-1.pdf",
+                    "type": "file",
+                    "id": "17rgKJeim6zjY7V-dK233W87ENDv83FuH",
+                    "mimeType": "application/pdf",
+                    "size": "148696"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Sustitutorio_19-2.jpeg",
+                "type": "file",
+                "id": "1uCciGKJ1V1RyXavkV97Tt2rifGAtN6JB",
+                "mimeType": "image/jpeg",
+                "size": "133971"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "SILABO_CAL.INTEG.pdf",
+            "type": "file",
+            "id": "1QMh_alJW-Shf5WGzFs_6wo4hiIJaZmAD",
+            "mimeType": "application/pdf",
+            "size": "931546"
+          },
+          {
+            "name": "PRAC.DIRIGIDAS",
+            "type": "folder",
+            "id": "1PDbJ16sAnOsFMezrVAIyYStv1YCnYnbr",
+            "children": [
+              {
+                "name": "1ra_Dirigida(B)",
+                "type": "file",
+                "id": "1PYVwaAYunN8OugQUiZOXAnxIs9diwjeV",
+                "mimeType": "application/pdf",
+                "size": "1247769"
+              },
+              {
+                "name": "1ra_Dirigida",
+                "type": "file",
+                "id": "1PEB0x3FhFL4ouzJFPocTpethaXaRTP9D",
+                "mimeType": "application/pdf",
+                "size": "531160"
+              },
+              {
+                "name": "2da_Dirigida",
+                "type": "file",
+                "id": "1PeD3mkQIexSoPaO2aSQgIXG9UOTnQay3",
+                "mimeType": "application/pdf",
+                "size": "568159"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1G_886yIAvh3bLGnePQY_vjK3n2QULtQo",
+            "children": [
+              {
+                "name": "final_integral-22-1_(1).pdf",
+                "type": "file",
+                "id": "1JQta5hVUtpPduMFQa06HXKbzqXEoZQiw",
+                "mimeType": "application/pdf",
+                "size": "109591"
+              },
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1HaInDe859wb9uVRh60-tToijEce2AaU9",
+                "children": [
+                  {
+                    "name": "EX._FINAL.pdf",
+                    "type": "file",
+                    "id": "1Z_tEJH1dwT3G51XmGNecKDkhQ2BP1fic",
+                    "mimeType": "application/pdf",
+                    "size": "147672"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1udiGPu7Al9ZslYzmPUdMxL3DphquqQTb",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL_DE_CALCULO_INTEGRAL_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "11GhMXzxQoin9vnruZgnRGieKMwr6dBPm",
+                    "mimeType": "application/pdf",
+                    "size": "150145"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_19-2.jpeg",
+                "type": "file",
+                "id": "1Ez21soXDYHSsPND_D7J-rdxcE6PCbBOl",
+                "mimeType": "image/jpeg",
+                "size": "207272"
+              },
+              {
+                "name": "Final_20-1",
+                "type": "file",
+                "id": "1UwfwXYyXeYJRDLzJjP4n_UyxHmljbjDZ",
+                "mimeType": "application/pdf",
+                "size": "331253"
+              },
+              {
+                "name": "Final_18-2.jpg",
+                "type": "file",
+                "id": "1R8_XXRe7w7J1n90vVmAiB-6ishV2ZTGi",
+                "mimeType": "image/jpeg",
+                "size": "1150992"
+              },
+              {
+                "name": "Final_17-2.jpg",
+                "type": "file",
+                "id": "1wyBL3DkcwCEZK2vIo8SpCxyYQQLMz_NL",
+                "mimeType": "image/jpeg",
+                "size": "1038669"
+              },
+              {
+                "name": "Final_14-2.jpg",
+                "type": "file",
+                "id": "1e5mah43dszg8eEQaN8bb4v4s_YTwV8QY",
+                "mimeType": "image/jpeg",
+                "size": "952833"
+              },
+              {
+                "name": "Final_13-2.jpg",
+                "type": "file",
+                "id": "1O0s4SFXTbBKqptAvVJZi7SI-AMe9Nt23",
+                "mimeType": "image/jpeg",
+                "size": "1054200"
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1GV4tFD6bx9C3T4lyY8DPsh_0lBJ29zet",
+            "children": [
+              {
+                "name": "parcial_integral-22-1_(1).pdf",
+                "type": "file",
+                "id": "1UOlZG5eCYykydgaoOdF3STaxLnX71CIw",
+                "mimeType": "application/pdf",
+                "size": "106809"
+              },
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1RTighpBc4P_PVLWsQlVOXyBCXzdXJ7dd",
+                "children": [
+                  {
+                    "name": "EX._PARCIAL.pdf",
+                    "type": "file",
+                    "id": "1jJs-d8SRmi3mdTsA3_eGhH-K1JOWPo_M",
+                    "mimeType": "application/pdf",
+                    "size": "170011"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "11vdXwRdW8oSylMkkanq_aTIxKmxogD6k",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_DE_CALCULO_INTEGRAL_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "1saCXCgkg5g45086SM1ddhpBEW76nsHEQ",
+                    "mimeType": "application/pdf",
+                    "size": "151122"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Parcial_20-1",
+                "type": "file",
+                "id": "12cM4WqSJgSuV8-aX8EyJWCguCp2LQ5Ot",
+                "mimeType": "application/pdf",
+                "size": "170827"
+              },
+              {
+                "name": "Parcial_19-2.jpeg",
+                "type": "file",
+                "id": "1WAR7PfMBasaWj4h3aNOo-nQcqiykk22M",
+                "mimeType": "image/jpeg",
+                "size": "110859"
+              },
+              {
+                "name": "Parcial_18-2",
+                "type": "file",
+                "id": "1PBHhOMdYHOumXHuv19hWKGJMMzzVDdmI",
+                "mimeType": "image/jpeg",
+                "size": "212911"
+              },
+              {
+                "name": "Parcial_17-2.jpg",
+                "type": "file",
+                "id": "1DZslDj3nOucPxAKJTajcbSfr2P8mo7XQ",
+                "mimeType": "image/jpeg",
+                "size": "983963"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1GKFMfH7z0owqGEQnnxpSV1W7SU7Hbfqk",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1JB9fq7MY3p99fSyih6z9-tYeiuwTDJ64",
+                "children": [
+                  {
+                    "name": "2pc_integral-22-1_(1).pdf",
+                    "type": "file",
+                    "id": "1LLi9zSttMbTm7m9F7B2B2TKMSIx1QNCl",
+                    "mimeType": "application/pdf",
+                    "size": "90551"
+                  },
+                  {
+                    "name": "PRIMERA_PRÁCTICA_DE_CÁLCULO_INTEGRAL_(1).pdf",
+                    "type": "file",
+                    "id": "1rOKmhk3XtXdFE7dcx_mFJrJCgVF02XL0",
+                    "mimeType": "application/pdf",
+                    "size": "113917"
+                  },
+                  {
+                    "name": "TERCERA_PRÁCTICA_CALIFICADA_CÁLCULO_INTEGRAL_(1).pdf",
+                    "type": "file",
+                    "id": "1Ze4IOmVinBN8ScxSHMu3BaqHb4o3O8J_",
+                    "mimeType": "application/pdf",
+                    "size": "131910"
+                  },
+                  {
+                    "name": "4pc_integral-22-1_(1).pdf",
+                    "type": "file",
+                    "id": "15MKC1lpafNhJcJM15Z2XWA7MCVYVK66-",
+                    "mimeType": "application/pdf",
+                    "size": "98062"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "178APfw9G8mNFqh1i-g9ehrimLTGpLacC",
+                "children": [
+                  {
+                    "name": "5taPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1Tht-i66ezO7r2ctjPyE4dzdGl4WnmcqZ",
+                    "mimeType": "application/pdf",
+                    "size": "141759"
+                  },
+                  {
+                    "name": "4taPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1g2LurWcdyrI_Y7NRFjAE0_jyTVewk8m7",
+                    "mimeType": "application/pdf",
+                    "size": "156709"
+                  },
+                  {
+                    "name": "3raPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1ugEstQ7CBZAgaTGPmlYyvKBc5GHD2Bt5",
+                    "mimeType": "application/pdf",
+                    "size": "126336"
+                  },
+                  {
+                    "name": "2daPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1AEpkMXyZaXCSI_UyspI2_beZWVsE2z5I",
+                    "mimeType": "application/pdf",
+                    "size": "129500"
+                  },
+                  {
+                    "name": "1raPC_21-2.pdf",
+                    "type": "file",
+                    "id": "15nI4GZiab1mJ1TABgX0AsaZZvLgXXyZY",
+                    "mimeType": "application/pdf",
+                    "size": "170825"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1iN-q1qIrHUZV9hh7WwDaPaCNmuVQoxFt",
+                "children": [
+                  {
+                    "name": "QUINTA_PRACTICA_CALIFICADA_CALCULO_INTEGRAL_2021-1.pdf",
+                    "type": "file",
+                    "id": "159DYIhRh1m1dgSS6pUB8LNeWm5XN61O5",
+                    "mimeType": "application/pdf",
+                    "size": "143810"
+                  },
+                  {
+                    "name": "CUARTA_PRÁCTICA_CÁLCULO_INTEGRAL_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "1XGNpV9mSkAs_fxXX_eTYAOkxt47tIAaF",
+                    "mimeType": "application/pdf",
+                    "size": "159078"
+                  },
+                  {
+                    "name": "TERCERA_PRACTICA_CALIFICADA_CALC._INTEGRAL._(1).pdf",
+                    "type": "file",
+                    "id": "1wKkrujIwFRE7K0ltJ6NPratE3M_BQGC3",
+                    "mimeType": "application/pdf",
+                    "size": "137324"
+                  },
+                  {
+                    "name": "SEGUNDA_PRÁCTICA_CALIFICADA_CÁCULO_INTEGRAL_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "1A-surQhmpdn8Dv_nmXpXnvh9K8kHooej",
+                    "mimeType": "application/pdf",
+                    "size": "179278"
+                  },
+                  {
+                    "name": "Primera_Practica_de_Cálculo_Integral.pdf",
+                    "type": "file",
+                    "id": "1emQj84oEor0c7pBFD3ROEgRZQM7Pm0IE",
+                    "mimeType": "application/pdf",
+                    "size": "174150"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "4ta_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1NbxxDO6_t1Wu0PZ2ftv19EOgD9QZxw3h",
+                "mimeType": "image/jpeg",
+                "size": "174598"
+              },
+              {
+                "name": "3ra_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1rzoovkOwi2tHJqVXR8Gv6H5QTUfDIKnZ",
+                "mimeType": "image/jpeg",
+                "size": "117614"
+              },
+              {
+                "name": "3ra_PC_20-1",
+                "type": "file",
+                "id": "1WWw8dLYZKvCPUk3ZhRSuYW10DbYgQxv-",
+                "mimeType": "application/pdf",
+                "size": "165549"
+              },
+              {
+                "name": "2da_PC_20-1",
+                "type": "file",
+                "id": "18dpzVyFY8E_gwyQy5FMZOcf8k-roxOf4",
+                "mimeType": "application/pdf",
+                "size": "167059"
+              },
+              {
+                "name": "5ta_PC_20-1",
+                "type": "file",
+                "id": "1G1GLHCsycN7ciu2SqHPq7bjmcOWQBlug",
+                "mimeType": "application/pdf",
+                "size": "167965"
+              },
+              {
+                "name": "4ta_PC_20-1",
+                "type": "file",
+                "id": "1YUXcgTMVkaM7_KxGfVwL33hTlDICfGK8",
+                "mimeType": "application/pdf",
+                "size": "171071"
+              },
+              {
+                "name": "1ra_PC_20-1",
+                "type": "file",
+                "id": "17RPTmA_5mxTht3zXlSOjpg4RQHoJDcyA",
+                "mimeType": "application/pdf",
+                "size": "160273"
+              },
+              {
+                "name": "3ra_PC_18-1.jpeg",
+                "type": "file",
+                "id": "1cZTAvPMoHyQ5Vp14a3Hu9pFQiRr-WbzZ",
+                "mimeType": "image/jpeg",
+                "size": "51772"
+              },
+              {
+                "name": "2da_PC_18-2.jpeg",
+                "type": "file",
+                "id": "1LKd2Wmlfj3p9t3xKKzSXIwFqlFKs7UEv",
+                "mimeType": "image/jpeg",
+                "size": "73273"
+              },
+              {
+                "name": "1ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1qgW9zRS0PtW1UxZpvcS7KjbdG9JfS3nY",
+                "mimeType": "image/jpeg",
+                "size": "121756"
+              },
+              {
+                "name": "2da_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1gjcABEeXVF0aPeBhGu4YIw2-DAtb8czg",
+                "mimeType": "image/jpeg",
+                "size": "120474"
+              },
+              {
+                "name": "1ra_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1hmrjR_frEOOZBQwhTUdGIznF_hTan-Ej",
+                "mimeType": "image/jpeg",
+                "size": "119958"
+              },
+              {
+                "name": "3era_PC_18-2.jpg",
+                "type": "file",
+                "id": "1PYgYlp8viW8D_k8QG3EPRbD3yTETi9H8",
+                "mimeType": "image/jpeg",
+                "size": "212381"
+              },
+              {
+                "name": "2da_PC_16-2.jpg",
+                "type": "file",
+                "id": "1S594XlwHoiSukvX1FgdeKCLn9xcyM8qj",
+                "mimeType": "image/jpeg",
+                "size": "940346"
+              },
+              {
+                "name": "3ra_PC_17-2.jpg",
+                "type": "file",
+                "id": "1exciLNsmONT1oc1vIStaiRDTwrpkopgC",
+                "mimeType": "image/jpeg",
+                "size": "941832"
+              },
+              {
+                "name": "4ta_PC_16-2.jpg",
+                "type": "file",
+                "id": "1vHYcnltaPRbjtu_8ODHBinbmqCiLB_o6",
+                "mimeType": "image/jpeg",
+                "size": "1082814"
+              }
+            ],
+            "total_files": 30
+          }
+        ],
+        "total_files": 53
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1I00bqlOXm2sLyIHYmIQcAiLdRzpZwusL",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1N1vDwI6XEpvZoSleY6pqoQ97rY8zu7qm",
+            "children": [
+              {
+                "name": "Prof._Walter",
+                "type": "folder",
+                "id": "15euLmN4CEdlZ7zg3aN25QThFPu5z6YdO",
+                "children": [
+                  {
+                    "name": "INTEGRALES_IMPROPIAS_BF_II_(1).pdf",
+                    "type": "file",
+                    "id": "1DU9eTbYWdBYefjy9BcpMwXLWkPIVDvlE",
+                    "mimeType": "application/pdf",
+                    "size": "5700941"
+                  },
+                  {
+                    "name": "Criterios_de_convergencia.pdf",
+                    "type": "file",
+                    "id": "1RHJEnQtLnMFTnIFzj-0B4_3v0W6FNo2k",
+                    "mimeType": "application/pdf",
+                    "size": "3383884"
+                  },
+                  {
+                    "name": "I_Impropias_II_(1).pdf",
+                    "type": "file",
+                    "id": "16zY1b7BpVSIx6HiI7rrPP7N_EiNzCP9d",
+                    "mimeType": "application/pdf",
+                    "size": "237701"
+                  },
+                  {
+                    "name": "I_Impropias_I_(1).pdf",
+                    "type": "file",
+                    "id": "1ngYqsJv1jSMxALOnvgJIuEDnJdkRJRPR",
+                    "mimeType": "application/pdf",
+                    "size": "288467"
+                  },
+                  {
+                    "name": "SEMAN_01_CI_UNI_(1).pdf",
+                    "type": "file",
+                    "id": "1TAOaEUejjf0B7V6CZSY5sB3qSYt5xfeQ",
+                    "mimeType": "application/pdf",
+                    "size": "35205"
+                  },
+                  {
+                    "name": "SEMAN_02_CI_UNI_(2).pdf",
+                    "type": "file",
+                    "id": "1T_4LI03UuZusFmfpZlEFniYK0j3PNuDF",
+                    "mimeType": "application/pdf",
+                    "size": "280177"
+                  },
+                  {
+                    "name": "fracciones_parciales.pdf",
+                    "type": "file",
+                    "id": "1Rqw8vUMQG92PzkMwWt-5LqyUga5vQax-",
+                    "mimeType": "application/pdf",
+                    "size": "224525"
+                  },
+                  {
+                    "name": "FÓRMULAS_DE_RECURRENCIA_(3).pdf",
+                    "type": "file",
+                    "id": "1MpeBuSkgMIzeuK2GZSlMcveT3jqKx0T_",
+                    "mimeType": "application/pdf",
+                    "size": "126900"
+                  },
+                  {
+                    "name": "MÉTODO_DE_EULER_(2).pdf",
+                    "type": "file",
+                    "id": "1LQAGne0qE7ekrBZmD6plKZkYAM9OV3zD",
+                    "mimeType": "application/pdf",
+                    "size": "153176"
+                  },
+                  {
+                    "name": "MÉTODO_CHEBYSHEV_(1).pdf",
+                    "type": "file",
+                    "id": "11Q3TN9aVHb1U-p-ozjf_SSTjJU9dvkOn",
+                    "mimeType": "application/pdf",
+                    "size": "456680"
+                  },
+                  {
+                    "name": "Integral_definida_1.pdf",
+                    "type": "file",
+                    "id": "1hvvfeLr6YKV97Mz3Jf-oUXQUNLoP5RKN",
+                    "mimeType": "application/pdf",
+                    "size": "468837"
+                  },
+                  {
+                    "name": "Integral_definida_2.pdf",
+                    "type": "file",
+                    "id": "1Nv0mO103LRyN_eioN4nxgODMdjIoGrDh",
+                    "mimeType": "application/pdf",
+                    "size": "293676"
+                  },
+                  {
+                    "name": "Integral_definida_1_(1).pdf",
+                    "type": "file",
+                    "id": "17tawH37jfpC2TKIk8QGGqxaeKd-HHAVX",
+                    "mimeType": "application/pdf",
+                    "size": "468837"
+                  },
+                  {
+                    "name": "TEOREMA_FUNDAMENTAL_DEL_CÁLCULO.pdf",
+                    "type": "file",
+                    "id": "1c8gavAT__43KlmOY5PxSXq5ld3YBqXro",
+                    "mimeType": "application/pdf",
+                    "size": "258562"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "Prof._Chung",
+                "type": "folder",
+                "id": "1AsdgWU2IIZ2lQ3QaGzyKLnOBRjsQoDHk",
+                "children": [
+                  {
+                    "name": "EJERCICIOS_PROPUESTOS_Derivadas_e_Integrales_en_Rn_-_Cálculo_Integral.pdf",
+                    "type": "file",
+                    "id": "1NxBBchX8X8U6lE_Ey16AiJOlfgsgnO-y",
+                    "mimeType": "application/pdf",
+                    "size": "2288719"
+                  },
+                  {
+                    "name": "Primer_Conjunto_de_Problema_-_Cálculo_Integral_-_Matemática_II_-_UNIFIEECS_-_2019_-_1.pdf",
+                    "type": "file",
+                    "id": "1T7V4tC4wlDHl8UZV2xgWyKsWysjO7by3",
+                    "mimeType": "application/pdf",
+                    "size": "382293"
+                  },
+                  {
+                    "name": "Ejercicios_resueltos_de_Integrales_Impropias.pdf",
+                    "type": "file",
+                    "id": "1zH4JNyGymVhIjdOCs0qn3ctOwU4JWRcf",
+                    "mimeType": "application/pdf",
+                    "size": "151981"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_3_de_Matemática_2.pdf",
+                    "type": "file",
+                    "id": "1hR5kfGUp2KHgm1Mu4jrGg7wA_n7hTcKI",
+                    "mimeType": "application/pdf",
+                    "size": "347782"
+                  },
+                  {
+                    "name": "Impropias.pdf",
+                    "type": "file",
+                    "id": "1eh1ZsecHTZhTHYEWnxeCwPxprMOPkoKG",
+                    "mimeType": "application/pdf",
+                    "size": "153313"
+                  },
+                  {
+                    "name": "Guía_08_-_Sucesiones_y_Series_Numéricas.pdf",
+                    "type": "file",
+                    "id": "1RWpm5VqFLF8AckAW1QS_16agfbMwhEjx",
+                    "mimeType": "application/pdf",
+                    "size": "1978712"
+                  },
+                  {
+                    "name": "Funcion_Gamma_y_Beta_DEMOSTRACIONESrfespt2.pdf",
+                    "type": "file",
+                    "id": "1iq4g0bvPyeFqtdKpQup5ylVXM6Wxl5Qm",
+                    "mimeType": "application/pdf",
+                    "size": "86347"
+                  },
+                  {
+                    "name": "Convergencia_de_Sucesiones_y_Series.pdf",
+                    "type": "file",
+                    "id": "1l384c2uFgsKPOs8VNLpSi4SRIjl38apo",
+                    "mimeType": "application/pdf",
+                    "size": "250509"
+                  },
+                  {
+                    "name": "UNIDAD_II_-_EDO_-_Separables_-_Homogenas_-_FI_-_CHUNG_(1).pdf",
+                    "type": "file",
+                    "id": "1DzFdTgkAxp7jpRR5rr9BG0jsmNU3a3XR",
+                    "mimeType": "application/pdf",
+                    "size": "1506900"
+                  },
+                  {
+                    "name": "Teorema_de_la_media_o_del_valor_medio_para_integrales.pdf",
+                    "type": "file",
+                    "id": "1lH5neg4WGkZQ-mRDKb2Kf679tmmz7Dbq",
+                    "mimeType": "application/pdf",
+                    "size": "427659"
+                  },
+                  {
+                    "name": "La_integral_definida_Integral_Definida_y_sus_Aplicaciones_CHUNG.pdf",
+                    "type": "file",
+                    "id": "1hEh6g0_9XcZ6EVNzT4TX11LxthMiZYv0",
+                    "mimeType": "application/pdf",
+                    "size": "10679475"
+                  },
+                  {
+                    "name": "la-integral-definida_CHUNG.pdf",
+                    "type": "file",
+                    "id": "1U6T9wtYTX01PhGuj5isIFKMRchAlRN4B",
+                    "mimeType": "application/pdf",
+                    "size": "462584"
+                  },
+                  {
+                    "name": "La_integral_definida_Integral_Definida_y_sus_Aplicaciones_CHUNG_(1).pdf",
+                    "type": "file",
+                    "id": "1NB5NfPUV5jgd4EAsIZauta7gVQqpsKJR",
+                    "mimeType": "application/pdf",
+                    "size": "9830399"
+                  },
+                  {
+                    "name": "Integrales_Inmediatas.pdf",
+                    "type": "file",
+                    "id": "1fK65mpwuReKXjbvHqTh1flrs2HzfcaMm",
+                    "mimeType": "application/pdf",
+                    "size": "1355322"
+                  },
+                  {
+                    "name": "Integrales_por_Partes_(1).pdf",
+                    "type": "file",
+                    "id": "1b9gNxJqHw3pqe80e1qcrQzuaZq_Jn1pV",
+                    "mimeType": "application/pdf",
+                    "size": "307404"
+                  },
+                  {
+                    "name": "introduccion_Modelamiento_Matemático_CHUNG_-_Guía_03.pdf",
+                    "type": "file",
+                    "id": "1nSb7DykXOTxBgcJvRx6hMCodHYS3M2gh",
+                    "mimeType": "application/pdf",
+                    "size": "229016"
+                  },
+                  {
+                    "name": "Integracion_por_Fracciones_Parciales.pdf",
+                    "type": "file",
+                    "id": "1_ZSJ4qoki3BjawwnGkczKPUMqCa4JTng",
+                    "mimeType": "application/pdf",
+                    "size": "521634"
+                  },
+                  {
+                    "name": "Integracion_para_Funciones_Trigonométricas.pdf",
+                    "type": "file",
+                    "id": "1dSAUJBjv0jAv5XScDSWNr7pMNHoC_aK4",
+                    "mimeType": "application/pdf",
+                    "size": "743777"
+                  },
+                  {
+                    "name": "Integración_SustitucionTrigonométrica_CHUNG_2020.pdf",
+                    "type": "file",
+                    "id": "1xMAPPUal22HQ9TmsucZLl3qe1Maca2Xb",
+                    "mimeType": "application/pdf",
+                    "size": "93631"
+                  },
+                  {
+                    "name": "Integracion_para_Funciones_Irracionales.pdf",
+                    "type": "file",
+                    "id": "1teMSqHi6Q4KBWjCo4DbNi_TlrdUXjpuS",
+                    "mimeType": "application/pdf",
+                    "size": "608164"
+                  }
+                ],
+                "total_files": 20
+              },
+              {
+                "name": "Prof._Jabo",
+                "type": "folder",
+                "id": "1ULq3JKJEnZNI_s71ThC_CVAUKuGYJJ6W",
+                "children": [
+                  {
+                    "name": "Lista_de_ejercicios_3_de_Matemática_2.pdf",
+                    "type": "file",
+                    "id": "1c6Rh-TCqXqYnx08bG9zw2wjM3l5EV_B0",
+                    "mimeType": "application/pdf",
+                    "size": "347782"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_2_(Ecuaciones_diferenciales).pdf",
+                    "type": "file",
+                    "id": "1eLvB_zuLTLIDvj3WRzHAWARdy8vZdDcq",
+                    "mimeType": "application/pdf",
+                    "size": "179916"
+                  },
+                  {
+                    "name": "Ejercicios_sobre_integrales_impropias_2.pdf",
+                    "type": "file",
+                    "id": "1O9LQi7ezfUoGTTVc4W5Ca5Bi2Y_gZ7kg",
+                    "mimeType": "application/pdf",
+                    "size": "281437"
+                  },
+                  {
+                    "name": "Ejercicios_sobre_integrales_impropias_1.pdf",
+                    "type": "file",
+                    "id": "1mdDIedOHWuVVqEaLKNyZur9O7Tt_Hh5e",
+                    "mimeType": "application/pdf",
+                    "size": "32040"
+                  },
+                  {
+                    "name": "1_Material_complementario_1.pdf",
+                    "type": "file",
+                    "id": "1eNkZOn6Z5JrUq5EwG4TJsEonpKukFxXq",
+                    "mimeType": "application/pdf",
+                    "size": "276964"
+                  },
+                  {
+                    "name": "Tema7.Calculo_de_primitivas.pdf",
+                    "type": "file",
+                    "id": "1hxhjRthob0T9RMwQNkcD-cSIB5Ss5sHN",
+                    "mimeType": "application/pdf",
+                    "size": "344208"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "Prof._Rodriguez/Quijada",
+                "type": "folder",
+                "id": "1FlTdR0ZqnFuuNOWOYUAtnKI8R-o5zEaj",
+                "children": [
+                  {
+                    "name": "TAREA_DE_CALCULO_INTEGRAL.pdf",
+                    "type": "file",
+                    "id": "1-esVmjMh4eKgXYyhXIG-uHfsjK8otBAW",
+                    "mimeType": "application/pdf",
+                    "size": "411717"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 41
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1MI9OBucpbFmgmOOaXLz3C-2hSAEpEjlZ",
+            "children": [
+              {
+                "name": "kupdf.net_sucesiones-y-series-infinitas-eduardo-espinoza-ramos-freelibrosorg.pdf",
+                "type": "file",
+                "id": "1Rhwc_WHNqlcsD6njbvLiCOpPh5fh3KLT",
+                "mimeType": "application/pdf",
+                "size": "5735483"
+              },
+              {
+                "name": "leithold-el-calculo-espac3b1ol-7a-ed1.pdf",
+                "type": "file",
+                "id": "1_1Ul8QnBTPbcvl1UCDme9UjHKxOJaIX5",
+                "mimeType": "application/pdf",
+                "size": "39740569"
+              },
+              {
+                "name": "calculo_integral.pdf",
+                "type": "file",
+                "id": "1fMjPWayfnPsJ6CFfYIxvCADPRBgplnpb",
+                "mimeType": "application/pdf",
+                "size": "57811180"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "15X1vYLqxQZU5lQZ_E1lh2OMv2YUUvJC3",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1D-YKvmGWhzqQR6VEUbiS9xvWrRePanLc",
+                "children": [
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1DURwnM3ztGPAeIHIONjmBXapGGiZU12j",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_CALCULO_INTEGRAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1evZ0o14UcKCyTJBtOx2uLkHcP1J9eupY",
+                        "mimeType": "application/pdf",
+                        "size": "1028667"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1Z0EIAH0qgo6bI-nP3Z77I7Pt6CBjYu7F",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_CALCULOS_INTEGRAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1Jd0FaJYA4EY-y8mzC8TfvQLHh0nF3gvI",
+                        "mimeType": "application/pdf",
+                        "size": "1795554"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1NoIbC9YJq7DdFVlMiCTeHfTNQQjGTm9B",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1DaBy2rb2bje324sjYiRImPtwyUp71mQ9",
+                    "children": [
+                      {
+                        "name": "ef_CI_22_1_(1).pdf",
+                        "type": "file",
+                        "id": "1bu94r_xgV6__UbwuUOeT92oq9cbPks8L",
+                        "mimeType": "application/pdf",
+                        "size": "185958"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1WfVPtOd-wIMUywZ6srSejlJAPquU4yte",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_CALCULO_INTEGRAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1G5aK_TIiPNmYi4OUC2ISkFfr1hSp2owe",
+                        "mimeType": "application/pdf",
+                        "size": "6270522"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1KzDmxVtLIYjlD_vDWVzKmdToc1zP38er",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_CALCULO_INTEGRAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1kt1UreWrH4jnqBjoeyM-B6OSyprC5SQg",
+                        "mimeType": "application/pdf",
+                        "size": "1896565"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "11mHOArkKUH__0aBGkUSnb0mvv5m3-arL",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_CALCULO_INTEGRAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1GdP19EDyFjl9gAgHhKWEWBT2-h1_7Xzg",
+                        "mimeType": "application/pdf",
+                        "size": "18214639"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1GiPUI2Hi4ayv0my977yDq_15NnMkyeCL",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1A_8HdJGXRhzzL6n7wR7q5lCqIxeM91HY",
+                    "children": [
+                      {
+                        "name": "22-1_EXAMEN_PARCIAL.pdf",
+                        "type": "file",
+                        "id": "1kGIL-byLwZ-qxRQRh5Ad0tktR3jtHwiX",
+                        "mimeType": "application/pdf",
+                        "size": "776012"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez/Quijada",
+                    "type": "folder",
+                    "id": "12VrSSYPrNx9BmM8o_N8D_hZKHjbIg096",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_CALCULO_INTEGRAL_RODRIGUEZ_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "12hpAAlZNuIAv85Rsvdc3eN6lJjKTg9Lv",
+                        "mimeType": "application/pdf",
+                        "size": "206026"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1bApNFkpwEnaIrix_F-XEcDV9r-elPRI-",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_MATEMATICA2_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1CoOPLGmo7jqNP5KUlOvTE43yPTpwChWY",
+                        "mimeType": "application/pdf",
+                        "size": "2538217"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1GLq9w2EHrJqRf4MUxG33xd3rq1BXfp2r",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_MATEMATICA2_WALTER.pdf",
+                        "type": "file",
+                        "id": "1-Ur4U4ipIP7lJofsPhrqXk-acJv6LFRs",
+                        "mimeType": "application/pdf",
+                        "size": "4956150"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1afhXx7TanI2_96t7fvr6sKuJIV9WYmxj",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_MATEMATICA2_JABO.pdf",
+                        "type": "file",
+                        "id": "1Hanos81GQNzhckTygaDTUZoQuHiOvMKy",
+                        "mimeType": "application/pdf",
+                        "size": "4713963"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1WJZK54v5kV0GEp-_XLJHwtbMjDfuDyQ3",
+            "children": [
+              {
+                "name": "5ta_PC",
+                "type": "folder",
+                "id": "1OLSI0_Zt4EHFQ3swCcAga6xm0lqcR2_J",
+                "children": [
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "12bfqinVrrn0G5jBcheWjFfuW-jsfYyEv",
+                    "children": [
+                      {
+                        "name": "5TAS_PCS_CALCULO_INTEGRAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1oSl1nNxr3zUouypyo6ikhzHe5P2GYFXS",
+                        "mimeType": "application/pdf",
+                        "size": "9932069"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1UgLOsiKlin3ucRiT67SVugCGqw2Wj70z",
+                    "children": [
+                      {
+                        "name": "5TAS_PCS_CALCULO_INTEGRAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1fWPj1tsAPcKq5w7RztubKad0qOwjqMjZ",
+                        "mimeType": "application/pdf",
+                        "size": "6261298"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1DBrMLSbqexHkYOKoMHs9YnCfxI0Ld9C8",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1GGU_jXG1E1r1DyI_KsPIkREOpaGf0rbY",
+                    "children": [
+                      {
+                        "name": "Solucionario_PC4.pdf",
+                        "type": "file",
+                        "id": "1Nsux_rdiSKpNlML0NeU7jFlFmmXH_-YI",
+                        "mimeType": "application/pdf",
+                        "size": "2097349"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1xLbCxWHlpJ67TBdWIRIIN_cemznU0TAD",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_INTEGRAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1ci7tK0uWT5Kb3FBY6BsSRGkfpOVorLMc",
+                        "mimeType": "application/pdf",
+                        "size": "333608"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez/Quijada",
+                    "type": "folder",
+                    "id": "1r2RK6coTKzAt3EAPd1nsIxysMSRsp-w2",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_INTEGRAL_RODRIGUEZ_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1wIC951s8PRtVQUdpa29ETB2Xj2pnX44s",
+                        "mimeType": "application/pdf",
+                        "size": "265079"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1Y3atD-u1Ns90Q1PTE-JS1RgYISxBFQ8l",
+                    "children": [
+                      {
+                        "name": "CUARTAS_CALCULO_INTEGRAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "12kyjTqDRkbszzBdp2dlDLPFZyWT58VzY",
+                        "mimeType": "application/pdf",
+                        "size": "1044368"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1z7R09IHefUx4akJhzS3p8nR-FtG11dfR",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PCS_CALCULO_INTEGRAL_CHUNG.pdf",
+                        "type": "file",
+                        "id": "13eWGqt1fCTyWvQb3m943cfUXMRcNsdRo",
+                        "mimeType": "application/pdf",
+                        "size": "1872857"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "17_MTdBqbAlJ9aeS7et7rdcSNCqzBtL8-",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1iiMMZfeq3UH0GPWB_QkALeQ1hl1YiGeD",
+                    "children": [
+                      {
+                        "name": "p3_CI_21_2_(3).pdf",
+                        "type": "file",
+                        "id": "19v4zz4V8UOx4-7_4Hb9iR-L1xg-ey3l_",
+                        "mimeType": "application/pdf",
+                        "size": "190068"
+                      },
+                      {
+                        "name": "3PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1cFsokt_TLBhG46jBRB6e1a1mVBp6YFBQ",
+                        "mimeType": "application/pdf",
+                        "size": "573266"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Rodriguez/Quijada",
+                    "type": "folder",
+                    "id": "1j0KatN2eWbGNXJ8oVOpDXEmpYbJYr6Vg",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_INTEGRAL_RODRIGUEZ_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1JG6WAuAKM-E9IQgOnfUf5s7_v0VGj3EG",
+                        "mimeType": "application/pdf",
+                        "size": "469687"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1KytgY_NtVd3IS0gAeTpPIoYNHuHNthy2",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1qQKGDU0Legcb8OP3-UA8EbAK9Z2Eovr6",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PCS_CALCULO_INTEGRAL_JABO.pdf",
+                        "type": "file",
+                        "id": "1yIbVVFyE6vFL2UOiEERaZArlYYthmTTX",
+                        "mimeType": "application/pdf",
+                        "size": "13124795"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1JKVq9QBtjYHeb6ysduCP2vNqnFZWzJc-",
+                    "children": [
+                      {
+                        "name": "TERCERAS_CALCULO_INTEGRAL_WALTER.pdf",
+                        "type": "file",
+                        "id": "1SwtjlGEtkL5OGhputl3fdoC9SJYUDHi8",
+                        "mimeType": "application/pdf",
+                        "size": "8833532"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1xzJ9d-CHM7I6xyl9cafkTPyi11uB2PZ6",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1EO8qlXU9ecF0uyw6IoojP_UsAztj24bs",
+                    "children": [
+                      {
+                        "name": "2PC_22-1.pdf",
+                        "type": "file",
+                        "id": "144DC9wn3bG7I2d1E7SSNxEXpegQBDE51",
+                        "mimeType": "application/pdf",
+                        "size": "292275"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez/Quijada",
+                    "type": "folder",
+                    "id": "1AMryPi6tLXQ56_KISUNffk0qNx2ohK3P",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_CALCULO_INTEGRAL_RODRIGUEZ_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1i83DhJMnxnOFWdiiQbKthDHxMiJzL5re",
+                        "mimeType": "application/pdf",
+                        "size": "208359"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "148NCVqTe73GKlXYNyL6_LxxePG25ufGS",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_MATEMATICA2_WALTER.pdf",
+                        "type": "file",
+                        "id": "18cEkHEvAK0ht2jHsyF9HQWdkOIm42kMO",
+                        "mimeType": "application/pdf",
+                        "size": "2289946"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1ED2uMv8e5NkXxYvXM7lBvM8BrSagAxEp",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_MATEMATICA2_JABO.pdf",
+                        "type": "file",
+                        "id": "1ahYXtOBRv843q7Hn6h6uEQVeA4ETIA3K",
+                        "mimeType": "application/pdf",
+                        "size": "4220204"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1oyLRecgnhjhLDt_6gY6ATypohyy9ke8_",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_MATEMATICA2_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1rHyC4jvqMnDw8PYs1y9rbOUHxgDl6ez-",
+                        "mimeType": "application/pdf",
+                        "size": "3742146"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "10Ctz-4UdHfivbxqPmazvscUWaUKuGXex",
+                "children": [
+                  {
+                    "name": "Prof._Alan",
+                    "type": "folder",
+                    "id": "1il2bBvBrofQymlsSmMtMRMbRQnP0zcJ0",
+                    "children": [
+                      {
+                        "name": "22-1_1PC.pdf",
+                        "type": "file",
+                        "id": "1JUlYhCu45x3eCGV1EFUclzgMWxAmITz6",
+                        "mimeType": "application/pdf",
+                        "size": "350605"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez/Quijada",
+                    "type": "folder",
+                    "id": "1BY4zpC0zOX42MV2z4OcEnHVpOZycaqsX",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_CALCULO_INTEGRAL_RODRIGUEZ_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1TrmWXbdEl0mKOOEOXBRPK2cOapSgipa5",
+                        "mimeType": "application/pdf",
+                        "size": "919775"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Jabo",
+                    "type": "folder",
+                    "id": "1DJFckXK9wHoGgQ02pK_0oQpcYlAoeQq5",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_MATEMATICA2_JABO.pdf",
+                        "type": "file",
+                        "id": "1kIGnqTJc8X4VXrt-dKRHb-iTZyTQy0L8",
+                        "mimeType": "application/pdf",
+                        "size": "3916496"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Walter",
+                    "type": "folder",
+                    "id": "1vV8tiwjs7QdWhayik_6gxChmAAMdwLdu",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_MATEMATICA2_WALTER.pdf",
+                        "type": "file",
+                        "id": "19_NVIfaaCVpbbDvhvYTtIPCu7j4M62RR",
+                        "mimeType": "application/pdf",
+                        "size": "2326499"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Chung",
+                    "type": "folder",
+                    "id": "1edRdKK9YiEgTYtcffYW7wvv3fTa7Uknb",
+                    "children": [
+                      {
+                        "name": "Practica_Dirigida",
+                        "type": "folder",
+                        "id": "1oajENgNbwOwU92tN8WZnIMjv33CTIquu",
+                        "children": [
+                          {
+                            "name": "1ra_Dirigida_Matemática_II_Chung.pdf",
+                            "type": "file",
+                            "id": "17n3kPZM26chqzegQJbNa6Os88kbk-2t4",
+                            "mimeType": "application/pdf",
+                            "size": "2780981"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_MATEMATICA2_CHUNG.pdf",
+                        "type": "file",
+                        "id": "1HCSJmNYNMShdmmFPuMDB8bJ8NX2ISpa-",
+                        "mimeType": "application/pdf",
+                        "size": "1335180"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 23
+          }
+        ],
+        "total_files": 78
+      }
+    ],
+    "total_files": 131
+  }
+}

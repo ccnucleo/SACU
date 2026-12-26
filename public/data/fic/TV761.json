@@ -1,0 +1,124 @@
+{
+  "course_id": "TV761",
+  "course_name": "Diseño_Vial",
+  "id": "11SWrjLCOftWPCqVX2iMHWu5Ei6etjSsa",
+  "scanned_at": "2026-12-26T08:03:17.420Z",
+  "tree": {
+    "name": "Diseño_Vial",
+    "type": "folder",
+    "id": "11SWrjLCOftWPCqVX2iMHWu5Ei6etjSsa",
+    "children": [
+      {
+        "name": "TV761",
+        "type": "folder",
+        "id": "1xHyMLzAmkoD6QkUz_WnbA4FJOngxfD_k",
+        "children": [
+          {
+            "name": "G",
+            "type": "folder",
+            "id": "1AhCF3en9nwCVM3HxfsT8wpuTELulmV_Y",
+            "children": [
+              {
+                "name": "EX_FINAL_TV761G2022_I.pdf",
+                "type": "file",
+                "id": "1cmBMzXU_YD7BZbzeCp2DDmjoIqZuLoT4",
+                "mimeType": "application/pdf",
+                "size": "832377"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "J",
+            "type": "folder",
+            "id": "1GcJ5w_MSFawec2zkp1qpXe8pTBUlOZBr",
+            "children": [
+              {
+                "name": "EX_PARCIAL_TV761J2022_I.pdf",
+                "type": "file",
+                "id": "1WJgJ9rsIqS1qLp4tBB0uZ7qGiHVujWM_",
+                "mimeType": "application/pdf",
+                "size": "355077"
+              },
+              {
+                "name": "EX_FINAL_TV761J2022_I.pdf",
+                "type": "file",
+                "id": "13NN4YcfaCoewXbbWnRi4Z-5iLI29KGIk",
+                "mimeType": "application/pdf",
+                "size": "571515"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "H",
+            "type": "folder",
+            "id": "1CHmiA-LvcjSD1ZXnYABQArtaOjN1-kNU",
+            "children": [
+              {
+                "name": "EF_2022-1_secc_H.docx",
+                "type": "file",
+                "id": "1UAfceEjSxTsvt97F3sKqaYt42vShHVZW",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "234240"
+              },
+              {
+                "name": "Silabo_ABET_Diseño_Vial.pdf",
+                "type": "file",
+                "id": "1chFqi9hJl6EE3_aiRjpHBRAlNms8tG7T",
+                "mimeType": "application/pdf",
+                "size": "270386"
+              },
+              {
+                "name": "EF_2022-1_secc_H_solucionario.docx",
+                "type": "file",
+                "id": "1pKXc7aF5aiQN4mQiXZE7e9P3DbUP_Fyx",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "2792608"
+              },
+              {
+                "name": "EP_2022-1_secc_H_solucionario.docx",
+                "type": "file",
+                "id": "1rMxUEE1DaYzhNLN6UkMV-JGv8HOWiHTg",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1958042"
+              },
+              {
+                "name": "EP_2022-1_secc_H.docx",
+                "type": "file",
+                "id": "1L9w7rld9vTICT48mL8G2x3ylYmwIk67b",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "424291"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "I",
+            "type": "folder",
+            "id": "1Qw9_bbu00XuCg7usCWI7C-DTRoT30xt8",
+            "children": [
+              {
+                "name": "EF_parte_A_DV-2021-1_secc_I.docx",
+                "type": "file",
+                "id": "1Aa-OaBYq_H8uSvnk055NHoiJwfTsxAsi",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "542236"
+              },
+              {
+                "name": "EF_parte_B_DV-2021-1_secc_I.docx",
+                "type": "file",
+                "id": "1-GxU5AKBst7hXlQVb4N5iFu2PiWHLgIg",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "324325"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 10
+      }
+    ],
+    "total_files": 10
+  }
+}

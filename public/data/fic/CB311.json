@@ -1,0 +1,132 @@
+{
+  "course_id": "CB311",
+  "course_name": "Matemática_III",
+  "id": "11ZZ-y8MRBjcmI5TfBBHxiX3KZ11ajlhL",
+  "scanned_at": "2026-12-26T08:03:40.721Z",
+  "tree": {
+    "name": "Matemática_III",
+    "type": "folder",
+    "id": "11ZZ-y8MRBjcmI5TfBBHxiX3KZ11ajlhL",
+    "children": [
+      {
+        "name": "MATEMÁTICA_3",
+        "type": "folder",
+        "id": "1O5hQ_aE6DNh1YehSPjQejZRg4LJS-kHt",
+        "children": [
+          {
+            "name": "NAVARRO",
+            "type": "folder",
+            "id": "10l1HhcpMGJFpy2amx8LLT7vIPQKtZEqa",
+            "children": [
+              {
+                "name": "EXS",
+                "type": "folder",
+                "id": "1pugE2dBc7V6vDAPG9yCCfKUCNVbFqYhB",
+                "children": [
+                  {
+                    "name": "Examen_sustitutorio_de_CB311_2022-I.pdf",
+                    "type": "file",
+                    "id": "1MQQfajz8UgYHtDerOykevCirxXPTvn8p",
+                    "mimeType": "application/pdf",
+                    "size": "139607"
+                  },
+                  {
+                    "name": "EXS_CB311_2022-I_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1Ki3e-J7vpfP6tJkCiMXACyczebodnfiN",
+                    "mimeType": "application/pdf",
+                    "size": "192193"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EXP",
+                "type": "folder",
+                "id": "16V7d9hHTZjB-ohVPpFGJPejU3z84KE8M",
+                "children": [
+                  {
+                    "name": "ExamenParcial.pdf",
+                    "type": "file",
+                    "id": "1Oti6tLebCt25JA3EjTQHLn35fxDAqYet",
+                    "mimeType": "application/pdf",
+                    "size": "261519"
+                  },
+                  {
+                    "name": "EP_CB311G_22-1_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1apCnDfy4EfwOVCmQtmkLvfeH2Pko0Uki",
+                    "mimeType": "application/pdf",
+                    "size": "1537281"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EXF",
+                "type": "folder",
+                "id": "1ElxstyYTxctxW5Pmwt_TVYyHYhAbyRrE",
+                "children": [
+                  {
+                    "name": "ExamenFinal.pdf",
+                    "type": "file",
+                    "id": "1O1QXrYYsWMuKzzbwLeTNJZbBaCyGh5kX",
+                    "mimeType": "application/pdf",
+                    "size": "268284"
+                  },
+                  {
+                    "name": "EF_CB311G_22-1_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1X2GAEkkWr5PPXoAAbTejul9DlwklKYbf",
+                    "mimeType": "application/pdf",
+                    "size": "405671"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC",
+                "type": "folder",
+                "id": "1nKIE_6JTiBr8lRAN2rWDvV3IIEKFqKJI",
+                "children": [
+                  {
+                    "name": "PracticaCalificada4.pdf",
+                    "type": "file",
+                    "id": "13fcC2isO2gsqCFe8TgCTLuPK9upsYFEm",
+                    "mimeType": "application/pdf",
+                    "size": "264567"
+                  },
+                  {
+                    "name": "PracticaCalificada3.pdf",
+                    "type": "file",
+                    "id": "1Q7PB_0CuuIToDx1kM__E9l1x77tdsmK1",
+                    "mimeType": "application/pdf",
+                    "size": "267243"
+                  },
+                  {
+                    "name": "PracticaCalificada2.pdf",
+                    "type": "file",
+                    "id": "11rVu3D_f7_HpP4_ulNqIOk-zOOzib7FC",
+                    "mimeType": "application/pdf",
+                    "size": "260372"
+                  },
+                  {
+                    "name": "PracticaCalificada1.pdf",
+                    "type": "file",
+                    "id": "1IB8VPgJgkDK8XvyFcu2EVN1SV2JJKKcK",
+                    "mimeType": "application/pdf",
+                    "size": "264653"
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 10
+          }
+        ],
+        "total_files": 10
+      }
+    ],
+    "total_files": 10
+  }
+}

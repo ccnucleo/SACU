@@ -1,0 +1,37 @@
+{
+  "course_id": "FEE91",
+  "course_name": "Política_Económica",
+  "id": "1bvQWjayvhTjZRwp_DQGijubLyy1Kc96K",
+  "scanned_at": "2026-12-26T08:08:51.620Z",
+  "tree": {
+    "name": "Política_Económica",
+    "type": "folder",
+    "id": "1bvQWjayvhTjZRwp_DQGijubLyy1Kc96K",
+    "children": [
+      {
+        "name": "Política_Económica",
+        "type": "folder",
+        "id": "1eGzywBAEEKn-UF03NCgGf_g_74a-Jayv",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1S8DH79oQczqhvUoFsueRV7beMFVgPplm",
+            "children": [
+              {
+                "name": "230_DAM_PRMERA_SESEION_DE_POLITICA_ECONMICA_AGOSTO_SETIEMBRE_2019.ppt",
+                "type": "file",
+                "id": "1epgqQaeJu-CStggQMkfQ2RibArRrZJjx",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "7605248"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

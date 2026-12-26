@@ -1,0 +1,408 @@
+{
+  "course_id": "FMA43",
+  "course_name": "Álgebra_Matricial",
+  "id": "1GrrZGZJepznmy4XGX7yA-A4PC3qWTMzf",
+  "scanned_at": "2026-12-26T08:08:10.786Z",
+  "tree": {
+    "name": "Álgebra_Matricial",
+    "type": "folder",
+    "id": "1GrrZGZJepznmy4XGX7yA-A4PC3qWTMzf",
+    "children": [
+      {
+        "name": "ÁLGEBRA_MATRICIAL",
+        "type": "folder",
+        "id": "1EgE7ciAnfdDMQW0FnmpdfO-uitAn3ksg",
+        "children": [
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1IFBYh8Jb5xk7ewnj8IUEl802yBOQ2Zfe",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1P5DV_iSSe0-n_ki8v0fFJ65TOxaIi9SO",
+                "children": [
+                  {
+                    "name": "PARCIAL_MATRICIAL_2021-2.pdf",
+                    "type": "file",
+                    "id": "1o8WMex_YljGVHkzgLBZ4ww-O9Am3WaHe",
+                    "mimeType": "application/pdf",
+                    "size": "159436"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1f54L2WG2z-_ZF7WW5XjE6LpCdSe3zUTj",
+                "children": [
+                  {
+                    "name": "EP-AA-MAT-111.pdf",
+                    "type": "file",
+                    "id": "1i3iOGkF5-U85UoOrivrMqVKb_4Zxn9Vw",
+                    "mimeType": "application/pdf",
+                    "size": "253407"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Parcial_20-1_(B).pdf",
+                "type": "file",
+                "id": "1_ZsfIvCLMuxiM6ZJz37Pf8HGYJ7dZFKg",
+                "mimeType": "application/pdf",
+                "size": "128182"
+              },
+              {
+                "name": "Parcial_20-1_(A).pdf",
+                "type": "file",
+                "id": "1iRq7LB0YVriSVo5JSl-f0IKDq-PcyAGi",
+                "mimeType": "application/pdf",
+                "size": "125417"
+              },
+              {
+                "name": "Parcial_19-II",
+                "type": "file",
+                "id": "1BH4VCzYeahCHsoMGQqorMJRXxNdgIK9S",
+                "mimeType": "application/pdf",
+                "size": "100839"
+              },
+              {
+                "name": "Parcial_18-II",
+                "type": "file",
+                "id": "1UCXZf-liZ-McoY5wAokq63XDOH9efqhs",
+                "mimeType": "application/pdf",
+                "size": "74808"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1_ta0SJcql8qCcUaRuuIxb8bltGddRkx_",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1Xdu9GlX_9_oa8DzkXaMFOebIu_KQEY3A",
+                "children": [
+                  {
+                    "name": "Algebra_Matricial_-2021-1-Silabos.pdf",
+                    "type": "file",
+                    "id": "1iNhC7BMWxjokBNtLS0NPOQnV4qPLL-lp",
+                    "mimeType": "application/pdf",
+                    "size": "197469"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Sílabo_matricial.pdf",
+                "type": "file",
+                "id": "1sR5RK2VBNj7cosNuPM5NTut3-uwJ_iZB",
+                "mimeType": "application/pdf",
+                "size": "197496"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1JBKw7ylqkre78zU3MM5z5wm-Hs4Yiwbi",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1V7j93MaphIiz32KhjEag5eo1J3vSlCjV",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1EFqJQK-b7kIMTvjfeI9BJkayXBAvaXqO",
+                "children": [
+                  {
+                    "name": "LISTA_3-AL-MAT.pdf",
+                    "type": "file",
+                    "id": "1z3P82F8FGmW9w2MYYiS26PFlt_UFXOY8",
+                    "mimeType": "application/pdf",
+                    "size": "268200"
+                  },
+                  {
+                    "name": "LISTA_1_DE_EJERCICIOS-ALG-MATRI.pdf",
+                    "type": "file",
+                    "id": "1-0NwTZgeS1IQHthWIYY6j7P4c5mi87Of",
+                    "mimeType": "application/pdf",
+                    "size": "425105"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Dirigidas",
+                "type": "folder",
+                "id": "1ZtIWv8dVC2xyOP0ufjtNdTSj-bz21YgB",
+                "children": [
+                  {
+                    "name": "Dirigida_PARCIAL_MATRICIAL.pdf",
+                    "type": "file",
+                    "id": "1Chwuiennwdf0php9LmLw24Uv3l1vLlAG",
+                    "mimeType": "application/pdf",
+                    "size": "129242"
+                  },
+                  {
+                    "name": "Ejercicios_Propuestos.pdf",
+                    "type": "file",
+                    "id": "1hLGLxL1z9AOgokZzobvH0-IAnrb81j9Z",
+                    "mimeType": "application/pdf",
+                    "size": "980368"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios.jpeg",
+                    "type": "file",
+                    "id": "1WwSvrPty0AGddvj9rtBijlvjd7ZWvSog",
+                    "mimeType": "image/jpeg",
+                    "size": "109720"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "LIBROS",
+                "type": "folder",
+                "id": "1xQ5kEu-deMPKc6RUVAeHU5qt-9On1LmC",
+                "children": [
+                  {
+                    "name": "LIBRO_ROSA_BARBOLLA_Álgebra_Lineal_y_Teoría_de_Matrices_-_Rosa_Barbolla,_Paloma_Sanz.pdf",
+                    "type": "file",
+                    "id": "1mCsqVK_E1fdrxz2VA1aWmUxkxJtdJh82",
+                    "mimeType": "application/pdf",
+                    "size": "74718056"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1IDq1aXFdE1BSJ99dLoVHQZSgEMSg6fkf",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1KPCljYj3zKIQ0MfNK0y1sA6RiMzfeHFa",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL-MATRICIAL.pdf",
+                    "type": "file",
+                    "id": "1WXr0z0Wyfn80pjpCUb_I-PMJ3NoOYPRc",
+                    "mimeType": "application/pdf",
+                    "size": "1086894"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1y0d9YcAW5CPCf2vYVt0sxdytqQl1Cccu",
+                "children": [
+                  {
+                    "name": "EF-_ALGEBRA-MATR-2021-1-A.pdf",
+                    "type": "file",
+                    "id": "1c35hnzzsAmW5VKKaCL_KtTlpZSY9h2Lm",
+                    "mimeType": "application/pdf",
+                    "size": "101769"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_20-1_(B).pdf",
+                "type": "file",
+                "id": "165opCQU5cqFb93hOHmjUmzHFqLOh_FK9",
+                "mimeType": "application/pdf",
+                "size": "96892"
+              },
+              {
+                "name": "Final_20-1_(A).pdf",
+                "type": "file",
+                "id": "1Qvbi1einMoIGx-eqEZx1OVCCM5QdSOGI",
+                "mimeType": "application/pdf",
+                "size": "96322"
+              },
+              {
+                "name": "Final_19-I",
+                "type": "file",
+                "id": "19kkvFiZzHTD_S4_p589C0pkhxkWe3rDS",
+                "mimeType": "application/pdf",
+                "size": "76036"
+              },
+              {
+                "name": "Final_18-II",
+                "type": "file",
+                "id": "1bA79dxSY-Tj6Klt4pz--CXGdf79_4KBv",
+                "mimeType": "application/pdf",
+                "size": "85554"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1IAeF3fNKnjT66KXVTmj_khhLdGpEu1mh",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1Wx0EqYCJ7SxahGEfLG6FbOja1oX0ZhNR",
+                "children": [
+                  {
+                    "name": "PC4.pdf",
+                    "type": "file",
+                    "id": "1Z1euRFz0r8Bpfm6eRAgjriAc-19imQuw",
+                    "mimeType": "application/pdf",
+                    "size": "270856"
+                  },
+                  {
+                    "name": "PC3-ALG-MA-2021.pdf",
+                    "type": "file",
+                    "id": "1zU9AWZmKPSOz6MvvksEvET8H_q6OOBai",
+                    "mimeType": "application/pdf",
+                    "size": "142309"
+                  },
+                  {
+                    "name": "PC2-ALGEBRA_MATRICIAL.pdf",
+                    "type": "file",
+                    "id": "1U5z4H8x9I2Bx1opj_jP4IVU48PDnube9",
+                    "mimeType": "application/pdf",
+                    "size": "60674"
+                  },
+                  {
+                    "name": "PC1-ALGEBRA_MATRICIAL.pdf",
+                    "type": "file",
+                    "id": "1sI0Qj22_g8WfuQ6AE0OlwHjkpDjTv4BW",
+                    "mimeType": "application/pdf",
+                    "size": "125907"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1purswJFxkWfU8jmNPV54Siuc--6F5loU",
+                "children": [
+                  {
+                    "name": "PC4-ALG-MA-2021.pdf",
+                    "type": "file",
+                    "id": "1cnRVybd5F1qIjcHpmhxny3oSeEBDhQkt",
+                    "mimeType": "application/pdf",
+                    "size": "131942"
+                  },
+                  {
+                    "name": "PC3-ALG-MA-2021.pdf",
+                    "type": "file",
+                    "id": "146-_m_UVwRtcWHIP_HnZBXMAMQYSoGWy",
+                    "mimeType": "application/pdf",
+                    "size": "132209"
+                  },
+                  {
+                    "name": "PC2-ALGEBRA_MATRICIAL-A.pdf",
+                    "type": "file",
+                    "id": "1-mD0uISrpySbd3MzhngTyHRHirLa-Zw0",
+                    "mimeType": "application/pdf",
+                    "size": "246985"
+                  },
+                  {
+                    "name": "PC1-ALGEBRA_MATRICIAL.pdf",
+                    "type": "file",
+                    "id": "1M3eG7jd1GYWsnkfY7cGMFVUFHr191Txr",
+                    "mimeType": "application/pdf",
+                    "size": "375037"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "PC4_20-1.pdf",
+                "type": "file",
+                "id": "1FkwKdUoxbrTq-A55bkZyMp0IVWfR7Ycd",
+                "mimeType": "application/pdf",
+                "size": "137541"
+              },
+              {
+                "name": "PC3_20-1.pdf",
+                "type": "file",
+                "id": "110LLcTHBE0LQtgnIs3HaXdontYZVt4D9",
+                "mimeType": "application/pdf",
+                "size": "133956"
+              },
+              {
+                "name": "PC2_20-1.pdf",
+                "type": "file",
+                "id": "1r4sXkZsXE57aSgPfW7_mMFEw4ZtuxPIM",
+                "mimeType": "application/pdf",
+                "size": "261845"
+              },
+              {
+                "name": "PC1_20-1.pdf",
+                "type": "file",
+                "id": "1H-PgdbXL_MyScwapTAUVG5t_zmZLIgPd",
+                "mimeType": "application/pdf",
+                "size": "232244"
+              },
+              {
+                "name": "PC4_19-I.pdf",
+                "type": "file",
+                "id": "1V5Gt0jP6jDGjYCa-EcYF4logtfdu1D6p",
+                "mimeType": "application/pdf",
+                "size": "35910"
+              },
+              {
+                "name": "PC3_19-II.pdf",
+                "type": "file",
+                "id": "1dd6xnWqxFv1GzRZL2bha2KLqoaC75TLq",
+                "mimeType": "application/pdf",
+                "size": "63973"
+              },
+              {
+                "name": "PC3_18-II.pdf",
+                "type": "file",
+                "id": "1-5kku8HCLLtOhdAeflX179nd149dmPEW",
+                "mimeType": "application/pdf",
+                "size": "69836"
+              },
+              {
+                "name": "PC2_19-II.pdf",
+                "type": "file",
+                "id": "11USlxrhR-kLEfyYaCTZ2PA5rI2dSgtyS",
+                "mimeType": "application/pdf",
+                "size": "64830"
+              },
+              {
+                "name": "PC1_19-II.pdf",
+                "type": "file",
+                "id": "1jJOL86UfDs-6Gx948XDrCxT4T9IV8sfT",
+                "mimeType": "application/pdf",
+                "size": "89740"
+              }
+            ],
+            "total_files": 17
+          }
+        ],
+        "total_files": 37
+      }
+    ],
+    "total_files": 37
+  }
+}

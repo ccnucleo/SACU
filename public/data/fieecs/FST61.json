@@ -1,0 +1,331 @@
+{
+  "course_id": "FST61",
+  "course_name": "Procesos_Estocásticos",
+  "id": "16cQqAfC_xt7EqrghNPSPG99X5cyOgzS7",
+  "scanned_at": "2026-12-26T08:07:46.676Z",
+  "tree": {
+    "name": "Procesos_Estocásticos",
+    "type": "folder",
+    "id": "16cQqAfC_xt7EqrghNPSPG99X5cyOgzS7",
+    "children": [
+      {
+        "name": "PROCESOS_ESTOCASTICOS",
+        "type": "folder",
+        "id": "1GCauLu-NrDAJ8XJa06O1PdtUxIYFjRZs",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1iuN4S6F-2ncu2vVrKxjkc7jyXhcpLdgh",
+            "children": [
+              {
+                "name": "Susti(2)",
+                "type": "file",
+                "id": "1dp4dNSVHgb25xzVjepdMwJhggVo1hbeJ",
+                "mimeType": "image/jpeg",
+                "size": "142858"
+              },
+              {
+                "name": "Susti_(1)",
+                "type": "file",
+                "id": "1oZstL8U4_A_uQ4N0-FloY7bSiM_HPNmh",
+                "mimeType": "image/jpeg",
+                "size": "110301"
+              },
+              {
+                "name": "Susti_17-2",
+                "type": "file",
+                "id": "16RIjHyYVhQfhwyIfqKCehBYP0qvMJ1O0",
+                "mimeType": "image/jpeg",
+                "size": "78115"
+              },
+              {
+                "name": "Susti_17-1",
+                "type": "file",
+                "id": "17dp3CuzP3Q91Qo4J1uZoJtcGTElVIbsN",
+                "mimeType": "image/jpeg",
+                "size": "75824"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1jZ3-1_iepSnQwt4QFiOBi1uBH3LhaIFg",
+            "children": [
+              {
+                "name": "Hamdy_A._Taha-Investigación_de_Operaciones-Pearson_(2012).pdf",
+                "type": "file",
+                "id": "1XYLjU4ijLdmDP9SjsLD3skLuCCP3bdWQ",
+                "mimeType": "application/pdf",
+                "size": "7669238"
+              },
+              {
+                "name": "Archivos_adicionales",
+                "type": "folder",
+                "id": "1CeB31P_vDoae0aos8FGgsm_2j2QzP0nU",
+                "children": [
+                  {
+                    "name": "Hamdy_A._Taha-Investigación_de_Operaciones-Pearson_(2012).pdf",
+                    "type": "file",
+                    "id": "1A2AueKmYVKOJuQPoNYXeKNM8mW5Y9ov5",
+                    "mimeType": "application/pdf",
+                    "size": "7669238"
+                  },
+                  {
+                    "name": "El_proceso_de_Poisson_-Teoria_adicional.pdf",
+                    "type": "file",
+                    "id": "1u2lTcFFB2vrFNWp_TOCTQ5GPxsewZE7x",
+                    "mimeType": "application/pdf",
+                    "size": "764705"
+                  },
+                  {
+                    "name": "Ross_introd_probability_models20092.pdf",
+                    "type": "file",
+                    "id": "1U_ZUjWW9mLgQs6ljN_oknk7YWlVYisaI",
+                    "mimeType": "application/pdf",
+                    "size": "3522582"
+                  },
+                  {
+                    "name": "Erhan_Cinlar-Introduction_to_stochastic_processes.pdf",
+                    "type": "file",
+                    "id": "1wvaASmOoy4cxXcBpTOvKoMLz8J4PCIm8",
+                    "mimeType": "application/pdf",
+                    "size": "20835990"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1LwhbCi28Rn0ROCM_u7QR8j9WBOjdbxY8",
+                "children": [
+                  {
+                    "name": "problemas_resueltos_poisson.pdf",
+                    "type": "file",
+                    "id": "1bRYh-vjV1Er01rxxpf2WcG6_zljy5wB1",
+                    "mimeType": "application/pdf",
+                    "size": "1310782"
+                  },
+                  {
+                    "name": "problemas-resueltos-cadenas-de-markov.pdf",
+                    "type": "file",
+                    "id": "1I7oOAep8pNr36FhEZ_k2LtHBPWwejV8m",
+                    "mimeType": "application/pdf",
+                    "size": "727235"
+                  },
+                  {
+                    "name": "PE_Rincon.pdf",
+                    "type": "file",
+                    "id": "1ywsiXf-Ix19iPqhC7ucWMy2s7uOtKDOn",
+                    "mimeType": "application/pdf",
+                    "size": "1913766"
+                  },
+                  {
+                    "name": "Hamdy_A._Taha-Investigación_de_Operaciones-Pearson_(2012)_(1).pdf",
+                    "type": "file",
+                    "id": "1jEya7bgPYmzJrd2NSPFIoU_rB6KbUPi8",
+                    "mimeType": "application/pdf",
+                    "size": "7669238"
+                  },
+                  {
+                    "name": "Ross_introd_probability_models20092.pdf",
+                    "type": "file",
+                    "id": "1CLPjpIXDeGE-Ayva1If_c9PFJr0VxVxa",
+                    "mimeType": "application/pdf",
+                    "size": "3522582"
+                  },
+                  {
+                    "name": "Erhan_Cinlar-Introduction_to_stochastic_processes.pdf",
+                    "type": "file",
+                    "id": "1OACV0zXvI2Azm1rlYHrjdVf2P0OhzaO2",
+                    "mimeType": "application/pdf",
+                    "size": "20835990"
+                  },
+                  {
+                    "name": "introduction-to-probability-model-s.ross-math-cs.blog_.ir_.pdf",
+                    "type": "file",
+                    "id": "10EkNWyCtmEyAecjrCbQZt20-IAnTebOv",
+                    "mimeType": "application/pdf",
+                    "size": "3165950"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "Clases",
+                "type": "folder",
+                "id": "1OALRC0_ZAsPYkhCuSiXcb7oWgL6VUhp3",
+                "children": [
+                  {
+                    "name": "ProblemasResueltosRenovación.pdf",
+                    "type": "file",
+                    "id": "1zMc253CgvaF1USEJ45VAt4M0V22PJQXc",
+                    "mimeType": "application/pdf",
+                    "size": "419086"
+                  },
+                  {
+                    "name": "ProblemasResueltosMarkov.pdf",
+                    "type": "file",
+                    "id": "1i3AWua8DNvhEZnRn_xIFpMAa7d8C2dzF",
+                    "mimeType": "application/pdf",
+                    "size": "573446"
+                  },
+                  {
+                    "name": "MARKOV_clases-Junio_19.pptx",
+                    "type": "file",
+                    "id": "1Wvs9FoMQGTNKazpPV0_UaP4lAHFJu3DD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "6204169"
+                  },
+                  {
+                    "name": "TEORIA_DE_RENOVACION_Clases2.pdf",
+                    "type": "file",
+                    "id": "1L9Ec6_DI6kONdRXunyphjkpP9z6aP3Sd",
+                    "mimeType": "application/pdf",
+                    "size": "1630637"
+                  },
+                  {
+                    "name": "1_Proceso_Bernoulli.pdf",
+                    "type": "file",
+                    "id": "1oaw8ZYohbEoCQNziI6_wzqIFuRQklUuf",
+                    "mimeType": "application/pdf",
+                    "size": "896196"
+                  },
+                  {
+                    "name": "CLASE_POISSON_11-9-18.pdf",
+                    "type": "file",
+                    "id": "1kfhEAVL6niO5ymN13dyXIcgdC8rxfabd",
+                    "mimeType": "application/pdf",
+                    "size": "1858798"
+                  },
+                  {
+                    "name": "procesos_-_luis_rincon.pdf",
+                    "type": "file",
+                    "id": "12Czub_UekZT32f4E4a4F4KbCYc2qXBw1",
+                    "mimeType": "application/pdf",
+                    "size": "1913766"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 19
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1QaryaMVXMMa2cJynCkNdSVUglfBRvHMX",
+            "children": [
+              {
+                "name": "Final_18-2",
+                "type": "file",
+                "id": "1mEYeh2FMY36W4SIK0vngqT6hr8iPyGSG",
+                "mimeType": "image/jpeg",
+                "size": "123981"
+              },
+              {
+                "name": "Final_17-2",
+                "type": "file",
+                "id": "1V29DGXTwgI6N_NHbe0WZpi_ssvFyROs4",
+                "mimeType": "image/jpeg",
+                "size": "85646"
+              },
+              {
+                "name": "Final_16-2",
+                "type": "file",
+                "id": "1yqnEyNmrWfx0SvZY2V5OipJ78EmPZw-w",
+                "mimeType": "image/jpeg",
+                "size": "106517"
+              },
+              {
+                "name": "Final.jpeg",
+                "type": "file",
+                "id": "1CgzHGbGrrPmHInQnsnL4lJ6kCTCtBCPI",
+                "mimeType": "image/jpeg",
+                "size": "96570"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1rtuLrLKsHXayHVM27HLsUfR1LaV6PLjC",
+            "children": [
+              {
+                "name": "Parcial_18-2",
+                "type": "file",
+                "id": "1ccPGRNQhJ-LvhsQl7PHoraMV0b6FLvkj",
+                "mimeType": "image/jpeg",
+                "size": "103215"
+              },
+              {
+                "name": "Parcial_19-2.jpg",
+                "type": "file",
+                "id": "1cEQGD4M7cK6U4qW1ecGNiUo2qQUlRwwq",
+                "mimeType": "image/jpeg",
+                "size": "1007132"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PC'S",
+            "type": "folder",
+            "id": "1p4gnpfsWFQMGeuYBnSgz8zp_7_J4tu1V",
+            "children": [
+              {
+                "name": "3ra_PC.docx",
+                "type": "file",
+                "id": "1w0x9BMnUwUGvQ1AtngON69T7Pvh9ZB_m",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "27727"
+              },
+              {
+                "name": "3ra_PC(1)",
+                "type": "file",
+                "id": "18eNcqazd3mDWnKCaGTIbJ2wRWrOL2s3x",
+                "mimeType": "image/jpeg",
+                "size": "83138"
+              },
+              {
+                "name": "3ra_PC_(2)",
+                "type": "file",
+                "id": "14uHbu_ykAAwHxsfEpIFwFiMTa28xotfC",
+                "mimeType": "image/jpeg",
+                "size": "92148"
+              },
+              {
+                "name": "2da_PC_18-2",
+                "type": "file",
+                "id": "1hgmzgsmXxCJJfWjivaEEduJXBsji7Lj5",
+                "mimeType": "image/jpeg",
+                "size": "182892"
+              },
+              {
+                "name": "1ra_PC_18-2",
+                "type": "file",
+                "id": "1qD_YlhhyOaR_KQAPwRtGz-aiJ9tkemmh",
+                "mimeType": "image/jpeg",
+                "size": "64355"
+              },
+              {
+                "name": "1ra_PC.jpg",
+                "type": "file",
+                "id": "1hgsBQ48Ap3zCYlcb0bnSQSqiTp6iVNK7",
+                "mimeType": "image/jpeg",
+                "size": "994944"
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 35
+      }
+    ],
+    "total_files": 35
+  }
+}

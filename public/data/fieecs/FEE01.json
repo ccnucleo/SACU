@@ -1,0 +1,244 @@
+{
+  "course_id": "FEE01",
+  "course_name": "Economía_Ecológica",
+  "id": "1rv6ARMVkdgoHyGeDznBL1uU7NBGvTJfx",
+  "scanned_at": "2026-12-26T08:08:50.021Z",
+  "tree": {
+    "name": "Economía_Ecológica",
+    "type": "folder",
+    "id": "1rv6ARMVkdgoHyGeDznBL1uU7NBGvTJfx",
+    "children": [
+      {
+        "name": "Economía_Ecológica",
+        "type": "folder",
+        "id": "1ZoiyTvwHl0yUKt6x-RoDSeWmGrsXwNJ8",
+        "children": [
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1HonvXKVu7Pw_aEFJHtKxrFMUsIUgX1la",
+            "children": [
+              {
+                "name": "EX._final_Economía_Ecológica_K-27.07.2021.docx",
+                "type": "file",
+                "id": "1oNYLkd7drLPSJeV6g1eiSObqqyZqeEFx",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "31572"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_ECONOMÍA_ECOLÓGICA_FEA01K.pdf",
+                "type": "file",
+                "id": "1MP3VAJ91Hsa3K7EByUu35HpqgmxVg_Sc",
+                "mimeType": "application/pdf",
+                "size": "469767"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Sylabus_Economía_ecologica_-_2020.pdf",
+            "type": "file",
+            "id": "1SAmP30tsXCb2yUoqwMX909TvVHVQaVFo",
+            "mimeType": "application/pdf",
+            "size": "256482"
+          },
+          {
+            "name": "economia_ecologica_Millones",
+            "type": "folder",
+            "id": "1_BS2cGp3Kr_KX0r0l55VnSo75EW5B8gq",
+            "children": [
+              {
+                "name": "ecologica",
+                "type": "folder",
+                "id": "1ky7zPf9xWC-278P6Xd4xBjEanYb2A8dU",
+                "children": [
+                  {
+                    "name": "CON_LOS_PIES_EN_LA_TIERRA.pptx",
+                    "type": "file",
+                    "id": "1TnUdHQ3qbKUSFrosax-LSjiOLaXW1oM8",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "4805813"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1FIqIHCUGGADkUuYLOaF67j2MEXqnrnvw",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1SwDMLyoqcIawud43nVjsyKdVGSt2fq-h",
+                "children": [
+                  {
+                    "name": "Transformación_Productiva,_equidad_y_sustentabilidad.doc",
+                    "type": "file",
+                    "id": "1RC-GjjIzmiUtCauZ66klpApuXUwfcnwP",
+                    "mimeType": "application/msword",
+                    "size": "61952"
+                  },
+                  {
+                    "name": "Enciclica_Papal_(1).pdf",
+                    "type": "file",
+                    "id": "1--VINitDAX3cUO-6URJB8PKmQXAia0XP",
+                    "mimeType": "application/pdf",
+                    "size": "2331791"
+                  },
+                  {
+                    "name": "Población_y_Medio_Ambiente.doc",
+                    "type": "file",
+                    "id": "1GPHGZWOdIEIJwgGneE7cC0XP7KhhPKnM",
+                    "mimeType": "application/msword",
+                    "size": "59904"
+                  },
+                  {
+                    "name": "Relaciones_entre_población.doc",
+                    "type": "file",
+                    "id": "1M_JGCfsxa_jlgXY-lZbF2mFLcPexzujp",
+                    "mimeType": "application/msword",
+                    "size": "65536"
+                  },
+                  {
+                    "name": "rasgos_esenciales_de_evolucion_de_los_criterios_para_evaluar_proyectos_de_inversion.doc",
+                    "type": "file",
+                    "id": "1YiKdsbrNTxknPViyICoAwN5PyGhZTJcv",
+                    "mimeType": "application/msword",
+                    "size": "79872"
+                  },
+                  {
+                    "name": "Sistemas_Ecológicos,_Rec.Nat,_Med._Amb..doc",
+                    "type": "file",
+                    "id": "1a0ef9q5d31fwIhDfG_bKm4wYaThgExpv",
+                    "mimeType": "application/msword",
+                    "size": "87040"
+                  },
+                  {
+                    "name": "Enciclica_Papal.pdf",
+                    "type": "file",
+                    "id": "1DYSsOAwCgnXxmADqv3nSFkuUWYnI6tJg",
+                    "mimeType": "application/pdf",
+                    "size": "2331791"
+                  },
+                  {
+                    "name": "conferencias_cumbres.pdf",
+                    "type": "file",
+                    "id": "1QdRGLM8x4nBWqnf3NmZikiLuOfd9BFde",
+                    "mimeType": "application/pdf",
+                    "size": "5857065"
+                  },
+                  {
+                    "name": "salvaguardas.pdf",
+                    "type": "file",
+                    "id": "1sIwapMJERokhcs3g4aHoRhmQ67Z6Y5Wa",
+                    "mimeType": "application/pdf",
+                    "size": "745309"
+                  },
+                  {
+                    "name": "EnvironmentalSocialFrameworkSpanish.pdf",
+                    "type": "file",
+                    "id": "1QXpLRbosR-EZ8VZ6NjgwIR7Hd12Ja5bF",
+                    "mimeType": "application/pdf",
+                    "size": "1970092"
+                  },
+                  {
+                    "name": "Calentamiento_Global_(1).pdf",
+                    "type": "file",
+                    "id": "10xDhaYf_C20Y2o7vh2Cg35vXbdyL8X9m",
+                    "mimeType": "application/pdf",
+                    "size": "1498314"
+                  },
+                  {
+                    "name": "economía_ecologica_3ra.pptx",
+                    "type": "file",
+                    "id": "1vMjyPXpJQ5-weKQWhKS4ySlUPUHiDmvj",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "4696324"
+                  },
+                  {
+                    "name": "calentamiento_global1.pdf",
+                    "type": "file",
+                    "id": "14TrVExEUMWwJfZPSVNttha8Le09Z9Tl7",
+                    "mimeType": "application/pdf",
+                    "size": "307752"
+                  },
+                  {
+                    "name": "EL_AGUA.ppt",
+                    "type": "file",
+                    "id": "1SEZvR8p30Hnk3pCxrUCOkpgZnmeh3rVu",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1295360"
+                  },
+                  {
+                    "name": "CON_LOS_PIES_EN_LA_TIERRA_version_beta.pdf",
+                    "type": "file",
+                    "id": "1x-BAutT7uUXEvMKUh2LT1xqcPbNgF_d-",
+                    "mimeType": "application/pdf",
+                    "size": "1023847"
+                  },
+                  {
+                    "name": "Calentamiento_Global.pdf",
+                    "type": "file",
+                    "id": "16I6JOrJKOun7WntulhG6vjso6a6SrXQX",
+                    "mimeType": "application/pdf",
+                    "size": "1498314"
+                  },
+                  {
+                    "name": "La_poblacion_del_Peru_-_Cap_IX_RRNN,_su_uso_y_sus_posibilidades.pdf",
+                    "type": "file",
+                    "id": "1dRwY0MIT-FJ8SgtLUk4UbrWdPPyURhKz",
+                    "mimeType": "application/pdf",
+                    "size": "14012157"
+                  },
+                  {
+                    "name": "Desarrollo_Sostenible-Biodiversidad.pdf",
+                    "type": "file",
+                    "id": "1_NnhPwHo4u1N22GzTU6QPHJgN95cZc_5",
+                    "mimeType": "application/pdf",
+                    "size": "3247527"
+                  },
+                  {
+                    "name": "Cuidar_la_Tierra.pdf",
+                    "type": "file",
+                    "id": "1IWtm2uAJ1wsUns7bHLJRBRzfcECsmEQC",
+                    "mimeType": "application/pdf",
+                    "size": "13032520"
+                  }
+                ],
+                "total_files": 19
+              },
+              {
+                "name": "Programa_sobre_el_Hombre_y_la_Biosfera_(MAB)_1977.pdf",
+                "type": "file",
+                "id": "1gDHTkztSkgdSUAAibaASG6101Sb38byJ",
+                "mimeType": "application/pdf",
+                "size": "27211474"
+              },
+              {
+                "name": "La_poblacion_del_Peru_-_Cap_IX_RRNN,_su_uso_y_sus_posibilidades.pdf",
+                "type": "file",
+                "id": "1QujOaxqf3jAf3Kpm4Q0u_TilRaAy1xzG",
+                "mimeType": "application/pdf",
+                "size": "14012157"
+              },
+              {
+                "name": "Cuidar_la_Tierra.pdf",
+                "type": "file",
+                "id": "1KZRBilT9fHgpB_EUeHyFkhs2Vw72D0D2",
+                "mimeType": "application/pdf",
+                "size": "13032520"
+              }
+            ],
+            "total_files": 22
+          }
+        ],
+        "total_files": 26
+      }
+    ],
+    "total_files": 26
+  }
+}

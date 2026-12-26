@@ -1,0 +1,451 @@
+{
+  "course_id": "BRC01",
+  "course_name": "Redacción_y_Comunicación",
+  "id": "1ds5sFy48sfcbvNpnE8h_4sRrg48s-7TQ",
+  "scanned_at": "2026-12-26T08:14:19.889Z",
+  "tree": {
+    "name": "Redacción_y_Comunicación",
+    "type": "folder",
+    "id": "1ds5sFy48sfcbvNpnE8h_4sRrg48s-7TQ",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1E3_bc21TBMQeg231HxerrrMU14nSdtG4",
+        "children": [
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1GgxxYmt7jatSKeuNbFEgd_z0k_KUCKcp",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 0
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1rdo1jxDQbf9m_hEQ99ITFHOa534781oe",
+        "children": [
+          {
+            "name": "Practicas",
+            "type": "folder",
+            "id": "1qgsZja_qttVp3cH5APOMknMxoxTvlsdc",
+            "children": [
+              {
+                "name": "Prof._Moreno",
+                "type": "folder",
+                "id": "1bSs8JeLsmDemTQCM96boYb9ZREKxK_vE",
+                "children": [
+                  {
+                    "name": "PRAC_CALF_N°_3_Sec_L_21_1.pdf",
+                    "type": "file",
+                    "id": "1ExV0SPAozFz7rhOsCJ3iZlcFxeOBpTwI",
+                    "mimeType": "application/pdf",
+                    "size": "927382"
+                  },
+                  {
+                    "name": "Calificada_N°_2_Sec_L_21_1_GRC.pdf",
+                    "type": "file",
+                    "id": "1O-DAplx3VvVEnEQ6CZ27ZKuU5PySGfop",
+                    "mimeType": "application/pdf",
+                    "size": "767273"
+                  },
+                  {
+                    "name": "PRUEBA_DE_ENTRADA_2020-1_UNI-ECONO.doc",
+                    "type": "file",
+                    "id": "1stmwt3awf1tTCbCexGN6HpxiLNe7TXOh",
+                    "mimeType": "application/msword",
+                    "size": "101376"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1OFlzh7ggkMLp2oJQ8wvnJwHeusu4diNM",
+            "children": [
+              {
+                "name": "Prof._Moreno",
+                "type": "folder",
+                "id": "17bGaO_0DpYpQw9dn1tPTw_YKdY4WvWWv",
+                "children": [
+                  {
+                    "name": "Sílabo_de_Redacción_y_Comunicación.pdf",
+                    "type": "file",
+                    "id": "1ptlu6sEM-kZinxlU2Oc8_d-TP3g5Rkjp",
+                    "mimeType": "application/pdf",
+                    "size": "259243"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1AGNbQjhtiuSDa14D26qcYQHCGXIUYWKv",
+            "children": [
+              {
+                "name": "Prof._Moreno",
+                "type": "folder",
+                "id": "1sx7SbUyB51h1-HFS8phMWOCD06JG_GgS",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1_0Vc6FXrZNMFEaEAY9SSFFxlZl3kBni_",
+                    "children": [
+                      {
+                        "name": "investigacion_cientifica.jpg",
+                        "type": "file",
+                        "id": "1xM1ULNN4n9m4qTPQ2nEbZKzphQlDhmib",
+                        "mimeType": "image/jpeg",
+                        "size": "210587"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "USO_DE_LA_COMA_(5_tipos_de_comas)-convertido.pdf",
+                    "type": "file",
+                    "id": "1jDlZN6h4tC9lwbmsbsBj3bRj9ke7qHrj",
+                    "mimeType": "application/pdf",
+                    "size": "184706"
+                  },
+                  {
+                    "name": "Subraye_todos_los_errores_de_escritura_presentes_en_el_siguiente_texto-convertido.pdf",
+                    "type": "file",
+                    "id": "1Ffx2tb279KMPjlSOoI-C7zL3sJ7TcTN8",
+                    "mimeType": "application/pdf",
+                    "size": "76377"
+                  },
+                  {
+                    "name": "Solucionario_ejercicios_DE_LA_TILDACIÓN.docx",
+                    "type": "file",
+                    "id": "1fn0zRn3e7L_OP64k9hl-byunrWaTbTpP",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16486"
+                  },
+                  {
+                    "name": "Reglas_de_Tildación_-texto_extensivo..pdf",
+                    "type": "file",
+                    "id": "1SPogqTDPEE2QsZ2hTe1nZZavnlCGg74S",
+                    "mimeType": "application/pdf",
+                    "size": "562353"
+                  },
+                  {
+                    "name": "REGLAS_DE_LA_TILDACIÓN_BÁSICA-convertido.pdf",
+                    "type": "file",
+                    "id": "15g0rVw4bOinnfW8AwVdyXj1DVVitofIp",
+                    "mimeType": "application/pdf",
+                    "size": "250940"
+                  },
+                  {
+                    "name": "REDACCIÓN_-teoría_y_práctica_del_texto_argumentativo-convertido_(1).pdf",
+                    "type": "file",
+                    "id": "1kAgfH8h8q7IfkRCVKyybeEY5LZHoqWXg",
+                    "mimeType": "application/pdf",
+                    "size": "385110"
+                  },
+                  {
+                    "name": "Práctica_de_EL_PUNTO_-con_nota.docx",
+                    "type": "file",
+                    "id": "1GrePnNxtLiuy3hkQ2spH7KrPwRQiek6K",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16046"
+                  },
+                  {
+                    "name": "POR_UNA_SOCIOLOGÍA_EDUCATIVA_SOBRE_EL_ODIO_Y_EL_DESPRECIO.docx",
+                    "type": "file",
+                    "id": "1pjVOrfXF-qxSLDZU3vtlNhFKg3v9yWO0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16768"
+                  },
+                  {
+                    "name": "MECANISMOS_DE_COHESIÓN-convertido.pdf",
+                    "type": "file",
+                    "id": "1LQ1w5b2nMsJ1Xz1Svq4L9qyOSnUJrbyE",
+                    "mimeType": "application/pdf",
+                    "size": "111505"
+                  },
+                  {
+                    "name": "MECANISMOS_DE_COHESIÓN-convertido_(1).pdf",
+                    "type": "file",
+                    "id": "1mk5SjuSxFC62bKgLM-of-YDruY59e8zd",
+                    "mimeType": "application/pdf",
+                    "size": "111505"
+                  },
+                  {
+                    "name": "MECANISMOS_DE_COHESION_(ACTIVIDADES_SUPLEMENTARIAS).docx",
+                    "type": "file",
+                    "id": "1p6BC2XJ_EFndO4Q6htg77RYj_cGEudFF",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "44206"
+                  },
+                  {
+                    "name": "Liberalismo_y_Estado-convertido_(1).pdf",
+                    "type": "file",
+                    "id": "1ywW6mGIyNlJTogaotdTkSFa2PTi8zF8y",
+                    "mimeType": "application/pdf",
+                    "size": "184905"
+                  },
+                  {
+                    "name": "La_Puntuación_(teoría_y_práctica).pdf",
+                    "type": "file",
+                    "id": "1VnuKPWAY7pz_P1LsDMV_aD3B5qDLm1g6",
+                    "mimeType": "application/pdf",
+                    "size": "152802"
+                  },
+                  {
+                    "name": "LA_LUDOPATÍA_Y_EL_SABER_ESCOLAR-convertido.pdf",
+                    "type": "file",
+                    "id": "1XhjvBucrPaHNbU7UC-JLrLfIAp6gSTQb",
+                    "mimeType": "application/pdf",
+                    "size": "173638"
+                  },
+                  {
+                    "name": "FECHAS_DE_PRESENTACIÓN_DE_TRABAJOS-convertido_(3).pdf",
+                    "type": "file",
+                    "id": "1oyYyw63mbvL5sjZCgy5z9lQRooiTXCYz",
+                    "mimeType": "application/pdf",
+                    "size": "120836"
+                  },
+                  {
+                    "name": "Español_ha_incrementado_su_léxico_con_palabras_de_otras_lenguas.docx",
+                    "type": "file",
+                    "id": "1Bvoh_Fi3dlk7yDxyX8n3JLiV9S7Poe4y",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "86108"
+                  },
+                  {
+                    "name": "EL_TEXTO_EXPOSITIVO_O_INFORMATIVO.docx",
+                    "type": "file",
+                    "id": "1z195REpO2Ph20gF2Jn_YA0sAqE0WDlo-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "35416"
+                  },
+                  {
+                    "name": "El_texto_científico,_uso_del_lenguje_especializado.docx",
+                    "type": "file",
+                    "id": "1r7IlqxXdrhJV-wqJqzzUWQ_i2oL8OevN",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "21967"
+                  },
+                  {
+                    "name": "El_texto_argumentativo-convertido.pdf",
+                    "type": "file",
+                    "id": "1STp4RC0HifVhSShOkj5OK3dtIhz_TSNE",
+                    "mimeType": "application/pdf",
+                    "size": "775965"
+                  },
+                  {
+                    "name": "Ejercicios_de_tildación_(1).docx",
+                    "type": "file",
+                    "id": "1386XJg4qboGzy_2wfRm5ifUWGt7hdwW0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16114"
+                  },
+                  {
+                    "name": "Conocimiento_y_método_científico.doc",
+                    "type": "file",
+                    "id": "1GLaLiY_LkBbEoDaoB3LazvfSV8AWx245",
+                    "mimeType": "application/msword",
+                    "size": "45568"
+                  },
+                  {
+                    "name": "COMUNICACIÓN_ESCRITA,_El_texto,_referencia,_concoordancia,_conectores.pdf",
+                    "type": "file",
+                    "id": "11VgmNG0wM-tQctWCUlBtW9_rUcL59deW",
+                    "mimeType": "application/pdf",
+                    "size": "735827"
+                  },
+                  {
+                    "name": "Componentes_del_articulo_de_Investigación_para_revistas_científicas.docx",
+                    "type": "file",
+                    "id": "1Rbw-zHrtCxIQx8_E2Wg7bJy7w2rp2tWI",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16475"
+                  },
+                  {
+                    "name": "10_ASPECTOS_EN_LA_REDACCIÓN_DE_TEXTOS_CONVENCIONALES-convertido_(1).pdf",
+                    "type": "file",
+                    "id": "1pWHyKG4XyBJVkQBVw25NTFTAlFq_VTCO",
+                    "mimeType": "application/pdf",
+                    "size": "135683"
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "Prof._Evangelista",
+                "type": "folder",
+                "id": "13yupNA8G7EMazJ2SFtJguTSW5T6lV_sq",
+                "children": [
+                  {
+                    "name": "TILDACIÓN_2012.doc",
+                    "type": "file",
+                    "id": "1a4ulRSt1U7w0YHwUNx8Xl4064T_Nbic-",
+                    "mimeType": "application/msword",
+                    "size": "502272"
+                  },
+                  {
+                    "name": "SIGNOS_DE_PUNTUACIÓN_2015_NUEVO.doc",
+                    "type": "file",
+                    "id": "1D61N93hnH5erbh-mc8K33bbv1DB9MAk0",
+                    "mimeType": "application/msword",
+                    "size": "517120"
+                  },
+                  {
+                    "name": "SEMANA_N°_13[1].pdf",
+                    "type": "file",
+                    "id": "1CsBFPVoiMTusvZQ5tS__qGV5zotWeYj3",
+                    "mimeType": "application/pdf",
+                    "size": "241742"
+                  },
+                  {
+                    "name": "SEMANA_N°_15.docx",
+                    "type": "file",
+                    "id": "1xwN2L1Q1idX0_FNi3O7NYQ52yaMQNCD_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "420305"
+                  },
+                  {
+                    "name": "SEMANA_N°_12.docx",
+                    "type": "file",
+                    "id": "1aZk5iBOyjAgld1Dj8yT38N3BOtEoiW1m",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "32388"
+                  },
+                  {
+                    "name": "SEMANA_N°_11.docx",
+                    "type": "file",
+                    "id": "1wPMjHtil685E-CNbVr7AYQFcBrwmcUso",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "32184"
+                  },
+                  {
+                    "name": "SEMANA_N°_10.pdf",
+                    "type": "file",
+                    "id": "19aA9CnuKQj74dN868ij3CpInthAyMjzn",
+                    "mimeType": "application/pdf",
+                    "size": "244202"
+                  },
+                  {
+                    "name": "SEMANA_N°_10.docx",
+                    "type": "file",
+                    "id": "1NlsvBJ9lttAdxv8gw1fcQBCRd3Q2Q-6z",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "29166"
+                  },
+                  {
+                    "name": "Material_extra_para_tarea.pdf",
+                    "type": "file",
+                    "id": "1s0OVXPe34Tpsupelu2-qy_E1TJNWCZwY",
+                    "mimeType": "application/pdf",
+                    "size": "748291"
+                  },
+                  {
+                    "name": "Material_de_lectura_para_la_tarea.pdf",
+                    "type": "file",
+                    "id": "14Hje-PFDWrM4mbm9s3ClygGQvVBACbcK",
+                    "mimeType": "application/pdf",
+                    "size": "241180"
+                  },
+                  {
+                    "name": "Material_de_lectura_para_la_tarea.docx",
+                    "type": "file",
+                    "id": "1vngw_Kh1wg1HRztOjVbLAwcFnFPN3WxZ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25556"
+                  },
+                  {
+                    "name": "MANUAL_DE_USO_DE_LAS_GRAFÍAS_Y_LAS_LETRAS_MAYÚSCULAS.doc",
+                    "type": "file",
+                    "id": "1hcx534QTPBC0uWLJblo92WYMGJARXUNe",
+                    "mimeType": "application/msword",
+                    "size": "1037824"
+                  },
+                  {
+                    "name": "Los_pronombres_relativos_en_la_redacción_.pdf",
+                    "type": "file",
+                    "id": "1_6d3s25yPLImHPLxAqS1_5kz_eirGWi1",
+                    "mimeType": "application/pdf",
+                    "size": "258465"
+                  },
+                  {
+                    "name": "La_sintaxis_y_la_oración_en_la_composición_de_textos_académicos.pdf",
+                    "type": "file",
+                    "id": "1o_0alKYkoGEH3OltroqlCYcAdO5wHh98",
+                    "mimeType": "application/pdf",
+                    "size": "259982"
+                  },
+                  {
+                    "name": "La_redacción_académica_en_la_universidad.pdf",
+                    "type": "file",
+                    "id": "1RoKdN5PGE3jjPRe_PNLrnmSGIrXKp8T8",
+                    "mimeType": "application/pdf",
+                    "size": "330544"
+                  },
+                  {
+                    "name": "GRAMÁTICA_EN_USO_2017_(1).doc",
+                    "type": "file",
+                    "id": "1GFYAgxCS1eA8rOBtNMqtgLLMkUNG1SC4",
+                    "mimeType": "application/msword",
+                    "size": "240640"
+                  },
+                  {
+                    "name": "Fases_y_procesos_de_la_redacción_académica_.pdf",
+                    "type": "file",
+                    "id": "1ZGN4FZEaeYqugVQFORCxsh4c83apQ-lV",
+                    "mimeType": "application/pdf",
+                    "size": "327737"
+                  },
+                  {
+                    "name": "Errores_frecuentes_en_la_redacción_de_textos_académico-científicos_.pdf",
+                    "type": "file",
+                    "id": "12b11pT8JhlfMszSTz96PzolyOOGKYa9P",
+                    "mimeType": "application/pdf",
+                    "size": "244506"
+                  },
+                  {
+                    "name": "El_párrafo_como_parte_fundamental_en_la_composición_del_texto.pdf",
+                    "type": "file",
+                    "id": "1NUk1443aeRUoBXjfsj5FyYEBrJV4nOOW",
+                    "mimeType": "application/pdf",
+                    "size": "248773"
+                  },
+                  {
+                    "name": "CONECTORES_LÓGICO-TEXUTALES_EN_LA_REDACCIÓN.doc",
+                    "type": "file",
+                    "id": "1fpz_tRir7MZ8lwF4QPu57uQQohYlV9YT",
+                    "mimeType": "application/msword",
+                    "size": "249856"
+                  },
+                  {
+                    "name": "Características_de_los_textos_académico-científicos.pdf",
+                    "type": "file",
+                    "id": "1a3c71Xa2WHniqrWJtxdl2NE6yRrn2eB-",
+                    "mimeType": "application/pdf",
+                    "size": "324644"
+                  }
+                ],
+                "total_files": 21
+              }
+            ],
+            "total_files": 46
+          }
+        ],
+        "total_files": 50
+      }
+    ],
+    "total_files": 50
+  }
+}

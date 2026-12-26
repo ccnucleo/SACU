@@ -1,0 +1,837 @@
+{
+  "course_id": "FSE51",
+  "course_name": "Econometría_I",
+  "id": "1SGZCnSwE5UCSmevr0nOn2JVqwwqSHeG0",
+  "scanned_at": "2026-12-26T08:09:39.914Z",
+  "tree": {
+    "name": "Econometría_I",
+    "type": "folder",
+    "id": "1SGZCnSwE5UCSmevr0nOn2JVqwwqSHeG0",
+    "children": [
+      {
+        "name": "Econometría_1",
+        "type": "folder",
+        "id": "1sWazQ8UlRxKzAPxdrPOLb-6ZybL9pP7X",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1RcJ2OyDpc7r9lX2ZJCfoWUv8IdTfB05I",
+            "children": [
+              {
+                "name": "Prof._R.Martinez",
+                "type": "folder",
+                "id": "1T1hdrGxV-PW44H7qoR-1bdeLsfIJqmzv",
+                "children": [
+                  {
+                    "name": "Perturbaciones_No_Esféricas_Heterocedasticidad.pdf",
+                    "type": "file",
+                    "id": "1itgGVXwpgkZ7oiIMj1kxu-sUQPooRx4c",
+                    "mimeType": "application/pdf",
+                    "size": "2083315"
+                  },
+                  {
+                    "name": "Correcta_Especificación_y_Causalidad_de_Granger.pdf",
+                    "type": "file",
+                    "id": "1gUJaYydgDrCF1E7ZayISIc_Ck33hqvbF",
+                    "mimeType": "application/pdf",
+                    "size": "2910765"
+                  },
+                  {
+                    "name": "Cambio_Estructural.pdf",
+                    "type": "file",
+                    "id": "1QhSgp2QsQbuvikosJ4L2RHqcK4LjXc9F",
+                    "mimeType": "application/pdf",
+                    "size": "2756625"
+                  },
+                  {
+                    "name": "Modelo_Cobb_Douglas.pdf",
+                    "type": "file",
+                    "id": "1ZMTtdiXShgPYGAuLWHtMEj8cqE3dD81U",
+                    "mimeType": "application/pdf",
+                    "size": "39236"
+                  },
+                  {
+                    "name": "Modelo_de_Regresión_Lineal_General_ó_Múltiple.pdf",
+                    "type": "file",
+                    "id": "1CtZlJr34zVtTwiq7K2IhkS85IgMJM9RI",
+                    "mimeType": "application/pdf",
+                    "size": "3147015"
+                  },
+                  {
+                    "name": "Introducción_al_Modelo_de_Regresión_Lineal_General.pdf",
+                    "type": "file",
+                    "id": "1y1Sg19ucoo5ErwW7XsreUPUgk7EKgu-7",
+                    "mimeType": "application/pdf",
+                    "size": "1714225"
+                  },
+                  {
+                    "name": "Análisis_Estadístico.pdf",
+                    "type": "file",
+                    "id": "12RZy2AGYOYSB3LsUUn0ZgQcEz_cjfGwU",
+                    "mimeType": "application/pdf",
+                    "size": "1301595"
+                  },
+                  {
+                    "name": "Análisis_Matricial.pdf",
+                    "type": "file",
+                    "id": "1PHNzIawt-JSQJIk9Ue8EB8NgWSs7nnoF",
+                    "mimeType": "application/pdf",
+                    "size": "1438959"
+                  },
+                  {
+                    "name": "Introducción_a_la_Econometría.pdf",
+                    "type": "file",
+                    "id": "1DXzz-qJCanuhZSPK-xI26wTB3vJm8323",
+                    "mimeType": "application/pdf",
+                    "size": "1481655"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Prof._Magen",
+                "type": "folder",
+                "id": "1Yy9CIcSmgqPIAKcvI2ntfKsBDeLvaDnP",
+                "children": [
+                  {
+                    "name": "analisis_de_autocorrelacion.PDF",
+                    "type": "file",
+                    "id": "13r9U3AKhovPBmPB7oGZOORN6MiUuE3Ro",
+                    "mimeType": "application/pdf",
+                    "size": "105798"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2019-Cambio_estructural.doc",
+                    "type": "file",
+                    "id": "1FkeM8FXdolBng60fHWBdUi6ccmjOi13J",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "398412"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2019-_Inferencia.pdf",
+                    "type": "file",
+                    "id": "16ICfATC_Tuwgw6_4kA9UZRAy7Yuz3Fmo",
+                    "mimeType": "application/pdf",
+                    "size": "621413"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2019-Coef_determinacion-coef_correlacion.pdf",
+                    "type": "file",
+                    "id": "1EtP0wCLruj8vVHxjOR3fBjlIw8onao3R",
+                    "mimeType": "application/pdf",
+                    "size": "419297"
+                  },
+                  {
+                    "name": "econometria-casas.pdf",
+                    "type": "file",
+                    "id": "1jhIKVKOU7loNl1_DZ9F0TYI8JwReVb3w",
+                    "mimeType": "application/pdf",
+                    "size": "2209452"
+                  },
+                  {
+                    "name": "Pregunta_3,4-PRACTICA_CALIFICADA_1.docx",
+                    "type": "file",
+                    "id": "1anP0Ri64b89o46mmuB0XsL1CREB632JN",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "51685"
+                  },
+                  {
+                    "name": "EconometriaI_teoria_2018_parte_1.doc",
+                    "type": "file",
+                    "id": "1LROLIVcgnfXzOlZZwt4dvj0hvvjH5eAv",
+                    "mimeType": "application/msword",
+                    "size": "3569646"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2018-parte_3_Especificacion_de_la_endogenaa.doc",
+                    "type": "file",
+                    "id": "1TIxeJqNfhPKF_da_u2cIhyAIZs4zzUNi",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "781135"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2018_parte_1_-_Introduccion.doc",
+                    "type": "file",
+                    "id": "1f_iuMqg89_edgGMu0rRCchFS-fX17tX0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "489411"
+                  },
+                  {
+                    "name": "EconometriaI_teoría_2018_parte_2_-Estimacion.pdf",
+                    "type": "file",
+                    "id": "1wkuRXEjuzs6WixxSHTfkYQsNBA-bbwqG",
+                    "mimeType": "application/pdf",
+                    "size": "405576"
+                  },
+                  {
+                    "name": "curso-R.Diaz-Uriarte.pdf",
+                    "type": "file",
+                    "id": "12jhgsdGddVEdITTAXKfoHXyv22RM0U4d",
+                    "mimeType": "application/pdf",
+                    "size": "2131024"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "Prof._Araujo",
+                "type": "folder",
+                "id": "1yRNWEOzwBABjDzyfA0e0GtEpUZDPbk6X",
+                "children": [
+                  {
+                    "name": "Variables_Instrumentales_(1).pdf",
+                    "type": "file",
+                    "id": "1N64ZOVG9x9_ug7QLh18se8fHH-ppDWGv",
+                    "mimeType": "application/pdf",
+                    "size": "801188"
+                  },
+                  {
+                    "name": "Introduccion.pptx",
+                    "type": "file",
+                    "id": "10bbNEmn7rskC-_4BEu-rgOJSb0DBGEu0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "49794"
+                  },
+                  {
+                    "name": "Conceptos_básicos.pptx",
+                    "type": "file",
+                    "id": "1gP8MhctZlp2eDX8ZAWstj83dOXWDYpjB",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "489524"
+                  },
+                  {
+                    "name": "MCO.pptx",
+                    "type": "file",
+                    "id": "1GJmAKGNbTZmuyWb4H7sQNowq5ezqaL9-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "660986"
+                  },
+                  {
+                    "name": "MV.pptx",
+                    "type": "file",
+                    "id": "1VTYwkMlYLAdUr2Oo_Fi-_qu0kh_1Q6Vn",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "465527"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Sílabo",
+            "type": "folder",
+            "id": "1HGiXFxkOwpmHwm_SO78-vVBWQ2cQnG6p",
+            "children": [
+              {
+                "name": "Syllabus.pdf",
+                "type": "file",
+                "id": "1FeQ1UItKK8oz9URVw8o72tlLUI3gW2Z8",
+                "mimeType": "application/pdf",
+                "size": "157488"
+              },
+              {
+                "name": "EconometriaI_teoría_2019_parte_0_-Silabo.pdf",
+                "type": "file",
+                "id": "1g8FAeRE8vZZ6ifFpco4xFubJjef4Uw88",
+                "mimeType": "application/pdf",
+                "size": "257312"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1c4U-k-gx6tHG1TKgAJKotBdrgHZWCLu1",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1p4XaLKUwTPS4t4M1LPAUmcVy2GrCRMYJ",
+                "children": [
+                  {
+                    "name": "Prof._Martinez",
+                    "type": "folder",
+                    "id": "1JBxZ0BRqWzMTr7KOXxsR5SFfKHyTgUzY",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_22-1-L.pdf",
+                        "type": "file",
+                        "id": "1pP0KQ2s03JgYVY3Evg-Ug7_5-cWDkYHv",
+                        "mimeType": "application/pdf",
+                        "size": "225201"
+                      },
+                      {
+                        "name": "Examen_Final_de_Econometría_I_-_K.pdf",
+                        "type": "file",
+                        "id": "1RKxEj-DbDtuV6GNnIjbShXW87FGz9RLR",
+                        "mimeType": "application/pdf",
+                        "size": "225475"
+                      },
+                      {
+                        "name": "EX._FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1443qumgZwAPwoa3bHnDa5QXk-25Cn7h0",
+                        "mimeType": "application/pdf",
+                        "size": "637663"
+                      },
+                      {
+                        "name": "Datos_del_Modelo.xlsx",
+                        "type": "file",
+                        "id": "1LLG9w6gUda7Dz9_ttSiZ4vz9wkuVGbcp",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "12071"
+                      },
+                      {
+                        "name": "Examen_Final_de_Econometría_I.pdf",
+                        "type": "file",
+                        "id": "1QL2pWiF5UaFSmLMPTUDTr417wD-NqvVY",
+                        "mimeType": "application/pdf",
+                        "size": "237664"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Prof._Araujo",
+                    "type": "folder",
+                    "id": "1puee76TRRhvw3ylXDL73rPeqPtmrEY08",
+                    "children": [
+                      {
+                        "name": "Examen_Final_(3).pptx",
+                        "type": "file",
+                        "id": "1SYxkjxdXne-yzA3yh4PF6y3UOWNtVnm5",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "83040"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Magente",
+                    "type": "folder",
+                    "id": "1E1oIHh1wY9e2kghhpHRBbR3COSTCExZU",
+                    "children": [
+                      {
+                        "name": "EF_Econometría_1_2019",
+                        "type": "folder",
+                        "id": "115cqYx-_Ibbt5x115V-WRBLkntlIOSFY",
+                        "children": [
+                          {
+                            "name": "EXÁMEN_FINAL_DE_ECONOMETRÍA_I.docx",
+                            "type": "file",
+                            "id": "1TLfL2vWwHWoZsBCwG9-boyGOduG-dyaz",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "1192803"
+                          },
+                          {
+                            "name": "EXAMEN_FINAL_ECONOMETRIA_I_(cod_en_R.txt",
+                            "type": "file",
+                            "id": "1G0BqLk1-65dfLiW-dIi0OsdGC9BONYWA",
+                            "mimeType": "text/plain",
+                            "size": "7805"
+                          },
+                          {
+                            "name": "DATA_EXAMEN_FINAL_DE_ECONOMETRIA.xlsx",
+                            "type": "file",
+                            "id": "1wDWeA6TkLKbWUrSow2OwmYRDAGE3KTSP",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "79205"
+                          }
+                        ],
+                        "total_files": 3
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1ah6GZCe81_CA4Z6lIRUQchtZOvrBoQ3b",
+                "children": [
+                  {
+                    "name": "Examen_sustitutorio_de_Econometría_I.pdf",
+                    "type": "file",
+                    "id": "1Ubc7m_GnNuepSqlFZYDhd6HC99pJ5i6l",
+                    "mimeType": "application/pdf",
+                    "size": "249952"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1OF6pIEM6vn8gmBd_yZmvgD68PkcPSYHs",
+                "children": [
+                  {
+                    "name": "Prof._Martinez",
+                    "type": "folder",
+                    "id": "1S4rXzYEiuxvMjQN8nAxYfUaXE-KolI38",
+                    "children": [
+                      {
+                        "name": "examen_parcial_22-1_-_K.pdf",
+                        "type": "file",
+                        "id": "1eC8heqQcCHuzuGV8cy2mgR8yew4xNmT4",
+                        "mimeType": "application/pdf",
+                        "size": "318214"
+                      },
+                      {
+                        "name": "EX._PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1XzKls0lfPzF1RN-S9CrQ4qjYjKo0ucCv",
+                        "mimeType": "application/pdf",
+                        "size": "256051"
+                      },
+                      {
+                        "name": "Examen_Parcial_de_Econometría_I.pdf",
+                        "type": "file",
+                        "id": "1DxwcvNTKflQyCyju4jYRHI3Iy6pXXE9n",
+                        "mimeType": "application/pdf",
+                        "size": "483375"
+                      },
+                      {
+                        "name": "Modelo_(Datos).xlsx",
+                        "type": "file",
+                        "id": "15fRbEPhHRTchel-PwuacIJ2V7tUfcayk",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "12071"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "data_(2).xls",
+                    "type": "file",
+                    "id": "1ywSTCszk-QgmNrfePexAjvyF-8gZqImp",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "1909248"
+                  },
+                  {
+                    "name": "EXAMENES_PARCIALES_ECONOMETRIA1_ARAUJO.pdf",
+                    "type": "file",
+                    "id": "1YXUDOi_JqXl32TiQioi2sF31VRmRDKm4",
+                    "mimeType": "application/pdf",
+                    "size": "2142968"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1KWOk2EfteL-2LU1aRpYOpbfI9xJTny-C",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1-mZgJCXxTYP8Oi_RJw8ZTeQ1Ug8x7tk4",
+                "children": [
+                  {
+                    "name": "Prof._Magente",
+                    "type": "folder",
+                    "id": "1HVIvROBqaulEAfIwamvtPTytmWboKASB",
+                    "children": [
+                      {
+                        "name": "PC04_Econometría_2019",
+                        "type": "folder",
+                        "id": "1QsYp2FY-ycIJ3zVvQcsVTlCCsljJEiYs",
+                        "children": [
+                          {
+                            "name": "DATA_AGREGADA_PC4.xlsx",
+                            "type": "file",
+                            "id": "16u-abIlkISDYBWMPGhBcwx8DBRexJ1xM",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "67891"
+                          },
+                          {
+                            "name": "4°PC-CodigoR.txt",
+                            "type": "file",
+                            "id": "1Q5BjiuGHAF1HPlVxVPBJ7jTk6xL8iAR2",
+                            "mimeType": "text/plain",
+                            "size": "12488"
+                          },
+                          {
+                            "name": "Series_de_tiempo.pptx",
+                            "type": "file",
+                            "id": "15sOYfC6OddIM-0ZvDbWTbzCk8iLWS8gK",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                            "size": "547888"
+                          },
+                          {
+                            "name": "CUARTA_PRACTICA_CALIFICADA_DE_ECONOMETRIA_I.docx",
+                            "type": "file",
+                            "id": "1fFnzaZLSatlC2kp4RH3IHx2DZyKdmHbn",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "221291"
+                          },
+                          {
+                            "name": "metodos-cuantitativos-para-los-negocios-anderson-11th1.pdf",
+                            "type": "file",
+                            "id": "1C7s4ezXTPB5OKjDLkd-4kpPdLibh2SLU",
+                            "mimeType": "application/pdf",
+                            "size": "4742422"
+                          },
+                          {
+                            "name": "Series_de_tiempo.pdf",
+                            "type": "file",
+                            "id": "1FX6NsOx9gs5zguiXzrhgWjGlTQJEU7eB",
+                            "mimeType": "application/pdf",
+                            "size": "757192"
+                          },
+                          {
+                            "name": "EconometriaI_teoría_2019-_Autocorrelacion.docx",
+                            "type": "file",
+                            "id": "1yUIiv4_WAYu1W2EAbS5nJJ-lWQUVaV9t",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "407619"
+                          },
+                          {
+                            "name": "EconometriaI_teoría_2018-Propiedades_asintóticas_estimadores_MCO.docx",
+                            "type": "file",
+                            "id": "1oBCITbdhVYFOq1p97EKOjdrET4RnI32Z",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "389384"
+                          },
+                          {
+                            "name": "EconometriaI_teoría_2018-_Heterocedasticidad.docx",
+                            "type": "file",
+                            "id": "1nVc2H_er4VXLAHCj8o25w1D5813UfO66",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "2121465"
+                          }
+                        ],
+                        "total_files": 9
+                      }
+                    ],
+                    "total_files": 9
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1-VDFZthgeJIYO4B9NylnnXfoi6LhHLt4",
+                "children": [
+                  {
+                    "name": "Prof._Araujo",
+                    "type": "folder",
+                    "id": "1C_c6iEOjWETdNU4EE8oDXomUVrJxzzh3",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_ECONOMETRIA1_ARAUJO.pdf",
+                        "type": "file",
+                        "id": "1HU5D-btZI2YlfBjoHSblIfCVT2aJd-A_",
+                        "mimeType": "application/pdf",
+                        "size": "1749012"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Pof._Magente",
+                    "type": "folder",
+                    "id": "10_p7veIKzMx_lREHL7eJaacKTJDt2oj5",
+                    "children": [
+                      {
+                        "name": "PC03_Econometría_2019",
+                        "type": "folder",
+                        "id": "1oITwS4V999ueWGt2jc-G7o54YcvSAvKQ",
+                        "children": [
+                          {
+                            "name": "Econometria_I-2019-_Prediccion.docx",
+                            "type": "file",
+                            "id": "1zK4Snyy8qbPZnGgQ7CP3fov6PaBCBCgW",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "146642"
+                          },
+                          {
+                            "name": "Econometria_I-2019-_Multicolinealidad.docx",
+                            "type": "file",
+                            "id": "1glV1Ty9ibMC5uKIlvYapX0flyDwoRWnM",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "197066"
+                          },
+                          {
+                            "name": "Practica_Calificada_N°3.docx",
+                            "type": "file",
+                            "id": "1vROkJeMgyg2quZAX_Rjir0cjvF_YU-uL",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "180875"
+                          },
+                          {
+                            "name": "Codigo_PC3.txt",
+                            "type": "file",
+                            "id": "1Sp3SD9qGK0H4d7Ajfv92wJrmF2Raz9cC",
+                            "mimeType": "text/plain",
+                            "size": "40089"
+                          },
+                          {
+                            "name": "Selección_de_variables_con_R.docx",
+                            "type": "file",
+                            "id": "1iTAqIXNhll2M9VzeJoGrlEncMRgri1Hk",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "25674"
+                          },
+                          {
+                            "name": "DATA_AGREGADA.xlsx",
+                            "type": "file",
+                            "id": "1r_H0UNdIFPEUbmtW48Czez41oB7kH04U",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "34407"
+                          }
+                        ],
+                        "total_files": 6
+                      }
+                    ],
+                    "total_files": 6
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1jusYE5atI_XxtVDr7JacdMnUH58JadNR",
+                "children": [
+                  {
+                    "name": "Prof._Martinez",
+                    "type": "folder",
+                    "id": "1gSp3jX5lRWWUvcQg6YZOhyNvY76J_Ouc",
+                    "children": [
+                      {
+                        "name": "PC02_-_Econometría_I_-_L.pdf",
+                        "type": "file",
+                        "id": "11KtkABeNJGKH3P9wzbHiy6Rcj84FO2UY",
+                        "mimeType": "application/pdf",
+                        "size": "225182"
+                      },
+                      {
+                        "name": "2da_Práctica_Calificada_de_Econometría_I_(1).pdf",
+                        "type": "file",
+                        "id": "1UB8B310CzfuQWst0M0ReoqACWqMWlPfh",
+                        "mimeType": "application/pdf",
+                        "size": "199423"
+                      },
+                      {
+                        "name": "2daPC_21-2.pdf",
+                        "type": "file",
+                        "id": "14K3DVzkB4IOiaIyEvp6q35PqNfpgvvDr",
+                        "mimeType": "application/pdf",
+                        "size": "317671"
+                      },
+                      {
+                        "name": "Segunda_Práctica_Calificada_de_Econometría_I.pdf",
+                        "type": "file",
+                        "id": "1qtaHpS-DPo4cOZE8LR85Pg-LCtXkwS9p",
+                        "mimeType": "application/pdf",
+                        "size": "616590"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Araujo",
+                    "type": "folder",
+                    "id": "1w-Tpu_nl5VoZHBCf5RWjpEBPkWnPi67x",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_ECONOMETRIA1_ARAUJO.pdf",
+                        "type": "file",
+                        "id": "1Q_Nsp3Egdvnu3lOKF_SNbK9ViPSMGGSC",
+                        "mimeType": "application/pdf",
+                        "size": "1193066"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prog._Magente",
+                    "type": "folder",
+                    "id": "1p4LJCQlZFFaAcpej9nE1ebtk_EP6gfNj",
+                    "children": [
+                      {
+                        "name": "PC02_Econometría_1_2019",
+                        "type": "folder",
+                        "id": "1AGRrgyPStBhrRG2cHIslzxoeahCktcHG",
+                        "children": [
+                          {
+                            "name": "2°PC-ECONOMETRIA_I_(Solucion).docx",
+                            "type": "file",
+                            "id": "1EZ54i21nDb3yWweSsrGvRUaE7TDkSMel",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "458912"
+                          },
+                          {
+                            "name": "2°PC-ECONOMETRIA_I.pdf",
+                            "type": "file",
+                            "id": "1fETmyQ-cJsw3dRQWd8y6UtH_28jnmPSN",
+                            "mimeType": "application/pdf",
+                            "size": "934596"
+                          },
+                          {
+                            "name": "DATA_OFERTA_MONETARIA.xlsx",
+                            "type": "file",
+                            "id": "1ohy0SKMr7X2e8Q60Yq0IuCR5_-IXPOLp",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "76270"
+                          },
+                          {
+                            "name": "2PC_Econometria_I_2019I_v4.txt",
+                            "type": "file",
+                            "id": "13IJz96X70vzEMaJzG1vH1Q67tVRWEp4f",
+                            "mimeType": "text/plain",
+                            "size": "4267"
+                          },
+                          {
+                            "name": "DATA_AGREGADA.xlsx",
+                            "type": "file",
+                            "id": "1Op7yDtKSZhPP3A_tZlfX7ncBHMv-MRdY",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "26181"
+                          },
+                          {
+                            "name": "Graficas_de_la_variable_endogena.docx",
+                            "type": "file",
+                            "id": "1t6PpNjPTPkfDG8jzZeMV1Fp31pYMQPmF",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "230463"
+                          },
+                          {
+                            "name": "Data-Econometria_OFERTA_MONETARIA_GRUPO1_(Adrianzen,_Baca,_Levano,_Valenzuela).xlsx",
+                            "type": "file",
+                            "id": "1WOE0ovtvxkq4dzV4N0U2WKl5HI5CSG5M",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "24680"
+                          }
+                        ],
+                        "total_files": 7
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1607asT8zIFjpijwcbzxgUWDP7rG5cQ-P",
+                "children": [
+                  {
+                    "name": "Prof._Martinez",
+                    "type": "folder",
+                    "id": "1J8kRyLVMSh3iZg4CwVomw4AlWbL-hiYA",
+                    "children": [
+                      {
+                        "name": "1era_Práctica_Calificada_de_Econometría_I_2022_1_K.pdf",
+                        "type": "file",
+                        "id": "1drESHkx8R25eSK7R_-URhI4L-XY2knUN",
+                        "mimeType": "application/pdf",
+                        "size": "183637"
+                      },
+                      {
+                        "name": "1PC_22-1-L.pdf",
+                        "type": "file",
+                        "id": "1Mdd72FUSo-Ngw9q0XY6qXL367a4GEpeW",
+                        "mimeType": "application/pdf",
+                        "size": "139444"
+                      },
+                      {
+                        "name": "Primera_Práctica_Calificada_de_Econometría_I.pdf",
+                        "type": "file",
+                        "id": "1rKKoI4cxhCt2drn-Beaf6iy1Hsj69gKX",
+                        "mimeType": "application/pdf",
+                        "size": "552096"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Araujo",
+                    "type": "folder",
+                    "id": "1iOeb3qPehiq9PcUAowcTcrRe5jx5QlWD",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_ECONOMETRIA1_ARAUJO.pdf",
+                        "type": "file",
+                        "id": "1An445v8KxSZZssn6-mAolMQ1JOx-jFlt",
+                        "mimeType": "application/pdf",
+                        "size": "945558"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 32
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1pKTuPUYNBpCuqPU-kX1i3sLG6PtRrqz0",
+            "children": [
+              {
+                "name": "Wooldridge,_Jeffrey_-_Introducción_a_la_Econometría-Cengage_Learning_(2010)_(1).pdf",
+                "type": "file",
+                "id": "1ByuORZZtvAVDIDQZp4r4xhN0UBs9987N",
+                "mimeType": "application/pdf",
+                "size": "4456296"
+              },
+              {
+                "name": "Package_‘wooldridge’.pdf",
+                "type": "file",
+                "id": "1Pp-a8TH_9l_-0sAfDfcMKq7LeHsURbKd",
+                "mimeType": "application/pdf",
+                "size": "344382"
+              },
+              {
+                "name": "libro-ejercicios-resueltos.pdf",
+                "type": "file",
+                "id": "1OvA9e5BEXDHx2X4u2PLJB-ou2Dmx-vjw",
+                "mimeType": "application/pdf",
+                "size": "47959353"
+              },
+              {
+                "name": "problemas.pdf",
+                "type": "file",
+                "id": "1PwtoUWwrH7ug6QEaTgqkR0S2xt9VQYxL",
+                "mimeType": "application/pdf",
+                "size": "200697"
+              },
+              {
+                "name": "kupdf.net_econometria-casas.pdf",
+                "type": "file",
+                "id": "1l4BtD9eSa7W6R56N9a6EKXfrW9JxjXjO",
+                "mimeType": "application/pdf",
+                "size": "2482607"
+              },
+              {
+                "name": "econometria_-_damodar_n-_gujarati.pdf",
+                "type": "file",
+                "id": "1YLSfY-J4yvLYd7yJf4N-AShv7gMzGTji",
+                "mimeType": "application/pdf",
+                "size": "5131692"
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 81
+      }
+    ],
+    "total_files": 81
+  }
+}

@@ -1,0 +1,707 @@
+{
+  "course_id": "FSE11",
+  "course_name": "Estadística_I",
+  "id": "1HBcb4TOBuBgtpSxY_zMesUNRaMOIYewz",
+  "scanned_at": "2026-12-26T08:08:29.616Z",
+  "tree": {
+    "name": "Estadística_I",
+    "type": "folder",
+    "id": "1HBcb4TOBuBgtpSxY_zMesUNRaMOIYewz",
+    "children": [
+      {
+        "name": "ESTADÍSTICA_I",
+        "type": "folder",
+        "id": "1DxR3tUXAJX-AUE0YEXdyykdxzez2glql",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "16cuNrBMfMekeK7mzkPxvqS14_Gre0Qmy",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1NaWCktg7oqxzSdyyFwAM4YL_KcnpcNIO",
+                "children": [
+                  {
+                    "name": "Formato-02-ESTADÍSTICA_I.pdf",
+                    "type": "file",
+                    "id": "12aIytDURDbjjQJI5LavKKBSH2CO3K4Ps",
+                    "mimeType": "application/pdf",
+                    "size": "199872"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1Jejcw15dDknYCwBHw3JfoGLiEZlmWdCv",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "10u16xuo6vRpXKZOskIMr-dSFy0sPGKuR",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Estadistica_-_I",
+                "type": "folder",
+                "id": "1IgOI4_nOI8q0MwnjjSBp6GKq072-pHdC",
+                "children": [
+                  {
+                    "name": "EST_I_02_estadistica.pdf",
+                    "type": "file",
+                    "id": "1k1SaNj52X9n8IzqzxWLBg7ElpdlLiv1d",
+                    "mimeType": "application/pdf",
+                    "size": "1429649"
+                  },
+                  {
+                    "name": "EST_I_01_estadistica.pdf",
+                    "type": "file",
+                    "id": "13RmYQixl7UmjPFPDF6j-s3AzHFPB9qBk",
+                    "mimeType": "application/pdf",
+                    "size": "1181106"
+                  },
+                  {
+                    "name": "EST_I_15_Variables_aleatorias_continuas.pdf",
+                    "type": "file",
+                    "id": "1UDQmrGr6UboY1JGczMoDB5Y0J7vt-5Nh",
+                    "mimeType": "application/pdf",
+                    "size": "1609064"
+                  },
+                  {
+                    "name": "EST_I_14_Variables_aleatorias_discretas.pdf",
+                    "type": "file",
+                    "id": "1d01FeEwWP7HB0PoOUTq73_jbikzDLWyS",
+                    "mimeType": "application/pdf",
+                    "size": "1994100"
+                  },
+                  {
+                    "name": "EST_I_13_para_datos_cuantitativos.pdf",
+                    "type": "file",
+                    "id": "1bUjDV3UDBlD2fFUmV5R9jCXNGEu_X40J",
+                    "mimeType": "application/pdf",
+                    "size": "2756886"
+                  },
+                  {
+                    "name": "EST_I_12_para_datos_cualitativos.pdf",
+                    "type": "file",
+                    "id": "1TxDuePpHAy0Cnuno3kNtuKAEj9XYFGJU",
+                    "mimeType": "application/pdf",
+                    "size": "2807342"
+                  },
+                  {
+                    "name": "EST_I_11_Probabilidad_Condicional.pdf",
+                    "type": "file",
+                    "id": "1I5PuV4dWDMfutKNUR_LrvleRx5NwpoJH",
+                    "mimeType": "application/pdf",
+                    "size": "711161"
+                  },
+                  {
+                    "name": "EST_I_10_estadistica.pdf",
+                    "type": "file",
+                    "id": "1d8dposoL4JfxaR5pZrWROFvVzPRqTTrM",
+                    "mimeType": "application/pdf",
+                    "size": "1574597"
+                  },
+                  {
+                    "name": "EST_I_08_estadistica.pdf",
+                    "type": "file",
+                    "id": "1xZjRCR_KlyI_Y88VnDMx4M0j3RIJleka",
+                    "mimeType": "application/pdf",
+                    "size": "1558750"
+                  },
+                  {
+                    "name": "EST_I_05_estadistica.pdf",
+                    "type": "file",
+                    "id": "1TZVeUVjTZOaD8dOQZbMmsHC1qnFdkDH_",
+                    "mimeType": "application/pdf",
+                    "size": "1561311"
+                  },
+                  {
+                    "name": "EST_I_07_estadistica.pptx",
+                    "type": "file",
+                    "id": "1tXDiomYZH99yJcnsPPnE7jerSr_wotpN",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "175681"
+                  },
+                  {
+                    "name": "EST_I_06_estadistica.pdf",
+                    "type": "file",
+                    "id": "1ZWDm8uh6LThDG87fTBouu5AaOJwvGf7l",
+                    "mimeType": "application/pdf",
+                    "size": "1531140"
+                  },
+                  {
+                    "name": "Solucion_foro_10G.pdf",
+                    "type": "file",
+                    "id": "1-RHYr1D3CbCiY3e7Yaugd8LwDN6fN1-6",
+                    "mimeType": "application/pdf",
+                    "size": "90100"
+                  },
+                  {
+                    "name": "Solucion_foro_9I.pdf",
+                    "type": "file",
+                    "id": "17WY-MKyIbNr3NuiOqWpUSLz4GnCHVFbg",
+                    "mimeType": "application/pdf",
+                    "size": "121577"
+                  },
+                  {
+                    "name": "Solucion_foro_10I.pdf",
+                    "type": "file",
+                    "id": "1ngl6Vtg2Rklx2J3hHe8HotbUIzLrvoiQ",
+                    "mimeType": "application/pdf",
+                    "size": "303746"
+                  },
+                  {
+                    "name": "estadistica_listo.pdf",
+                    "type": "file",
+                    "id": "1TkAHpKAVQ20-pk2cJ7uAxMhq5gSaBQxV",
+                    "mimeType": "application/pdf",
+                    "size": "1805187"
+                  },
+                  {
+                    "name": "FORO_11I_(4).docx",
+                    "type": "file",
+                    "id": "1F53E0AO6W2l3oxeMQ2EpF95wxPTEtsSM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "714490"
+                  },
+                  {
+                    "name": "estadistica-desarrollo_Foro_11(4).docx",
+                    "type": "file",
+                    "id": "1MoXEINXkhD6ImY-7bubBAMWMuLvIuzGf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "7730721"
+                  },
+                  {
+                    "name": "Estadistica_descriptiva_e_inferencial-libro.pdf",
+                    "type": "file",
+                    "id": "13ioyKuEad9V26SK9LDzPhxsXfB3ly2GI",
+                    "mimeType": "application/pdf",
+                    "size": "189133125"
+                  },
+                  {
+                    "name": "EST_I_Probabilidad_y_Estadistica_para_Ingenieria.pdf",
+                    "type": "file",
+                    "id": "1IR5dVtDcOGZhn-nGbJxmhDhmk8QScrAA",
+                    "mimeType": "application/pdf",
+                    "size": "8197499"
+                  },
+                  {
+                    "name": "foro_14_listo.pdf",
+                    "type": "file",
+                    "id": "1jiNZxfLvx8ejxbOdpbtBZaCbjAUYjGcR",
+                    "mimeType": "application/pdf",
+                    "size": "68956"
+                  },
+                  {
+                    "name": "EST_I_13_Excel.xlsx",
+                    "type": "file",
+                    "id": "1V7OJXLMG-SvLHxoPEZNQDNIzysDBVtcl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "24207"
+                  },
+                  {
+                    "name": "EST_I_FORO_9I_MAS_SOBRE_DATOS_BIVARIADOS_(1).docx",
+                    "type": "file",
+                    "id": "1g34wB4IZpnMUtzFYBiw9PtWXuwz4ChHO",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "169048"
+                  },
+                  {
+                    "name": "EST_I_13_Gastos_telefono.xlsx",
+                    "type": "file",
+                    "id": "1RPLXlfgHFh2jVTqIXGWUXqfVhA1JFO5w",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "9377"
+                  },
+                  {
+                    "name": "Foro_8I.pdf",
+                    "type": "file",
+                    "id": "1e0HBpjoZA2vZXj6s_RsxmIM-v8H112pY",
+                    "mimeType": "application/pdf",
+                    "size": "256331"
+                  },
+                  {
+                    "name": "estadistica-CHAT_8I_ANALIZO_DATOS_BIVARIADOS.docx",
+                    "type": "file",
+                    "id": "1Abc4X-SwZarxKSETDnqqF8kXzmYxVUMX",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1542129"
+                  },
+                  {
+                    "name": "EST_I_FORO_4I_Evaluando_AE1.docx",
+                    "type": "file",
+                    "id": "1DyhGXkoORbowMF-ZbQBU-oIpjAFfYaME",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "559628"
+                  },
+                  {
+                    "name": "EST_I_CHAT_8I_Reconozco_los_DATOS_BIVARIADOS.docx",
+                    "type": "file",
+                    "id": "16zENrrZGI17zC0u7e9ZDNy--YUoWKiPr",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "39161"
+                  },
+                  {
+                    "name": "TAREA1-B_Probabilizando_Eventos_Reales.docx",
+                    "type": "file",
+                    "id": "1o_RbM5ImuCehtnVgQ0lZW1vIuerlflry",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1466115"
+                  },
+                  {
+                    "name": "FORO_7I_RESOLVIENDO_PROBLEMAS_PROBABILISTICOS.pdf",
+                    "type": "file",
+                    "id": "1seqKT7H1oJXn7lo6n0ToTPFi3-_YlXVF",
+                    "mimeType": "application/pdf",
+                    "size": "617914"
+                  },
+                  {
+                    "name": "EST_I_11_Ejercicios_Probabilidad.pdf",
+                    "type": "file",
+                    "id": "1HLxJ4cVo16WKkMyaZ0u1dHPZzFP5fSy0",
+                    "mimeType": "application/pdf",
+                    "size": "342708"
+                  },
+                  {
+                    "name": "EST_I_10_Ejercicios_de_Probabilidad.docx",
+                    "type": "file",
+                    "id": "1m3-r5YuuLQ3q4p1G7TpbUhWSPjNWRHzx",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "56284"
+                  },
+                  {
+                    "name": "FORO_5I_Estadistica_Descriptiva-desarrollo.pdf",
+                    "type": "file",
+                    "id": "1JkduHqfk7kHr0rxVFFyZ2-wUd96wRoBG",
+                    "mimeType": "application/pdf",
+                    "size": "609294"
+                  },
+                  {
+                    "name": "EST_I_tallos_y_hojas.pdf",
+                    "type": "file",
+                    "id": "1bQHCtrFDQyC49c3Uhf1-4_XKVShFfXz2",
+                    "mimeType": "application/pdf",
+                    "size": "238012"
+                  },
+                  {
+                    "name": "Diagrama_de_Tallos_y_Hojas.pdf",
+                    "type": "file",
+                    "id": "1KaAC0_ZAh-9mZD00c7VAzHT3lg-uYNCp",
+                    "mimeType": "application/pdf",
+                    "size": "103243"
+                  },
+                  {
+                    "name": "estadistica-CHAT_3G_MEDIDAS_DE_DISPERSION_(1)_estadistica.docx",
+                    "type": "file",
+                    "id": "1l2eSaDVEgga9kh8kDbDaGb6dVnCecmUw",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "126819"
+                  },
+                  {
+                    "name": "estadistica-CHAT_2G_MEDIDAS_DE_CENTRALIDAD.docx",
+                    "type": "file",
+                    "id": "1nRLoTaGcUYzfYj_34XtT9GiiH0qY1-_f",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "44438"
+                  },
+                  {
+                    "name": "EST_I_02_Sem02-Lectura_Escalas_de_Medicion.pdf",
+                    "type": "file",
+                    "id": "1HQkKDY6HfYCWiCVxzUYwejas-fo6PNFe",
+                    "mimeType": "application/pdf",
+                    "size": "1091129"
+                  }
+                ],
+                "total_files": 38
+              },
+              {
+                "name": "Estadistica1(2).pdf",
+                "type": "file",
+                "id": "1jn-qkjevBJFgF3pPg6C4N-08fwWjZqp3",
+                "mimeType": "application/pdf",
+                "size": "5812757"
+              },
+              {
+                "name": "Estadistica1(1).pdf",
+                "type": "file",
+                "id": "1P2ME2l6u-7aWj2LzA43GYTOVil60mmcz",
+                "mimeType": "application/pdf",
+                "size": "8356020"
+              },
+              {
+                "name": "estadistica1(4).pdf",
+                "type": "file",
+                "id": "1HTqB5nF18DqZJnImiHMjSF7qNw9_YKDh",
+                "mimeType": "application/pdf",
+                "size": "876249"
+              },
+              {
+                "name": "estadistica1(3).pdf",
+                "type": "file",
+                "id": "1uYVzbvhvn7O925E_j3QHVi4Q3NBqZjV5",
+                "mimeType": "application/pdf",
+                "size": "1013708"
+              }
+            ],
+            "total_files": 42
+          },
+          {
+            "name": "SUSTIS",
+            "type": "folder",
+            "id": "1S30NHD8y6nUk7BonATWvwFmFuj5DMRNV",
+            "children": [
+              {
+                "name": "EX.SUST_2022-1_sol.pdf",
+                "type": "file",
+                "id": "1kMkxpWo3ZzrakmO6hC_M_DxnU8njAgem",
+                "mimeType": "application/pdf",
+                "size": "492196"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1CyUYhAR1WO86xN8s21ROmGj-hP-LygAJ",
+                "children": [
+                  {
+                    "name": "Examen_Rezagados_2021-1.pdf",
+                    "type": "file",
+                    "id": "17yGby4pTLJ01mOi9_TFQ9sppuekHN5q5",
+                    "mimeType": "application/pdf",
+                    "size": "52428"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Susti_18-1(B).pdf",
+                "type": "file",
+                "id": "1SDfYFvc6UAvWnpas-fYn-WQMBqdSZ7Ak",
+                "mimeType": "application/pdf",
+                "size": "565651"
+              },
+              {
+                "name": "Susti_18-2(A).pdf",
+                "type": "file",
+                "id": "1SXLaVU0hzrJOBAsLJv4HnUp1C6q9K4O9",
+                "mimeType": "application/pdf",
+                "size": "867432"
+              },
+              {
+                "name": "Susti_19-1.pdf",
+                "type": "file",
+                "id": "1ApL42VnWmsaIwufnt7nqqvt2fXfaP5aV",
+                "mimeType": "application/pdf",
+                "size": "272576"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1F676WX0nD6afZxfJGZm5rLUz9GtlYT90",
+            "children": [
+              {
+                "name": "ExamenFinal_Est221.pdf",
+                "type": "file",
+                "id": "1ZJ1_lmqiutnM6977OVEmZzZkfZJCNMV7",
+                "mimeType": "application/pdf",
+                "size": "508226"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1TKNGo6PwfepLvz8TcZUx2bq2S3hARkd8",
+                "children": [
+                  {
+                    "name": "Examen_Final_2021-1.pdf",
+                    "type": "file",
+                    "id": "1hE2L2VQqkzmflDTtLVLEjqxtTdSYVx1t",
+                    "mimeType": "application/pdf",
+                    "size": "150914"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_18-2(A)",
+                "type": "file",
+                "id": "1S1KQw4ZpoXMnTyAazlKev_YZ4Y6ggdEu",
+                "mimeType": "application/pdf",
+                "size": "854174"
+              },
+              {
+                "name": "Final_18-1(A)",
+                "type": "file",
+                "id": "1szzPRecMelT3T1YBSJOQtxiObBf214Nh",
+                "mimeType": "application/pdf",
+                "size": "1225401"
+              },
+              {
+                "name": "Final_18-1(B)",
+                "type": "file",
+                "id": "1RdaX5jV9Qnk1XxSz1LpTOEL8xnLt_T0S",
+                "mimeType": "application/pdf",
+                "size": "929657"
+              },
+              {
+                "name": "Final_19-2.jpg",
+                "type": "file",
+                "id": "18tFLuqLMapgEOgkc_W6_C4PML66UhYGn",
+                "mimeType": "image/jpeg",
+                "size": "5218506"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1F3LanBOu3DI5OMyGZJr9oQL3m2v_cYmU",
+            "children": [
+              {
+                "name": "PARCIAL_22-1.pdf",
+                "type": "file",
+                "id": "1aNxZam8y3HG5TQNhWuHCyEd1X1N9pPvT",
+                "mimeType": "application/pdf",
+                "size": "569315"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1Mk6vrtTHkf7zVVx2J85xJVczMAsZG4V1",
+                "children": [
+                  {
+                    "name": "Examen_Parcial_2021-1.pdf",
+                    "type": "file",
+                    "id": "11E5R4wW8pedlh79VKWb8SrC8HS4CqUkU",
+                    "mimeType": "application/pdf",
+                    "size": "109747"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "parcial_2020-1(B).pdf",
+                "type": "file",
+                "id": "10ggoU0Dua4BFJsbbW3CYSiHnZd1zmNk5",
+                "mimeType": "application/pdf",
+                "size": "446187"
+              },
+              {
+                "name": "Ex.Parcial_SecB_(18-1).pdf",
+                "type": "file",
+                "id": "1RPM8vAjy_YylzFL4P6TMAdvCzFtS6lXf",
+                "mimeType": "application/pdf",
+                "size": "812512"
+              },
+              {
+                "name": "Parcial_19-1",
+                "type": "file",
+                "id": "1SWtqyDTciY6TCqSiShc91TD_FIU90E0Q",
+                "mimeType": "image/jpeg",
+                "size": "4008124"
+              },
+              {
+                "name": "Parcial_18-1.pdf",
+                "type": "file",
+                "id": "1RDQ0O-RgMBGvfudc8Y-21s1FjuRmvoAb",
+                "mimeType": "application/pdf",
+                "size": "1232145"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1F-hxS_jvD39eMh2pTgTG5VqzsrlWVng8",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1eMB-zXmjf6GOINxZPzBsRJ6CIxqQ_Bq_",
+                "children": [
+                  {
+                    "name": "PC_2_ESTADÍSTICA_I_22-1.pdf",
+                    "type": "file",
+                    "id": "10MJt-cTNUnTKbdo6HGqX7993pnFf5fdK",
+                    "mimeType": "application/pdf",
+                    "size": "656046"
+                  },
+                  {
+                    "name": "PC1_22-1.pdf",
+                    "type": "file",
+                    "id": "1Ml3DPul0aEgwU-nEnjc2hXDYqJHBLO9F",
+                    "mimeType": "application/pdf",
+                    "size": "494104"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1YTRmcC2tuQd0KiW3pi2H9f4FE4TJsX5u",
+                "children": [
+                  {
+                    "name": "Práctica_Calificada_04.pdf",
+                    "type": "file",
+                    "id": "1DRxh_F8SEsngIDAp3C8LjRexEe2RUd6U",
+                    "mimeType": "application/pdf",
+                    "size": "96139"
+                  },
+                  {
+                    "name": "Práctica_Calificada_03.docx",
+                    "type": "file",
+                    "id": "1zE_0vGkOgzrTinnJDHl7U1Q-7V_587SW",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "26396"
+                  },
+                  {
+                    "name": "Práctica_Calificada_02.pdf",
+                    "type": "file",
+                    "id": "1o9xDRzm4-KTq_hVOQYMXyZHPPc0TVxzi",
+                    "mimeType": "application/pdf",
+                    "size": "50711"
+                  },
+                  {
+                    "name": "Práctica_Calificada_01.pdf",
+                    "type": "file",
+                    "id": "1BaWUQlJbZS4RfnDMGs_glvZzeTk2htan",
+                    "mimeType": "application/pdf",
+                    "size": "135671"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "pc4_2020-1(B).pdf",
+                "type": "file",
+                "id": "11-oPONlG_3gD6M_072mKQkFsGA_syYYp",
+                "mimeType": "application/pdf",
+                "size": "654440"
+              },
+              {
+                "name": "pc3_2020-1(B).pdf",
+                "type": "file",
+                "id": "10x181CfN6qu5xjoDPl8FOgLoSueHBC6c",
+                "mimeType": "application/pdf",
+                "size": "718944"
+              },
+              {
+                "name": "pc2_2020-1(B).pdf",
+                "type": "file",
+                "id": "111eKt_fOeB1ARI9JPK6_ugHYHYEpjZIc",
+                "mimeType": "application/pdf",
+                "size": "481170"
+              },
+              {
+                "name": "pc1_2020-1(B).pdf",
+                "type": "file",
+                "id": "114yLkEz6k-ITUryzWqc_Lb-3BZE7vRu4",
+                "mimeType": "application/pdf",
+                "size": "1180071"
+              },
+              {
+                "name": "3ra_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1CiSRs6-tec_UsYJvucrcwjE3UnPYDUso",
+                "mimeType": "image/jpeg",
+                "size": "85740"
+              },
+              {
+                "name": "2da_PC_19-2.jpeg",
+                "type": "file",
+                "id": "1M4WdJ6GkWXDrxNeC7Nvgh6CdEDih8T7F",
+                "mimeType": "image/jpeg",
+                "size": "90662"
+              },
+              {
+                "name": "1ra_PC_18-1_(A)",
+                "type": "file",
+                "id": "1ZJ8x7REYB1P6jMSt37nVWVbsKNq9eEpM",
+                "mimeType": "image/jpeg",
+                "size": "5105388"
+              },
+              {
+                "name": "1era_PC_18-1(B)",
+                "type": "file",
+                "id": "1ShaTPun6VIgm2wEhXvRgril3tWpMimC0",
+                "mimeType": "application/pdf",
+                "size": "640558"
+              },
+              {
+                "name": "2da_PC_18-2(A)",
+                "type": "file",
+                "id": "1RheDFm7SEBaQlm1k6sgyPGmWuL1-t7Hw",
+                "mimeType": "application/pdf",
+                "size": "682832"
+              },
+              {
+                "name": "3ra_PC_18-2(A)",
+                "type": "file",
+                "id": "1SdlmX4EiJyYpYjdfF6XJi3y_RSaUZa0C",
+                "mimeType": "application/pdf",
+                "size": "741166"
+              },
+              {
+                "name": "4ta_PC_18-2(A)",
+                "type": "file",
+                "id": "1SzNgS2j3Tc-yAyJHQZbqfZPMVMxwtpJd",
+                "mimeType": "application/pdf",
+                "size": "580842"
+              },
+              {
+                "name": "4ta_PC_19-2.pdf",
+                "type": "file",
+                "id": "1PgJlN3R3naHO3swo3yf1-mb3Zu0v0ZV3",
+                "mimeType": "application/pdf",
+                "size": "182022"
+              },
+              {
+                "name": "4ta_PC_19-1(B)",
+                "type": "file",
+                "id": "1KwXI1XWdbz6iB5_1BsUvveTr1Sgtg8w9",
+                "mimeType": "image/jpeg",
+                "size": "3991438"
+              },
+              {
+                "name": "2da_PC_19-1",
+                "type": "file",
+                "id": "1RfwdEWy-cduzIs0e28o5xeeJZhP8F8yY",
+                "mimeType": "image/jpeg",
+                "size": "4081582"
+              },
+              {
+                "name": "4ta_PC_19-1_(A)",
+                "type": "file",
+                "id": "19_qHdOk4_ykrNC8s8zd4by5yLbkoQCW1",
+                "mimeType": "image/jpeg",
+                "size": "4861323"
+              },
+              {
+                "name": "1ra_PC_17-2",
+                "type": "file",
+                "id": "1ADaINdGtsXBLABYrPzwbTsF2AHaQm2ZX",
+                "mimeType": "image/jpeg",
+                "size": "5280512"
+              }
+            ],
+            "total_files": 22
+          }
+        ],
+        "total_files": 82
+      }
+    ],
+    "total_files": 82
+  }
+}

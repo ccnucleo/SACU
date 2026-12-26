@@ -1,0 +1,94 @@
+{
+  "course_id": "HH113",
+  "course_name": "Hidrología_General",
+  "id": "1gyiG4Pjd0_z_jOu9EEf_zOgR6s1ORGHb",
+  "scanned_at": "2026-12-26T08:03:18.712Z",
+  "tree": {
+    "name": "Hidrología_General",
+    "type": "folder",
+    "id": "1gyiG4Pjd0_z_jOu9EEf_zOgR6s1ORGHb",
+    "children": [
+      {
+        "name": "HH113",
+        "type": "folder",
+        "id": "17La_ZPN2x-qRUbgpMzwg6zB8Tw-GVlB9",
+        "children": [
+          {
+            "name": "J",
+            "type": "folder",
+            "id": "1IjwKatwIFX_JGcTmNVoQR-S1aGMkyd5S",
+            "children": [
+              {
+                "name": "EP_con_solución.pdf",
+                "type": "file",
+                "id": "1w-L8gOLsVFT-w8iX4XqUDFWl97s9q831",
+                "mimeType": "application/pdf",
+                "size": "433828"
+              },
+              {
+                "name": "Examen_final_con_solución.pdf",
+                "type": "file",
+                "id": "1hha_wUZT2x0fTzIMQV7vjBonX6otqX5z",
+                "mimeType": "application/pdf",
+                "size": "324404"
+              },
+              {
+                "name": "Examen_sustitutorio_con_solución.pdf",
+                "type": "file",
+                "id": "1qjYg3IfOuTB0hBd0riWqlsLaG_ufxrsz",
+                "mimeType": "application/pdf",
+                "size": "338728"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "G",
+            "type": "folder",
+            "id": "12E0W10sGjBad0V69uhsNWybxswPWZOKW",
+            "children": [
+              {
+                "name": "SOL_EP_HH113G_20221.docx",
+                "type": "file",
+                "id": "1fpDNQubyOvqkzWhIMAuhkHBumnHUasi5",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "527543"
+              },
+              {
+                "name": "SOL_EF_HH113G_20221.docx",
+                "type": "file",
+                "id": "1k5ADeyEOzpgDZTArHyAF78BEUt0v8Y-T",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "447751"
+              },
+              {
+                "name": "EF_HH113G_20221.docx",
+                "type": "file",
+                "id": "1ktNrWchHnMlvh2i6CoSQ1MTz5L8NqbTj",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "71482"
+              },
+              {
+                "name": "EP_HH113G_20221.docx",
+                "type": "file",
+                "id": "1sebEoQqX8Zlxxs2-apWY-lqloV6bNe_p",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "72355"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "H",
+            "type": "folder",
+            "id": "1yOIS17UJnd-8rTp1mlzxahbdufOGzost",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 7
+      }
+    ],
+    "total_files": 7
+  }
+}

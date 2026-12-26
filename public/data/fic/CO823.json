@@ -1,0 +1,88 @@
+{
+  "course_id": "CO823",
+  "course_name": "Instalaciones_Sanitarias_y_Eléctricas",
+  "id": "1ij_W4m50rxnElP1hPv1YLuIRlx-eR8md",
+  "scanned_at": "2026-12-26T08:03:15.483Z",
+  "tree": {
+    "name": "Instalaciones_Sanitarias_y_Eléctricas",
+    "type": "folder",
+    "id": "1ij_W4m50rxnElP1hPv1YLuIRlx-eR8md",
+    "children": [
+      {
+        "name": "CO823",
+        "type": "folder",
+        "id": "1Qhm1s1Vl8ewNJgUsh5yxdhreQPaC5Qbw",
+        "children": [
+          {
+            "name": "H",
+            "type": "folder",
+            "id": "127Q2P5lkSnVysUbi0L2sGCpb3Ttub41i",
+            "children": [
+              {
+                "name": "TA5",
+                "type": "folder",
+                "id": "1f7g2_rz9GMqt8BM0FEVW1vcWAIZMZhy4",
+                "children": [
+                  {
+                    "name": "PLANO_2.pdf",
+                    "type": "file",
+                    "id": "1J2XQUBX59Q8llm4q-4DrW555hLK2dmbP",
+                    "mimeType": "application/pdf",
+                    "size": "58940"
+                  },
+                  {
+                    "name": "PLANO_1.pdf",
+                    "type": "file",
+                    "id": "1ZPTl1r9e8TOf5i-ZywnjnXew28Lz_Uay",
+                    "mimeType": "application/pdf",
+                    "size": "64476"
+                  },
+                  {
+                    "name": "TA5.pdf",
+                    "type": "file",
+                    "id": "1grYgU8rR_K9eZYi6Uk_npCA2CZbx9Nd-",
+                    "mimeType": "application/pdf",
+                    "size": "216162"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "TA4",
+                "type": "folder",
+                "id": "1krv_zYNL21KGGPDuFL9hP4_149MK4VZw",
+                "children": [
+                  {
+                    "name": "TA4.pdf",
+                    "type": "file",
+                    "id": "1DJEpeDIfghZhfOYd44TR89iiRaN-F1iv",
+                    "mimeType": "application/pdf",
+                    "size": "128972"
+                  },
+                  {
+                    "name": "P1.pdf",
+                    "type": "file",
+                    "id": "1FzxRW_bwnIc6JU0RP1zOrM0i1CsOn08D",
+                    "mimeType": "application/pdf",
+                    "size": "217450"
+                  },
+                  {
+                    "name": "P3.pdf",
+                    "type": "file",
+                    "id": "1-NNVjCWTkxkMA5r-Xb2uSgAgKJ53DVn_",
+                    "mimeType": "application/pdf",
+                    "size": "335073"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 6
+      }
+    ],
+    "total_files": 6
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "course_id": "FSD61",
+  "course_name": "Diseño_y_Análisis_de_Sistemas",
+  "id": "1WEVvVYVqNv__A2_nHvF7TAzPjV0YbfoO",
+  "scanned_at": "2026-12-26T08:07:38.255Z",
+  "tree": {
+    "name": "Diseño_y_Análisis_de_Sistemas",
+    "type": "folder",
+    "id": "1WEVvVYVqNv__A2_nHvF7TAzPjV0YbfoO",
+    "children": [
+      {
+        "name": "DISEÑO_Y_ANÁLISIS_DE_SISTEMAS",
+        "type": "folder",
+        "id": "1dUEofmrTx2z4NhWVs16_NgPizq-N9DPv",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1MT9qLapQab4kiEme32ntZ4ua7k-gEIxO",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1I6KVuR2N6E2TKpsSYiQKDQgD75iUv7sH",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1p_n-Tmi2n_m758S17frLtulrbD64JijM",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL_22-1.pdf",
+                "type": "file",
+                "id": "1FHiwzl9FBzJe1Dh5GjLLOKcXI_tgdF6p",
+                "mimeType": "application/pdf",
+                "size": "179138"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1blsbd5_glvZkaT7UNktBuL82BFOb44qA",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_22-1.pdf",
+                "type": "file",
+                "id": "1O7eLPVhqjBVbwLJ4mUerqa1PN1ktK9Lx",
+                "mimeType": "application/pdf",
+                "size": "101251"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1rJBnU_melrCD3795r1Oekb3WEWnyLJZa",
+            "children": [
+              {
+                "name": "2PC_22-1.pdf",
+                "type": "file",
+                "id": "1bQ9n-nxatHJ8wqtoqjYCYZTF6Gr3oi6q",
+                "mimeType": "application/pdf",
+                "size": "96353"
+              },
+              {
+                "name": "PC04-2021_1.pdf",
+                "type": "file",
+                "id": "1LvXC0FNBsaEQHxV4WFe85ChiAxYIgXJ5",
+                "mimeType": "application/pdf",
+                "size": "96178"
+              },
+              {
+                "name": "PC02-2021_1.pdf",
+                "type": "file",
+                "id": "1Vmbtnn70KC7jwQWVGOWa8grMEYtWFY-s",
+                "mimeType": "application/pdf",
+                "size": "148453"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

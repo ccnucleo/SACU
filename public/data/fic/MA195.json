@@ -1,0 +1,59 @@
+{
+  "course_id": "MA195",
+  "course_name": "Métodos_Numéricos",
+  "id": "17898ZBPdK1mGo8pK_wxHUo4xYQqMxopW",
+  "scanned_at": "2026-12-26T08:03:31.265Z",
+  "tree": {
+    "name": "Métodos_Numéricos",
+    "type": "folder",
+    "id": "17898ZBPdK1mGo8pK_wxHUo4xYQqMxopW",
+    "children": [
+      {
+        "name": "Métodos_Numéricos",
+        "type": "folder",
+        "id": "1ZYE_GLUCe3L-oK0mvm5K7dOPk7va38wv",
+        "children": [
+          {
+            "name": "Ericka_Valderrama",
+            "type": "folder",
+            "id": "146csXDUswJbF0OyiBZNXU2Qek-Fug9-Z",
+            "children": [
+              {
+                "name": "Solucionario_Examen_Final_MA195-I_22-1.pdf",
+                "type": "file",
+                "id": "1dL7f3p2xIfG1kPNn9p3BEKTIHIti8py4",
+                "mimeType": "application/pdf",
+                "size": "121582"
+              },
+              {
+                "name": "EXF.pdf",
+                "type": "file",
+                "id": "1KnLw4hgigw1mo1rHufNiGZ6GMG7gbMjt",
+                "mimeType": "application/pdf",
+                "size": "233087"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Cristina_Navarro",
+            "type": "folder",
+            "id": "1WeAohGDlyQH94UzjJbpTWGgVcsQ9TJTP",
+            "children": [
+              {
+                "name": "EF-S_MA195-G-H-I-J_2022-1_(1).pdf",
+                "type": "file",
+                "id": "1stE7t-6ANVd6yVHCUMPL-Gc8dOvSkyuq",
+                "mimeType": "application/pdf",
+                "size": "122423"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 3
+      }
+    ],
+    "total_files": 3
+  }
+}
