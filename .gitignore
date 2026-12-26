@@ -44,3 +44,6 @@ Desktop.ini
 # Temporary files
 tmp/
 temp/
+
+# Local Google Apps Script helpers (Drive automation)
+scripts/apps_script/

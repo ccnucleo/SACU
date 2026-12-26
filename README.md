@@ -1,4 +1,4 @@
-# 🎓 SACU — Sistema Académico Unificado
+# SACU — Sistema Académico Unificado
 
 > **Plataforma universitaria integral para la gestión de recursos académicos, evaluación docente y simulación de matrícula de la Facultad de Ingeniería Industrial y de Sistemas (FIIS - UNI).**
 
@@ -6,28 +6,28 @@ SACU (Sistema Académico Unificado) es una solución web moderna diseñada para 
 
 ---
 
-## 🌟 Características Principales
+## Características Principales
 
-### 📚 1. Repositorio Académico Digital
+### 1. Repositorio Académico Digital
 - **Banco de Materiales**: Exploración y descarga de exámenes parciales, finales, prácticas dirigidas y laboratorios resueltos organizados por curso y código académico.
 - **Búsqueda Inteligente**: Filtrado dinámico e instantáneo por asignatura, código o término clave (`CourseSmartSearch`).
 - **Visor de Archivos**: Previsualización directa en modal y descarga optimizada de materiales alojados en Google Drive / Cloudinary.
 
-### 👨‍🏫 2. Módulo Docente y Ranking de Profesores
+### 2. Módulo Docente y Ranking de Profesores
 - **Evaluación y Reseñas de Catedráticos**: Perfiles detallados con valoraciones comunitarias, comentarios y sistema de reporte/moderación respaldado por **Supabase**.
 - **Personalizador de Pesos (`WeightCustomizer`)**: Permite a los estudiantes ajustar la ponderación de exigencia, puntualidad y metodología para obtener un ranking de profesores adaptado a sus preferencias personales.
 - **Inspector de PDFs Sincronizado (`SyncedPdfInspector`)**: Visualización interactiva de planchas de evaluación y soluciones escaneadas vinculadas al docente.
 
-### 📅 3. Widget de Generación de Horarios
+### 3. Widget de Generación de Horarios
 - **Acceso Directo a Generadores**: Widget flotante interactivo con acceso directo a simuladores de matrícula externos destacados (ej. *Portal SIGA UNI* e *Index UNI*).
 
-### 🔗 4. Enlaces Directos e Integración de URLs (Deep Linking)
+### 4. Enlaces Directos e Integración de URLs (Deep Linking)
 - **Rutas Compartibles**: Navegación sincronizada por URL (`/docentes`, `/repositorio`, `/profesores`, `?curso=BMA01`).
 - Permite a los usuarios copiar y compartir enlaces directos a vistas o asignaturas específicas sin perder el contexto.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 | Capa | Tecnología |
 | :--- | :--- |
@@ -39,7 +39,7 @@ SACU (Sistema Académico Unificado) es una solución web moderna diseñada para 
 
 ---
 
-## 🏗️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 SACU/
@@ -66,7 +66,7 @@ SACU/
 
 ---
 
-## ⚡ Inicio Rápido
+## Inicio Rápido
 
 ### 1. Requisitos Previos
 - **Node.js**: `>= 18.x`
@@ -97,7 +97,7 @@ La aplicación estará disponible en `http://localhost:5173`.
 
 ---
 
-## ⚙️ Sincronización y Mantenimiento de Cursos
+## Sincronización y Mantenimiento de Cursos
 
 El catálogo de cursos se mantiene actualizado de forma automática mediante un script de sincronización con Google Drive:
 
@@ -106,6 +106,6 @@ El catálogo de cursos se mantiene actualizado de forma automática mediante un 
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Desarrollado para la comunidad universitaria de la **FIIS - UNI**.
