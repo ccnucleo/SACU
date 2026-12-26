@@ -1,0 +1,145 @@
+{
+  "course_id": "FSE91",
+  "course_name": "Estadística_Espacial",
+  "id": "1d-ikUwbvBvLNMqQMH6-ZxSLzg1hqdEE7",
+  "scanned_at": "2026-12-26T08:11:21.388Z",
+  "tree": {
+    "name": "Estadística_Espacial",
+    "type": "folder",
+    "id": "1d-ikUwbvBvLNMqQMH6-ZxSLzg1hqdEE7",
+    "children": [
+      {
+        "name": "Electivo",
+        "type": "folder",
+        "id": "1QOk2MyJs-mOo1p6k1s4NM1E6n7no6uJc",
+        "children": [
+          {
+            "name": "susti",
+            "type": "folder",
+            "id": "11GDST9_tPBIpAotk0chcd0-G5e2L9a4c",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "final",
+            "type": "folder",
+            "id": "1o03SAG46izi5-ObAIZnRNqEzEHTpzXGM",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "parcial",
+            "type": "folder",
+            "id": "1x8ml8CeUeZ2bEOxAce5lXk4l5bwf_5gT",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "pc4",
+            "type": "folder",
+            "id": "1Ps2cRCu59hO3Dd3oKkroglud1qm8K1Oo",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "pc3",
+            "type": "folder",
+            "id": "1p0cSEpGu-IMWeC2K4BLH2CfiwdwafOfv",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "pc2",
+            "type": "folder",
+            "id": "1M64u2Hpw0LAWgb3PieRrtnJY9twXoJs6",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "pc1",
+            "type": "folder",
+            "id": "1F3Hj_jIsPBYFl2mQc-g-Ji9djEXLNjBx",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Prueba_de_entrada",
+            "type": "folder",
+            "id": "10ccdh4WRVzl90ylI-hnntbJyWBWh2Tg6",
+            "children": [
+              {
+                "name": "00-entrance-test.pdf",
+                "type": "file",
+                "id": "114So2XAYww_-mfbNfICSSeB_ZWwBUp2k",
+                "mimeType": "application/pdf",
+                "size": "183960"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      },
+      {
+        "name": "9no_Ciclo",
+        "type": "folder",
+        "id": "13sC8ePSePbfijBXUOru8TNfs71cv450x",
+        "children": [
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1artjjfjM5XvAYx9abMkcSd_EAVu_T1FU",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL.docx",
+                "type": "file",
+                "id": "1P6hVd0mCnwn6HBPwnGvWOK8FV8KuOC81",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "132781"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "11nXq7aB_1z4cdnUQvWjcxOldO23kJN2Q",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PC'S",
+            "type": "folder",
+            "id": "1RfLbPnrKKiwTV_Exe7LdKair0Pyc59Zj",
+            "children": [
+              {
+                "name": "PC03_MINERIA_DE_DATOS.docx",
+                "type": "file",
+                "id": "1KdqQ7Tctkjw9mbLu7aigHBlCDWj21pj-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "130729"
+              },
+              {
+                "name": "PC1_Pregunta_1.docx",
+                "type": "file",
+                "id": "1K7QbtpNBzT2o-uoABGIGLH4SAxQv6-es",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "904239"
+              },
+              {
+                "name": "PC1_Pregunta_2.docx",
+                "type": "file",
+                "id": "1ndsvM43ItCsDGuOr_Hgw7c0h2gARkoKE",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "947581"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 4
+      }
+    ],
+    "total_files": 5
+  }
+}

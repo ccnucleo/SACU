@@ -1,0 +1,145 @@
+{
+  "course_id": "FSD01",
+  "course_name": "Informática_Aplicada_a_la_Ingeniería_Económica",
+  "id": "1Dog6EkORYhE2wN5GWFeBSx-6xGyllI7M",
+  "scanned_at": "2026-12-26T08:08:32.760Z",
+  "tree": {
+    "name": "Informática_Aplicada_a_la_Ingeniería_Económica",
+    "type": "folder",
+    "id": "1Dog6EkORYhE2wN5GWFeBSx-6xGyllI7M",
+    "children": [
+      {
+        "name": "Informática_Aplicada_a_la_Ingeniería_Económica",
+        "type": "folder",
+        "id": "1lTj1nukQSTInHrqCvBWyXfcdz4ZsbHfM",
+        "children": [
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "19RunSvFop4Qwgx4ZrIP-ylucqnTiGsFc",
+            "children": [
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1m1YbAozCnMbJX_CIxnk9ZAoSgkHS3-ob",
+                "children": [
+                  {
+                    "name": "Prof._Molina",
+                    "type": "folder",
+                    "id": "1eiXNe3XfgMwNogjsloREwxo8zDCKg3gq",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_INFORMATICA_MOLINA.pdf",
+                        "type": "file",
+                        "id": "1PbxBimt_J9Smv8zUIsJn4bUSfiKSv7qh",
+                        "mimeType": "application/pdf",
+                        "size": "67180"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1hutgilamwZTsu4K1epwg0U08AlhbIvCJ",
+                "children": [
+                  {
+                    "name": "Prof._Molina",
+                    "type": "folder",
+                    "id": "1kh9Vkg41Dd7rLjHXD-bP1fmliJvwBI6K",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_INFORMATICAS_MOLINA.pdf",
+                        "type": "file",
+                        "id": "1t1kN3DjxWquSwCHssY5vKoyRG2zdmGwV",
+                        "mimeType": "application/pdf",
+                        "size": "152744"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1PZ54EpF5m_UVJP0kgUcUP_09Vlcic2Ay",
+                "children": [
+                  {
+                    "name": "Prof._Molina",
+                    "type": "folder",
+                    "id": "1tsiKHohsGGzefPXnUcrnUbvGY9d6H-Bo",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_INFORMATICA_MOLINA.pdf",
+                        "type": "file",
+                        "id": "1IZxhYu7y7cK5axH58Ozq2JmK2tt1jUo4",
+                        "mimeType": "application/pdf",
+                        "size": "129199"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1IEyqjbj9p5nhdHOfceGZ1LO65dkoY1Na",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "12tRMu67RH3At0IWkYTn74K0ZmkkdHI7s",
+                "children": [
+                  {
+                    "name": "Prof._Molina",
+                    "type": "folder",
+                    "id": "1jUdhryrqsL4eYj-7ewHqrvgOkZc-JvOh",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_INFORMATICA_MOLINA.pdf",
+                        "type": "file",
+                        "id": "1QBok8nMuoHUM4KOj7hqml-oMRPeNooqQ",
+                        "mimeType": "application/pdf",
+                        "size": "164564"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1fxwaZmiGzD5Zyp9R3WgM3UnJUO9RWNd2",
+                "children": [
+                  {
+                    "name": "EXAMENES_PARCIALES_INFORMATICA_MOLINA.pdf",
+                    "type": "file",
+                    "id": "16v3aaoSB7FLH0IwHUrd9lNKqPSu0-E5w",
+                    "mimeType": "application/pdf",
+                    "size": "118635"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

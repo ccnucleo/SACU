@@ -1,0 +1,123 @@
+{
+  "course_id": "HH223",
+  "course_name": "Mecánica_de_Fluidos_I",
+  "id": "1HHgbfs-amGr5yjr0xErkqsK1iG3jvZNK",
+  "scanned_at": "2026-12-26T08:03:29.284Z",
+  "tree": {
+    "name": "Mecánica_de_Fluidos_I",
+    "type": "folder",
+    "id": "1HHgbfs-amGr5yjr0xErkqsK1iG3jvZNK",
+    "children": [
+      {
+        "name": "Mecánica_de_Fluidos_I",
+        "type": "folder",
+        "id": "1jFGAJT5RWoT07eouQHkVv6X1NLmuID-s",
+        "children": [
+          {
+            "name": "Marisa_Silva",
+            "type": "folder",
+            "id": "15D0uHuhml3OjyUCBhicwKG4CU1BU4-Mb",
+            "children": [
+              {
+                "name": "SI-E_HH223_2021-2.pdf",
+                "type": "file",
+                "id": "1qNY3hUaqVlp5WVrU8wVsLHfL0v1Mq0l2",
+                "mimeType": "application/pdf",
+                "size": "593859"
+              },
+              {
+                "name": "EF-HH223J_segunda_parte_2022_1.pdf",
+                "type": "file",
+                "id": "1QHz8CDVhpzRtMDGWTlm1ZNNYxBDQ7842",
+                "mimeType": "application/pdf",
+                "size": "97486"
+              },
+              {
+                "name": "EF-HH223J_parte_1_2022_1.pdf",
+                "type": "file",
+                "id": "1lqMMNZY0aiulA2GFZQbjHYvrKcg8tAj7",
+                "mimeType": "application/pdf",
+                "size": "160148"
+              },
+              {
+                "name": "EP-HH223J_2022_1_soluc.pdf",
+                "type": "file",
+                "id": "1y-YBh4L9CWS5Fapbz2Z12C4d8awGyWqv",
+                "mimeType": "application/pdf",
+                "size": "1194022"
+              },
+              {
+                "name": "EP-HH223J_2022_1.pdf",
+                "type": "file",
+                "id": "15g-xkhhsz9eUB_nQbIAu4I7fSKTUcXbI",
+                "mimeType": "application/pdf",
+                "size": "130616"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Malpica",
+            "type": "folder",
+            "id": "1ngv8MnSLHjE6uNAWMqurV9YKyYDCYDRs",
+            "children": [
+              {
+                "name": "EF_Solucionario_2022.pdf",
+                "type": "file",
+                "id": "1HZz-qGowsJ_IIzbWdyb_3JIWDfAE33IC",
+                "mimeType": "application/pdf",
+                "size": "539861"
+              },
+              {
+                "name": "Examen_Final_2022_I.pdf",
+                "type": "file",
+                "id": "17YfnGVjm7AbFLbMyxV6yeRQpEUiKly8m",
+                "mimeType": "application/pdf",
+                "size": "601717"
+              },
+              {
+                "name": "Examen_Parcial_2022_I.pdf",
+                "type": "file",
+                "id": "1HpT9GDNuVIpjS9VxsxCinc7IwNlzjSdo",
+                "mimeType": "application/pdf",
+                "size": "326365"
+              },
+              {
+                "name": "EP_SOLUCIONARIO_2022-1.pdf",
+                "type": "file",
+                "id": "1zzK9aIJInvRCThnJsvyv9P7k6Q8K5e7k",
+                "mimeType": "application/pdf",
+                "size": "272308"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Arista",
+            "type": "folder",
+            "id": "13ERrlmowp5GSqYjfvp_OUEF6_q_Ugp_n",
+            "children": [
+              {
+                "name": "EF_SOL.pdf",
+                "type": "file",
+                "id": "1ZjeufuQtsO17pwkTjo6hpLVY1T4FXQL8",
+                "mimeType": "application/pdf",
+                "size": "483944"
+              },
+              {
+                "name": "EP_SOL.pdf",
+                "type": "file",
+                "id": "1BOWExh19W8Qxt2g76xwnv3z9l5qrlpFO",
+                "mimeType": "application/pdf",
+                "size": "145483"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 11
+      }
+    ],
+    "total_files": 11
+  }
+}

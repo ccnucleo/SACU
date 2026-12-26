@@ -1,0 +1,94 @@
+{
+  "course_id": "TV561",
+  "course_name": "Geodesia_Satelital",
+  "id": "1hOokkBKUmKWo3sdKMfRnNkxGVuOiytxk",
+  "scanned_at": "2026-12-26T08:03:28.380Z",
+  "tree": {
+    "name": "Geodesia_Satelital",
+    "type": "folder",
+    "id": "1hOokkBKUmKWo3sdKMfRnNkxGVuOiytxk",
+    "children": [
+      {
+        "name": "Geodesia_Satelital",
+        "type": "folder",
+        "id": "1OvrS-3Wexqc8Jl2CSPa0AVk-4_0KyuK9",
+        "children": [
+          {
+            "name": "Barreto",
+            "type": "folder",
+            "id": "1int69smMDK6iJ37h29szXfxvoAWhDJkE",
+            "children": [
+              {
+                "name": "EXAMEN_FINA_GEODESIA_G_2022-1.pdf",
+                "type": "file",
+                "id": "1ou1iuNouNrVMsWQ-AWi8uw28MsLJmBrh",
+                "mimeType": "application/pdf",
+                "size": "278289"
+              },
+              {
+                "name": "Solucionario_examen_final_2022-1_G_(1).pdf",
+                "type": "file",
+                "id": "1AovP2KqsI8E4PDeyOTmwFHyuldICDaKM",
+                "mimeType": "application/pdf",
+                "size": "138254"
+              },
+              {
+                "name": "Solucionario_geodesia_satelital_sección_G.pdf",
+                "type": "file",
+                "id": "1O1igUid1wMK_BaS2YHsRHfZAJTvublRB",
+                "mimeType": "application/pdf",
+                "size": "79846"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_SECCION_G.pdf",
+                "type": "file",
+                "id": "1WETXBABNjeZ1G6-s2fD_Dsrhxz4N3bSB",
+                "mimeType": "application/pdf",
+                "size": "297525"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Jorge_Mendoza",
+            "type": "folder",
+            "id": "1unREH0xpZNF5OWkMAyiwz8GpgOIyI1BX",
+            "children": [
+              {
+                "name": "EF_SOL",
+                "type": "file",
+                "id": "10OBNvjtHxXbNRGVyrQQ_0Wr4xkReajk171LduWh4Qd4",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "657578"
+              },
+              {
+                "name": "EF",
+                "type": "file",
+                "id": "1WE2bhqRcZsWF0zAsI2eM9K8Yo0-B0tVVTIDTJckddQc",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "66283"
+              },
+              {
+                "name": "EP",
+                "type": "file",
+                "id": "1zSRq-mmIsm99ZFaUPJNJAo26HPn6lYUXVg3NUmSeBu4",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "102111"
+              },
+              {
+                "name": "EP_SOL",
+                "type": "file",
+                "id": "1Hj2iAXRmKfCdyj-zgu9IyVuE4g-H4iHHvH9s9R6mm28",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "108089"
+              }
+            ],
+            "total_files": 4
+          }
+        ],
+        "total_files": 8
+      }
+    ],
+    "total_files": 8
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "course_id": "FEE03",
+  "course_name": "Teoría_de_Juegos",
+  "id": "1MmqVQb7j1dlIxZjHLxRqTjb0BmdDwZPs",
+  "scanned_at": "2026-12-26T08:08:48.525Z",
+  "tree": {
+    "name": "Teoría_de_Juegos",
+    "type": "folder",
+    "id": "1MmqVQb7j1dlIxZjHLxRqTjb0BmdDwZPs",
+    "children": [
+      {
+        "name": "Teoría_de_Juegos",
+        "type": "folder",
+        "id": "18g8rbYSSqNL8NfZe6KIG_VBbpeT3SpbX",
+        "children": [
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1qM6MxSPlbIGziKSepk1GJenpWg-FpUkL",
+            "children": [
+              {
+                "name": "teorc3ada-de-juegos-joaquc3adn-pc3a9rez-2004.pdf",
+                "type": "file",
+                "id": "1sMLsaEcS0p6L9MaBq8IpfLpAUHwzgToy",
+                "mimeType": "application/pdf",
+                "size": "3025540"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "course_id": "FSD31",
+  "course_name": "Lenguaje_de_Programación_Estadística",
+  "id": "1bechbQylO4rkfRWm3_D6OkkUTmW59p0M",
+  "scanned_at": "2026-12-26T08:08:17.228Z",
+  "tree": {
+    "name": "Lenguaje_de_Programación_Estadística",
+    "type": "folder",
+    "id": "1bechbQylO4rkfRWm3_D6OkkUTmW59p0M",
+    "children": [
+      {
+        "name": "LENG._DE_PROGRAMACIÓN_ESTAD.",
+        "type": "folder",
+        "id": "1EN8EBW96XRF_vIZwOwDBZUbk-2LImBSA",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1SVkve-GtK9rm3wiIEhTGub7Q425rcKOf",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1yLVTCkZcroeSI0-xsk_ttsEi15J0CQKp",
+                "children": [
+                  {
+                    "name": "SILABO_DE_LENGUAJE_DE_PROGRAMACIÓN_ESTADÍSTICA_2021-I.pdf",
+                    "type": "file",
+                    "id": "1uTlVrSTjG_dBr-bvUFNJ_O9TIfTVj_9v",
+                    "mimeType": "application/pdf",
+                    "size": "117554"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1IXE0TFg4J8aWAwX0gMdim_UHOFXKmWyW",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1YnZdDm_MAX96pSDjg7gYNtw1eEyaIx8_",
+                "children": [
+                  {
+                    "name": "Sentencias_de_control_2021-I.pdf",
+                    "type": "file",
+                    "id": "1u_eGT5ZRN5Wvqg8jL8kGNOc9u_sjnYOH",
+                    "mimeType": "application/pdf",
+                    "size": "559086"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Material_de_clase",
+                "type": "folder",
+                "id": "13gQN0H6ve8DfvaT0Ba7tgzQ62sHMrknE",
+                "children": [
+                  {
+                    "name": "Fundamentos-de-programacion-Visual-Basic-_CLAVE:_LoayzA",
+                    "type": "file",
+                    "id": "1A-QW-ygXdxeZIKRyTMXxvAXVl6v-zglq",
+                    "mimeType": "application/pdf",
+                    "size": "39381003"
+                  },
+                  {
+                    "name": "Ejemplos_de_Programas_VB_net_,_CLAVE_:LoayzA",
+                    "type": "file",
+                    "id": "1LSkyybbuwyH9Dg18ZZ_EMWWIOx2VPDAK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "2121216"
+                  },
+                  {
+                    "name": "FSD31_Lab3_Arrays_Unidimensionales.pdf",
+                    "type": "file",
+                    "id": "1jtgxC-1gqO02nVDR7WEZaMo1UBPe7Wre",
+                    "mimeType": "application/pdf",
+                    "size": "206928"
+                  },
+                  {
+                    "name": "FSD31_Lab1_InicioVB.pdf",
+                    "type": "file",
+                    "id": "1Nx9ktJgtOy6-zoLlWEduZPwCVKdI8sI0",
+                    "mimeType": "application/pdf",
+                    "size": "432457"
+                  },
+                  {
+                    "name": "FSD31_Lab9_BaseACCESS_Conexion.pdf",
+                    "type": "file",
+                    "id": "1HardeRZMqZtLebheBdM4AukkmQzLYpRP",
+                    "mimeType": "application/pdf",
+                    "size": "130679"
+                  },
+                  {
+                    "name": "FSD31_Lab8_DataGridView.pdf",
+                    "type": "file",
+                    "id": "1If1FtwCwxjKbQiczxsJ8jkV3XZYgPxa2",
+                    "mimeType": "application/pdf",
+                    "size": "138735"
+                  },
+                  {
+                    "name": "FSD31_Lab6_Cadenas.pdf",
+                    "type": "file",
+                    "id": "1Y8DNY5po1yb5BXyDVP4iVZE9r29zO0B6",
+                    "mimeType": "application/pdf",
+                    "size": "1055422"
+                  },
+                  {
+                    "name": "FSD31_Lab5_Funciones.pdf",
+                    "type": "file",
+                    "id": "1oMLHhNQM7pSAGhIBNRi6xvvDSFW-Kohm",
+                    "mimeType": "application/pdf",
+                    "size": "561487"
+                  },
+                  {
+                    "name": "FSD31_Lab4_Arrays_Bidimensionales.pdf",
+                    "type": "file",
+                    "id": "1GMi4Ivz_iBlbHVUEISzC5AnoD6Mf-3Iq",
+                    "mimeType": "application/pdf",
+                    "size": "342153"
+                  },
+                  {
+                    "name": "FSD31_Laboratorio1.pptx",
+                    "type": "file",
+                    "id": "1lWoO34B6OSVibbpDdQhkiR0HqCAPvDk6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1133510"
+                  },
+                  {
+                    "name": "Simple-Mantenimiento-Con-Visual-Basic-y-Access.docx",
+                    "type": "file",
+                    "id": "1xcm5zOj8NjyWUDhaldaEzlph05Q__t8z",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "509086"
+                  },
+                  {
+                    "name": "Visual-Basic_ADONET.docx",
+                    "type": "file",
+                    "id": "1E3sp5niDFh7Xy6eS45VtR2EZr4ExacIc",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1090169"
+                  },
+                  {
+                    "name": "Manual-Visual-Basic-NET.doc",
+                    "type": "file",
+                    "id": "1lTx8yLQDUXm6QcDl9pUJeC5YU7ShOcLj",
+                    "mimeType": "application/msword",
+                    "size": "2481152"
+                  },
+                  {
+                    "name": "acceso-datos-ado-net.pdf",
+                    "type": "file",
+                    "id": "1EQJqlq1pNd6LdVScF9TE_LsUn2-P1Xzb",
+                    "mimeType": "application/pdf",
+                    "size": "174366"
+                  },
+                  {
+                    "name": "Mantenimiento_usando_ADO.pdf",
+                    "type": "file",
+                    "id": "1JRgLGNTqT7TT3k-2ZoWWqp3kBe32QQgL",
+                    "mimeType": "application/pdf",
+                    "size": "126555"
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1LpPW4joCvWFk7GabY2ohDe7FQlV41nUy",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1ZFHPN6_h7AakeXHhDjrQmPXQBXdOajxP",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1Ip7OA5Xt_vF7q1gnAJN1V3mS13SdAMGe",
+                "children": [
+                  {
+                    "name": "EXAMEN_SUSTI_DE_LENGUAJE_DE_PROGRAMACIÓN_2021-1_.pdf",
+                    "type": "file",
+                    "id": "1uIDEmGXQntrk2qn5dD1Sw9kR7NWRXi9J",
+                    "mimeType": "application/pdf",
+                    "size": "382968"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Susti_19-1.pdf",
+                "type": "file",
+                "id": "1aw3VnKjIQYm6MtZONtFEOlNBSRXa5scY",
+                "mimeType": "application/pdf",
+                "size": "2448432"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1HwOY4g4aYBwUE260B-m5Jca6MeFSaz8o",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1VAUQirbW6QezbWc7qYxBz7AtFcEE3zNq",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_DE_LENGUAJE_DE_PROGRAMACION_ESTADÍSTICA_2021-I.pdf",
+                    "type": "file",
+                    "id": "1uOLw62mccuN5zU9OxLOC4iHwML-Ch_qw",
+                    "mimeType": "application/pdf",
+                    "size": "571379"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Parcial_17-2.pdf",
+                "type": "file",
+                "id": "1QqfO9tjOpBYCJiT5hUDKekNX8KoTEWZ3",
+                "mimeType": "application/pdf",
+                "size": "2160666"
+              },
+              {
+                "name": "Parcial_19-1.pdf",
+                "type": "file",
+                "id": "1WjYIEEcq2T20s8tflbctHXLp7ES2Xn25",
+                "mimeType": "application/pdf",
+                "size": "1412402"
+              },
+              {
+                "name": "Parcial_18-2.pdf",
+                "type": "file",
+                "id": "1cYx4zVs-xbx6eT7oRFSlE6_7-HhZD-u5",
+                "mimeType": "application/pdf",
+                "size": "1413884"
+              },
+              {
+                "name": "Parcial_18-1.pdf",
+                "type": "file",
+                "id": "1CcRpFQQQxlBAnDGSin8cFiNPawl22eYj",
+                "mimeType": "application/pdf",
+                "size": "1117677"
+              },
+              {
+                "name": "Parcial_19-2.pdf",
+                "type": "file",
+                "id": "1a_5tCICShub6lipicNOYX0KjhXUGHatC",
+                "mimeType": "application/pdf",
+                "size": "1272566"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1HuCynN-TDI8y7k60llz4uQPfq1oEtznJ",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1IXuBZgv7O3EeVXWltceC5P2wjBBhcIOo",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL_DE_LPE_2021-I.pdf",
+                    "type": "file",
+                    "id": "1uMfqk46Vydul9XWdQbAPv2McUe54I2Ly",
+                    "mimeType": "application/pdf",
+                    "size": "419592"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_19-1.pdf",
+                "type": "file",
+                "id": "1RhJclwRmxIRbsAmdC_Va6R1qJYdsgmXe",
+                "mimeType": "application/pdf",
+                "size": "1582828"
+              },
+              {
+                "name": "Final_18-1.pdf",
+                "type": "file",
+                "id": "1Nx9uk9sGJ9cV_Y7Vh2MQRBqcEZjSmSqw",
+                "mimeType": "application/pdf",
+                "size": "2042545"
+              },
+              {
+                "name": "Final_17-2.pdf",
+                "type": "file",
+                "id": "1_w9fSwe-yiABqqP4koaFrGcVhJVNerq9",
+                "mimeType": "application/pdf",
+                "size": "772312"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1HtxCxz2Zar8VyC34ONWHyVWinoCeetoU",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1dhsUvd9BuAdvQSlL63UFq36FAXkV3-gp",
+                "children": [
+                  {
+                    "name": "FSD31_PC4.pdf",
+                    "type": "file",
+                    "id": "1oU_ccbBJlnuAMNbOzCQf4h427hI6fOJW",
+                    "mimeType": "application/pdf",
+                    "size": "490498"
+                  },
+                  {
+                    "name": "FSD31_PC1_(3).pdf",
+                    "type": "file",
+                    "id": "1fKd7_NPatMz7zAEiNdkiZiSLwKcbQONp",
+                    "mimeType": "application/pdf",
+                    "size": "204333"
+                  },
+                  {
+                    "name": "FSD31_PC2_(2).pdf",
+                    "type": "file",
+                    "id": "1CNlsO-pNcSnVPvPrw9-wmAnV4hN6XJ5U",
+                    "mimeType": "application/pdf",
+                    "size": "355441"
+                  },
+                  {
+                    "name": "FSD31_PC3.pdf",
+                    "type": "file",
+                    "id": "1whlB9Q2lzfC8gW4TkfaktkIieUeTNMeO",
+                    "mimeType": "application/pdf",
+                    "size": "469903"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "3ra_PC.pdf",
+                "type": "file",
+                "id": "1Vk_z2GDjk17HkwfoUNVJckRrV3izlJ7F",
+                "mimeType": "application/pdf",
+                "size": "1489510"
+              },
+              {
+                "name": "4ta_PC_18-1_B.pdf",
+                "type": "file",
+                "id": "12aE4cZ2on3Bk0Fnqlub-CUJvSyInrY63",
+                "mimeType": "application/pdf",
+                "size": "693389"
+              },
+              {
+                "name": "4ta_PC_19-2.pdf",
+                "type": "file",
+                "id": "1YD-6jVLF1XIoZMCU-3M1iOcl76YRX9Ng",
+                "mimeType": "application/pdf",
+                "size": "628421"
+              },
+              {
+                "name": "3ra_PC_18-1.pdf",
+                "type": "file",
+                "id": "1wmE_AWTemV2Lucw06BHIdUa_fI7DCFF4",
+                "mimeType": "application/pdf",
+                "size": "625796"
+              },
+              {
+                "name": "4ta_PC_18-2.pdf",
+                "type": "file",
+                "id": "1CqwDam6mQ_e_Iijy9m3WjaonezD37jE5",
+                "mimeType": "application/pdf",
+                "size": "711493"
+              },
+              {
+                "name": "4ta_PC_18-1_A.pdf",
+                "type": "file",
+                "id": "1HJk7DvR7x014gJmFqklPb9aHb9c_Q2o_",
+                "mimeType": "application/pdf",
+                "size": "759297"
+              },
+              {
+                "name": "3ra_PC_19-2.pdf",
+                "type": "file",
+                "id": "1PpYxYtRk3t7flrziKJ3d1kxny0HA3b_9",
+                "mimeType": "application/pdf",
+                "size": "750754"
+              },
+              {
+                "name": "1ra_PC_19-2.pdf",
+                "type": "file",
+                "id": "1EEfO9B-fCizo85Tgo3Kmn7PYvEeHFam8",
+                "mimeType": "application/pdf",
+                "size": "465583"
+              },
+              {
+                "name": "1ra_PC_18-2.pdf",
+                "type": "file",
+                "id": "1ZY2OzNdgGWfV7FuDREHOGyvIxXY483NZ",
+                "mimeType": "application/pdf",
+                "size": "582352"
+              },
+              {
+                "name": "1ra_PC_18-1.pdf",
+                "type": "file",
+                "id": "1H8eao_7bFldLXQbPMsSC2pymHTE1og9_",
+                "mimeType": "application/pdf",
+                "size": "494838"
+              },
+              {
+                "name": "2da_PC_18-2.pdf",
+                "type": "file",
+                "id": "1YEXMA_Hsb1VKxHbvmP3xV_ZYrd-6mb2E",
+                "mimeType": "application/pdf",
+                "size": "552878"
+              },
+              {
+                "name": "2da_PC_18-1.pdf",
+                "type": "file",
+                "id": "11ERvFAZKiH4mMMAq_M3H9NdyjJFU4342",
+                "mimeType": "application/pdf",
+                "size": "527342"
+              },
+              {
+                "name": "2da_PC_19-1.pdf",
+                "type": "file",
+                "id": "1htjAOFP4D36TK5CXeCVE9GjSLHv2y8C_",
+                "mimeType": "application/pdf",
+                "size": "570862"
+              },
+              {
+                "name": "4ta_PC_19-1.jpg",
+                "type": "file",
+                "id": "1A4vaV3nFOq1KhKbxpZKEe0XpFE_SJa2W",
+                "mimeType": "image/jpeg",
+                "size": "1231794"
+              },
+              {
+                "name": "3ra_PC_19-1.jpg",
+                "type": "file",
+                "id": "1xfsMdXK48sFrjatpa409XWs-WnWGs9Vs",
+                "mimeType": "image/jpeg",
+                "size": "1221010"
+              },
+              {
+                "name": "2da_PC.jpg",
+                "type": "file",
+                "id": "1YOb5zob_Jvqny5i9BXr4gPRTX5zGx-sk",
+                "mimeType": "image/jpeg",
+                "size": "1469235"
+              },
+              {
+                "name": "1ra_PC_19-1.jpg",
+                "type": "file",
+                "id": "1Q4Cns1OYiXevBNlG5Nv17dIP_u0OXnHn",
+                "mimeType": "image/jpeg",
+                "size": "1203100"
+              }
+            ],
+            "total_files": 21
+          }
+        ],
+        "total_files": 50
+      }
+    ],
+    "total_files": 50
+  }
+}

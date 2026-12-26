@@ -1,0 +1,163 @@
+{
+  "course_id": "FSE32",
+  "course_name": "Estadística_III",
+  "id": "13rxpkvb6vVGeEBnRT71NCC834uISCPMY",
+  "scanned_at": "2026-12-26T08:08:21.397Z",
+  "tree": {
+    "name": "Estadística_III",
+    "type": "folder",
+    "id": "13rxpkvb6vVGeEBnRT71NCC834uISCPMY",
+    "children": [
+      {
+        "name": "ESTADÍSTICA_III",
+        "type": "folder",
+        "id": "1ENizZxfR6RfvJdHCp4Gj04R8BUVC_5uU",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "15h_RNn5v05Hcar4bm3V8lQ65RYgppPRF",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "12WBOGD-IK06ersmfOB_gqoSXLTNmZRjS",
+                "children": [
+                  {
+                    "name": "Formato-02-Silabo_CS-_Estadistica_3_2020-_I.pdf",
+                    "type": "file",
+                    "id": "1etOofbE7ZrThK26Va9-b-w1gPGK0WvpJ",
+                    "mimeType": "application/pdf",
+                    "size": "718763"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1PXfQwdvHXdmyPNc3E9ZPxFSJsQqjANLR",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1HkEiaNyFBGa2AN4sKujdEKnwRirfevE5",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1mHFhEfienlDKuEul8FFBcc2ZyzGVwAvY",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL_-_ESTAD._III_A_B_2021-I.pdf",
+                    "type": "file",
+                    "id": "1wizKn0bTu5JJSWvVXfvCaluhbFnB2bHR",
+                    "mimeType": "application/pdf",
+                    "size": "654383"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1HXfb_X62eXyLVm6Il9VBZf7Pj9J6D4cO",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1ND0wXLOOAcAr_IaRlR6i6PChcwZSFIEa",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_-_ESTAD.III_A-B_2021-1.pdf",
+                    "type": "file",
+                    "id": "1xoxkTBcBv9VS0d3iX8hg3EBf0f1VMp8n",
+                    "mimeType": "application/pdf",
+                    "size": "622259"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1HSDylb36VJ-Gwpv9i9IMxfx627GVry_N",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1szObiUiFuxvjPfFrKp8DECMnjLg-__0V",
+                "children": [
+                  {
+                    "name": "2PC_2021I.docx",
+                    "type": "file",
+                    "id": "1qsZSj1Qqdl5z7fcVCQInTDF7IBZYv3D5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "750576"
+                  },
+                  {
+                    "name": "1PC_2021_I.docx",
+                    "type": "file",
+                    "id": "1w3dAsG1-t3GPzUscWNXEcUJgEv0efAi8",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "769508"
+                  },
+                  {
+                    "name": "PC4_2021_I.docx",
+                    "type": "file",
+                    "id": "1D1PtSdGZq0MOCgKFgqjA-ugrGex3TCTv",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "45722"
+                  },
+                  {
+                    "name": "3PC_2021F.docx",
+                    "type": "file",
+                    "id": "1BX_wS_13_bURZMm9lR7Cw-hyDrm8gcdM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "2334962"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "3era_PC_19-1",
+                "type": "file",
+                "id": "1QyWhRWfR3Gw5ZZYsdpBVt_NwgSVGevmG",
+                "mimeType": "application/pdf",
+                "size": "789303"
+              },
+              {
+                "name": "1era_PC_19-2",
+                "type": "file",
+                "id": "1Qos_FuPuQVE44HO8jptNyIYLOEwnegpq",
+                "mimeType": "application/pdf",
+                "size": "776265"
+              },
+              {
+                "name": "1ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1T6auOoHodKhfZwg29aWy_uLG9iBmsHJL",
+                "mimeType": "image/jpeg",
+                "size": "134849"
+              }
+            ],
+            "total_files": 7
+          }
+        ],
+        "total_files": 10
+      }
+    ],
+    "total_files": 10
+  }
+}

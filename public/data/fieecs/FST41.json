@@ -1,0 +1,859 @@
+{
+  "course_id": "FST41",
+  "course_name": "Inferencia_Estadística",
+  "id": "1RSajxzx2Kpgk9OjikKvoAOBbqYDduKV8",
+  "scanned_at": "2026-12-26T08:08:07.689Z",
+  "tree": {
+    "name": "Inferencia_Estadística",
+    "type": "folder",
+    "id": "1RSajxzx2Kpgk9OjikKvoAOBbqYDduKV8",
+    "children": [
+      {
+        "name": "INFERENCIA_ESTADÍSTICA",
+        "type": "folder",
+        "id": "1EdqO0L1BY6FdxOBicNyLrngtB7y4XM9Z",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1wfB8-8b_RM4WDo6k1uzGRe4y84s2zjVr",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1jn709HKO0NgmHW-BzPmdE5i1Wt-Yt2Os",
+                "children": [
+                  {
+                    "name": "SILABO_INFERENCIA-2020-II.pdf",
+                    "type": "file",
+                    "id": "1J8cElIGAamvxW15cqLJqfKU8NV_n4iI8",
+                    "mimeType": "application/pdf",
+                    "size": "268148"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Silabo_de_Inferencia_estadistica_parametrica_2020-I.docx",
+                "type": "file",
+                "id": "1gf6wAmsXWa7YmUdTzj6oc32fJChi9icd",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52024"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1xDj9DduhOHRgoEOdjguZyY2dB-XtWNyo",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1vdwDU_yEqq27qFGXt4S6qHgECI18D_sK",
+                "children": [
+                  {
+                    "name": "Casella_Berger_Statistical_Inference.pdf",
+                    "type": "file",
+                    "id": "17GEbkIXpSeZ4AHLg6JoqjIjSz_1M-RKO",
+                    "mimeType": "application/pdf",
+                    "size": "9329390"
+                  },
+                  {
+                    "name": "Mathematical_Statistics_Jun_Shao.pdf",
+                    "type": "file",
+                    "id": "1OQ6YnO7FmrOhvBdWW6DMzTeJ1e9mXyhx",
+                    "mimeType": "application/pdf",
+                    "size": "4953166"
+                  },
+                  {
+                    "name": "501_06_Rohatgi_An-Introduction-to-Probability-and-Statistics-Wiley-2015.pdf",
+                    "type": "file",
+                    "id": "196VtwGIM3MKnbRjnEbsjPL6KBoeWwTp5",
+                    "mimeType": "application/pdf",
+                    "size": "12113384"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "LIBROS",
+                "type": "folder",
+                "id": "1KReknooCRiEQ4M2fxgMB_7cqRCx6p4_e",
+                "children": [
+                  {
+                    "name": "Rohatgi_V.K.,_Ehsanes_Saleh_A.K.-An_introduction_to_probability_and_statistics-Wiley_(2001).pdf",
+                    "type": "file",
+                    "id": "1tyaPF81UILxl-WdW2_iw6hq1nuVC0V3V",
+                    "mimeType": "application/pdf",
+                    "size": "19459803"
+                  },
+                  {
+                    "name": "Bickel-Mathematical-Statistics-Basic-Ideas-and-Selected-Topics-Vol-1-Second-Ed.pdf",
+                    "type": "file",
+                    "id": "1eA7uSwMubgxl8XNdwUKqaoP86KvSvVsY",
+                    "mimeType": "application/pdf",
+                    "size": "18950778"
+                  },
+                  {
+                    "name": "Bick2020.pdf",
+                    "type": "file",
+                    "id": "1z1eYVllNP5KmPs36yJh6NXr-KWNqL07u",
+                    "mimeType": "application/pdf",
+                    "size": "1539970"
+                  },
+                  {
+                    "name": "Casella_Berger_Statistical_Inference.pdf",
+                    "type": "file",
+                    "id": "1eVXoV34naGoBKND8c2LN8Z8KxjBSLX-N",
+                    "mimeType": "application/pdf",
+                    "size": "9329390"
+                  },
+                  {
+                    "name": "TEOREMALIM.pdf",
+                    "type": "file",
+                    "id": "126hp0jeie-RKYc-4Ovzu_7XGpr3pCK8x",
+                    "mimeType": "application/pdf",
+                    "size": "372288"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "MATERIAL_DE_CLASE",
+                "type": "folder",
+                "id": "1oxdqyEY61r_rByBZuaSWDDn95FgsE5Vr",
+                "children": [
+                  {
+                    "name": "clase_semana14.pdf",
+                    "type": "file",
+                    "id": "1hb8RK8syO4JcIkZijUq03CdD1EZgpoCu",
+                    "mimeType": "application/pdf",
+                    "size": "490602"
+                  },
+                  {
+                    "name": "Clase_semana13.pdf",
+                    "type": "file",
+                    "id": "1t_25IyAvVWblxxRMtYyapsuCMHRvNv5S",
+                    "mimeType": "application/pdf",
+                    "size": "462561"
+                  },
+                  {
+                    "name": "Clase-semana12.pdf",
+                    "type": "file",
+                    "id": "1Y8-f55n-bZEKFv6Y0X5XYN-iXXRKlPPr",
+                    "mimeType": "application/pdf",
+                    "size": "355374"
+                  },
+                  {
+                    "name": "clase-semana11_INF.pdf",
+                    "type": "file",
+                    "id": "1_IAwydj8klm4PIRYqt3W-c2VPnL3Gg3I",
+                    "mimeType": "application/pdf",
+                    "size": "376409"
+                  },
+                  {
+                    "name": "clase5-2.pdf",
+                    "type": "file",
+                    "id": "1sQ9vh61VVCyLn4t024aMyk9nz4vrfHgy",
+                    "mimeType": "application/pdf",
+                    "size": "184352"
+                  },
+                  {
+                    "name": "clase7.pdf",
+                    "type": "file",
+                    "id": "1TGi_kJQoC0MhDUDDLccROjbyQqebZXm_",
+                    "mimeType": "application/pdf",
+                    "size": "496428"
+                  },
+                  {
+                    "name": "clase6.pdf",
+                    "type": "file",
+                    "id": "1BdHd75xu1HouLHr8Hlgg5099doLvQ0Un",
+                    "mimeType": "application/pdf",
+                    "size": "233545"
+                  },
+                  {
+                    "name": "clase3-2.pdf",
+                    "type": "file",
+                    "id": "1mQecNFQQ-Q8pv3MzLhaBP2xRKz_q93WU",
+                    "mimeType": "application/pdf",
+                    "size": "280032"
+                  },
+                  {
+                    "name": "clase5-1.pdf",
+                    "type": "file",
+                    "id": "1RXITjs9J2Z9vEUlF2oMQPdrVqO_LyJjK",
+                    "mimeType": "application/pdf",
+                    "size": "349674"
+                  },
+                  {
+                    "name": "clase3-3.pdf",
+                    "type": "file",
+                    "id": "1ncbGkK-UP8gAgGiKOpR4nZZgJFdffrKa",
+                    "mimeType": "application/pdf",
+                    "size": "390812"
+                  },
+                  {
+                    "name": "clase3-1.pdf",
+                    "type": "file",
+                    "id": "17IuJ5TItTfXMpGGTelCzgFe50T3OGdOx",
+                    "mimeType": "application/pdf",
+                    "size": "266730"
+                  },
+                  {
+                    "name": "clase2-1.pdf",
+                    "type": "file",
+                    "id": "1hRamL5Z_9syaW5wgxlMZjyOGhe2raIT7",
+                    "mimeType": "application/pdf",
+                    "size": "353639"
+                  },
+                  {
+                    "name": "clase1-1.pdf",
+                    "type": "file",
+                    "id": "1Ux_6Q0RtY4VuY003lBPQM77H67vumA-R",
+                    "mimeType": "application/pdf",
+                    "size": "393528"
+                  },
+                  {
+                    "name": "Clase_0.pdf",
+                    "type": "file",
+                    "id": "1mLdHO8te8P_zYaYiNk2QMLz2wojVGP93",
+                    "mimeType": "application/pdf",
+                    "size": "238122"
+                  }
+                ],
+                "total_files": 14
+              }
+            ],
+            "total_files": 22
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1Ij9KEkGW_y55Sgg3elJCrNbvO1HCAi8O",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1jwZKpaf0-lAFFdHSHKSbk7EvRBogQpIj",
+                "children": [
+                  {
+                    "name": "EXA_Final2021_2.pdf",
+                    "type": "file",
+                    "id": "1GFrsqDiTCrSws5MjZehCFQ_m7shXS30t",
+                    "mimeType": "application/pdf",
+                    "size": "183472"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1jG8hG17OPMAlo_63-Uu0Tnissof0oxbi",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADÍSTICA_20-1.pdf",
+                "type": "file",
+                "id": "14rBShIRkEesYXeJeGiFrQDG2O21ppzXy",
+                "mimeType": "application/pdf",
+                "size": "214370"
+              },
+              {
+                "name": "EXAMEN_FINAL_INF_SOLUC._20-1.pdf",
+                "type": "file",
+                "id": "1-YUe1BQw9WXegHS3KFLqNCAgKK9Ti8MJ",
+                "mimeType": "application/pdf",
+                "size": "282660"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_12-II.pdf",
+                "type": "file",
+                "id": "1i6gN7mp37tFbVUvTxZv65x2BR7MSCOBS",
+                "mimeType": "application/pdf",
+                "size": "92286"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_17-II.pdf",
+                "type": "file",
+                "id": "1wqheBHhwwrUIpGsIpbQmVRpHZhnEOxL6",
+                "mimeType": "application/pdf",
+                "size": "46810"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_16-II.pdf",
+                "type": "file",
+                "id": "179DZVLSNAn6SQ0rqi8QC4Jv2NAndCX-m",
+                "mimeType": "application/pdf",
+                "size": "59614"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_15-II.pdf",
+                "type": "file",
+                "id": "1tFgZ2_bvd4IzD6XF_dlb1RNlzcXzvTBK",
+                "mimeType": "application/pdf",
+                "size": "55789"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_14-I.pdf",
+                "type": "file",
+                "id": "1c05CDY-85n3UAZdfnPXo2PnELwgtwyPI",
+                "mimeType": "application/pdf",
+                "size": "55787"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_16-I.pdf",
+                "type": "file",
+                "id": "10XfUf9acQy_kgSPQtErvjViQMEnb1jRb",
+                "mimeType": "application/pdf",
+                "size": "55970"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_15-I.pdf",
+                "type": "file",
+                "id": "1Gi-IvPHUGYKGGQ4ye6H4tF6o6tuJuRjn",
+                "mimeType": "application/pdf",
+                "size": "45696"
+              },
+              {
+                "name": "EXAMEN_FINAL_INFERENCIA_ESTADISTICA_19-I.pdf",
+                "type": "file",
+                "id": "1uWe5Wr93I9oGKkKJyQJGa35yclA3Dp6x",
+                "mimeType": "application/pdf",
+                "size": "70962"
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1Ih9ot32WqJ6tHu6DUci8Ux0ivQBETy_g",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1UPWT56LMc8dyMl_LgrdL31p6Qb2dEfdN",
+                "children": [
+                  {
+                    "name": "EXA_PARCIAL.pdf",
+                    "type": "file",
+                    "id": "1jfRcu2D_0GlbXGGVXMTV3dmv_l85P0FA",
+                    "mimeType": "application/pdf",
+                    "size": "208398"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1oWMEhDGfJH8m9oPui2K5PFBotLWGs02j",
+                "children": [
+                  {
+                    "name": "EXAPARcial.pdf",
+                    "type": "file",
+                    "id": "1FX6PO37oKP9kjy58Z5Mfp6OxfSjkPeuo",
+                    "mimeType": "application/pdf",
+                    "size": "222238"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EXAMEN_PARCIAL_SOLUC._20-1.pdf",
+                "type": "file",
+                "id": "1Pn1yjV20kWcQVBiiYFDVoT-JKV4xrCI_",
+                "mimeType": "application/pdf",
+                "size": "312194"
+              },
+              {
+                "name": "Ex.Parcial_INF2020-I.pdf",
+                "type": "file",
+                "id": "10BcrsfPVRosHTqVTTNsIzkRuHMCp7ZUI",
+                "mimeType": "application/pdf",
+                "size": "312194"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_18-II.pdf",
+                "type": "file",
+                "id": "1w-7t49obLi_3GLpenvw4-7k5HPeJeK0L",
+                "mimeType": "application/pdf",
+                "size": "46225"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_18-I.pdf",
+                "type": "file",
+                "id": "1DebfTvy7FqrCuD3Y-Ewr6SWdavLukslw",
+                "mimeType": "application/pdf",
+                "size": "60924"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_17-II.pdf",
+                "type": "file",
+                "id": "1le9MiydoD13nLylvPKWxzqJBCPkjjd_n",
+                "mimeType": "application/pdf",
+                "size": "49762"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_17-I.pdf",
+                "type": "file",
+                "id": "1a-e-zkECVGLNFdsA8YXozNcai0vQOnby",
+                "mimeType": "application/pdf",
+                "size": "108967"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_16-III.pdf",
+                "type": "file",
+                "id": "1shTzKvddWv4V1drAF2jzC8Gg1sYgmBYy",
+                "mimeType": "application/pdf",
+                "size": "83936"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_16-II.pdf",
+                "type": "file",
+                "id": "1jVe7qPNd1b5sem-2IXzKPTCDMlS3NhPz",
+                "mimeType": "application/pdf",
+                "size": "46446"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_15-II.pdf",
+                "type": "file",
+                "id": "1jhyQsE-mWCn9_moCGECtDJyc3BVdQb3z",
+                "mimeType": "application/pdf",
+                "size": "67428"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_14-II.pdf",
+                "type": "file",
+                "id": "1eLziBThUe9b6WXkH1O20kHe6tg0lteWs",
+                "mimeType": "application/pdf",
+                "size": "85701"
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1Ie158hb7cDPWCmG1WnoRaLtau5J2HGCF",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "17xZ6kN6VuUrbW813SBT7eAoTiiv6zLvG",
+                "children": [
+                  {
+                    "name": "Cuarta_Práctica.pdf",
+                    "type": "file",
+                    "id": "1pLLd_WOzHlVyDSi1n7Cd2iUIHYKSlmTz",
+                    "mimeType": "application/pdf",
+                    "size": "193832"
+                  },
+                  {
+                    "name": "Tercera_Práctica.pdf",
+                    "type": "file",
+                    "id": "1P3mFFfsQRr3tyjtR-vgZZcQxzAi_z0VZ",
+                    "mimeType": "application/pdf",
+                    "size": "185031"
+                  },
+                  {
+                    "name": "practica2.pdf",
+                    "type": "file",
+                    "id": "1BwuysRTXhdXESxq3vIJ6odT0AoMwd7BN",
+                    "mimeType": "application/pdf",
+                    "size": "191048"
+                  },
+                  {
+                    "name": "Pract1-2021-2.pdf",
+                    "type": "file",
+                    "id": "1wjovZ8Q2rV63ax4FAwne9gPH4JuPIwaB",
+                    "mimeType": "application/pdf",
+                    "size": "193167"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Practica1.pdf",
+                "type": "file",
+                "id": "1whh0FJ1Jd_i_ItOdrGfMQ2j494nU53C_",
+                "mimeType": "application/pdf",
+                "size": "196375"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1kOEgugoP4Z9Jxisc9X1QysBJJyf9fGHX",
+                "children": [
+                  {
+                    "name": "4_P.C",
+                    "type": "folder",
+                    "id": "17IBUj6PDcfmHdB4fHU8omuovhLhsSdfd",
+                    "children": [
+                      {
+                        "name": "4_pc.pdf",
+                        "type": "file",
+                        "id": "1hYbAXs42-ti6toZlvVFqWPbtOH7t9pSB",
+                        "mimeType": "application/pdf",
+                        "size": "2523621"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "2_PC",
+                    "type": "folder",
+                    "id": "1Qb17tAOVfeZUS-XbkqyTA8xlckemdF1_",
+                    "children": [
+                      {
+                        "name": "Practica2.pdf",
+                        "type": "file",
+                        "id": "1SpCys9_WYLkAp-F1abtDbKN_AhCEn67P",
+                        "mimeType": "application/pdf",
+                        "size": "240303"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "3_P.C",
+                    "type": "folder",
+                    "id": "1oQlYeF_w0Jr4Ai3yr0VY5wrBYV4tO8P8",
+                    "children": [
+                      {
+                        "name": "Practica3.pdf",
+                        "type": "file",
+                        "id": "1MMG__cgxT-J-Xgx7t58mY9Uv3S769ltt",
+                        "mimeType": "application/pdf",
+                        "size": "215203"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "1_P.C",
+                    "type": "folder",
+                    "id": "1vNjGdsKCSS0d3753eEa_zD4ViXyyCrhu",
+                    "children": [
+                      {
+                        "name": "Practica1.pdf",
+                        "type": "file",
+                        "id": "1rG8pqgraVbI5sbUKPRU2CObAeIKXdAna",
+                        "mimeType": "application/pdf",
+                        "size": "196375"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "4TA_PC_20-1.pdf",
+                "type": "file",
+                "id": "13kA3cI13yOtbgb3Seo1FCx6nvxX1TZkV",
+                "mimeType": "application/pdf",
+                "size": "207437"
+              },
+              {
+                "name": "3RA_PC_20-1.pdf",
+                "type": "file",
+                "id": "1_kOUb-xdPZsKuqPP0HQ2yDDOGRy_9Do4",
+                "mimeType": "application/pdf",
+                "size": "233427"
+              },
+              {
+                "name": "2DA_PC_20-1.pdf",
+                "type": "file",
+                "id": "11h_k2NW6X1W9FEJOhKuMaFYKGUV5tuny",
+                "mimeType": "application/pdf",
+                "size": "218196"
+              },
+              {
+                "name": "1RA_PC_20-1",
+                "type": "file",
+                "id": "1W0T2x8nDmG6p3-uAo513lumHGK6KNTJm",
+                "mimeType": "application/pdf",
+                "size": "246577"
+              },
+              {
+                "name": "2da_PC_20-1",
+                "type": "file",
+                "id": "10702tXQgwTTL-QwtxpUm6XOji4hiiFFK",
+                "mimeType": "application/pdf",
+                "size": "218196"
+              },
+              {
+                "name": "1ra_PC_20-1",
+                "type": "file",
+                "id": "1Jdv0QiyhE8cFiqffJqGg0P9ea4GWtHY1",
+                "mimeType": "application/pdf",
+                "size": "246577"
+              },
+              {
+                "name": "PRUEBA_DE_ENTRADA_19-I.pdf",
+                "type": "file",
+                "id": "1ABq38pHK85hwONg2KfzZJPNIm6LG3BrJ",
+                "mimeType": "application/pdf",
+                "size": "107886"
+              },
+              {
+                "name": "PRUEBA_DE_ENTRADA_18-II.pdf",
+                "type": "file",
+                "id": "1CAhKkA_G5-iOiZUV8_nLLVmRFOlajryu",
+                "mimeType": "application/pdf",
+                "size": "61350"
+              },
+              {
+                "name": "PRUEBA_DE_ENTRADA_18-I.pdf",
+                "type": "file",
+                "id": "1IPU9McJO8MH8xDm0OVsKmwCjFcryZOEg",
+                "mimeType": "application/pdf",
+                "size": "134333"
+              },
+              {
+                "name": "PRUEBA_DE_ENTRADA_16-II.pdf",
+                "type": "file",
+                "id": "12OLNS1AHZIpC1-oGGZOz3FwhgrtyQrTe",
+                "mimeType": "application/pdf",
+                "size": "24009"
+              },
+              {
+                "name": "PRUEBA_DE_ENTRADA_15-II.pdf",
+                "type": "file",
+                "id": "12Tm8laub3NP6UOLWAY01NLXR-rqjw3nm",
+                "mimeType": "application/pdf",
+                "size": "88056"
+              },
+              {
+                "name": "4TA_PC_19-I.pdf",
+                "type": "file",
+                "id": "15kPlzHA0IjcnInSfqqbtW3aeG697fsTZ",
+                "mimeType": "application/pdf",
+                "size": "62533"
+              },
+              {
+                "name": "4TA_PC_18-I.pdf",
+                "type": "file",
+                "id": "1aYs4LM0nVVM1HLECdKX1mJpVfF8kmVgZ",
+                "mimeType": "application/pdf",
+                "size": "69033"
+              },
+              {
+                "name": "4TA_PC_17-II.pdf",
+                "type": "file",
+                "id": "1A4PV3XgYqYC1LhuE8QEoISPhSF738ZEw",
+                "mimeType": "application/pdf",
+                "size": "51830"
+              },
+              {
+                "name": "4TA_PC_17-I.pdf",
+                "type": "file",
+                "id": "1NvaGTnNuy4xEguoq7WaSP0MfR6R_m5ks",
+                "mimeType": "application/pdf",
+                "size": "58414"
+              },
+              {
+                "name": "4TA_PC_16-III.pdf",
+                "type": "file",
+                "id": "1P1riiCEUKeQcB9kv_2CKrxG3kVDHv5ju",
+                "mimeType": "application/pdf",
+                "size": "90246"
+              },
+              {
+                "name": "3RA_PC_19-II.pdf",
+                "type": "file",
+                "id": "1rTh0yD3DbEt9MIPfantq6Squ9FeMlwdu",
+                "mimeType": "application/pdf",
+                "size": "149184"
+              },
+              {
+                "name": "3RA_PC_18-I.pdf",
+                "type": "file",
+                "id": "1nOi3S056IoWAfAMV6pgIFib_u4LJY3on",
+                "mimeType": "application/pdf",
+                "size": "70462"
+              },
+              {
+                "name": "3RA_PC_16-III.pdf",
+                "type": "file",
+                "id": "1OSK3yGkcRnBn-NH91kpSs40WPhFNAa1z",
+                "mimeType": "application/pdf",
+                "size": "64999"
+              },
+              {
+                "name": "3RA_PC_16-II_.pdf",
+                "type": "file",
+                "id": "1zBBN8qUnD1NkYrblXrXZrbAET5f0yWxg",
+                "mimeType": "application/pdf",
+                "size": "71529"
+              },
+              {
+                "name": "3RA_PC_16-I.pdf",
+                "type": "file",
+                "id": "1DQP6sP_88PThwD9-KI_dCQBHSlFOylUy",
+                "mimeType": "application/pdf",
+                "size": "47619"
+              },
+              {
+                "name": "3RA_PC_15-II.pdf",
+                "type": "file",
+                "id": "1voZ10pi8Pz4llD_FqGZ9Xk_G7mM7HEdv",
+                "mimeType": "application/pdf",
+                "size": "54044"
+              },
+              {
+                "name": "3RA_PC_14-II.pdf",
+                "type": "file",
+                "id": "1wqKba9HorECh6n4sO_onHrBoBsjNU8cW",
+                "mimeType": "application/pdf",
+                "size": "64846"
+              },
+              {
+                "name": "3RA_PC_14-I.pdf",
+                "type": "file",
+                "id": "1amSITYxMo5IFFLZ9iyj_0HoMoi0_qHI3",
+                "mimeType": "application/pdf",
+                "size": "71779"
+              },
+              {
+                "name": "3RA_PC_13-II.pdf",
+                "type": "file",
+                "id": "1u9p0jR3yOa6mTAUwjb3dJSPC0AfXNno2",
+                "mimeType": "application/pdf",
+                "size": "63738"
+              },
+              {
+                "name": "2DA_PC_19-II.pdf",
+                "type": "file",
+                "id": "1LBKCkRXTKRqw86XgDlkxC92LEjESMzdW",
+                "mimeType": "application/pdf",
+                "size": "856511"
+              },
+              {
+                "name": "2DA_PC_18-I.pdf",
+                "type": "file",
+                "id": "1s5SdEVT8Dgk5gVP_lwoUJt2F6x06TEuA",
+                "mimeType": "application/pdf",
+                "size": "75259"
+              },
+              {
+                "name": "2DA_PC_17-II.pdf",
+                "type": "file",
+                "id": "1mGWq740X4f68pZ7crCsx-JIu2TP8sweg",
+                "mimeType": "application/pdf",
+                "size": "58198"
+              },
+              {
+                "name": "2DA_PC_17-I.pdf",
+                "type": "file",
+                "id": "1ZP2XjW2EfRL1wYGNhhWIZJYRbhaXANkj",
+                "mimeType": "application/pdf",
+                "size": "74355"
+              },
+              {
+                "name": "2DA_PC_16-III.pdf",
+                "type": "file",
+                "id": "18nLuRPIVe69LmPwIJACJ9kfsFc1_B1_e",
+                "mimeType": "application/pdf",
+                "size": "88788"
+              },
+              {
+                "name": "2DA_PC_16-II.pdf",
+                "type": "file",
+                "id": "11IQ3cek3aXASy9jiwIt0TqWbXE8yDupk",
+                "mimeType": "application/pdf",
+                "size": "104252"
+              },
+              {
+                "name": "2DA_PC_16-I.pdf",
+                "type": "file",
+                "id": "1HzqgAkPfV8ng5p2gq1WBxdy7aF2eAB5P",
+                "mimeType": "application/pdf",
+                "size": "52859"
+              },
+              {
+                "name": "2DA_PC_15-II.pdf",
+                "type": "file",
+                "id": "1zN5lTSO8quNoxTZGvg4UWvSgrBrnLdJ5",
+                "mimeType": "application/pdf",
+                "size": "116648"
+              },
+              {
+                "name": "1RA_PC_18-III.pdf",
+                "type": "file",
+                "id": "1bCeb5N2uduSUazBVGbi0o2rBCJRbIPcI",
+                "mimeType": "application/pdf",
+                "size": "101056"
+              },
+              {
+                "name": "1RA_PC_19-II.pdf",
+                "type": "file",
+                "id": "1t6XeSkhNtWRCiFPeSudDdAx_qW-BXO8c",
+                "mimeType": "application/pdf",
+                "size": "101673"
+              },
+              {
+                "name": "1RA_PC_19-I.pdf",
+                "type": "file",
+                "id": "1mEpYyio6t4xZU7ArZjI5LPi1toLJUp3-",
+                "mimeType": "application/pdf",
+                "size": "61741"
+              },
+              {
+                "name": "1RA_PC_18-I.pdf",
+                "type": "file",
+                "id": "12SAOS8y92fgECyePQ8GAFqDctLzgb8V5",
+                "mimeType": "application/pdf",
+                "size": "108443"
+              },
+              {
+                "name": "1RA_PC_16-I.pdf",
+                "type": "file",
+                "id": "19Tf8fQK2kvMrQW8dNOd3BdT8FeWTepCP",
+                "mimeType": "application/pdf",
+                "size": "53896"
+              },
+              {
+                "name": "1RA_PC_15-II.pdf",
+                "type": "file",
+                "id": "1XsYBVKLxesvZ_XjO0qU0W9LwjotLHM2H",
+                "mimeType": "application/pdf",
+                "size": "141199"
+              },
+              {
+                "name": "1RA_PC_14-II.pdf",
+                "type": "file",
+                "id": "1iDMdpMsAWMxL2SnxKgVa2mqz_SxakNN_",
+                "mimeType": "application/pdf",
+                "size": "52306"
+              },
+              {
+                "name": "1RA_PC_14-I.pdf",
+                "type": "file",
+                "id": "1ONeZ_VnASyYuZw48xpIJ2nofh9r_ojDp",
+                "mimeType": "application/pdf",
+                "size": "54449"
+              },
+              {
+                "name": "1RA_PC_15-I.pdf",
+                "type": "file",
+                "id": "1-ATmJRK-z9k7EpDxjp6vfxicOXtZgol7",
+                "mimeType": "application/pdf",
+                "size": "61745"
+              }
+            ],
+            "total_files": 51
+          }
+        ],
+        "total_files": 98
+      }
+    ],
+    "total_files": 98
+  }
+}

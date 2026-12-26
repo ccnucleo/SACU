@@ -1,0 +1,65 @@
+{
+  "course_id": "FSE83",
+  "course_name": "Investigación_Estadística",
+  "id": "18Qo4ilomXGd0xTLeORsibfv1F0ClS_gn",
+  "scanned_at": "2026-12-26T08:07:26.533Z",
+  "tree": {
+    "name": "Investigación_Estadística",
+    "type": "folder",
+    "id": "18Qo4ilomXGd0xTLeORsibfv1F0ClS_gn",
+    "children": [
+      {
+        "name": "INVESTIGACIÓN_ESTADÍSTICA",
+        "type": "folder",
+        "id": "1Dx9VcPx8kDh6blJYwLYluI-17Bnf2-Eh",
+        "children": [
+          {
+            "name": "prueba_de_entrada",
+            "type": "folder",
+            "id": "18izXICs_W-UVpRXqVO-Kn3uooImM85q4",
+            "children": [
+              {
+                "name": "imagen_2022-05-02_193342131.png",
+                "type": "file",
+                "id": "1qJbpX8kj6aUnt9i0duh9TTYJzgVVkuM9",
+                "mimeType": "image/png",
+                "size": "111551"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "14VBnibHCgrpLqgwmzvde3Txa7D-jhzTG",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "13PoHMLsGJVm1vnknh0aQFYyBnv9Fslq-",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1g08C2D3JiwbT_rcEAA_vqn86kbmC9tlB",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1RYHLt1TRoFxu6N0I4z6lIbJocaUn5md_",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

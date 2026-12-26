@@ -1,0 +1,72 @@
+{
+  "course_id": "GE831",
+  "course_name": "Geología_Aplicada",
+  "id": "1AZed45jRa1JWoLvfSq_zJ515ow0NbIq6",
+  "scanned_at": "2026-12-26T08:03:16.122Z",
+  "tree": {
+    "name": "Geología_Aplicada",
+    "type": "folder",
+    "id": "1AZed45jRa1JWoLvfSq_zJ515ow0NbIq6",
+    "children": [
+      {
+        "name": "GE831",
+        "type": "folder",
+        "id": "1-oK9YsSmw5WDNo7eXvSmzV_8piGa4QIe",
+        "children": [
+          {
+            "name": "H",
+            "type": "folder",
+            "id": "19eCR1LOf59wLGiZ9Y1N9Tw9qNEQgSMIt",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "G",
+            "type": "folder",
+            "id": "1gl43pmo0nukbVZEENCHzTzLobj7ygk-L",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_GE_831_G_2022-1",
+                "type": "file",
+                "id": "17X6fUBJUNy1kRT60nXWlE-rQGYGojfeRIKx0bEos_U8",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "46995"
+              },
+              {
+                "name": "EXAMEN_FINAL_GE_831_G_2022-1",
+                "type": "file",
+                "id": "15tvmM5e56U0Y256Eq-vEvSlZyqC8VTMz1JSW0OwxCg8",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "47243"
+              },
+              {
+                "name": "EXAMEN_FINAL_GE_831_G_2022-1_(1)",
+                "type": "file",
+                "id": "1Jbs1c_s9F5AuuXr4XzuNoUHkGaUMLxX2ILFXHGF9ouM",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "47239"
+              },
+              {
+                "name": "SOLUCIONARIO_EXAMEN_PARCIAL_GE_831_G_2022-1_(1)",
+                "type": "file",
+                "id": "1evL8H5OafxyoHoalMoQonHzItYSkfxV-W8NDhJ7NYXU",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "5887"
+              },
+              {
+                "name": "2PC_GEOLOGIA_APLICADA_G.pdf",
+                "type": "file",
+                "id": "1Mg-lYe6kre4Fo3-HqTbmN5VsnVpetEaC",
+                "mimeType": "application/pdf",
+                "size": "307469"
+              }
+            ],
+            "total_files": 5
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

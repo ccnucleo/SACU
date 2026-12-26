@@ -1,0 +1,680 @@
+{
+  "course_id": "FEF41",
+  "course_name": "Costos_y_Presupuestos",
+  "id": "1r-JM3p2-WOncCiziX4Ll3Afqo5AQPDd6",
+  "scanned_at": "2026-12-26T08:10:09.320Z",
+  "tree": {
+    "name": "Costos_y_Presupuestos",
+    "type": "folder",
+    "id": "1r-JM3p2-WOncCiziX4Ll3Afqo5AQPDd6",
+    "children": [
+      {
+        "name": "Costos_y_Presupuestos",
+        "type": "folder",
+        "id": "1T-x6mITa8srr2rDSUpoZjhsTQVy-EnoY",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1VSaTU9dE7rAI_G_nKV6HfcVwj-lIQEmD",
+            "children": [
+              {
+                "name": "Material_extra_(cervantes_21-1)",
+                "type": "folder",
+                "id": "1vJc17o07cnDIE8xkvvJgDabZX0-XgxUs",
+                "children": [
+                  {
+                    "name": "Excel_(5).xlsx",
+                    "type": "file",
+                    "id": "18W9esDgWo-gQneXSzD47_F5xTv8Yj9C3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "58865"
+                  },
+                  {
+                    "name": "Problemas_(2).docx",
+                    "type": "file",
+                    "id": "1fFC1lk5xUNkq8Mvj9tI8Oxf33vEapEVN",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "21450"
+                  },
+                  {
+                    "name": "Excel_(4).xlsx",
+                    "type": "file",
+                    "id": "1FF0U4jlcY5OV0TFmYxr9Auasioz7SCX_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "80884"
+                  },
+                  {
+                    "name": "Excel_(7).xlsx",
+                    "type": "file",
+                    "id": "1xFEJRdCO2dhQXI2TLkP1_qDiolEG-JQm",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "26573"
+                  },
+                  {
+                    "name": "Problemas_(4).docx",
+                    "type": "file",
+                    "id": "1V7SKjU9xWKu62DYBTFfQipsAIjgv7ota",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "18018"
+                  },
+                  {
+                    "name": "Excel_(6).xlsx",
+                    "type": "file",
+                    "id": "1wMSEa3tQIFmGRz9eRMIRSRhUfPpNxJ7t",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "28544"
+                  },
+                  {
+                    "name": "Problemas_(3).docx",
+                    "type": "file",
+                    "id": "1ogAKXr6c5lTq5yrYAwj5ZDPlx_6AUQBW",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "19642"
+                  },
+                  {
+                    "name": "Problemas_(1).docx",
+                    "type": "file",
+                    "id": "1B6UhBSdmD_ce6Qu_KI7aZnWiTLr6wR30",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "21380"
+                  },
+                  {
+                    "name": "PRUEBA_DE_ENTRADA_-_COSTOS_Y_PRESUPUESTOS_2021_I_(12-04-21).docx",
+                    "type": "file",
+                    "id": "18hf3_UWPyRWs_DgjMfs3y14PBBa5U0jJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "21715"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Prof._Cervantes_21-1",
+                "type": "folder",
+                "id": "14fkDw1MXxDE68W40av9AWXA0k5HLvcQK",
+                "children": [
+                  {
+                    "name": "LIBROS",
+                    "type": "folder",
+                    "id": "1FT_0YQQNmoMP528Ldjt_sGb0z_joQt-2",
+                    "children": [
+                      {
+                        "name": "Solucionario-Contabilidad-de-Costos-Horngren-Datar-y-Foster.pdf",
+                        "type": "file",
+                        "id": "1sBWTr4vrCk64Fn8roAgggpYgACKYejBv",
+                        "mimeType": "application/pdf",
+                        "size": "4416099"
+                      },
+                      {
+                        "name": "Contabilidad_de_Costos_-_Charles,_Horngren.pdf",
+                        "type": "file",
+                        "id": "1LJ2TMFi5wlEWXtrMQv9IXBbpdhZHfg_2",
+                        "mimeType": "application/pdf",
+                        "size": "34928040"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "9._Costos_por_actividades.pdf",
+                    "type": "file",
+                    "id": "1jrIHM9rprJ19wElwblzkZvExcTRJw1El",
+                    "mimeType": "application/pdf",
+                    "size": "139722"
+                  },
+                  {
+                    "name": "8._Sistema_de_costos_ABC.pdf",
+                    "type": "file",
+                    "id": "1MuPMH1rJEAdnZVA9VBty467ZlmNu_eqi",
+                    "mimeType": "application/pdf",
+                    "size": "81211"
+                  },
+                  {
+                    "name": "7._Características_de_los_costos_conjuntos.pdf",
+                    "type": "file",
+                    "id": "1U_ROAIROpoe3zHX4am2MKObthZhj80Nc",
+                    "mimeType": "application/pdf",
+                    "size": "110838"
+                  },
+                  {
+                    "name": "6._Presupuesto_maestro_-_Charles_Horngren_cap6.pdf",
+                    "type": "file",
+                    "id": "1zTZR-3zaFx-Y9JRC2TRSA0YskFzwWQ5M",
+                    "mimeType": "application/pdf",
+                    "size": "12021742"
+                  },
+                  {
+                    "name": "5._Costos_conjuntos.pdf",
+                    "type": "file",
+                    "id": "1lZV0v3yydDQqWftKE9rb4ATtxn2MLTDh",
+                    "mimeType": "application/pdf",
+                    "size": "125052"
+                  },
+                  {
+                    "name": "4._Costos_por_proceso.pdf",
+                    "type": "file",
+                    "id": "1VaWnV8L6auGupKSn3pjfobejk-kwilt8",
+                    "mimeType": "application/pdf",
+                    "size": "87510"
+                  },
+                  {
+                    "name": "3._Costos_por_órdenes_de_trabajo.pdf",
+                    "type": "file",
+                    "id": "13kWrak0zd4ecT5c2itcb9OhFjQynWhlJ",
+                    "mimeType": "application/pdf",
+                    "size": "3696822"
+                  },
+                  {
+                    "name": "2._Sistema_de_costos_directos.pdf",
+                    "type": "file",
+                    "id": "1mBtE_ZvZN23JkKT_zq1nGXtG6kto_EFb",
+                    "mimeType": "application/pdf",
+                    "size": "204748"
+                  },
+                  {
+                    "name": "1._Costos_y_presupuestos_-_introducción.pdf",
+                    "type": "file",
+                    "id": "10yQRIqyshCBfhrbYvU60B_0Gx7723H-i",
+                    "mimeType": "application/pdf",
+                    "size": "293859"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "Sílabo_FEF41_K_(2)_COSTOS_Y_PRESUPUESTOS_-_2020_CJCG.docx",
+                "type": "file",
+                "id": "19DQ8mZ0pqNh36qTzAqPG03LscPpIuXNU",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "73876"
+              },
+              {
+                "name": "Prof._Cervantes",
+                "type": "folder",
+                "id": "1OE4t4vLtWs38VNXi_WlsDDgLcptIed3s",
+                "children": [
+                  {
+                    "name": "PRESUPUESTOS_FLEXIBLES_CAPÍTULO_7_-_CHARLES_HORNGRE.pdf",
+                    "type": "file",
+                    "id": "1fhs0xfCyLB-Bq3e2y206q80DjScKc17e",
+                    "mimeType": "application/pdf",
+                    "size": "15209846"
+                  },
+                  {
+                    "name": "costos_Inderectos_de_fabricación.pdf",
+                    "type": "file",
+                    "id": "1t8nNTqbh4NVNGnWx7NEuV8wKHaFRohi0",
+                    "mimeType": "application/pdf",
+                    "size": "3696822"
+                  },
+                  {
+                    "name": "CUARTAS_PRACTICAS_MATEMATICA4_CHUNG.pdf",
+                    "type": "file",
+                    "id": "1r0Nkj6U0S7BSA0Ybm27NFoRXFb5GFq7h",
+                    "mimeType": "application/pdf",
+                    "size": "22831631"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "prueba_de_entrada_Costos_y_presupuestos.pdf",
+                "type": "file",
+                "id": "1fA-59c09Xo-8jhdvlQ8yDUOBSvd6aAIg",
+                "mimeType": "application/pdf",
+                "size": "324738"
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1sXAlhbIGQFwNYgxlpypwDJKbFikRU45z",
+            "children": [
+              {
+                "name": "Sílabo_FEF41_K_(2)_COSTOS_Y_PRESUPUESTOS_-_2020_CJCG.docx",
+                "type": "file",
+                "id": "1dLPRvWsMHk49rTQqFklnZZuTPMXLCWyL",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "73876"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1_r0FyqvSydpuIMmjD1GV8gf9y_RNcBVP",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "10Fyfxye27AAuBdBgu8aw7h8Vur_n7v-Y",
+                "children": [
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1euj1w2JL-m3GQ2RWZcWYzpwjMfIGchtD",
+                    "children": [
+                      {
+                        "name": "4PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1fJb-0RvXigSlRywHl79PdWoaWt-Pq7GB",
+                        "mimeType": "application/pdf",
+                        "size": "113590"
+                      },
+                      {
+                        "name": "PRÁCTICA_Nª_4_COSTOS_y_PRESUPUESTOS-BORRADOR_(19-07-21)_(2).pdf",
+                        "type": "file",
+                        "id": "1tK8ftc_rylF1rwh_l2myZsq8nJig7yaD",
+                        "mimeType": "application/pdf",
+                        "size": "67247"
+                      },
+                      {
+                        "name": "4taPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1kV_RFYgnAVmXmVHP5fVyAegfbUXJ3tlv",
+                        "mimeType": "application/pdf",
+                        "size": "308912"
+                      },
+                      {
+                        "name": "CUARTAS_PRACTICAS_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "1LJgEb8hGKY2udBROY92URXMW9LP8-MzS",
+                        "mimeType": "application/pdf",
+                        "size": "4384326"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1wokWj48Fe06WjmlF1i3Zk7I19d61JDif",
+                    "children": [],
+                    "total_files": 0
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1-eQUWek6nODc3xDIL8WKOjmolT9MB5IE",
+                "children": [
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1HB00F0Q_6dMItIvtL7dH9l4SQZiQM34W",
+                    "children": [
+                      {
+                        "name": "3PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1Mkf_y4M5vTKZd4IM-RP7lo1V9cGg3sYj",
+                        "mimeType": "application/pdf",
+                        "size": "111916"
+                      },
+                      {
+                        "name": "PRÁCTICA_CALIFICADA_Nº3_COSTOS_Y_PRESUPUESTOS_(302-07-21)_SECCIÓN_L.pdf",
+                        "type": "file",
+                        "id": "1h3ysNopCK0cwPdj4Xff8XVRQNJC6fH7i",
+                        "mimeType": "application/pdf",
+                        "size": "151146"
+                      },
+                      {
+                        "name": "3raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1d0oLhgU-8h-rQLbgv70ovILFQz2btC2F",
+                        "mimeType": "application/pdf",
+                        "size": "308289"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "16Ks2YJgxam1saLKZEnzN0v9s2_X3R0gN",
+                        "mimeType": "application/pdf",
+                        "size": "5468004"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1t3EiIjBOgT4Xjk5rBh07bnTH0QsIElko",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_COSTOS_PAREDES.pdf",
+                        "type": "file",
+                        "id": "12fuOnz2-RFsxOzilyQVy0L5cfcAKzhb7",
+                        "mimeType": "application/pdf",
+                        "size": "591067"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1-s9qEGh_U1iynjivRbHr-lOydqY6Igz-",
+                "children": [
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1iMgPQD1tzEhRAPLV_ZO-b1YgK5IVBgCx",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1jVz6knVyT5ii_Iyn7GUt9S1yO0WxMM15",
+                    "children": [
+                      {
+                        "name": "1PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1dxkPo6Byd7-ggrA1iYO5Zy1JuUuXyiBp",
+                        "mimeType": "application/pdf",
+                        "size": "105915"
+                      },
+                      {
+                        "name": "PRACTICA_X_CALIFICADA_Nª_1_DEL_2021-I_BCB.pdf",
+                        "type": "file",
+                        "id": "1yvUjluPNY0Unzc-ECHlHSX1e3nxhNoSP",
+                        "mimeType": "application/pdf",
+                        "size": "90343"
+                      },
+                      {
+                        "name": "1raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "12Q_Tt-UVEOjqn5FF2oDD_DxrVUyEX35R",
+                        "mimeType": "application/pdf",
+                        "size": "109131"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "1TxetnIPiG_9ii-Uw6wdNdSenL3f55vwH",
+                        "mimeType": "application/pdf",
+                        "size": "2072392"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1O2B-shtqV9sof12v-Pk1RypenW6cZZaY",
+                "children": [
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1f42dnaFrY0sZo-9ZU-4yz8HVrLmIoSUj",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_COSTOS_PAREDES.pdf",
+                        "type": "file",
+                        "id": "1-3xsC3QdbMsQAvQFnpC1J1KmfUuYywyC",
+                        "mimeType": "application/pdf",
+                        "size": "5135828"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1h4dM_9N3Q6_r-wJy33Ct2lQOoa8DjlGP",
+                    "children": [
+                      {
+                        "name": "2PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1MX5P7hV07A-j6k4dbimS8GMvQwwABl2f",
+                        "mimeType": "application/pdf",
+                        "size": "88936"
+                      },
+                      {
+                        "name": "PRACTICA_CALIFICADA_Nª_2_SECCIÓN_2021-_II_(24-05-21).pdf",
+                        "type": "file",
+                        "id": "12_F5c1l-8ibFzKC9__GedIz5Py0odDu1",
+                        "mimeType": "application/pdf",
+                        "size": "36774"
+                      },
+                      {
+                        "name": "2daPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1K-rKNKDOOaawe5XX3YsW-O7lllOaG-c6",
+                        "mimeType": "application/pdf",
+                        "size": "317961"
+                      },
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "1runTCeKiJRF38raqov7fRgyZMCGxJb_b",
+                        "mimeType": "application/pdf",
+                        "size": "3467672"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 18
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "19WMQEsd7YGTxY9DTBen51oNM8pU36-HJ",
+            "children": [
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1-JP0EwKQmvzTAWYZ4chw36m5EIbkKmS2",
+                "children": [
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1dqKyYKtutcQdFjiE4Yd75jJxLOZsJu24",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_COSTOS_PAREDES.pdf",
+                        "type": "file",
+                        "id": "1kLxIIRRFwYfaj31YTaPNJkxeOIqcH0jh",
+                        "mimeType": "application/pdf",
+                        "size": "2916462"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1Y9CF3uN9BFIDJJjribh7b4hgL0oEbbUu",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_22-1.pdf",
+                        "type": "file",
+                        "id": "1_RNV0YC5aui0KkTZ5-TLpFGMhJ1eZEcn",
+                        "mimeType": "application/pdf",
+                        "size": "88951"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL_SECCIÓN_L_(31-05-21).pdf",
+                        "type": "file",
+                        "id": "1dtIiYM5S1tOF1hKrrjcXeRebJ4KBWRmY",
+                        "mimeType": "application/pdf",
+                        "size": "175889"
+                      },
+                      {
+                        "name": "EX._PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1ndw1-2hYCGFyU03pyrWhEuD1BP7z44ZQ",
+                        "mimeType": "application/pdf",
+                        "size": "65086"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "1-dXtl81u-smAyfRxBYxE_8jsT9mxdu9G",
+                        "mimeType": "application/pdf",
+                        "size": "4317961"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "10D-BV6fRhDEIHEyCs_sz0ZevcosnV-CJ",
+                "children": [
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1qzo-mKFeKc-04iOFSL5m9mWzcBBhJguI",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_COSTOS_PAREDES.pdf",
+                        "type": "file",
+                        "id": "1Pw1hhOCBvMybjh4RdM-mc_6s9DhYOyZZ",
+                        "mimeType": "application/pdf",
+                        "size": "400163"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1DJTYdWrSX7r5poSZvQc2HIqQhh3LkHB4",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_22-1.pdf",
+                        "type": "file",
+                        "id": "1rCl0QyBS88TDwmRESW-1h-QlKx9ySJRc",
+                        "mimeType": "application/pdf",
+                        "size": "123954"
+                      },
+                      {
+                        "name": "EXAMEN_FINAL_DE_COSTOS_30-07-21_SECCIÓN_L_L_L_L_(1).pdf",
+                        "type": "file",
+                        "id": "1IzHNBun-ZRGi2Q-yiu9XI0H9x7Mwu5Zz",
+                        "mimeType": "application/pdf",
+                        "size": "151051"
+                      },
+                      {
+                        "name": "EX._FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1d4BzOifM8pyuht9h8x3JPqvynf3pRPE2",
+                        "mimeType": "application/pdf",
+                        "size": "254393"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "1yhkgn9Ay2xS6Jn4Ztx38AcHskrLmAXYR",
+                        "mimeType": "application/pdf",
+                        "size": "378005"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "17bmi7TzDFj23u43yuH_FIZzI0NX8rg9n",
+                "children": [
+                  {
+                    "name": "Prof._Cervantes",
+                    "type": "folder",
+                    "id": "1NQlby3xFVfPd8dbj-FHdoHqJjMj0n3hZ",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_2022-I_L.doc.pdf",
+                        "type": "file",
+                        "id": "1b87ZHWNttKlOXYJ5OeTFUSCk9bJUTlHU",
+                        "mimeType": "application/pdf",
+                        "size": "138750"
+                      },
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_VIRTUAL_DE_COSTOS_Y_PRESUPUESTOS_2021-I_de_FECHA_06-08-21_SECCIÓN_L_LLL.pdf",
+                        "type": "file",
+                        "id": "1S3ld6ncnwTl2PxkXERe23LvMGkpmqhOp",
+                        "mimeType": "application/pdf",
+                        "size": "161635"
+                      },
+                      {
+                        "name": "EX._SUSTITUTORIO_21-2.pdf",
+                        "type": "file",
+                        "id": "1V7U-EJlWDpoy1t8XQcoK3C-8iow5lbf4",
+                        "mimeType": "application/pdf",
+                        "size": "437290"
+                      },
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_COSTOS_CERVANTES.pdf",
+                        "type": "file",
+                        "id": "17APO_u6NG3hW8NXi1wv_i90ryW1ZChHq",
+                        "mimeType": "application/pdf",
+                        "size": "622331"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Paredes",
+                    "type": "folder",
+                    "id": "1SPvsRfENl2WcN4b_rN4euH3oilEz7oPp",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_COSTOS_PAREDES.pdf",
+                        "type": "file",
+                        "id": "1C_tHdFt1Emw4bxCGiSVstficcB09LUQl",
+                        "mimeType": "application/pdf",
+                        "size": "248452"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 15
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1ZvoycqD1zHTZjMzOgXU_jPraQQBqBume",
+            "children": [
+              {
+                "name": "Principios_de_Finanzas_Corporativas_9Ed_Myers.pdf",
+                "type": "file",
+                "id": "1kOAbSThSpxGHTMgwgIFzCCFWjLBQv877",
+                "mimeType": "application/pdf",
+                "size": "7950667"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 60
+      }
+    ],
+    "total_files": 60
+  }
+}

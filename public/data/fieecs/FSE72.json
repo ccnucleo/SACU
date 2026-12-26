@@ -1,0 +1,642 @@
+{
+  "course_id": "FSE72",
+  "course_name": "Investigación_de_Operaciones",
+  "id": "1pCaxP-m402hHlGbntuuajPPDBtJ5EXiW",
+  "scanned_at": "2026-12-26T08:09:08.796Z",
+  "tree": {
+    "name": "Investigación_de_Operaciones",
+    "type": "folder",
+    "id": "1pCaxP-m402hHlGbntuuajPPDBtJ5EXiW",
+    "children": [
+      {
+        "name": "Investigación_de_Operaciones",
+        "type": "folder",
+        "id": "1oU4ggcrakBsN66V3UYjiMnDHIAlFP4F1",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1TM5QMyi0dIRQj2ZWzpvAYwjgeYotWckV",
+            "children": [
+              {
+                "name": "Prof._Quiroz",
+                "type": "folder",
+                "id": "1BSiKVrNbhBB0yCGgNPM4I3_YY7UB3KXf",
+                "children": [
+                  {
+                    "name": "TEMA_3.1-_METODO_SIMPLEX.pptx",
+                    "type": "file",
+                    "id": "1fGip8b4YfhWfYEnnnFFhTRmlE55PJ0JB",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "400992"
+                  },
+                  {
+                    "name": "TEMA_8_-_PROBLEMA_DE_LA_ASIGNACION..pdf",
+                    "type": "file",
+                    "id": "1PVfJ7qWROujhRcav5WQ5NGLB_vacfV74",
+                    "mimeType": "application/pdf",
+                    "size": "940533"
+                  },
+                  {
+                    "name": "TEMA_7_-_PROBLEMA_DEL_TRANSPORTE..pdf",
+                    "type": "file",
+                    "id": "17wdvu5IdkfPIxFQ7Ow1XM9JYGH2HUjTd",
+                    "mimeType": "application/pdf",
+                    "size": "1000277"
+                  },
+                  {
+                    "name": "TEMA_4_-_USO_DEL_LINDO..pdf",
+                    "type": "file",
+                    "id": "1htkk8IQLmjQ9KeVExerPPp_YuXRJ-aVY",
+                    "mimeType": "application/pdf",
+                    "size": "612719"
+                  },
+                  {
+                    "name": "TEMA_6_-_ANALISIS_DE_SENSIBILIDAD..pdf",
+                    "type": "file",
+                    "id": "180ZbR_Amsq1kBNaeyD48cSwxfguHfzJf",
+                    "mimeType": "application/pdf",
+                    "size": "605753"
+                  },
+                  {
+                    "name": "TEMA_5-_ANALISIS_DE_DUALIDAD..pdf",
+                    "type": "file",
+                    "id": "13-Aw7zmyWdpojEVKtEVtgJeFmFjRZeLR",
+                    "mimeType": "application/pdf",
+                    "size": "711654"
+                  },
+                  {
+                    "name": "TEMA_3.2-_SOLUCION_DE_UN_MPL-METODO_GRÁFICO..pptx",
+                    "type": "file",
+                    "id": "1OY5SLsUrnyURfPtuHllTX-5WZeHP-r5L",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "610236"
+                  },
+                  {
+                    "name": "TEMA_2-PROGRAMACION_LINEAL-FORMULACION.pptx",
+                    "type": "file",
+                    "id": "1MhiuUqphuHqdb5SeV9n-6z9n9db8uYas",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "419867"
+                  },
+                  {
+                    "name": "TEMA_1-_HISTORIA_DE_LA_IO-MODELOS.pptx",
+                    "type": "file",
+                    "id": "1Ql7Qq2xYmjx1gdzPcnNYeq2FY3EGt7fj",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "328407"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Prof._Rodriguez",
+                "type": "folder",
+                "id": "16CtZ2kwwpR1SMJK1_4RyXLWdApq-GWPe",
+                "children": [
+                  {
+                    "name": "VUELO-REDONDO-02-09-2020_(1).xls",
+                    "type": "file",
+                    "id": "1VbQLHJ8zCJxgTV1MFGtZ5p8x7Y2I_JGR",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "45056"
+                  },
+                  {
+                    "name": "TEMA_7_-_PROBLEMA_DE_LA_ASIGNACION.pptx",
+                    "type": "file",
+                    "id": "1zHF-fgs2Sn3ZtW285kn9qgKQIp4rG2u5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "400562"
+                  },
+                  {
+                    "name": "VUELO_REDONDO_clase120615_(2).doc",
+                    "type": "file",
+                    "id": "1xVnG6PSXfCRd1IzFYo5odwWgRskAUlR4",
+                    "mimeType": "application/msword",
+                    "size": "37376"
+                  },
+                  {
+                    "name": "Excel_asignacion_hungaro_01092020.xlsx",
+                    "type": "file",
+                    "id": "1Plm6ZOwFekgH4rFL1xPosEyXcMrQsSr1",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "12459"
+                  },
+                  {
+                    "name": "Metodo_Hungaro_(1).ppt",
+                    "type": "file",
+                    "id": "1ScCX7WmqHLcPNiWHC8dR2U_ukUZmGCnP",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "911360"
+                  },
+                  {
+                    "name": "3.2.-TRANSPORTE_2-18082020-1.pptx",
+                    "type": "file",
+                    "id": "1HlBiktmPj-n9F-OpxZl8wXeRAxkqPNR2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "392858"
+                  },
+                  {
+                    "name": "metodos-cuantitativos-para-los-negocios-anderson-11th1.pdf",
+                    "type": "file",
+                    "id": "1V91cP4bxN9XOnyGVBc_x744wy1wc9DVF",
+                    "mimeType": "application/pdf",
+                    "size": "4742422"
+                  },
+                  {
+                    "name": "SOLUCION_MODELOS_2020-1.docx",
+                    "type": "file",
+                    "id": "1d_lEqhxsO3UBg2FjR0CcJtLXRZUggmbA",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "190528"
+                  },
+                  {
+                    "name": "EJERCICIIOS_2020-1.doc",
+                    "type": "file",
+                    "id": "1BpnWN46F05mO102LtXnwU83sv6wAkPlY",
+                    "mimeType": "application/msword",
+                    "size": "64000"
+                  },
+                  {
+                    "name": "Clase_01072020_Metodo_simplex_grafico.ppt.pptx",
+                    "type": "file",
+                    "id": "1GfTjltKAzYaKe1JwI1VtBHYnddl21XVg",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "780417"
+                  },
+                  {
+                    "name": "Lectura_de_reporte_LINGO-22-04-13.doc",
+                    "type": "file",
+                    "id": "11dZBhE9k7A52RhCDWSp4VS-POg2G5tJ8",
+                    "mimeType": "application/msword",
+                    "size": "125952"
+                  },
+                  {
+                    "name": "IOP-17-06-2020-CLASE-IMPRESION.doc",
+                    "type": "file",
+                    "id": "1EGzZPnJRwZypx-ZaFlOLZj2jEh5hKW1h",
+                    "mimeType": "application/msword",
+                    "size": "154112"
+                  },
+                  {
+                    "name": "tarea_1-_2020-1.doc",
+                    "type": "file",
+                    "id": "1sEIgipdf5Bq_xJGo5c6Lo7uZzO_-ddmc",
+                    "mimeType": "application/msword",
+                    "size": "154624"
+                  },
+                  {
+                    "name": "Investigación_de_Operaciones_-_Taha.pdf",
+                    "type": "file",
+                    "id": "1jOBvr9uv3zPAENPt5_klJjjKDcBKh_kb",
+                    "mimeType": "application/pdf",
+                    "size": "7541754"
+                  },
+                  {
+                    "name": "Análisis_de_Sensibilidad_-_con_Lindo_-2020-1_(1)_[Autoguardado].ppt",
+                    "type": "file",
+                    "id": "1-lcMJGZHgGOIfj0EDtBsJjqE050VNPQs",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "248320"
+                  },
+                  {
+                    "name": "clase_lecherita.doc",
+                    "type": "file",
+                    "id": "11IGS01imf9keDEHoMEOA8x1EEDjzC2pG",
+                    "mimeType": "application/msword",
+                    "size": "31232"
+                  },
+                  {
+                    "name": "IOP_Método_Simplex.xlsx",
+                    "type": "file",
+                    "id": "1gjQ3C3iZogZkp7jufDNwkVFbp532K2Mk",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "1136341"
+                  },
+                  {
+                    "name": "1.2.-_PROGRAMACIÓN_LINEAL-_FORMULACIÓN.ppt",
+                    "type": "file",
+                    "id": "1UjCeqMSRYYOdgMuqILUCYz-UpkWVUbFw",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "995328"
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "Dualidad_teoria_y_practica.pdf",
+                "type": "file",
+                "id": "1498TSo0Fjsp9xZ-KIKjDeu74P_ajHuKz",
+                "mimeType": "application/pdf",
+                "size": "3807179"
+              },
+              {
+                "name": "FORMULACION_DE_PL.pdf",
+                "type": "file",
+                "id": "1wzRLCv-n7qXPV6Yyl3YJvX7t6ZupUZju",
+                "mimeType": "application/pdf",
+                "size": "13249560"
+              },
+              {
+                "name": "SEPARATA_DE_INVESTIGACION_DE_OPERACIONES_I-E.QUIROZ.pdf",
+                "type": "file",
+                "id": "1px-iqRtNFhzjvv2fQ1eLDjFK9ANvDMUF",
+                "mimeType": "application/pdf",
+                "size": "751656"
+              }
+            ],
+            "total_files": 30
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1i2_5NNimSigZjOr1xWO-69ZoJOr2uWCU",
+            "children": [
+              {
+                "name": "silabo_investigación_de_operaciones_Quiroz.pdf",
+                "type": "file",
+                "id": "1nJdtx6YK96VtUkVYuET352y5KP_sAi4N",
+                "mimeType": "application/pdf",
+                "size": "728256"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Ejercicios",
+            "type": "folder",
+            "id": "1sFj8X8IhA-7Suo8ITkazzcUyX03e-nnb",
+            "children": [
+              {
+                "name": "IO_Practica_Dirigida_N°1_PDF_(3).pdf",
+                "type": "file",
+                "id": "1P_rCQlG7nUK3azwXxF7nKyGm_YfMk2xJ",
+                "mimeType": "application/pdf",
+                "size": "139666"
+              },
+              {
+                "name": "PROBLEMAS_PARA_FORMULAR_MODELOS_DE_PROGRAMACION_LINEAL-201901.docx",
+                "type": "file",
+                "id": "1aUy1n26aebd2Wp33dnK3wuJg59SGAZTK",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "17513"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1XulmCOUXlupHZbeNoLtUCBoRODATqzbI",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1C1cmUJu4ZDAgEXKQgV8fz2suB0VvYu9z",
+                "children": [
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1p3gpO0gFko7ns4fKdzarzKUTEx201h52",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PRACTICAS_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1ez1h0NwqCd1ZfET_8ZxoW41S1Cp7RmCd",
+                        "mimeType": "application/pdf",
+                        "size": "831556"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1yGVQy7CTfoaOlVMcsSMXR3N3LQwS-lbU",
+                    "children": [
+                      {
+                        "name": "PC4_20-1_ROJAS.xlsx",
+                        "type": "file",
+                        "id": "1DgmFNCXYS_4STTiVBi4sz3QdDc_qZF5T",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "13178"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1cj3m2h2bqYmX7o8Ta45EZ-GzT-_CBaMR",
+                "children": [
+                  {
+                    "name": "Prof._Medina",
+                    "type": "folder",
+                    "id": "1RJy9yoEcmt95dNt1qjWo95QMOE56DwPf",
+                    "children": [
+                      {
+                        "name": "PC3.docx",
+                        "type": "file",
+                        "id": "1EiulGlhnKJ9t141o_tTEywUoGK6UNK6k",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "1482661"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1jrv913YbLneppgb-MwhHBX6tfS8KscLg",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_INVESTIGACION_OPERACIONES_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1evBFipHUC3emNzY2X4OrKx7yt8cf64RM",
+                        "mimeType": "application/pdf",
+                        "size": "357885"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1SPewONAN9lpMIbA2BQ4pLmJ8qX1HZMR7",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_20-1_RODRIGUEZ.xlsx",
+                        "type": "file",
+                        "id": "1n3dsrL1gEMIaTKCrrv_12kPG-ZDf79kw",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "485315"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "12zOQNrsieah5w_EyVqPHGdAyO8SnCtpi",
+                        "mimeType": "application/pdf",
+                        "size": "1741931"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "191BotIqASN_AKbxCqsu_5yYEqaVD1txA",
+                "children": [
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1rj3LsxQ4z18zNxIttJxfGixcH42cyQ12",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_INVESTIGACION_OPERACIONES_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1g9dBD4ENc_1G2WmFkcZiKn6RhGu2bbK1",
+                        "mimeType": "application/pdf",
+                        "size": "496693"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1NjBtUNDwzr-pfwtDyMWiAL2gK4wW678z",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_INVESTIGACION_OPERACIONES_ROJAS.pdf",
+                        "type": "file",
+                        "id": "1j5UQ7m-qk8N_M6wGLTcZkvBPmZv4sEnp",
+                        "mimeType": "application/pdf",
+                        "size": "386032"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1G7fgusG8N9lAnRWOM6HGiJur4B6OEXSE",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1zmZLztjihwo4f4fTmJV-YPr2ZW4NgQJ8",
+                        "mimeType": "application/pdf",
+                        "size": "1411555"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1JGBtCJXSe55D_VyB51iVtBi4tkpmFgeD",
+                "children": [
+                  {
+                    "name": "Prof._Medina",
+                    "type": "folder",
+                    "id": "1HBBB4qjq9ZHLMhXUEN6NQP47rdJ1C6Co",
+                    "children": [
+                      {
+                        "name": "PRACTICA_N°_1.xlsx",
+                        "type": "file",
+                        "id": "1SDQ0Uutvz-Y5rO148jWpLCQRT7GEjqX2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "112072"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1J9Q2rXnovVPnknnojyjBKd-vn-5TgIoo",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_INVESTIGACION_OPERACIONES_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1PKhK-AiynVIOt8UXlQQnCDrcbK_6OUHs",
+                        "mimeType": "application/pdf",
+                        "size": "238896"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rojas",
+                    "type": "folder",
+                    "id": "1dXwxf280lL-X5SI9yi3nvQNUxEIkFrg8",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_INVESTIGACION_OPERACIONES_ROJAS.pdf",
+                        "type": "file",
+                        "id": "10WDzH_rSp3kszLeW4ermHU_m9Ut6cjyF",
+                        "mimeType": "application/pdf",
+                        "size": "353063"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1UwdwNtGFwbbeHaS51H6zzwCqcyYSMuoh",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1ZaZwjPt8XUzy1Xt9GRaEADbolykkZcGy",
+                        "mimeType": "application/pdf",
+                        "size": "1318056"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1dTg27fm0iApcIYEPszOVxJh1HVHj9jiP",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1HaR6lb_i7wQO7we4RCkYDhj9ffenOAvJ",
+                "children": [
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1XQe2z-si29ClOKlo7M0bdq24oGp6FOgg",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_INVESTIGACION_OPERACIONES_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1QfIGvIIGAejVHs2RvX5AtClGhey_A543",
+                        "mimeType": "application/pdf",
+                        "size": "968144"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1i_d_Tf2XQu6MEwR8tYpJylYJY-5IdKLg",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1MqHN3c1qgs8XqsMSWrPIT6eQcoYl4DS4",
+                        "mimeType": "application/pdf",
+                        "size": "574286"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1Izgk62QqX2qQSbmcSPHGh-7_VbDOrUSV",
+                "children": [
+                  {
+                    "name": "Prof._Medina",
+                    "type": "folder",
+                    "id": "1mxSPNbXvfcaOL0TJvynhlW0xuAN9zNgx",
+                    "children": [
+                      {
+                        "name": "Examen_Parcial_2022-1..docx",
+                        "type": "file",
+                        "id": "1I3JxoHyUMX2TdL9rZtmyw-vO9z-9055V",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "25724"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1e9EXKFP0hBaMN9p9Eg73PgoINXXrvqz4",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_INVESTIGACION_OPERACIONES_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1NlIvVmUk6TiaubMlLFTV_Fug2SlJDLvG",
+                        "mimeType": "application/pdf",
+                        "size": "86011"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1w8CImSYJbT8nQ61q1sKxNUkqPH3oGaCQ",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_INVESTIGACION_OPERACIONES_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1xkcFe_4qBQUbjheCr6exu1km7-BE_imJ",
+                        "mimeType": "application/pdf",
+                        "size": "850768"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1iEdDq1DjrDItXp4zinS4UF7kj8SxHkgh",
+                "children": [
+                  {
+                    "name": "Prof._Quiroz",
+                    "type": "folder",
+                    "id": "1yOAlcAYr6yxfhw5fbiyFL4gnIXTcIqXt",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_INVESTIGACION_OPERACIONES_QUIROZ.pdf",
+                        "type": "file",
+                        "id": "1EKvptEyFly_qVEeOPF4kiaLT9XPd63um",
+                        "mimeType": "application/pdf",
+                        "size": "1241396"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 52
+      }
+    ],
+    "total_files": 52
+  }
+}

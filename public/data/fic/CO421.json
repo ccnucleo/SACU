@@ -1,0 +1,43 @@
+{
+  "course_id": "CO421",
+  "course_name": "Tecnología_de_la_Construcción_I",
+  "id": "1-ZJkbpUxoJFtkTWKTR0KkK6YIVmU_8dG",
+  "scanned_at": "2026-12-26T08:03:33.883Z",
+  "tree": {
+    "name": "Tecnología_de_la_Construcción_I",
+    "type": "folder",
+    "id": "1-ZJkbpUxoJFtkTWKTR0KkK6YIVmU_8dG",
+    "children": [
+      {
+        "name": "CONSTRU_I",
+        "type": "folder",
+        "id": "1Wu10J3KXZXvlYxyI_anQYCZajbrBgiRW",
+        "children": [
+          {
+            "name": "EP-T_CO421-I_2022-1.docx",
+            "type": "file",
+            "id": "1ffmSI-QaRZU29Zyj3Tmcw4OLq--Q4D-4",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "66344"
+          },
+          {
+            "name": "Examen_final_-_Tema.pdf",
+            "type": "file",
+            "id": "16T6-wksBCnvjESYJd_5Q1XH5aj4weUoK",
+            "mimeType": "application/pdf",
+            "size": "261269"
+          },
+          {
+            "name": "Examen_sustitutorio_-_Solucionario.pdf",
+            "type": "file",
+            "id": "1LiT7o865I43fqRmc1GRCfT5cPgFhwM6e",
+            "mimeType": "application/pdf",
+            "size": "211785"
+          }
+        ],
+        "total_files": 3
+      }
+    ],
+    "total_files": 3
+  }
+}

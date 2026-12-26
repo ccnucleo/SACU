@@ -1,0 +1,1059 @@
+{
+  "course_id": "BQU01",
+  "course_name": "Química_I",
+  "id": "1Sz6qElAYegfXwBnecUphBDoYpqCLSe4Z",
+  "scanned_at": "2026-12-26T08:14:41.296Z",
+  "tree": {
+    "name": "Química_I",
+    "type": "folder",
+    "id": "1Sz6qElAYegfXwBnecUphBDoYpqCLSe4Z",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1D2upR7x2UDbu_FN4bVmRyhPt6NdO-jWP",
+        "children": [
+          {
+            "name": "silabo",
+            "type": "folder",
+            "id": "17zPoL_1DPI3vber9z1XfWto74O5UGCm5",
+            "children": [
+              {
+                "name": "SILABO_QUÍMICA_MODIFICADO_BQU01A.docx",
+                "type": "file",
+                "id": "1v8fdNgR5BT1k956NMqQglAqYECzcxY0B",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "77443"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1297_Jn0cFxrBElJpHng4y5AwAWg8ac1G",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1t4vDtZAmJPdlbo_LP0Z7pQ3hm4Gi5hD5",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Sustitutorio_17-2.pdf",
+                "type": "file",
+                "id": "15QzR-2YDTdwK_We6ngDKZTWAY7lDh1W9",
+                "mimeType": "application/pdf",
+                "size": "806970"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1PKUv5r0aMY6kvvy2c3fWEPqFEenhuB5f",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1iXQmyRTNSem-31sJQehHb858p5jI9m-u",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Problemas_propuestos_19-1.pdf",
+                "type": "file",
+                "id": "1hoGjuyKfBtLB3v_LOZ3Gc5BXKwNg5fYp",
+                "mimeType": "application/pdf",
+                "size": "638634"
+              },
+              {
+                "name": "CAPITULO-4-Enlace-qu-Prop-de-las-sust.pptx",
+                "type": "file",
+                "id": "1tgruIPyHZs2vUDYG3I-3iFwNw6FDhDaa",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1569127"
+              },
+              {
+                "name": "CAPÍTULO-3-El-átomo-mecano-cuántico.pptx",
+                "type": "file",
+                "id": "1aFEVwKslj6iZxX9YiTz4ZKfZlv0JM1Si",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1351715"
+              },
+              {
+                "name": "CAPÍTULO-2-Cambios-de-Energía-en-las-RX-Qu-1.pptx",
+                "type": "file",
+                "id": "1lMQUfy4eGU1eTeVWhIjGOdywAibIdy_d",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "692321"
+              },
+              {
+                "name": "CAPÍTULO-1-Estequiometría-1.pptx",
+                "type": "file",
+                "id": "1s3w8RaV8fKPAtuI9bGl6yyzVwORCIYX5",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "918810"
+              },
+              {
+                "name": "CAPÍTULO_8_y_9_Equilibrio_Espontaneidad_Acidos_y_Bases.pptx",
+                "type": "file",
+                "id": "1BpfcRiBNgnjP1bdRJC4uFfZ-YyOxS4Y4",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "2756362"
+              },
+              {
+                "name": "CAPÍTULO_7_Cinética_Química.pptx",
+                "type": "file",
+                "id": "1f1vUTID-1jrEFkOEnmS8m-NVYNWRXLzm",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1156495"
+              },
+              {
+                "name": "CAPÍTULO_6_Solucns_y_Prop_Coligativas.pptx",
+                "type": "file",
+                "id": "101nHO0JTIwWnZ1gG64CJad0F0fi-N-dT",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "3843191"
+              },
+              {
+                "name": "CAPÍTULO_5_Gases_líquidos_y_solidos.pptx",
+                "type": "file",
+                "id": "1qDQGlWLTxzPQvJ6szeyckQZLVPTwVoy6",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "3489308"
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1FnrLsRdqZwVl8T9bGT_swywCXkJMY3Pb",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL_22-1_(2).pdf",
+                "type": "file",
+                "id": "1mkf68rTYiiR_fnhMpAsoIdjeXfYfUpbK",
+                "mimeType": "application/pdf",
+                "size": "477873"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1X07rkoW-x0W84LYW6wN8F4NJqPcS8xdW",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL_29_JULIO_2021.pdf",
+                    "type": "file",
+                    "id": "1RAlrdEqdMHjw-Cjnwu12wyY3cjqI2W79",
+                    "mimeType": "application/pdf",
+                    "size": "565903"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_19-1_seccion_A",
+                "type": "file",
+                "id": "1lxe2RZ0IZWOmoyOc3dMuJToeXtu0bkh-",
+                "mimeType": "application/pdf",
+                "size": "179398"
+              },
+              {
+                "name": "Final_19-1_seccion_K",
+                "type": "file",
+                "id": "1NCIFhtmC7-ozmhW05G01tIhELBUCzWBX",
+                "mimeType": "application/pdf",
+                "size": "394556"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1FnRdi4QFYLYNLYwevJIFcPYWEarUfUj7",
+            "children": [
+              {
+                "name": "Parcial_Química_22-1.pdf",
+                "type": "file",
+                "id": "14nBenkiCDvmqUwbXGuN834ksRWlp9iN2",
+                "mimeType": "application/pdf",
+                "size": "217834"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1bWz87MEpdo005LUAcOzW6jXwTsjSIVSW",
+                "children": [
+                  {
+                    "name": "PARCIAL_A_FIEECS_08-06-21.pdf",
+                    "type": "file",
+                    "id": "1-vSoRM1DpL8c0T8E7bhN1dK4-HDWUPFg",
+                    "mimeType": "application/pdf",
+                    "size": "448881"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1Fj3kgyu99l74Q8xu8nNLdRycsnPX9Mjb",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1yrhjpWoSoBB-IukkRZO-gOh9eSHhZeIy",
+                "children": [
+                  {
+                    "name": "PC4_FIEECS_(21_JULIO_2022)_(1).pdf",
+                    "type": "file",
+                    "id": "12c2U9h2x0YJ0QUz6acMtSMFCVHZnMCR4",
+                    "mimeType": "application/pdf",
+                    "size": "441308"
+                  },
+                  {
+                    "name": "3pc_22-1.pdf",
+                    "type": "file",
+                    "id": "1WDzB7yYq2QP5RDcK2OZXoKVbRyU2KxRW",
+                    "mimeType": "application/pdf",
+                    "size": "459923"
+                  },
+                  {
+                    "name": "PC2_22-1.pdf",
+                    "type": "file",
+                    "id": "1PG56Hdu9AUGQDX8HQTg4Y7UDBPwsuP2e",
+                    "mimeType": "application/pdf",
+                    "size": "471337"
+                  },
+                  {
+                    "name": "PC1_22-1_Química.pdf",
+                    "type": "file",
+                    "id": "1-s8sU6fWMT2pNXP-Zy75fnCS62TbOwy1",
+                    "mimeType": "application/pdf",
+                    "size": "408584"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1q-xdqaLeLlOYJOUIYz_QXrtSp97U4VeV",
+                "children": [
+                  {
+                    "name": "PC4_FIEECS_20_JULIO_2021.pdf",
+                    "type": "file",
+                    "id": "1ZohTcbP0i8ND6p0nP7ZriThW5tmnPMSn",
+                    "mimeType": "application/pdf",
+                    "size": "439905"
+                  },
+                  {
+                    "name": "PC3_FIEECS_01_JULIO_2021.pdf",
+                    "type": "file",
+                    "id": "1k9gQ08uErMD5jjR90OdGQsIVGDhYHs99",
+                    "mimeType": "application/pdf",
+                    "size": "347273"
+                  },
+                  {
+                    "name": "PC2_FIEECS_25_MAYO_2021.pdf",
+                    "type": "file",
+                    "id": "1WeNHN0k5xwI7VyRglxLwmjz0kgITPaia",
+                    "mimeType": "application/pdf",
+                    "size": "438530"
+                  },
+                  {
+                    "name": "PC1A_FIEECS_04-05-2021.pdf",
+                    "type": "file",
+                    "id": "1upLNS4YaMprVo272fHNIQJGPpiW1Nt-3",
+                    "mimeType": "application/pdf",
+                    "size": "339120"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2da_PC_19-2.pdf",
+                "type": "file",
+                "id": "1kRTIZUNtUgPm_VLErKYHVbSlZFiFycM4",
+                "mimeType": "application/pdf",
+                "size": "206011"
+              },
+              {
+                "name": "4ta_PC_17-2.pdf",
+                "type": "file",
+                "id": "1u9XwvGSZYcWS24HDlToAFeKIfcCKT_t4",
+                "mimeType": "application/pdf",
+                "size": "813482"
+              },
+              {
+                "name": "3ra_PC_17-2.pdf",
+                "type": "file",
+                "id": "1P2wn-JyoAc33hYKMOtX4d-dPcFzGL5CC",
+                "mimeType": "application/pdf",
+                "size": "876495"
+              },
+              {
+                "name": "2da_PC_17-2.pdf",
+                "type": "file",
+                "id": "10Zhxw7ef8MDaDOkQGeRo1IYb1TGUAIOA",
+                "mimeType": "application/pdf",
+                "size": "573877"
+              },
+              {
+                "name": "3ra_PC_19-1.pdf",
+                "type": "file",
+                "id": "1yJ0oqq6esH17qFt_dT3sEF_04r8rgSOD",
+                "mimeType": "application/pdf",
+                "size": "186314"
+              }
+            ],
+            "total_files": 13
+          }
+        ],
+        "total_files": 30
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1VY9-TN3OjuvxsGmQwdRvUQtKXPC-y13r",
+        "children": [
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "1_doY64SWiKZ3qYld4e_jQDL2c03nxtv6",
+            "children": [
+              {
+                "name": "quimica_general_petrucci.pdf",
+                "type": "file",
+                "id": "17So1bQwtx6glFX4LlnnV4RacBLhrYFro",
+                "mimeType": "application/pdf",
+                "size": "58350199"
+              },
+              {
+                "name": "Instrucciones_de_Laboratorio.pdf",
+                "type": "file",
+                "id": "18YTTrYMEyFFvl_0By6bkQVXF74spOIb1",
+                "mimeType": "application/pdf",
+                "size": "595313"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Laboratorio",
+            "type": "folder",
+            "id": "1D83x7Z3C3erJiF9vlEkljLVvgdPWvg1Q",
+            "children": [
+              {
+                "name": "Test_Lab_7_CINETICA_Quimica_Sección_L_(1).docx",
+                "type": "file",
+                "id": "1evjl_H3lq6YefI-Idz7NwFwUIrJv6Wkm",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54161"
+              },
+              {
+                "name": "Test_Lab_N°_03_Estruct_atomica_y_Prop_Sec_L_(1).docx",
+                "type": "file",
+                "id": "1wfWezC4IYcHACWCzg9NDncHy42zuHjrv",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "56656"
+              },
+              {
+                "name": "Test_Lab_N°_08_ElecQum_y_Corr_Sec_L_(1).docx",
+                "type": "file",
+                "id": "1wdE_p0MzPzluk5lUdEaIJcno1AGr3rdz",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "126731"
+              },
+              {
+                "name": "Test_4_lab_Sec_L_Enlace_químico_(1).docx",
+                "type": "file",
+                "id": "1DeG_cssMLWl-dirQmM01ISjyho3IpVrG",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "24370"
+              },
+              {
+                "name": "Test_entrada_N°_1_Seg_y_Oper_Sec_L.docx",
+                "type": "file",
+                "id": "1aUvP1kap_QJtikftmkrBxTYwHwP7qcM-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "59164"
+              },
+              {
+                "name": "Test_Lab_2_Sección_L_Estequiometría.docx_(1).pdf",
+                "type": "file",
+                "id": "1aLNSr7In4WS7GVdPkp7JabfENU2Rg1Xg",
+                "mimeType": "application/pdf",
+                "size": "595954"
+              },
+              {
+                "name": "Test_Lab_5_Gases_(1).docx",
+                "type": "file",
+                "id": "1_FOlYQqYx1iCi204j7n-tMUww0Z8BA-i",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "65802"
+              },
+              {
+                "name": "Test_Lab_6_Sol_Prop_Coligativas_20_1_(1).docx",
+                "type": "file",
+                "id": "104WkGYz4pIWYoo1ZFd3iptRHHKX2NZ7t",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "71438"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1XYTorsovsDY3xbwFZ3xj3L2tGjiZaF-H",
+            "children": [
+              {
+                "name": "SILABO_RODRIGUEZ.pdf",
+                "type": "file",
+                "id": "1DNophbWijv-OjrYiEsQWnY8ODmi6s4uB",
+                "mimeType": "application/pdf",
+                "size": "2091911"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Examenes",
+            "type": "folder",
+            "id": "1za4nTyf8hM-m0_L4n7B84SfIcNG1F_vu",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1z9vHoiEnDAswBMXVyCwkddWYYiOAxoiE",
+                "children": [
+                  {
+                    "name": "XSUSTITUTORIO_21-2.pdf",
+                    "type": "file",
+                    "id": "1qotc8gStD65xoSNHjsw0BMUHNhU4fIUF",
+                    "mimeType": "application/pdf",
+                    "size": "104490"
+                  },
+                  {
+                    "name": "EXAMENES_SUSTITUTORIOS_QUIMICA_RODRIGUEZ.pdf",
+                    "type": "file",
+                    "id": "13QXLHkamWFhfQ58B6UZQvXPVge6w_hpC",
+                    "mimeType": "application/pdf",
+                    "size": "211465"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Final",
+                "type": "folder",
+                "id": "1MHWvsFA0XP1_swOL77Si_oT-vleYCuHQ",
+                "children": [
+                  {
+                    "name": "Prof._Clovis",
+                    "type": "folder",
+                    "id": "1ifOtH6yqzXjwKcGv8BqWh2jYJaJoLCHz",
+                    "children": [
+                      {
+                        "name": "EXAME_FINAL_22-1.pdf",
+                        "type": "file",
+                        "id": "1mn34w9pdLVn1AgDxgCxXHBA-h6VOgw4E",
+                        "mimeType": "application/pdf",
+                        "size": "478294"
+                      },
+                      {
+                        "name": "XFINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1W3AvZ7qFuRwvECAY9aVF7Q3L2zCCJR_i",
+                        "mimeType": "application/pdf",
+                        "size": "645191"
+                      },
+                      {
+                        "name": "EXAMEN_FINAL_29_JULIO_2021.pdf",
+                        "type": "file",
+                        "id": "1zrBC5OSeJT2xNXw9sXuKJRkLRu5q6_rq",
+                        "mimeType": "application/pdf",
+                        "size": "565903"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_QUIMICA_CLOVIS.pdf",
+                        "type": "file",
+                        "id": "1WRIBAEhwFKZ_oyPKeTJnxD9bfecrRkXp",
+                        "mimeType": "application/pdf",
+                        "size": "2963022"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1u96XlVssCs9DPqgJO-3n1mRUkBs25MIl",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_22-1.pdf",
+                        "type": "file",
+                        "id": "12E-zsZXxU290IFKMt4ed8SMIJRn6XQL_",
+                        "mimeType": "application/pdf",
+                        "size": "167328"
+                      },
+                      {
+                        "name": "XFINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1Tn9f1VOudsEmPkbBzdz4Qvt8qh1qogmO",
+                        "mimeType": "application/pdf",
+                        "size": "982893"
+                      },
+                      {
+                        "name": "EXAMEN_FINIAL_21_1.docx",
+                        "type": "file",
+                        "id": "1jTHT1sZmeumwCgOULhYOZYmBX62mrFWc",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "54596"
+                      },
+                      {
+                        "name": "SEMINARIO_EXAMEN_FINAL_1.docx",
+                        "type": "file",
+                        "id": "1UqQ4UlZQjQUEtDCAGd4KW8O3DtdVqW44",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "19791"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_QUIMICA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1SrKhZ0BgkuG4jPeTTazAU6NIKKZccEsV",
+                        "mimeType": "application/pdf",
+                        "size": "3753190"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Parcial",
+                "type": "folder",
+                "id": "1Yq11Y4T4hWfQsSSZyi8khiQ6qLlwn65C",
+                "children": [
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1XAgsvpfygfTVWR0ZJ343FZeDdqm3dAVk",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_21_1.docx",
+                        "type": "file",
+                        "id": "1SkOAuRTD4USt7tmgPe8p4zKtDo75WCGo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "483282"
+                      },
+                      {
+                        "name": "mopdelo_de_parcial_dado_por_el_profe_mismo.docx",
+                        "type": "file",
+                        "id": "1h3BRDhlipVZlT2W2w0Z642v03AwDRR6a",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "14689"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_QUIMICA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1ZwnETzoVPCUjZCGoGra8agLXpJpYjDUF",
+                        "mimeType": "application/pdf",
+                        "size": "661582"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Clovis",
+                    "type": "folder",
+                    "id": "1PRxlIYNZIiBELUXShMc1LhVMPTMbPaVS",
+                    "children": [
+                      {
+                        "name": "Examen_parcial_22-1.pdf",
+                        "type": "file",
+                        "id": "1eqvUzNUrbVnNpEN46wyx1vWXA8zV_MPW",
+                        "mimeType": "application/pdf",
+                        "size": "760102"
+                      },
+                      {
+                        "name": "XPARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1wGFZZv3qhwB_2bbPCIMxD03PVXGIy7-L",
+                        "mimeType": "application/pdf",
+                        "size": "580902"
+                      },
+                      {
+                        "name": "PARCIAL_K_FIEECS_08-06-21.pdf",
+                        "type": "file",
+                        "id": "1Q0pyepaD8AoE0OZLjaLAGF2xk8cqnfQO",
+                        "mimeType": "application/pdf",
+                        "size": "365180"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_QUIMICA_CLOVIS.pdf",
+                        "type": "file",
+                        "id": "1EpsI7NODSpl8OlCnXlq4omi5z_Ej5iuQ",
+                        "mimeType": "application/pdf",
+                        "size": "2231293"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 18
+          },
+          {
+            "name": "Practicas",
+            "type": "folder",
+            "id": "14hXEm6ABbKosyWllNuio5U-NHPBSzRGa",
+            "children": [
+              {
+                "name": "PRUEBA_ENTRADA.pdf",
+                "type": "file",
+                "id": "16kOlMyAaCeHzTmnhrLpXtaNLlD0pCeI3",
+                "mimeType": "application/pdf",
+                "size": "524365"
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1UvV-DeJb1oPWzSnNJu27yBeO5vZMAp9z",
+                "children": [
+                  {
+                    "name": "Prof.Glovis",
+                    "type": "folder",
+                    "id": "1qCkQ-mYtaabzHyCUOROnMOqlRBOjaDWa",
+                    "children": [
+                      {
+                        "name": "PC4_FIEECS_2022-1.pdf",
+                        "type": "file",
+                        "id": "1b8ye0CtfUfst9l1f42UssW0INLeRKW5n",
+                        "mimeType": "application/pdf",
+                        "size": "441308"
+                      },
+                      {
+                        "name": "PC4_FIEECS_20_JULIO_2021_(1).pdf",
+                        "type": "file",
+                        "id": "19Pe0tHzmqPZD8SM9jqqcih-I5oyWGgJw",
+                        "mimeType": "application/pdf",
+                        "size": "439905"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1dbf67kkeT-kzRVNPJiUF4MUQtW2fo_tl",
+                "children": [
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1hQlXPHCKbJ0mnNTSKEA6HaoXyTsXKQs6",
+                    "children": [
+                      {
+                        "name": "P_CALF_N°_3_Sec_L_22-1.pdf",
+                        "type": "file",
+                        "id": "1F_g2wl6tC1nXX687SXPGvSe0Gzhgj3af",
+                        "mimeType": "application/pdf",
+                        "size": "201303"
+                      },
+                      {
+                        "name": "3PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1K0PFKkVBTLXnACMzhVlUdHroWxGxCztL",
+                        "mimeType": "application/pdf",
+                        "size": "131239"
+                      },
+                      {
+                        "name": "PRAC_CALF_N°_3_Sec_L_21_1.pdf",
+                        "type": "file",
+                        "id": "1SvityaT27kQe-zw2WTzz0-mav3JOHRkD",
+                        "mimeType": "application/pdf",
+                        "size": "927382"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_QUIMICA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1I2O1gOSAu2ZLOjnzbwhs7S2zw9nib7yj",
+                        "mimeType": "application/pdf",
+                        "size": "392415"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Clovis",
+                    "type": "folder",
+                    "id": "1rDHRN9hweQJkEp-OWF0ZqimLBTU5KYC-",
+                    "children": [
+                      {
+                        "name": "PC3_FIEECS_2022-1.pdf",
+                        "type": "file",
+                        "id": "1X21IqA7y7N0szDHGYP-ws0wqYugeH2TB",
+                        "mimeType": "application/pdf",
+                        "size": "459923"
+                      },
+                      {
+                        "name": "3PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1KlZ80Ra6dkuWGlMGb1HWzbJg3ZViHlmX",
+                        "mimeType": "application/pdf",
+                        "size": "332613"
+                      },
+                      {
+                        "name": "PC3_FIEECS_01_JULIO_2021_(1).pdf",
+                        "type": "file",
+                        "id": "1KVVNxEVG9DZZdF-WKSJVGndSJCbT0e2a",
+                        "mimeType": "application/pdf",
+                        "size": "347273"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_QUIMICA_CLOVIS.pdf",
+                        "type": "file",
+                        "id": "1JnBTYRZbxPLkxwqgYArsDVP0-P8PCUbE",
+                        "mimeType": "application/pdf",
+                        "size": "1088316"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1j9i1VR4st3qkQHcpM7v2Tcqo0gyYqqwK",
+                "children": [
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1WQB_wDufZPjG-fe4wCI46_OD8R8KCVQH",
+                    "children": [
+                      {
+                        "name": "P_Calificada_N°_2_Sec_L_22-1",
+                        "type": "file",
+                        "id": "19TRgfdCxB_spLBVAxhfl8rTkN8bu_e1b",
+                        "mimeType": "application/pdf",
+                        "size": "259947"
+                      },
+                      {
+                        "name": "2PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1sYpBfTHV3OaPCEpqhHHlB65GWgRb6-cN",
+                        "mimeType": "application/pdf",
+                        "size": "108836"
+                      },
+                      {
+                        "name": "Calificada_N°_2_Sec_L_21_1_GRC.pdf",
+                        "type": "file",
+                        "id": "1GUgY5AZyzI16e74Z1fTFyqU0R8boIAcK",
+                        "mimeType": "application/pdf",
+                        "size": "767273"
+                      },
+                      {
+                        "name": "SEGUNDAS_PCS_QUIMICA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "11kLS0gb4tKnizB6dLJpqToFgUHcF1yz2",
+                        "mimeType": "application/pdf",
+                        "size": "557051"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Clovis",
+                    "type": "folder",
+                    "id": "1obx5Auyd14UU2hQA64e1U1zkBASH0ivy",
+                    "children": [
+                      {
+                        "name": "PC2_FIEECS_2022-1.pdf",
+                        "type": "file",
+                        "id": "1zoSyMvVVGBxaOQeXH-cFNVULb1FTc4nk",
+                        "mimeType": "application/pdf",
+                        "size": "471337"
+                      },
+                      {
+                        "name": "2PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1U1HeidqtbCSvFMq0SWXhIxElWywJPdwt",
+                        "mimeType": "application/pdf",
+                        "size": "664568"
+                      },
+                      {
+                        "name": "25_MAYO_2021_PC_2_FIEECS_(1).pdf",
+                        "type": "file",
+                        "id": "1kXJ02RR9SOxkyLYioW2A0LIGnj_4G-d2",
+                        "mimeType": "application/pdf",
+                        "size": "438530"
+                      },
+                      {
+                        "name": "SEGUNDAS_PCS_QUIMICA_CLOVIS.pdf",
+                        "type": "file",
+                        "id": "1KQlS565ziAAi587cj6mQtx1j2WekOBVX",
+                        "mimeType": "application/pdf",
+                        "size": "1512772"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "17b-sFYo2u5jTHqkXNhQ1EghKbokjW_rr",
+                "children": [
+                  {
+                    "name": "Prof._Rodriguez",
+                    "type": "folder",
+                    "id": "1BfiiI9i7mAaG1tRk_96ykUhx7ocvzaJi",
+                    "children": [
+                      {
+                        "name": "Pract_calificada_N°1_22-1.pdf",
+                        "type": "file",
+                        "id": "1PvrY_8KOuqBxIsug49kl8dCL8Bqp0FPQ",
+                        "mimeType": "application/pdf",
+                        "size": "158283"
+                      },
+                      {
+                        "name": "1PC_2021-2.pdf",
+                        "type": "file",
+                        "id": "1Lf35IT8_kCaLPc-aQauuEXn2TehURlaf",
+                        "mimeType": "application/pdf",
+                        "size": "143277"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_QUIMICA_RODRIGUEZ.pdf",
+                        "type": "file",
+                        "id": "1JuMJqlK4_GGh-xbTHtAv4r1BHVJBAP9R",
+                        "mimeType": "application/pdf",
+                        "size": "2065427"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Clovis",
+                    "type": "folder",
+                    "id": "1MlZ8veu4PVbtUsIf6Q5-B5me4snhDbgu",
+                    "children": [
+                      {
+                        "name": "PC1_FIEECS_2022-1.pdf",
+                        "type": "file",
+                        "id": "14dOodSjL3jR7xTo07IGZWEb7-Q--nY8N",
+                        "mimeType": "application/pdf",
+                        "size": "408584"
+                      },
+                      {
+                        "name": "PC1_FIEECS_2021-2_(_K_).pdf",
+                        "type": "file",
+                        "id": "1VPKWwafUcuoJjc5eC0wWJYRpbP530LN5",
+                        "mimeType": "application/pdf",
+                        "size": "479444"
+                      },
+                      {
+                        "name": "PC_1K_FIEECS_04-05-2021_(2).pdf",
+                        "type": "file",
+                        "id": "13gZOAjfGZ83FTkfXkF_CNyj--1RtYsPc",
+                        "mimeType": "application/pdf",
+                        "size": "338955"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_QUIMICA_CLOVIS.pdf",
+                        "type": "file",
+                        "id": "1ljGzT1mWa54c9qGSw3AGcDl1R-JkOAq2",
+                        "mimeType": "application/pdf",
+                        "size": "1557578"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 26
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1gH1DN1E4SOnXmNtAfOxBfDGeVmio0ETn",
+            "children": [
+              {
+                "name": "21-1_(Glovis)",
+                "type": "folder",
+                "id": "10kqy75oI6uqFRQLANdpUIXssIcG3jEPK",
+                "children": [
+                  {
+                    "name": "FOLLETO_COLOIDES.pptx",
+                    "type": "file",
+                    "id": "1heDGi9SV8RuoBhyPHnOmMKoNfsRhK_Nt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "193289"
+                  },
+                  {
+                    "name": "CAPÍTULOS_6_y_7_(116_PPT).pptx",
+                    "type": "file",
+                    "id": "1py5ij_93zoPrdQEhqFhM8-8SoLC_eedn",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "18951227"
+                  },
+                  {
+                    "name": "PROBLEMAS_ESTEQUI_FIEECS_(1).pptx",
+                    "type": "file",
+                    "id": "1pqDXHYcv43vXtQWcWDC7TrkUgV6bnqFG",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "124033"
+                  },
+                  {
+                    "name": "PPT(15)PROPIEDADES_DE_LA_MATERIA_(1).ppt",
+                    "type": "file",
+                    "id": "1AWOIga9HQxVk_mjb8AFXT9-F__2JekOa",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "2250752"
+                  },
+                  {
+                    "name": "SÓLIDOS_2.pptx",
+                    "type": "file",
+                    "id": "1zaWAovqOb3EIiZy0s7nNOq_i2qVEWnK4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1440155"
+                  },
+                  {
+                    "name": "BALANCE_REDOX_FIEECS.pptx",
+                    "type": "file",
+                    "id": "1_M2DR5LSaT4A-PxCQCb6RTcqTelUSpS7",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "3114719"
+                  },
+                  {
+                    "name": "EL_ÁTOMO_(final)_(2)_(1).ppt",
+                    "type": "file",
+                    "id": "158sqMGCs71nsFm1hNBXI_WdlSRRWtNW7",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "4901376"
+                  },
+                  {
+                    "name": "DOS_BALANCES_REDOX.pptx",
+                    "type": "file",
+                    "id": "1s4rkix17YmblpjCN5cAb6VNzaUDI5PDx",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "151038"
+                  },
+                  {
+                    "name": "SÓLIDOS_1.pptx",
+                    "type": "file",
+                    "id": "1eq3WFPr7WQUewnb5kRrgpKDcYhVEgDlY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1306733"
+                  },
+                  {
+                    "name": "SEMANA_6_TOM_(_58_PPT_).pptx",
+                    "type": "file",
+                    "id": "1YvZOVBXo99VGqx3kozVRQj-g9NFHu43W",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "3490103"
+                  },
+                  {
+                    "name": "07ENLACE_QUIMICO_-_TEV_(3).pptx",
+                    "type": "file",
+                    "id": "16lCrUvayWtBGeQLd2PxOuX7QjawU33Zo",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "5363281"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "Clases_de_Quimica.pdf",
+                "type": "file",
+                "id": "1KhHyjnUFr0u5gZlNIMPsHcfAJ7IlH5_F",
+                "mimeType": "application/pdf",
+                "size": "23864986"
+              },
+              {
+                "name": "CAPÍTULO_8_y_9_Equilibrio_Espontaneidad_Acidos_y_Bases.pptx",
+                "type": "file",
+                "id": "1CxdYVltwQ_kgsWO1kYBFAZ2-htd72hYV",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "2756362"
+              },
+              {
+                "name": "CAPÍTULO_6_Solucns_y_Prop_Coligativas.pptx",
+                "type": "file",
+                "id": "1X0zsSsaAVLWIFpnDTekGBlWu7gi_zmbX",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "3843191"
+              },
+              {
+                "name": "CAPÍTULO_4_Enlace_qu_Prop_de_las_sust.pptx",
+                "type": "file",
+                "id": "1YEF865XqFqL_4rWow8k6mHF83coGNqTd",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1541397"
+              },
+              {
+                "name": "CAPÍTULO_5_Gases_líquidos_y_solidos.pptx",
+                "type": "file",
+                "id": "1dc8H2jYOvACIgca6z7RtpGVei73q3jJx",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "3489308"
+              },
+              {
+                "name": "CAPÍTULO_2_Cambios_de_Energía_en_las_RX_Qu.pptx",
+                "type": "file",
+                "id": "1MXVz5beGAxkiJcSW1DkdrKS4PuwfzAW3",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "688555"
+              },
+              {
+                "name": "CAPÍTULO_3_El_átomo_mecano_cuántico.pptx",
+                "type": "file",
+                "id": "1bhg6ag9Lsau7mVhymDfVydv1KHJglVa7",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1347754"
+              },
+              {
+                "name": "CAPÍTULO_1_Estequiometría.pptx",
+                "type": "file",
+                "id": "1SqdX3CjJsuq9H1ThYeWtsTiGkUSOnDRV",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "914966"
+              },
+              {
+                "name": "CAPÍTULO_7_Cinética_Química.pptx",
+                "type": "file",
+                "id": "13mBQVlxb5Eaxjuul4b0W2zF6vRu_h5t7",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1156495"
+              }
+            ],
+            "total_files": 20
+          }
+        ],
+        "total_files": 75
+      }
+    ],
+    "total_files": 105
+  }
+}

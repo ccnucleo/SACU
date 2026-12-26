@@ -1,0 +1,75 @@
+{
+  "course_id": "BIC01",
+  "course_name": "Introducción_a_la_Computación",
+  "id": "1x2DDtzZCFNMI7j_p0YRLYH5Jpiwbpafp",
+  "scanned_at": "2026-12-26T08:03:42.981Z",
+  "tree": {
+    "name": "Introducción_a_la_Computación",
+    "type": "folder",
+    "id": "1x2DDtzZCFNMI7j_p0YRLYH5Jpiwbpafp",
+    "children": [
+      {
+        "name": "INTRODUCCIÓN_A_LA_COMPUTACIÓN",
+        "type": "folder",
+        "id": "12hkF7sgPIDRJzExXwXNhNCYiFYkvkBwW",
+        "children": [
+          {
+            "name": "MONTORO",
+            "type": "folder",
+            "id": "1rSyeLkfxbpZRFAZumGjpsIffn_BlAkk8",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL",
+                "type": "folder",
+                "id": "1WXYdCwDmJvNKmeUxu0dGSIaKb9ly-pli",
+                "children": [
+                  {
+                    "name": "EXP-BIC01-2022-1-PREGUNTA-2.pdf",
+                    "type": "file",
+                    "id": "1I4XjnEjUpB5omdKBzBc5IFGmgmFQoPOd",
+                    "mimeType": "application/pdf",
+                    "size": "170038"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EXAMEN_SUSTITUTORIO",
+                "type": "folder",
+                "id": "1qbr4m-tU6OG_d3TP7FW3AcfdDgFKHejG",
+                "children": [
+                  {
+                    "name": "EXS-BIC01-2022-1-ORCE1.pdf",
+                    "type": "file",
+                    "id": "1GFEc_pWLfXt70AHyi42U5tIHns6mEw-o",
+                    "mimeType": "application/pdf",
+                    "size": "83498"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EXAMEN_FINAL",
+                "type": "folder",
+                "id": "19f6dAxshb8b9rtRRGh1t-RWJO-qbX4a0",
+                "children": [
+                  {
+                    "name": "EXF-BIC01.pdf",
+                    "type": "file",
+                    "id": "1EMMfLcZcS18GiNZu7QOzyraM9siU3mGp",
+                    "mimeType": "application/pdf",
+                    "size": "143620"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 3
+      }
+    ],
+    "total_files": 3
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "course_id": "FEE81",
+  "course_name": "Economía_Pública",
+  "id": "1Ru9yk3ssjYVhvh8n_3jcoT8j9BBgRAfF",
+  "scanned_at": "2026-12-26T08:09:03.919Z",
+  "tree": {
+    "name": "Economía_Pública",
+    "type": "folder",
+    "id": "1Ru9yk3ssjYVhvh8n_3jcoT8j9BBgRAfF",
+    "children": [
+      {
+        "name": "Economía_Pública",
+        "type": "folder",
+        "id": "1LX1lI7iJW2DTI-XFTegSUBgdHW5jEw_1",
+        "children": [
+          {
+            "name": "Sílabo_de_Economía_Pública_(2021-I).pdf",
+            "type": "file",
+            "id": "1UakUeLveAt1zkqQaHFK83s-Qs6N4Zi3d",
+            "mimeType": "application/pdf",
+            "size": "167358"
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1u9EOPSq0PrXJMlzSaVFWFLqE_pK2ByAP",
+            "children": [
+              {
+                "name": "Examen_Sustitutorio",
+                "type": "folder",
+                "id": "1wDeJrUH1VbThslrc5guT7LCkaoh4LF7k",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1GZwust4WIaIp2be_X14JOEXKUAqcI7Pr",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1fycT3p49YrgEKeo-nR0dxwUoJQtiZMDd",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1jOxg4XtzPpXZlaRtMv9hZpBPNProgM7h",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "16LfhASY7Gap0g9wl_LxdVGZCNkWj7Uwb",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1XK9BOx1V9RyPBih432_VglTZCwZj5RLX",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1eI0YMLB5PLOCj6eot42NPkzFiEsgeShL",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1kyXj47BZHGKjW02bWtjKsmg8goKlnxhH",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1t-hO6P_IxXboV5jIf3PXeT8SIsprKdWn",
+            "children": [
+              {
+                "name": "Prof._Arnao",
+                "type": "folder",
+                "id": "1UFYsUQwBcvPA5XkmyhLq0PrHrhBdwDUo",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1rGIocgG9f5kLXdroYszRv5xtZMSiDt7c",
+                    "children": [
+                      {
+                        "name": "Diap_SIAF-SP_(MEF,_Abr2017).pdf",
+                        "type": "file",
+                        "id": "19s5hVOgkbKDGQMpmi6hCJs8erdl2leYE",
+                        "mimeType": "application/pdf",
+                        "size": "2408741"
+                      },
+                      {
+                        "name": "LR_Teleférico_en_Miraflores_(20Jun2021).pdf",
+                        "type": "file",
+                        "id": "1hX5r_PfK-T3JGSg9pnC0D6uVsjGFM-I9",
+                        "mimeType": "application/pdf",
+                        "size": "255660"
+                      },
+                      {
+                        "name": "Ges_Se_ejecutó_el_67%_del_Canon_en_la_última_década_(08May2021).pdf",
+                        "type": "file",
+                        "id": "1CAubIgGC1dKh7Dvau_ck8tX-ctD5Hqn7",
+                        "mimeType": "application/pdf",
+                        "size": "193868"
+                      },
+                      {
+                        "name": "Ges_¿Qué_es_el_populismo,_en_economía_(C.Parodi,_14May2021).pdf",
+                        "type": "file",
+                        "id": "1wKjl1YlmpcfkGRuhfqJs1inn0rKXCfK4",
+                        "mimeType": "application/pdf",
+                        "size": "88584"
+                      },
+                      {
+                        "name": "01._Bases_de_la_Feria_y_Concurso_de_Proyectos_EPIEC_2021-I_v0.1_(1).pdf",
+                        "type": "file",
+                        "id": "1qRE-1hN3idiuy2_9a1wiW-2hQTWSB15A",
+                        "mimeType": "application/pdf",
+                        "size": "877834"
+                      },
+                      {
+                        "name": "La_Teoría_de_la_Curva_de_Laffer_(Día_1,_01_Dic.2008).pdf",
+                        "type": "file",
+                        "id": "1sSPWZ6TnKNlpsmuSOK8hi-FBMH5dzvTF",
+                        "mimeType": "application/pdf",
+                        "size": "3681892"
+                      },
+                      {
+                        "name": "LR_Se_gravaría_más_a_bebidas_alcohólicas_y_cigarros_(17Ene2021).pdf",
+                        "type": "file",
+                        "id": "1r0Gq-xLxOjFGNExJU3vbdGnw8roLonYW",
+                        "mimeType": "application/pdf",
+                        "size": "420911"
+                      },
+                      {
+                        "name": "DS_133-2013-EF_TUO_del_Código_Tributario.pdf",
+                        "type": "file",
+                        "id": "1bcMc7SUbe8Pb2y7zTedwC5583z2Q54sL",
+                        "mimeType": "application/pdf",
+                        "size": "529410"
+                      },
+                      {
+                        "name": "1er_Avance_Grupo1_Calidad_de_gasto_público_en_Ucayali_2009-2019.pdf",
+                        "type": "file",
+                        "id": "1mZ_mPS6PDak6YlA3SyogQCLgXpRCI7C1",
+                        "mimeType": "application/pdf",
+                        "size": "94493"
+                      },
+                      {
+                        "name": "EC_Vietnam,_¿el_próximo_milagro_asiático_(R._Sharma,_14Oct2020).pdf",
+                        "type": "file",
+                        "id": "15gCyXKP0v5xPvT0fH3Zt091vXM3C4LfJ",
+                        "mimeType": "application/pdf",
+                        "size": "273369"
+                      },
+                      {
+                        "name": "EC_Ejemplo_de_causa_efecto_(18Dic2020).pdf",
+                        "type": "file",
+                        "id": "11ZObHwEtILLvBvCU3NrwO-leQb7zLYH9",
+                        "mimeType": "application/pdf",
+                        "size": "702111"
+                      },
+                      {
+                        "name": "EC_Buenas_noches,_Vietnam_(M._Kamiya,_20Nov2020).pdf",
+                        "type": "file",
+                        "id": "1IwVyvx1DV5F4ljrVY35h3gECOkEejAy4",
+                        "mimeType": "application/pdf",
+                        "size": "554995"
+                      },
+                      {
+                        "name": "Ges_Entrev.,democracia_y_elecciones_en_Perú_y_Ecuador_(S.Levitsky,_14Abr2021).pdf",
+                        "type": "file",
+                        "id": "1fkvtA1mmwsNtsnnYVjQLT_Qfb9nzE3Vj",
+                        "mimeType": "application/pdf",
+                        "size": "120647"
+                      },
+                      {
+                        "name": "F-UCA-05_Informe_de_la_Prueba_de_Entrada_FEE-82K_Econ.Pública,_2021-1.pdf",
+                        "type": "file",
+                        "id": "1hnR-Z-fukcktTF2od5UnmbmohSQVTY4q",
+                        "mimeType": "application/pdf",
+                        "size": "249028"
+                      },
+                      {
+                        "name": "Grupos_y_temas_de_investigación_de_FEE-82K.pdf",
+                        "type": "file",
+                        "id": "14t-3RAbngWftB_MVv6aTuUlIGTuJkbcS",
+                        "mimeType": "application/pdf",
+                        "size": "62030"
+                      },
+                      {
+                        "name": "Comunicado_y_actividades_por_la_Semana_del_Ingeniero_Economista.pdf",
+                        "type": "file",
+                        "id": "1Z0GdaZJH1I2BfbfgyvrrfK1g4Mk1VYRg",
+                        "mimeType": "application/pdf",
+                        "size": "306735"
+                      },
+                      {
+                        "name": "LR_Los_escolares_ausentes_(20Set2020).pdf",
+                        "type": "file",
+                        "id": "1mfUV_9ynTQHImTbPJ36-ExwLKKBSJJTP",
+                        "mimeType": "application/pdf",
+                        "size": "885048"
+                      },
+                      {
+                        "name": "Ges_¿Control_de_precios_(C._Parodi,_16Oct2020).pdf",
+                        "type": "file",
+                        "id": "1t9hnvMe0IY5cowsWMsmzXC_CN09i5hj_",
+                        "mimeType": "application/pdf",
+                        "size": "88354"
+                      },
+                      {
+                        "name": "LR_Necesidad_de_recuperación_verde_en_ALyEC_(A.Bárcena_L.Helleman,_31May20220).pdf",
+                        "type": "file",
+                        "id": "1tTWtt-e6lddeaLhM9ItDquByrh8MtpLJ",
+                        "mimeType": "application/pdf",
+                        "size": "67861"
+                      },
+                      {
+                        "name": "Economía_pública_1rap.pdf",
+                        "type": "file",
+                        "id": "13e_LyY_cSfm0Ohhv4UaOIOeR6THg2d1T",
+                        "mimeType": "application/pdf",
+                        "size": "579368"
+                      }
+                    ],
+                    "total_files": 20
+                  },
+                  {
+                    "name": "Economía_Pública_8va.pdf",
+                    "type": "file",
+                    "id": "145j3EwonFewLFAWJ3QluWYCiR26bkDw6",
+                    "mimeType": "application/pdf",
+                    "size": "1632352"
+                  },
+                  {
+                    "name": "Economía_Pública_7ma.pdf",
+                    "type": "file",
+                    "id": "19_RkLdoOTnBt7RXlJbhlskZWiT6qy7XB",
+                    "mimeType": "application/pdf",
+                    "size": "1002466"
+                  },
+                  {
+                    "name": "Economía_Pública_6tap.pdf",
+                    "type": "file",
+                    "id": "1ACUkQMXuOz-3uG5grk6-M4RG-zADc1yK",
+                    "mimeType": "application/pdf",
+                    "size": "905948"
+                  },
+                  {
+                    "name": "Economía_Pública_5tap.pdf",
+                    "type": "file",
+                    "id": "1R7OYykE_oTN2dfuTBrxyZo7m2Co091Jy",
+                    "mimeType": "application/pdf",
+                    "size": "630219"
+                  },
+                  {
+                    "name": "Economía_Pública_4tap.pdf",
+                    "type": "file",
+                    "id": "1CP-7mh6liwLeeVCyfVeay87rDhybO69h",
+                    "mimeType": "application/pdf",
+                    "size": "567633"
+                  },
+                  {
+                    "name": "Economía_Pública_3rap.pdf",
+                    "type": "file",
+                    "id": "1O_DVspaSREKW5w6xg66k2fADglTLv_wT",
+                    "mimeType": "application/pdf",
+                    "size": "872290"
+                  },
+                  {
+                    "name": "Economía_Pública_2dap.pdf",
+                    "type": "file",
+                    "id": "1NwVFPvzOXYp6qKXhQbqqiW5UG7Yz__kb",
+                    "mimeType": "application/pdf",
+                    "size": "1099707"
+                  },
+                  {
+                    "name": "Economía_pública_1rap.pdf",
+                    "type": "file",
+                    "id": "1eChINqQy0KRyGKkp6o4zP_W8HoCAsn7N",
+                    "mimeType": "application/pdf",
+                    "size": "579015"
+                  }
+                ],
+                "total_files": 28
+              },
+              {
+                "name": "Prof._Eufracio",
+                "type": "folder",
+                "id": "1LR_eQEbYH4RiK6BgUGc6dcCI-qg-wg6I",
+                "children": [
+                  {
+                    "name": "Segundo_Taller",
+                    "type": "folder",
+                    "id": "1H0v1CZ3hOOXIjMYyrAlklTOT20vp5JGV",
+                    "children": [
+                      {
+                        "name": "6_guia_metodologica_fase_institucional_07-03-2016-web.pdf",
+                        "type": "file",
+                        "id": "14TQWj4KS3ehLd0aWT6vjKcHquBVi7MhI",
+                        "mimeType": "application/pdf",
+                        "size": "1308414"
+                      },
+                      {
+                        "name": "Anexo4_DU014_2019.pdf",
+                        "type": "file",
+                        "id": "10OVfafyrrpkIEWAJ222IfG5LgLHN9AVg",
+                        "mimeType": "application/pdf",
+                        "size": "705357"
+                      },
+                      {
+                        "name": "1_Planeamiento_Estratégico.pdf",
+                        "type": "file",
+                        "id": "1ArDcdfog8v7JUT1d5tpx9C1O_VLwfDXb",
+                        "mimeType": "application/pdf",
+                        "size": "1075372"
+                      },
+                      {
+                        "name": "2_DIRECTIVA-Nº-001-Actualizada-v2-01.08.16.pdf",
+                        "type": "file",
+                        "id": "1wpJtrk6WD7_iBExZ4c8ypaPr0MHaKMa3",
+                        "mimeType": "application/pdf",
+                        "size": "496716"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Primer_Taller",
+                    "type": "folder",
+                    "id": "18xofbOZnkJXizYQvD0svnLr6TLj_0rZT",
+                    "children": [
+                      {
+                        "name": "4_Gobierno_Digital.pdf",
+                        "type": "file",
+                        "id": "1JtCA_Fyw5t17-Ygj0oJQ585tUhoqyPl4",
+                        "mimeType": "application/pdf",
+                        "size": "279283"
+                      },
+                      {
+                        "name": "3_Bienes_Público.pdf",
+                        "type": "file",
+                        "id": "1pF07qODb3CfKSAWp2KHazz0Vz_mTomhX",
+                        "mimeType": "application/pdf",
+                        "size": "1107962"
+                      },
+                      {
+                        "name": "2_Banco_Mundial.pdf",
+                        "type": "file",
+                        "id": "1XrGDXWTgzL7lg4bIevzaACfnBSUYOvvl",
+                        "mimeType": "application/pdf",
+                        "size": "294633"
+                      },
+                      {
+                        "name": "1_Constitución.pdf",
+                        "type": "file",
+                        "id": "1lbqXun3BhtI1HX8zoe6mz3hm0UtBNbt4",
+                        "mimeType": "application/pdf",
+                        "size": "603692"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "DL_Presupuesto_Público.pdf",
+                    "type": "file",
+                    "id": "1FpJHKTxDNjy9qOl6U7RmaFzcZ-B04nFD",
+                    "mimeType": "application/pdf",
+                    "size": "89839"
+                  },
+                  {
+                    "name": "Directiva_Inversión_Pública.pdf",
+                    "type": "file",
+                    "id": "1zIvqCCTDyHJcmB4zgYfirLeYyV1Hfne1",
+                    "mimeType": "application/pdf",
+                    "size": "1109650"
+                  },
+                  {
+                    "name": "REFORMA_DEL_ESTADO_.pptx",
+                    "type": "file",
+                    "id": "1truDX8L8m-A8jBSV9N-Bmp1omiSEiopK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2157139"
+                  },
+                  {
+                    "name": "Gestión_de_Proyectos_de_Inversión_Pública_I_II_Parte_Resumido.pptx",
+                    "type": "file",
+                    "id": "1wDw81LjvKndqBTShPULUo_MVxJDk9hpF",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1517912"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "Economìa_publica_pre_grado1.ppt",
+                "type": "file",
+                "id": "1IjZ6_09SBxojh-swPBKGTCImuK3-7G5Q",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "16607232"
+              }
+            ],
+            "total_files": 41
+          }
+        ],
+        "total_files": 42
+      }
+    ],
+    "total_files": 42
+  }
+}

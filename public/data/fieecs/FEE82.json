@@ -1,0 +1,467 @@
+{
+  "course_id": "FEE82",
+  "course_name": "Teoría_del_Desarrollo",
+  "id": "1blKg2uZ41mMj96LK6yecUIASO4gYuhOF",
+  "scanned_at": "2026-12-26T08:09:01.433Z",
+  "tree": {
+    "name": "Teoría_del_Desarrollo",
+    "type": "folder",
+    "id": "1blKg2uZ41mMj96LK6yecUIASO4gYuhOF",
+    "children": [
+      {
+        "name": "Teoría_del_Desarrollo",
+        "type": "folder",
+        "id": "1Mh5SyyWrQLBdLcGMm64DSPrYhetOnXtu",
+        "children": [
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "18G4vqkcw2leknzQ1nFHVX0yPr3nEHSU2",
+            "children": [
+              {
+                "name": "Examen_Sustitutorio",
+                "type": "folder",
+                "id": "1cFn2aIg49h0idtrNcpb3u5vOxaGbu5DL",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1jRSvucB0nB104vleMZSh6zTfxUBJANUy",
+                "children": [
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "1hHBvMFa_ibVNHC6gd7-vk0vU9D1JqQ04",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_TEORIA_DESARROLLO_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "1aytsOj6CX-MgiG3mTqbO8thqemwdRAOA",
+                        "mimeType": "application/pdf",
+                        "size": "383156"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1j5Vfs3y7rJiC1c4V9f14iymjzGccSXb2",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_TEORIA_DESARROLLO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1c8jilZarVyOT00odoQcaGI_nvKswBaVh",
+                        "mimeType": "application/pdf",
+                        "size": "126571"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1rhfjVyRR2Plb2GufXdE705NHQIx3unlq",
+                "children": [
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "1HiCe14WGPyqyfD5jnzElPtq-j0cmWS-X",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_TEORIA_DESARROLLO_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "1TDehtLmu4p99nwPDRTs4IDSVZUZ-XtEH",
+                        "mimeType": "application/pdf",
+                        "size": "76970"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "15eBk35jA4LNTl-lA5lJHTo7mv0CZOqGM",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_TEORIA_DESARROLLO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1ojAGWDymZydKioqO0-rjMBoN3uCshEEi",
+                        "mimeType": "application/pdf",
+                        "size": "130021"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1siA8HJQ66qS_dHaeUMKezQWjrBETqy3s",
+            "children": [
+              {
+                "name": "Prof._Sicchar",
+                "type": "folder",
+                "id": "1TB0HAduv6-ASdQB8wKX5O8GgcSMy9K2U",
+                "children": [
+                  {
+                    "name": "Lectura_4_-_Una_nueva_visión_para_América_Latina.pdf",
+                    "type": "file",
+                    "id": "1F21vwadpfNuxnBlUCGI5s7vEEsznqcR9",
+                    "mimeType": "application/pdf",
+                    "size": "728951"
+                  },
+                  {
+                    "name": "Lectura_3_-_Por_qué_es_difícil_vencer_al_COVID.pdf",
+                    "type": "file",
+                    "id": "1sGTzCmWqXcE7jgbZS1gRAdtSeSFJz_BL",
+                    "mimeType": "application/pdf",
+                    "size": "761492"
+                  },
+                  {
+                    "name": "Lectura_2_Son_los_informales_la_causa_de_que_el_covid_siga_avanzando.pdf",
+                    "type": "file",
+                    "id": "1wJRArjBbc_qol4OAD3iP5GhLoVndDqJ1",
+                    "mimeType": "application/pdf",
+                    "size": "291704"
+                  },
+                  {
+                    "name": "Lectura_1_Impacto_Económico_de_la_anemia_en_el_Perú.pdf",
+                    "type": "file",
+                    "id": "1qPitGWx6A_KHuwb_oRmGdqGW4RR1-ymQ",
+                    "mimeType": "application/pdf",
+                    "size": "148197"
+                  },
+                  {
+                    "name": "TD-_Sesión_12.pdf",
+                    "type": "file",
+                    "id": "1J-27shsNACM7jFVh0jXq7_wL12GrGmej",
+                    "mimeType": "application/pdf",
+                    "size": "1489272"
+                  },
+                  {
+                    "name": "TD-_Sesión_9.pdf",
+                    "type": "file",
+                    "id": "1EV95fw4uwTPkLSAI4gljEpyCA2Ee_t7g",
+                    "mimeType": "application/pdf",
+                    "size": "973354"
+                  },
+                  {
+                    "name": "TD-_Sesión_7_Factores_productivos.pdf",
+                    "type": "file",
+                    "id": "1WYvomKhrNjpxQudQzmNtVCu5i4nQIW5h",
+                    "mimeType": "application/pdf",
+                    "size": "664949"
+                  },
+                  {
+                    "name": "Sesión_5_-_Competitividad_y_Factores_productivos.pdf",
+                    "type": "file",
+                    "id": "1Prmp6kdi4wQooDSC81TzPulegWWlQWKi",
+                    "mimeType": "application/pdf",
+                    "size": "336848"
+                  },
+                  {
+                    "name": "idh_esquema_2013_Ghana.pdf",
+                    "type": "file",
+                    "id": "1uunj7JP3t-riQbZzx1_ei4jfnr24rALk",
+                    "mimeType": "application/pdf",
+                    "size": "177049"
+                  },
+                  {
+                    "name": "hdr_2019_overview_-_spanish.pdf",
+                    "type": "file",
+                    "id": "1Cuo-coxm1FvN7BLCGzXh6f0tO8RZ_yYT",
+                    "mimeType": "application/pdf",
+                    "size": "2445683"
+                  },
+                  {
+                    "name": "DAVID_RICARDO_Y_CARLOS_MARX.pdf",
+                    "type": "file",
+                    "id": "1UI87VX5fVM2aXMmgCsd_LQBEer13yg8a",
+                    "mimeType": "application/pdf",
+                    "size": "691724"
+                  },
+                  {
+                    "name": "Clasificación_de_loa_países_según_el_IDH.pdf",
+                    "type": "file",
+                    "id": "1YB7ofzXXZxA4DiwuPiE3DI9xRjRWrJfR",
+                    "mimeType": "application/pdf",
+                    "size": "38243"
+                  },
+                  {
+                    "name": "Adam_Smith_Final.pdf",
+                    "type": "file",
+                    "id": "1bEt_fdtgd8pOCAHCZ8rGynpP2_fw21pe",
+                    "mimeType": "application/pdf",
+                    "size": "710696"
+                  },
+                  {
+                    "name": "Lectura_Corta_16_El_concepto_de_competitividad_sistémica.pdf",
+                    "type": "file",
+                    "id": "14jQHIdZZL1eQCpEaZ6mdfiP03RBYlFpH",
+                    "mimeType": "application/pdf",
+                    "size": "81596"
+                  },
+                  {
+                    "name": "Lectura_Corta_15_B.pdf",
+                    "type": "file",
+                    "id": "1KNL4zZttq4g3bB9T1NRXyzsVfco6bRIp",
+                    "mimeType": "application/pdf",
+                    "size": "431431"
+                  },
+                  {
+                    "name": "Lectura_Corta_15_A.pdf",
+                    "type": "file",
+                    "id": "1x34weVmIgy1uQuZnIFYXNz1mBLHRZX2J",
+                    "mimeType": "application/pdf",
+                    "size": "365332"
+                  },
+                  {
+                    "name": "Lectura_14_-_Globalización,_desarrollo_y_densidad_nacional.pdf",
+                    "type": "file",
+                    "id": "1mk-tQUQSUYTDio7QcluzlUk14A-hb27D",
+                    "mimeType": "application/pdf",
+                    "size": "752291"
+                  },
+                  {
+                    "name": "Lectura_13_-_Desafíos_de_la_Nueva_Generación.pdf",
+                    "type": "file",
+                    "id": "1oEPHICB3CzHwkparkNNtvS_dJy_7TbpT",
+                    "mimeType": "application/pdf",
+                    "size": "530167"
+                  },
+                  {
+                    "name": "Lectura_12_-_OCDE.pdf",
+                    "type": "file",
+                    "id": "1KHW5cLa1GmEXcK1DU_QE850hsu0z5bX3",
+                    "mimeType": "application/pdf",
+                    "size": "745984"
+                  },
+                  {
+                    "name": "W._Rostow_y_C._Marx.pdf",
+                    "type": "file",
+                    "id": "12-Kr7PHmA4W5JJ5VRfC9q2zC0u0EtoXB",
+                    "mimeType": "application/pdf",
+                    "size": "1318937"
+                  },
+                  {
+                    "name": "La_Escuela_de_la_CEPALl_24.08.pdf",
+                    "type": "file",
+                    "id": "1fM3YE2E_mKCR20yVEDYkIuZHopcSn-CF",
+                    "mimeType": "application/pdf",
+                    "size": "934153"
+                  },
+                  {
+                    "name": "La_competitividad_sistémica_10.09.pdf",
+                    "type": "file",
+                    "id": "1KbY7ktxZyzqKUjlqML59ELsmxXGRqmiO",
+                    "mimeType": "application/pdf",
+                    "size": "1067322"
+                  },
+                  {
+                    "name": "HARROD-DOMAR_03.08.pdf",
+                    "type": "file",
+                    "id": "1i_maf6RivsKV427KCjk99Olyl9xOmUXu",
+                    "mimeType": "application/pdf",
+                    "size": "691778"
+                  },
+                  {
+                    "name": "Globalización_31.08.pdf",
+                    "type": "file",
+                    "id": "1fO6nlgopjo5IrA-EG_GZ1KRNNvuoATRQ",
+                    "mimeType": "application/pdf",
+                    "size": "631046"
+                  },
+                  {
+                    "name": "El_Estado_de_Bienestar_06.09.pdf",
+                    "type": "file",
+                    "id": "11LCqmPGWPBqa20mfqC8V2X0EiSaiwQYe",
+                    "mimeType": "application/pdf",
+                    "size": "988605"
+                  },
+                  {
+                    "name": "El_factor_institucional_y_cultural_16.08.pdf",
+                    "type": "file",
+                    "id": "1eVR0skTA8d8j4wINx3TnUHbSYEiD1FnD",
+                    "mimeType": "application/pdf",
+                    "size": "921409"
+                  }
+                ],
+                "total_files": 26
+              }
+            ],
+            "total_files": 26
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1Bl7gOh1K6PAN7i2dIY9DH5vMgk7Zmq8i",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "160WW1120nRCtl6yuBpqYqOw6i60N72sg",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1Np2sAutJviJmjTrwp-jllVIMh5Z1xQ7i",
+                "children": [
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1qL5k4MeztiqE4BZEarX6qPVj0eKHXeqd",
+                    "children": [
+                      {
+                        "name": "23Cano.pdf",
+                        "type": "file",
+                        "id": "1beWKwVjWNMvDi8bQRV-FMfQB45tYqv_r",
+                        "mimeType": "application/pdf",
+                        "size": "256735"
+                      },
+                      {
+                        "name": "26Rodriguez.pdf",
+                        "type": "file",
+                        "id": "1OYbUPFgSklt28JLE1I7PC-odnvyniuSe",
+                        "mimeType": "application/pdf",
+                        "size": "251682"
+                      },
+                      {
+                        "name": "27Sunkel.pdf",
+                        "type": "file",
+                        "id": "12QT_V4F23ij7wgF0ZUM_F6VcjJOSrsBk",
+                        "mimeType": "application/pdf",
+                        "size": "216632"
+                      },
+                      {
+                        "name": "28Guillen.pdf",
+                        "type": "file",
+                        "id": "1vpU6K4YOP_kfu44vhcuVWaUvm52gVv5C",
+                        "mimeType": "application/pdf",
+                        "size": "277209"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_TEORIA_DESARROLLO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1VbpWhjuuIW9iEktPYV_4PmhgnhISrmXR",
+                        "mimeType": "application/pdf",
+                        "size": "136476"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "11fryAPVxRFjUj2MDYv5ugx1jcMtaGDx-",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_TEORIA_DESARROLLO_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "1L6FXKHXSpsMgyUwUoMhrb48N7mWsn-9p",
+                        "mimeType": "application/pdf",
+                        "size": "80919"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1mJRfNb-Hra_T-G0wxuoIRKty5KNmiZW5",
+                "children": [
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "1Y4h8MkR677KR7e0StgtuZnXCtBSHl-35",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_TEORIA_DESARROLLO_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "1OjTPcZzkPQPlcPe4sDOkvRILjNR-iFNi",
+                        "mimeType": "application/pdf",
+                        "size": "95789"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1FPFAOjDDW067HHd6CID0yDMt14qtDmpn",
+                "children": [
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1vN2wbH_7W6Tm4NFS3HXw48hAwDNqvCS5",
+                    "children": [
+                      {
+                        "name": "Competitividad_y_Complejos_Productivos.pdf",
+                        "type": "file",
+                        "id": "1KfzDyo5aHeiNuWfexNoUSFIseBH52Q9k",
+                        "mimeType": "application/pdf",
+                        "size": "497074"
+                      },
+                      {
+                        "name": "Complejos_Productivos_CEPAL_J_Ramos.pdf",
+                        "type": "file",
+                        "id": "1n9jmsulx6riGa-746EGTtkVWi0GTm-RH",
+                        "mimeType": "application/pdf",
+                        "size": "259606"
+                      },
+                      {
+                        "name": "PRIMERAS_PRACTICAS_TEORIA_DESARROLLO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1iWjtchjOkvQ9HCJMuxcDTaen_SOF8bF5",
+                        "mimeType": "application/pdf",
+                        "size": "181696"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "1POE7cxecpNBSmy9tDLWB0ejk4-Hf2V1A",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_TEORIA_DESARROLLO_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "172_085XdKGDBlm6w3ylUVNT9LQFzVcOi",
+                        "mimeType": "application/pdf",
+                        "size": "123356"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 11
+          }
+        ],
+        "total_files": 41
+      }
+    ],
+    "total_files": 41
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "course_id": "FSE01",
+  "course_name": "Minería_Estadística_de_Datos",
+  "id": "1cAH8_9Acbc9GeLsHuwNVoMB4vI5O0inQ",
+  "scanned_at": "2026-12-26T08:07:23.916Z",
+  "tree": {
+    "name": "Minería_Estadística_de_Datos",
+    "type": "folder",
+    "id": "1cAH8_9Acbc9GeLsHuwNVoMB4vI5O0inQ",
+    "children": [
+      {
+        "name": "Minería_Estadística_de_datos",
+        "type": "folder",
+        "id": "1cYA8ivgVWyGOLt2MorjR1htQmArcSmBY",
+        "children": [
+          {
+            "name": "ARBOLES_DE_DECISION",
+            "type": "folder",
+            "id": "1v5UqYO9eKpmhaYzgViaVRgufp2vTxXhG",
+            "children": [
+              {
+                "name": "BASE_PROPENSION_AL_USO_DE_TC.sav",
+                "type": "file",
+                "id": "15tD94HDVZTUKOKVWSeR7W8Te2yy3L7C7",
+                "mimeType": "application/octet-stream",
+                "size": "23942172"
+              },
+              {
+                "name": "Data_Mining_with_R_-_Learning_with_Case_Studies_-_Second_Edition_(2017).pdf",
+                "type": "file",
+                "id": "1Jf5IsT-xMEGntQURF7FTv4AwrS-6J3O5",
+                "mimeType": "application/pdf",
+                "size": "47337330"
+              },
+              {
+                "name": "ARBOLES-CHURN-2.R",
+                "type": "file",
+                "id": "180H-VBBFOTvpl72mdn8F_ZyhwG3L4lgM",
+                "mimeType": "application/octet-stream",
+                "size": "15934"
+              },
+              {
+                "name": "Churn-arboles.sav",
+                "type": "file",
+                "id": "1gUJfILLyesZj0H2OTAbuFSPLDopLpMfA",
+                "mimeType": "application/octet-stream",
+                "size": "33322"
+              },
+              {
+                "name": "data_test_con_clases_y_probabilidades_predichas.csv.xlsx",
+                "type": "file",
+                "id": "1YI2-6RzxWoQmuLdDGeZHelClCnUK92Cl",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "36476"
+              },
+              {
+                "name": "ARBOLES_DE_DESICION.R",
+                "type": "file",
+                "id": "1UP4j0VNbIv3EF4CjItNp0SQJ4c3O6feM",
+                "mimeType": "application/octet-stream",
+                "size": "49979"
+              },
+              {
+                "name": "ARBOLES-CHURN.R",
+                "type": "file",
+                "id": "1RW5PR6qwaYxr9FTCHCba-ON4scZ4u5uA",
+                "mimeType": "application/octet-stream",
+                "size": "15745"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "PROYECTO_TELEFONICA",
+            "type": "folder",
+            "id": "1V5_UfDbEi2jPCs4A5zdPK5tRbJhKhJZQ",
+            "children": [
+              {
+                "name": "SCRIPT_WINBUGS",
+                "type": "folder",
+                "id": "1v_BEEg-N_UFa4HYnm_ijhu6IAW3OXpHV",
+                "children": [
+                  {
+                    "name": "PROGRAMA_SKEW_LOGIT.docx",
+                    "type": "file",
+                    "id": "12FgrG8G3T0SLhqUnuTfhaO-v_O7PeD0N",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "7055"
+                  },
+                  {
+                    "name": "PROGRAMA_SCOBIT.docx",
+                    "type": "file",
+                    "id": "1ADh7qVDIPcLMgmoFemO_b-h0l66V2uWW",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "6955"
+                  },
+                  {
+                    "name": "PROGRAMA_SKEW_PROBIT_STANDAR.docx",
+                    "type": "file",
+                    "id": "1pVKaW3H6oYTu-PzyH5pOF7wJtBNpekm3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "7145"
+                  },
+                  {
+                    "name": "MODELO_CLOGLOG.docx",
+                    "type": "file",
+                    "id": "1woj4GDWZGMu6uhgu8rrkXxQnkFl8SXc4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "6741"
+                  },
+                  {
+                    "name": "PROGRAMA_CLOGLOG.docx",
+                    "type": "file",
+                    "id": "18Bx2xgZCnxIAm2YStxPP_7vM-5ymDHgh",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "6881"
+                  },
+                  {
+                    "name": "PROGRAMA_SKEW_PROBIT_BBB.docx",
+                    "type": "file",
+                    "id": "1srFvvjo5GVn_8JEa7esxDzCRhcH54n4_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "7054"
+                  },
+                  {
+                    "name": "PROGRAMA_POWER_LOGIT.docx",
+                    "type": "file",
+                    "id": "1QDmVAHCaPK3psslLu88hqD1JwmU6l3_W",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "6944"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "INSUMOS",
+                "type": "folder",
+                "id": "1s3pvu3NftDpY1L7mW4CizP4q4DuOz5OV",
+                "children": [
+                  {
+                    "name": "Proyecto_1269.pdf",
+                    "type": "file",
+                    "id": "1g9BBwStzqzijmzfFKoYTvpE33c85YJVK",
+                    "mimeType": "application/pdf",
+                    "size": "2186026"
+                  },
+                  {
+                    "name": "moreno_m.pdf",
+                    "type": "file",
+                    "id": "1mpl_ZLst7z9hZQYzv5QyX9Wk1vPkyLQA",
+                    "mimeType": "application/pdf",
+                    "size": "3395202"
+                  },
+                  {
+                    "name": "MODELO_DE_PREDICCION_DE_FUGA_DE_CLIENTES_DE_TELEFONIA_MOVIL_POST_PAGO.pdf",
+                    "type": "file",
+                    "id": "1L9V9q1Iy3jdXu5pOKBGwvhg6R8Jql4dm",
+                    "mimeType": "application/pdf",
+                    "size": "1095733"
+                  },
+                  {
+                    "name": "metricas_del_marketing.pdf",
+                    "type": "file",
+                    "id": "1k42674dCE7oLYijA5G3kbY3u40idALOq",
+                    "mimeType": "application/pdf",
+                    "size": "1295027"
+                  },
+                  {
+                    "name": "andrade_fernanda_maria_de_jesus.pdf",
+                    "type": "file",
+                    "id": "1yqCJ40hHE09FnLKDEg6yE62J8bAic66X",
+                    "mimeType": "application/pdf",
+                    "size": "4697089"
+                  },
+                  {
+                    "name": "Seleccion_de_atributos_y_support_vector.pdf",
+                    "type": "file",
+                    "id": "1iR_x2p-LkCFYHglAa6EY-l4tq9Z6m7ji",
+                    "mimeType": "application/pdf",
+                    "size": "472254"
+                  },
+                  {
+                    "name": "caracterizacion-del-proceso-de-fuga-de-clientes-utilizando-informacion-transaccional.pdf",
+                    "type": "file",
+                    "id": "1yR8A5Jy6_WFLLA3TQLBkTddQ2brLJPmP",
+                    "mimeType": "application/pdf",
+                    "size": "145494"
+                  },
+                  {
+                    "name": "182600915-Cell2Cell-Case.pdf",
+                    "type": "file",
+                    "id": "1peUod-2iQZtU4noG906Fztj0UML2XvA-",
+                    "mimeType": "application/pdf",
+                    "size": "852388"
+                  },
+                  {
+                    "name": "187895864-Managing-Churn-and-Maximizing-Profit.pdf",
+                    "type": "file",
+                    "id": "1HL-B-kG12YfsYdMDPZSYCUB3OmP0I5Bv",
+                    "mimeType": "application/pdf",
+                    "size": "718939"
+                  },
+                  {
+                    "name": "163454015-Cell2Cell-The-churn-game.pdf",
+                    "type": "file",
+                    "id": "1ukRSqzYv23OsHxdEPiV_Vfbu_T_oAzdG",
+                    "mimeType": "application/pdf",
+                    "size": "810007"
+                  },
+                  {
+                    "name": "321121912-Cell2cell-Traducido.pdf",
+                    "type": "file",
+                    "id": "1CGtcdpx9pqg9mCSsIfI-F9jNYscMHdut",
+                    "mimeType": "application/pdf",
+                    "size": "136216"
+                  },
+                  {
+                    "name": "194060920-Churn-Management.pdf",
+                    "type": "file",
+                    "id": "1wF9LaDd0ghfK1jHfi7AZTXroM53EBsYa",
+                    "mimeType": "application/pdf",
+                    "size": "304955"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "SALIDAS",
+                "type": "folder",
+                "id": "114jUW769lEtxBaCdEfmh90-Q5VBoEgz7",
+                "children": [
+                  {
+                    "name": "MODELAMIENTO.xlsx",
+                    "type": "file",
+                    "id": "1Y7-FhMWnb4akjkYdYoWKbKXZQWZWLNdt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "6472019"
+                  },
+                  {
+                    "name": "ANALISIS_DE_OUTLIER.spv",
+                    "type": "file",
+                    "id": "12LV4huNudq66YLIDOVKwlUR5uddCuDYd",
+                    "mimeType": "application/x-zip",
+                    "size": "2493108"
+                  },
+                  {
+                    "name": "REGRESION_LOGISTICA.spv",
+                    "type": "file",
+                    "id": "1f_kP1xVtAa9dibxrDHBqa0pBY6Pb4CVq",
+                    "mimeType": "application/x-zip",
+                    "size": "288184"
+                  },
+                  {
+                    "name": "VALIDACION_REGRESION_LOGISTICA_SIMETRICA_FINAL.spv",
+                    "type": "file",
+                    "id": "1883_6cYEQ615Dc8EMlZ_GI0xp56Pnft8",
+                    "mimeType": "application/x-zip",
+                    "size": "117698"
+                  },
+                  {
+                    "name": "GRAFICOS_POWER_LOGIT.docx",
+                    "type": "file",
+                    "id": "1k33L8upi7C0TFY7j7CycHbCIZMNHaD29",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "37114"
+                  },
+                  {
+                    "name": "GRAFICOS_SKEW_PROBIT_BBB.docx",
+                    "type": "file",
+                    "id": "1z1af8g-QSyFNFPCLm7gr29o4rofkfE13",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "37235"
+                  },
+                  {
+                    "name": "MODELAMIENTO_REGRESION_LOGISTICA_SIMETRICA_FINAL.spv",
+                    "type": "file",
+                    "id": "1sfgkcV_VtV588yGauBankgM3C8TbKCXE",
+                    "mimeType": "application/x-zip",
+                    "size": "360691"
+                  },
+                  {
+                    "name": "GRAFICOS_SCOBIT.docx",
+                    "type": "file",
+                    "id": "15ra7NuNKL8IqMzDZ8vht7m1vZ-D9wC0w",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "37234"
+                  },
+                  {
+                    "name": "GRAFICOS_CLOGLOG.docx",
+                    "type": "file",
+                    "id": "1HMSmaz2JXQcagpQBg5QqVq5xwtPMwaiF",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "37081"
+                  },
+                  {
+                    "name": "ANALISIS_DE_ROC_POR_VARIABLES.spv",
+                    "type": "file",
+                    "id": "1w56cZxdvUH0ESMJGwxsOwkvH-kUukOfQ",
+                    "mimeType": "application/x-zip",
+                    "size": "983451"
+                  },
+                  {
+                    "name": "ANALISIS_DE_ASOCIACION_Y_DIFERENCIAS.spv",
+                    "type": "file",
+                    "id": "1cX19drEZn9X8qvjKAMTT05PsXUwtwy6S",
+                    "mimeType": "application/x-zip",
+                    "size": "231132"
+                  },
+                  {
+                    "name": "ANALISIS_1.xlsx",
+                    "type": "file",
+                    "id": "1E0ah-7tQmVHbB51dEMElqBs-RVXsfDOd",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "109503"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "DATOS",
+                "type": "folder",
+                "id": "1FOXH1z8W9050prSRaCE2q6tmTUNN3ag6",
+                "children": [
+                  {
+                    "name": "SPSS",
+                    "type": "folder",
+                    "id": "1ErMxuU6H3g7oN8S1npwmAHg-Y__4SCbf",
+                    "children": [
+                      {
+                        "name": "BASE_DATA_TRAIN.sav",
+                        "type": "file",
+                        "id": "1iSJSyzef7DRHFlKaL4d6Yn1pWhkyLybw",
+                        "mimeType": "application/octet-stream",
+                        "size": "5674941"
+                      },
+                      {
+                        "name": "BASE_DATA_TEST.sav",
+                        "type": "file",
+                        "id": "1qI2wbd-pnDlNw40A3Ao38o-EMCzp3RY5",
+                        "mimeType": "application/octet-stream",
+                        "size": "1899213"
+                      },
+                      {
+                        "name": "BASE_DATA_EXAMEN_FINAL.sav",
+                        "type": "file",
+                        "id": "1tOVhmd9ztgbGyt7SAooOl2mLgS7_wfoE",
+                        "mimeType": "application/octet-stream",
+                        "size": "8039012"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_SIMETRICA_TOTAL.sav",
+                        "type": "file",
+                        "id": "1GcQBauV9S0jdYA7yHIpJL6Tyuw85cmcO",
+                        "mimeType": "application/octet-stream",
+                        "size": "6539418"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_ASIMETRICA_TOTAL.sav",
+                        "type": "file",
+                        "id": "13LAgiervDk0HlyLuPY_k1tWKq8Z-5_Ku",
+                        "mimeType": "application/octet-stream",
+                        "size": "1371795"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_0_TEST.sav",
+                        "type": "file",
+                        "id": "10GE1F5xafCSZtHrL5gbOmaiXyBVI3NV9",
+                        "mimeType": "application/octet-stream",
+                        "size": "2112415"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_0_MODEL.sav",
+                        "type": "file",
+                        "id": "1zyWvTA5emS_jyQmdjr-rzTN9-qexRFh-",
+                        "mimeType": "application/octet-stream",
+                        "size": "6970653"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_SIMETRICA_TEST.sav",
+                        "type": "file",
+                        "id": "1UxvHRfCGD2WZ6bYe7JHekMR51tmyc7Pq",
+                        "mimeType": "application/octet-stream",
+                        "size": "124047"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_SIMETRICA.sav",
+                        "type": "file",
+                        "id": "1pXHgTYA0Wq8Byt1l9VFEUDuoR4tOy7na",
+                        "mimeType": "application/octet-stream",
+                        "size": "379991"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_1_MODEL.sav",
+                        "type": "file",
+                        "id": "1wTIivNOTKqLwM3Xbu6cdTki7DmMKbnze",
+                        "mimeType": "application/octet-stream",
+                        "size": "185100"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_0_MODEL_MUESTRA.sav",
+                        "type": "file",
+                        "id": "1zlGSr5FrAeSZU2grM02SFFgweEnX8dY4",
+                        "mimeType": "application/octet-stream",
+                        "size": "188948"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_1_TEST.sav",
+                        "type": "file",
+                        "id": "1SRIuqcipZqhk4dIe4GHtKxjPPjZesKdJ",
+                        "mimeType": "application/octet-stream",
+                        "size": "63788"
+                      },
+                      {
+                        "name": "BASE_DATA_EF_0_TEST_MUESTRA.sav",
+                        "type": "file",
+                        "id": "1v_Y7-DK-L_RDCE94KUz0D1LHroX_hsft",
+                        "mimeType": "application/octet-stream",
+                        "size": "65156"
+                      }
+                    ],
+                    "total_files": 13
+                  },
+                  {
+                    "name": "DATA_ORIGINAL",
+                    "type": "folder",
+                    "id": "19OFka3QPOvwaKgE_r3QxZpBqI9mPDyvg",
+                    "children": [
+                      {
+                        "name": "Data_train.xlsx",
+                        "type": "file",
+                        "id": "1hIDQnUcvUWzl3b-rmMnaPGGhWnItYf_T",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "2065649"
+                      },
+                      {
+                        "name": "Data_test.xlsx",
+                        "type": "file",
+                        "id": "1FxT9Iy3jXUjV92n0iB526OaxX7zUF59V",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "692407"
+                      },
+                      {
+                        "name": "Description.xlsx",
+                        "type": "file",
+                        "id": "1IXl_z6ln1fL5XYIkQJkgly3RxoMBtP4D",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "20648"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "DATA_ORIGINAL.rar",
+                    "type": "file",
+                    "id": "1jT54d7HPVwM_GB7R-_IEsV2ehTD62QdQ",
+                    "mimeType": "application/rar",
+                    "size": "2235866"
+                  },
+                  {
+                    "name": "BASE_REG_ASIMETRICA_WB.docx",
+                    "type": "file",
+                    "id": "1xMDRcBR6xlnxhYLkWxog5QXm3tUh7TwJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "890679"
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "SINTAXIS",
+                "type": "folder",
+                "id": "1G0D-ISikeGW5AwmPbeiNbCnhOQlQATQm",
+                "children": [
+                  {
+                    "name": "TESIS_FACTORIAL.sps",
+                    "type": "file",
+                    "id": "1FhoyaL4MtWBd4oXbZzTnd_cYYS8ErECU",
+                    "mimeType": "application/octet-stream",
+                    "size": "5234"
+                  },
+                  {
+                    "name": "FACTORIAL_FINAL.sps",
+                    "type": "file",
+                    "id": "1ijb63Nya2plqMkyV9YfKtJEaR3g7oYEl",
+                    "mimeType": "application/octet-stream",
+                    "size": "4152"
+                  },
+                  {
+                    "name": "CORRELACIONE_BISERALES.sps",
+                    "type": "file",
+                    "id": "1nOebbmF6zged9N_cgavFo8kkVoKd-keV",
+                    "mimeType": "application/octet-stream",
+                    "size": "3156"
+                  },
+                  {
+                    "name": "SINTAXIS_EXAMEN_TELEFONICA.sps",
+                    "type": "file",
+                    "id": "110zo15ulPIiSBULyUO6O6WEVq6FYPWjo",
+                    "mimeType": "application/octet-stream",
+                    "size": "19130"
+                  },
+                  {
+                    "name": "SINTAXIS_DE_MUESTREO.sps",
+                    "type": "file",
+                    "id": "1goqZcvmosi3HpfEMd2KM1_I1yEJPiSGI",
+                    "mimeType": "application/octet-stream",
+                    "size": "4094"
+                  },
+                  {
+                    "name": "CORRELACION_BISERAL_PUNTUAL.sps",
+                    "type": "file",
+                    "id": "1s-V8C9CDUn_bQXJYO80lv-uVEyAWogov",
+                    "mimeType": "application/octet-stream",
+                    "size": "2829"
+                  },
+                  {
+                    "name": "CORRELACION_PHI.sps",
+                    "type": "file",
+                    "id": "1gtfZxMYmws1NoTW6jzr0ZMq5cCLYlXOZ",
+                    "mimeType": "application/octet-stream",
+                    "size": "1836"
+                  },
+                  {
+                    "name": "CORRELACION_TETRACORICA.sps",
+                    "type": "file",
+                    "id": "1-6J_-LMU_bp6-8ZQ0vzCUav81XJSZtS5",
+                    "mimeType": "application/octet-stream",
+                    "size": "1975"
+                  },
+                  {
+                    "name": "ANALISIS_DE_ITEMS.sps",
+                    "type": "file",
+                    "id": "1Dzsu5Nj0e91v9A-S05GkttgozZoxwjFP",
+                    "mimeType": "application/octet-stream",
+                    "size": "3658"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "PROYECTO_DE_MINERIA_DE_DATOS_-_DESERCIÓN_DE_CLIENTES.docx",
+                "type": "file",
+                "id": "13EIyXOew9SA2t5X0D_iqLUp_PL66DCR_",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1112463"
+              },
+              {
+                "name": "PROYECTO_DE_MINERIA_DE_DATOS_CELL2CELL.pptx",
+                "type": "file",
+                "id": "1Z0WeVnFpDRDBwcHWcBCj8bk5JyhtFchQ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "2988679"
+              },
+              {
+                "name": "VARIABLES.docx",
+                "type": "file",
+                "id": "1Q0iawUXLJQo9KQpoed61XBaovyNGr9mo",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "7005"
+              }
+            ],
+            "total_files": 61
+          },
+          {
+            "name": "REGRESION_LOGISTICA_-_SIMETRICA",
+            "type": "folder",
+            "id": "1sM6fPDZ8nA6KdBzJD_Bq-eJ9HSQbHbtA",
+            "children": [
+              {
+                "name": "BASE_PROPENSION_AL_USO_DE_TC.sav",
+                "type": "file",
+                "id": "1oRiie9f1BXnYIF50e7PXF_S_zBYpEVoe",
+                "mimeType": "application/octet-stream",
+                "size": "23942167"
+              },
+              {
+                "name": "SCRIPT_REG_LOGISTICA.docx",
+                "type": "file",
+                "id": "1lTz0Fj1YyAcU5TaOfsDKUqr5mibgoEba",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "25800"
+              },
+              {
+                "name": "REGRESION_LOGISTICA.R",
+                "type": "file",
+                "id": "1d1uAopySedNcPbShu95RnxkDZGJdjAnj",
+                "mimeType": "application/octet-stream",
+                "size": "34103"
+              },
+              {
+                "name": ".Rhistory",
+                "type": "file",
+                "id": "15BP_Y0ZWBemSiReFx1SK8jkGH69-BuDA",
+                "mimeType": "application/octet-stream",
+                "size": "2816"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Data_Mining_with_R_-_Learning_with_Case_Studies_-_Second_Edition_(2017).pdf",
+            "type": "file",
+            "id": "1xYV6Uq3EdAFbVCenbO1YA3HU01X0hnoj",
+            "mimeType": "application/pdf",
+            "size": "47337330"
+          },
+          {
+            "name": "MODELO_DE_ENLACES_ASIMETRICOS_05OCT19.docx",
+            "type": "file",
+            "id": "14_3vnehgOujWr9hqqxUyatpA0KAg2KPB",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "22349"
+          },
+          {
+            "name": "C1S1_-_INTRODUCCIÓN_AL_BIG_DATA.pptx",
+            "type": "file",
+            "id": "1f6b0FLSxHUyqv8TtEu-7a7vF9l8QZt1B",
+            "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+            "size": "7500983"
+          },
+          {
+            "name": "BASE_DATA_TEST.sav",
+            "type": "file",
+            "id": "1xSXjIL45P0PjWXG7A4EpfHFOdZOrnVCH",
+            "mimeType": "application/octet-stream",
+            "size": "1899213"
+          },
+          {
+            "name": "BASE_DATA_TRAIN.sav",
+            "type": "file",
+            "id": "1Mh7eDBD_2Tea9K8yT4H8jDjb1v5iFlxE",
+            "mimeType": "application/octet-stream",
+            "size": "5674941"
+          },
+          {
+            "name": "Data_train.csv.xlsx",
+            "type": "file",
+            "id": "1HF71ePSAmcyiE7c17WkErNWUkcLKBcsJ",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": "2065649"
+          },
+          {
+            "name": "Data_test.csv.xlsx",
+            "type": "file",
+            "id": "1lrmGhFaepku6XbeQSdqjtAFg2WEnf6hN",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": "692407"
+          },
+          {
+            "name": "Description.xlsx",
+            "type": "file",
+            "id": "1FU2R5_5c58pffmKJ8c0MzdOf1F8PG4Dw",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": "20648"
+          }
+        ],
+        "total_files": 80
+      }
+    ],
+    "total_files": 80
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "course_id": "FGE02",
+  "course_name": "Teoría_General_de_Sistemas",
+  "id": "1JAH5p-IzJrNDo62IQN0oGjFqEVGnA1Af",
+  "scanned_at": "2026-12-26T08:08:35.743Z",
+  "tree": {
+    "name": "Teoría_General_de_Sistemas",
+    "type": "folder",
+    "id": "1JAH5p-IzJrNDo62IQN0oGjFqEVGnA1Af",
+    "children": [
+      {
+        "name": "Teoría_General_de_Sistemas",
+        "type": "folder",
+        "id": "1I3MDQzyRu6oxRo4TaNoHzlX6CH-qkgjM",
+        "children": [
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "19_YqCDWpjqJxTuzcWXyB0oSu6OM1v1fA",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1jTvtBDeGen12cweL9dqIJAiomTbLzT7y",
+                "children": [
+                  {
+                    "name": "Prof._Ulloa",
+                    "type": "folder",
+                    "id": "1ycnFrnleyvYXb-b8ylhgPgcKIGVKi1aj",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_TEORIA_GENERAL_ULLOA.pdf",
+                        "type": "file",
+                        "id": "15X9IkIy1QfjtAC_hq2rq_QWRzJMtcnyo",
+                        "mimeType": "application/pdf",
+                        "size": "43491"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1DNrqK2_Lmy77oeoc7ubjMAXcKJjQsIuo",
+                "children": [
+                  {
+                    "name": "Prof._Ulloa",
+                    "type": "folder",
+                    "id": "1qzuvkAy8anQGmWCHeQBWcFWgD951Frnz",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_TEORIA_GENERAL_ULLOA.pdf",
+                        "type": "file",
+                        "id": "1V4-tt3s9QDhGUA99NMybzhQ3eosLLK_g",
+                        "mimeType": "application/pdf",
+                        "size": "53991"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "11f3LaUSjCbpSTJlSBqVlOWzwwLKKfsX-",
+            "children": [
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1Pmcj-1rlbvqC1PlcdA73T81F0Wxt3IIg",
+                "children": [
+                  {
+                    "name": "TERCERAS_PRACTICAS_TEORIA_GENERAL_ULLOA.pdf",
+                    "type": "file",
+                    "id": "1kPRERxehKanmsfMrsiTiiqscyl0Sql3x",
+                    "mimeType": "application/pdf",
+                    "size": "26958"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1lXH-r8ZAfZy_22hiirenpYevVdKtZ9AY",
+                "children": [
+                  {
+                    "name": "Prof._Ulloa",
+                    "type": "folder",
+                    "id": "1-l7O4uZEvilxo6XQgoN8s_WKYw5HdItK",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_TEORIA_GENERAL_ULLOA.pdf",
+                        "type": "file",
+                        "id": "1VCx3ODKfGUV7J60v89yxzcQYy0yVjz2c",
+                        "mimeType": "application/pdf",
+                        "size": "48037"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1KHjALaUsks6pbnHVj4ZmiQAJW4WOQJvG",
+                "children": [
+                  {
+                    "name": "Prof._Ulloa",
+                    "type": "folder",
+                    "id": "1IxNcZ9P7JyBozCdFW_621u5cjRIOJJX1",
+                    "children": [
+                      {
+                        "name": "PRIMERA_PRACTICAS_TEORIA_GENERAL_ULLOA.pdf",
+                        "type": "file",
+                        "id": "1eHyhEmDYt-pvQj59S2aOwBaxobflKcPT",
+                        "mimeType": "application/pdf",
+                        "size": "55488"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "14UWkkNcuQCmL4n1TYJ57MiI7r8TU6FuA",
+            "children": [
+              {
+                "name": "aplicación_MSB.docx",
+                "type": "file",
+                "id": "11U98BnT5TwVmkRgln7jF9gPyNOy-RA91",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "12031"
+              },
+              {
+                "name": "Clase_9_-_CATWOE.pptx",
+                "type": "file",
+                "id": "1xxxcDmLTthGkpduxPOaB1OZH6QiQ5N-N",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "49419"
+              },
+              {
+                "name": "Clase_8_-_Visión_enriquecida.ppt",
+                "type": "file",
+                "id": "1tPU0sa7c4ACPx0tU6yTMI1-rk_aTcfs8",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "337408"
+              },
+              {
+                "name": "Clase_7_-_Etapas_de_la_MSB.pptx",
+                "type": "file",
+                "id": "1w67041J-IK5zlOV0rIvR4xAD0qIDCQvy",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "665808"
+              },
+              {
+                "name": "Clase_6_-_Conceptos_básico_MSB.pptx",
+                "type": "file",
+                "id": "1A2P3q8zGBl8ZVhaHBRl0stKlnwO390FJ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1674904"
+              },
+              {
+                "name": "Clase_5_-_Orígenes_de_la_MSB.pptx",
+                "type": "file",
+                "id": "1TvbBa8R_ydqk2mP4FdwfMAJyvXucOlBZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "44560"
+              },
+              {
+                "name": "Clase_4_-_Problemología_y_Tipología.pptx",
+                "type": "file",
+                "id": "1axjBNk13sW8poV_5OEOiBBWcIhB45pPj",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "2757660"
+              },
+              {
+                "name": "Clase_3_-_Sinergia.pptx",
+                "type": "file",
+                "id": "1WNMsOEFvLytjL0uc8mMCwHHPoKxhKktV",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "139944"
+              },
+              {
+                "name": "Clase_2_-_Propiedades_de_los_Sistemas.pptx",
+                "type": "file",
+                "id": "1CkE-6o2LIetS9s0Boy8gCyQtwQTUXIut",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "593621"
+              },
+              {
+                "name": "Clase_1_-_Enfoque_clasico_VS_sistémico.pptx",
+                "type": "file",
+                "id": "1lpezFg6WNVQhZv3y8kqMxP-0NhfbITUD",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "559766"
+              }
+            ],
+            "total_files": 10
+          }
+        ],
+        "total_files": 15
+      }
+    ],
+    "total_files": 15
+  }
+}

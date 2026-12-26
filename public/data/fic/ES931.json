@@ -1,0 +1,44 @@
+{
+  "course_id": "ES931",
+  "course_name": "Albañilería,_Adobe_y_Madera",
+  "id": "1MCCGtnCtzOdIU-qjpk1fX6OvmuYTrga8",
+  "scanned_at": "2026-12-26T08:03:11.402Z",
+  "tree": {
+    "name": "Albañilería,_Adobe_y_Madera",
+    "type": "folder",
+    "id": "1MCCGtnCtzOdIU-qjpk1fX6OvmuYTrga8",
+    "children": [
+      {
+        "name": "ES931",
+        "type": "folder",
+        "id": "19H7wXw77sOUjMrMPUlCZk3WOs4lwkwcI",
+        "children": [
+          {
+            "name": "H",
+            "type": "folder",
+            "id": "1h8UPR1QGEpgW3WnxX0wWhPqIdMNpQlCX",
+            "children": [
+              {
+                "name": "EP_2022-1.pdf",
+                "type": "file",
+                "id": "1hZmff8AENnzUFJ-tKm3IQbe2jOunzBX2",
+                "mimeType": "application/pdf",
+                "size": "267652"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "I_-_Dr._Huaco",
+            "type": "folder",
+            "id": "1P2SALtMzZqK3eSfnONH6S6aqvwHACN5Q",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
+  }
+}

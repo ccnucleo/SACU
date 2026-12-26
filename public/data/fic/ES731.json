@@ -1,0 +1,484 @@
+{
+  "course_id": "ES731",
+  "course_name": "Concreto_Armado_I",
+  "id": "1AvcsNRUXsrX5NxdYZgCbRxe9nGbXwqLo",
+  "scanned_at": "2026-12-26T08:03:21.987Z",
+  "tree": {
+    "name": "Concreto_Armado_I",
+    "type": "folder",
+    "id": "1AvcsNRUXsrX5NxdYZgCbRxe9nGbXwqLo",
+    "children": [
+      {
+        "name": "ES_731",
+        "type": "folder",
+        "id": "1R4f9RxOdWmiu7xcINjnMWdmpzJ9VkNaJ",
+        "children": [
+          {
+            "name": "MASÍAS",
+            "type": "folder",
+            "id": "11tausnCfjGWj3WkfUHI4Xfng370BJqgZ",
+            "children": [
+              {
+                "name": "practica_02_(2)_(1).pdf",
+                "type": "file",
+                "id": "1wLgG-jVLx_M2oCMn-atSFHNtuXUl5FHn",
+                "mimeType": "application/pdf",
+                "size": "111688"
+              },
+              {
+                "name": "practica_03_(1).pdf",
+                "type": "file",
+                "id": "1S1zlmwCatjjAlNCidxzEpnPVVEljzczB",
+                "mimeType": "application/pdf",
+                "size": "107962"
+              },
+              {
+                "name": "practica_04_(1).pdf",
+                "type": "file",
+                "id": "1CPdR0G5R7XJ2bNtax5y9QHJ_9uO_SclY",
+                "mimeType": "application/pdf",
+                "size": "118956"
+              },
+              {
+                "name": "practica_05_(2).pdf",
+                "type": "file",
+                "id": "1HNn9rIH6K-JAqh0HC1HYsdJQb2TAnPHU",
+                "mimeType": "application/pdf",
+                "size": "109010"
+              },
+              {
+                "name": "examen_sustitutorio_(2).pdf",
+                "type": "file",
+                "id": "1e0GfjjrbIWTMZ8oaXWrxwjHLjU2FqpKe",
+                "mimeType": "application/pdf",
+                "size": "102730"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "VARGAS",
+            "type": "folder",
+            "id": "1MY4hr0Qtgoa1zgY2Q5tbkcYccBTlrHD-",
+            "children": [
+              {
+                "name": "Practicas_Corregidas",
+                "type": "folder",
+                "id": "1_4F4Coacf6Mq6WrEOAKGiFO1bnM3FPlL",
+                "children": [
+                  {
+                    "name": "PC5_CORREGIDO.pdf",
+                    "type": "file",
+                    "id": "16DnQep9HuhWYLGpPGspS_koZTQFplvyB",
+                    "mimeType": "application/pdf",
+                    "size": "1842122"
+                  },
+                  {
+                    "name": "PC6_CORREGIDO.pdf",
+                    "type": "file",
+                    "id": "1tQS69LfKMydF0YxLeFmEebEe8kNPRjAC",
+                    "mimeType": "application/pdf",
+                    "size": "2125867"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "3ra_Practica_CONCRETO_27-04-22.pdf",
+                "type": "file",
+                "id": "1rJWBgLucANwJFyp_GhpEG8vkoZg-aBj0",
+                "mimeType": "application/pdf",
+                "size": "622857"
+              },
+              {
+                "name": "EXAMEN_FINAL_CONCRETO_27-07-22.pdf",
+                "type": "file",
+                "id": "1nCX8qbW01JPVRMpj_AQQHXru7xH76jys",
+                "mimeType": "application/pdf",
+                "size": "159523"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_CONCRETO_01-06-22.pdf",
+                "type": "file",
+                "id": "1K5rfIE0str3cBq-jkVFg5KkjQpVPZxTI",
+                "mimeType": "application/pdf",
+                "size": "247627"
+              },
+              {
+                "name": "10ma_Practica_CONCRETO_13-07-22.pdf",
+                "type": "file",
+                "id": "1i17ZgJQpSrPV3-CcjOMqfl98VDw--03z",
+                "mimeType": "application/pdf",
+                "size": "761995"
+              },
+              {
+                "name": "9na_Practica_CONCRETO_06-07-22.pdf",
+                "type": "file",
+                "id": "18E5Ykqd7w9pv2vF1KWBzKiFhKX-Lo91p",
+                "mimeType": "application/pdf",
+                "size": "622296"
+              },
+              {
+                "name": "8va_Practica_CONCRETO_22-06-22.pdf",
+                "type": "file",
+                "id": "1HrorK2EUKjcIHO_MegXz_Fn8bemFtb5l",
+                "mimeType": "application/pdf",
+                "size": "576478"
+              },
+              {
+                "name": "6ta_Practica_CONCRETO_08-06-22.pdf",
+                "type": "file",
+                "id": "1tvgategKgl4aEKAqjU7Oa0wPVomiQ0xV",
+                "mimeType": "application/pdf",
+                "size": "767450"
+              },
+              {
+                "name": "4ta_Practica_CONCRETO_11-05-22.pdf",
+                "type": "file",
+                "id": "1__KGoPejkMHqE1MGI0K8PQEkfp-bYyfE",
+                "mimeType": "application/pdf",
+                "size": "589405"
+              },
+              {
+                "name": "5ta_Practica_CONCRETO_18-05-22.pdf",
+                "type": "file",
+                "id": "1P6xIKxoizJ1F7BhaZHdNudTN1EaTSnK6",
+                "mimeType": "application/pdf",
+                "size": "687794"
+              },
+              {
+                "name": "1ra_Practica_CONCRETO_13-04-22.pdf",
+                "type": "file",
+                "id": "1jTrSz2B-cUk5PRfVjvGpH5Vc8xXBefth",
+                "mimeType": "application/pdf",
+                "size": "740467"
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "FERREYRA",
+            "type": "folder",
+            "id": "1dHVcoJGSRCW5ryQvnd0937y2jFcR2rKz",
+            "children": [
+              {
+                "name": "PC3.pdf",
+                "type": "file",
+                "id": "1GZWOeYt4T8Dgyha7UOZii2Fx999aAP2l",
+                "mimeType": "application/pdf",
+                "size": "229816"
+              },
+              {
+                "name": "SUSTI.pdf",
+                "type": "file",
+                "id": "19qPE1dT5OafI9Om2ybyVH8r2T1NEkCaW",
+                "mimeType": "application/pdf",
+                "size": "227629"
+              },
+              {
+                "name": "FINAL.pdf",
+                "type": "file",
+                "id": "1TGj48TcHewfpQXDGFnJ3lQHzLjYoLyeX",
+                "mimeType": "application/pdf",
+                "size": "247074"
+              },
+              {
+                "name": "PARCIAL.pdf",
+                "type": "file",
+                "id": "1cg09lR4xVVqOboTtyHz8cEndYVFeDKHt",
+                "mimeType": "application/pdf",
+                "size": "1225302"
+              },
+              {
+                "name": "PC1.pdf",
+                "type": "file",
+                "id": "1ZTgx_77VVYMSWD2YNyUHIPQz7onrzn7x",
+                "mimeType": "application/pdf",
+                "size": "213833"
+              },
+              {
+                "name": "PC2.pdf",
+                "type": "file",
+                "id": "1IdmxH1OyfS_sUJ9FznQKrXUFpPBTA9oo",
+                "mimeType": "application/pdf",
+                "size": "250772"
+              },
+              {
+                "name": "PC4.pdf",
+                "type": "file",
+                "id": "1uaM_PlcrvHIMkWBh29Wm83fuktM0L7I7",
+                "mimeType": "application/pdf",
+                "size": "210174"
+              },
+              {
+                "name": "PC6.pdf",
+                "type": "file",
+                "id": "1cni8dnrUrIczAzjP5hpZ5cURMqqkS-Qe",
+                "mimeType": "application/pdf",
+                "size": "254885"
+              },
+              {
+                "name": "PC5.pdf",
+                "type": "file",
+                "id": "1h4rFiC5bVZe2yHofgoiDypLNTMVc88Kl",
+                "mimeType": "application/pdf",
+                "size": "775699"
+              },
+              {
+                "name": "PC8.pdf",
+                "type": "file",
+                "id": "1eiadjivftpxllLasupUb43KqxSNqaAI4",
+                "mimeType": "application/pdf",
+                "size": "187732"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "FERNANDEZ",
+            "type": "folder",
+            "id": "1261jn-q5p1lH64tjZR-6RGDqr_WEf0ql",
+            "children": [
+              {
+                "name": "clases_FERNANDEZ",
+                "type": "folder",
+                "id": "1zQatE2Qdsf_y98g5aVimEqZiCK6L0n_K",
+                "children": [
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_8..pdf",
+                    "type": "file",
+                    "id": "1kMU9qfJTREcHWRttKtzcU5sW0NOkmlNm",
+                    "mimeType": "application/pdf",
+                    "size": "1261254"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_9..pdf",
+                    "type": "file",
+                    "id": "1bx5QRCs2UM8_XVUaMIqPBAE4ffGT2vUx",
+                    "mimeType": "application/pdf",
+                    "size": "767247"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_11..pdf",
+                    "type": "file",
+                    "id": "1EqALvlSPa7oNAgQpssm4G9nSjStDhWfq",
+                    "mimeType": "application/pdf",
+                    "size": "1562315"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_12..pdf",
+                    "type": "file",
+                    "id": "1umkHV68qaMbHjXqmNwzSTFvINiz5Buhr",
+                    "mimeType": "application/pdf",
+                    "size": "426554"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_10..pdf",
+                    "type": "file",
+                    "id": "1L4Nfh8xf06AeLNDUE2MmMJhalDKE6cNH",
+                    "mimeType": "application/pdf",
+                    "size": "1396168"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_7..pdf",
+                    "type": "file",
+                    "id": "11K0AqFRQ413s360hInxzUqw9aCYE0v3g",
+                    "mimeType": "application/pdf",
+                    "size": "680868"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_6..pdf",
+                    "type": "file",
+                    "id": "1ToPDCRzig87Id4EafjaHRmC77zlE-mEM",
+                    "mimeType": "application/pdf",
+                    "size": "1234883"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_5..pdf",
+                    "type": "file",
+                    "id": "1H0eF86CD80ib70N6d7t4MboV0V6UJELo",
+                    "mimeType": "application/pdf",
+                    "size": "868649"
+                  },
+                  {
+                    "name": "04_ES-731K_CA1_FIC-UNI_-_Unidad_4..pdf",
+                    "type": "file",
+                    "id": "1STZKdtR_coYi1uCwHz6RsmDb6dazpeyo",
+                    "mimeType": "application/pdf",
+                    "size": "833488"
+                  },
+                  {
+                    "name": "03_ES-731K_CA1_FIC-UNI_-_Unidad_3..pdf",
+                    "type": "file",
+                    "id": "14NniSV8acaDmwq0kfMhIwRnSIcmxsN97",
+                    "mimeType": "application/pdf",
+                    "size": "1153585"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_2..pdf",
+                    "type": "file",
+                    "id": "1WpObHUwP6KAJy2l7xWtyjmFXP7q2VJ8O",
+                    "mimeType": "application/pdf",
+                    "size": "1161713"
+                  },
+                  {
+                    "name": "ES-731K_CA1_FIC-UNI_-_Unidad_1..pdf",
+                    "type": "file",
+                    "id": "1Vg4hoA0jDGRtbMN-8p29j0xQAlXZgxhA",
+                    "mimeType": "application/pdf",
+                    "size": "1559170"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "PRACTICAS",
+                "type": "folder",
+                "id": "1y7-W_5Ue_h-3vD9rEvz9Hb_yI81GnkW9",
+                "children": [
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC7_v4.pdf",
+                    "type": "file",
+                    "id": "11VopNDThMpigcMinnNNpgQZhPf9S9_4E",
+                    "mimeType": "application/pdf",
+                    "size": "291860"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC6..pdf",
+                    "type": "file",
+                    "id": "1JXfHXavZEtbPfXhIP0VNnbVkf_jOJbKS",
+                    "mimeType": "application/pdf",
+                    "size": "262255"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC5.pdf",
+                    "type": "file",
+                    "id": "1pXfbrJvOdU8ZX22liOhoXRlRuHknVGHm",
+                    "mimeType": "application/pdf",
+                    "size": "157228"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC4..pdf",
+                    "type": "file",
+                    "id": "1OWFeVB6ISt-BkF-K_ZokxVOcXnkVpeAC",
+                    "mimeType": "application/pdf",
+                    "size": "256777"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC3.pdf",
+                    "type": "file",
+                    "id": "16Tyoen__7Q1WBIL-NjZVJjSvTuapJGct",
+                    "mimeType": "application/pdf",
+                    "size": "255023"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_PC2..pdf",
+                    "type": "file",
+                    "id": "1jp-6gylbhZwZXJGccrv0NeBd0R0-FPMd",
+                    "mimeType": "application/pdf",
+                    "size": "169820"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2022-01)_-_Prueba_Entrada.pdf",
+                    "type": "file",
+                    "id": "1-Xn2LckUp7rTnhEyZsMcq_2D_1FSsDwY",
+                    "mimeType": "application/pdf",
+                    "size": "440326"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC8.pdf",
+                    "type": "file",
+                    "id": "1iwNNjwYM65oSOBo3hhNusP975pXOAmN8",
+                    "mimeType": "application/pdf",
+                    "size": "560291"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC7.pdf",
+                    "type": "file",
+                    "id": "1NThJtyRx-Uz3pvxzecj-vpyAn3KFWfb8",
+                    "mimeType": "application/pdf",
+                    "size": "132960"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC6.pdf",
+                    "type": "file",
+                    "id": "1TC3RURE_qWK6pjWnf3sbbI5GQHbCbGFF",
+                    "mimeType": "application/pdf",
+                    "size": "100489"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC5.pdf",
+                    "type": "file",
+                    "id": "1nClRuxM5T60Kw8ITGJN-e5sy8L3qMkzw",
+                    "mimeType": "application/pdf",
+                    "size": "136017"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC4.pdf",
+                    "type": "file",
+                    "id": "12gI-ZhoWb90OtDtHG7aWnftIAYmkY-tq",
+                    "mimeType": "application/pdf",
+                    "size": "115515"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC3.pdf",
+                    "type": "file",
+                    "id": "1WpR7Hm34PT9QEMM_jif-bx4TAYcqcgEJ",
+                    "mimeType": "application/pdf",
+                    "size": "168202"
+                  },
+                  {
+                    "name": "ES731K_-_CA1_(2020-01)_-_PC2.pdf",
+                    "type": "file",
+                    "id": "1JkWqswtyEYj2vdMCqKaPWmNoPl7xhYGd",
+                    "mimeType": "application/pdf",
+                    "size": "68930"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "ES731K_-_CA1_(2022-01)_-_Ex_Final_Sol..pdf",
+                "type": "file",
+                "id": "1Wos3YHIMG36tBi0tl0Nwo7om6CKIsBlf",
+                "mimeType": "application/pdf",
+                "size": "91857"
+              },
+              {
+                "name": "ES731K_-_CA1_(2022-01)_-_Ex_Final.pdf",
+                "type": "file",
+                "id": "1bfJxx91O0JuG9h1Zotp2jyFFbN30Jl-L",
+                "mimeType": "application/pdf",
+                "size": "196826"
+              },
+              {
+                "name": "ES731K_-_CA1_(2020-01)_-_Ex_Final.pdf",
+                "type": "file",
+                "id": "152LYzUW_sAbLBlMmD_qzll9DBKRcnSh8",
+                "mimeType": "application/pdf",
+                "size": "149087"
+              },
+              {
+                "name": "ES731K_-_CA1_(2020-01)_-_Ex_Parcial.pdf",
+                "type": "file",
+                "id": "1Et1Rluf2SyhS_MlGY9PwGsB4KMMaezck",
+                "mimeType": "application/pdf",
+                "size": "128070"
+              }
+            ],
+            "total_files": 30
+          },
+          {
+            "name": "GALLARDO",
+            "type": "folder",
+            "id": "1r1ypVYzSaQi2IYX6t5n0LIvadawHk80C",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 57
+      }
+    ],
+    "total_files": 57
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "course_id": "FSE52",
+  "course_name": "Estadística_No_Paramétrica",
+  "id": "1Zgs-Pxf54N3TMFmYbNN7iVdF4uh2AC13",
+  "scanned_at": "2026-12-26T08:07:52.245Z",
+  "tree": {
+    "name": "Estadística_No_Paramétrica",
+    "type": "folder",
+    "id": "1Zgs-Pxf54N3TMFmYbNN7iVdF4uh2AC13",
+    "children": [
+      {
+        "name": "ESTADISTICA_NO_PARAMETRICA",
+        "type": "folder",
+        "id": "151d-IC5TAl2V3UNaeVov4xwV74xb9zKC",
+        "children": [
+          {
+            "name": "SUSTI",
+            "type": "folder",
+            "id": "1k6Vyh49Rz5q7Dk4e79hSkCGgiQ3PGErL",
+            "children": [
+              {
+                "name": "Examen_Sustitutorio_2022-I.pdf",
+                "type": "file",
+                "id": "1FUlVNkTgwxvjRPeQ6Wm_tTuRAX-nS1g3",
+                "mimeType": "application/pdf",
+                "size": "195950"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "TABLAS",
+            "type": "folder",
+            "id": "1mBR8JnQYR0jzItqvvK8vgLUgyVvLnUYO",
+            "children": [
+              {
+                "name": "Tabla_Correl-Spearman.pdf",
+                "type": "file",
+                "id": "1cxq_ao0XRZvNLNDEuzvzsIbEdvqjyq2t",
+                "mimeType": "application/pdf",
+                "size": "74635"
+              },
+              {
+                "name": "Tabla_Friedman.pdf",
+                "type": "file",
+                "id": "1dtD1cobWPwDOV0Uv_vVpKrYvTdvTNBGJ",
+                "mimeType": "application/pdf",
+                "size": "32952"
+              },
+              {
+                "name": "Tabla_Kruskal-Wallis.pdf",
+                "type": "file",
+                "id": "1He6xNCa44ISCqaFo5HYejk7Qgn-BKeqo",
+                "mimeType": "application/pdf",
+                "size": "75164"
+              },
+              {
+                "name": "Tabla_Kolmogrov-Smirnov_2muestras.pdf",
+                "type": "file",
+                "id": "1WOApcDj-8BPT9b9CzBH5lMyNAvrvhZc5",
+                "mimeType": "application/pdf",
+                "size": "52740"
+              },
+              {
+                "name": "Tabla_Mann-Whitney.pdf",
+                "type": "file",
+                "id": "1Suc65PWjHrlgQjoBCGQQvVQxunXWufCY",
+                "mimeType": "application/pdf",
+                "size": "2730405"
+              },
+              {
+                "name": "Tabla_Rachas..pdf",
+                "type": "file",
+                "id": "1-OYAB69C3B6pKSuecR2YeYnzbCeZZTB0",
+                "mimeType": "application/pdf",
+                "size": "58378"
+              },
+              {
+                "name": "Tabla_Kolmogorov-Smirnov_1_muestra.pdf",
+                "type": "file",
+                "id": "1JQB3p3JUiPzYt4EVwzMuOwCP0eorOX-B",
+                "mimeType": "application/pdf",
+                "size": "402042"
+              },
+              {
+                "name": "Tabla_Wilcoxon.pdf",
+                "type": "file",
+                "id": "1LIhcNe1Hw1LCeiIpbSCipYhq3RQF-lPn",
+                "mimeType": "application/pdf",
+                "size": "816349"
+              },
+              {
+                "name": "Tabla_Rachas.pdf",
+                "type": "file",
+                "id": "1liZJlwTln0Eu12quPZuxcqP7-iaGGg5R",
+                "mimeType": "application/pdf",
+                "size": "58378"
+              },
+              {
+                "name": "TABLA_3_-_DISTRIBUCIÓN_CHICUADRADO.pdf",
+                "type": "file",
+                "id": "13M6s7lSU0hCC1Rlaywei0IAGbGPv_-y3",
+                "mimeType": "application/pdf",
+                "size": "610123"
+              },
+              {
+                "name": "TABLA_2_-_DISTRIBUCIÓN_T-STUDENTS.pdf",
+                "type": "file",
+                "id": "1WkFg2fIY4x-OdNHwFckGo3v2NDFZkXon",
+                "mimeType": "application/pdf",
+                "size": "620492"
+              },
+              {
+                "name": "TABLA_1_-_DISTRIBUCIÓN_NORMAL_ESTÁNDAR.pdf",
+                "type": "file",
+                "id": "1F8OOO-RUeuTjikr_-xFI39x8XMfUIxaJ",
+                "mimeType": "application/pdf",
+                "size": "498152"
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "MATERIAL_DE_CLASE",
+            "type": "folder",
+            "id": "1kcEKt2C59d8LDbOdeNx4JwpHsBmImhL_",
+            "children": [
+              {
+                "name": "Sesion-9-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1Df7JzjISwW04Taen0Qc9ucc8ZUX_LgHA",
+                "mimeType": "application/pdf",
+                "size": "326769"
+              },
+              {
+                "name": "Sesion-8-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1FtDFUHG8Zp-4WN7lgFmLXrgwfvv_4pkl",
+                "mimeType": "application/pdf",
+                "size": "178083"
+              },
+              {
+                "name": "Sesion-7-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1ZfBiAvYLl75u-A-6fAa9ADWRMSXTZ4oK",
+                "mimeType": "application/pdf",
+                "size": "256574"
+              },
+              {
+                "name": "Sesion-6-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1mDSvqUU-vHzYLgKPQ5Gfr8xPCBdbFZy6",
+                "mimeType": "application/pdf",
+                "size": "383379"
+              },
+              {
+                "name": "Sesion-5-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1LbAPe7zH-NJjxlXX3acfnhhvNIOXhivK",
+                "mimeType": "application/pdf",
+                "size": "360193"
+              },
+              {
+                "name": "TABLAWilcoxon.pdf",
+                "type": "file",
+                "id": "1BuODVXhksIHOstuZf5GjaE9ypSTtSqlm",
+                "mimeType": "application/pdf",
+                "size": "818274"
+              },
+              {
+                "name": "Sesion-4-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1DPRBkmXWVlbZ6tx-DvENNRO_uMmKVqwd",
+                "mimeType": "application/pdf",
+                "size": "687683"
+              },
+              {
+                "name": "TESTRACHAS.pdf",
+                "type": "file",
+                "id": "1_Ro8UOjrdFAtrah8yaQwVh5O7obBi2Ji",
+                "mimeType": "application/pdf",
+                "size": "65146"
+              },
+              {
+                "name": "tabladekolmogrov.pdf",
+                "type": "file",
+                "id": "1WcFYGRteNNPxNpIRWGPX5Fwjoh8Bi8um",
+                "mimeType": "application/pdf",
+                "size": "401964"
+              },
+              {
+                "name": "Sesion-3-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1R6PhIapTk3SilF1Xj7yOtwldaD03yo8o",
+                "mimeType": "application/pdf",
+                "size": "735931"
+              },
+              {
+                "name": "Sesion-2-Estad-No-para.pdf",
+                "type": "file",
+                "id": "108zTnW9f0teXU18dXqNj-CfRWPUY5txq",
+                "mimeType": "application/pdf",
+                "size": "225672"
+              },
+              {
+                "name": "Sesion-1-Estad-No-para.pdf",
+                "type": "file",
+                "id": "1_cO8r-cNpjIlZuQ3asvpFcvZZAG4tMNt",
+                "mimeType": "application/pdf",
+                "size": "264126"
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1L3iP81vRjS4UPmOqBg2rjiblU7usPM6D",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1KXC7oLAfx_x7lKmsaw1xt4oLFP2GVJ4a",
+                "children": [
+                  {
+                    "name": "4ta._Practica_Calificada_2022-I.pdf",
+                    "type": "file",
+                    "id": "1kIIe_64hz1WrzogiMa_MhnE5ay77LLrc",
+                    "mimeType": "application/pdf",
+                    "size": "76471"
+                  },
+                  {
+                    "name": "2da._Practica_Calificada_2022-I.pdf",
+                    "type": "file",
+                    "id": "17uEbLftOQOjtYu1AsDwWBk9RLv9D_IT1",
+                    "mimeType": "application/pdf",
+                    "size": "191767"
+                  },
+                  {
+                    "name": "3ra._Practica_Calificada_2022-I.pdf",
+                    "type": "file",
+                    "id": "13HTD49BHfRCYo11wdLsePPO8_j1N0V6p",
+                    "mimeType": "application/pdf",
+                    "size": "231077"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC3.jpg",
+                "type": "file",
+                "id": "1RuZQyn_GOHyz-K80T1JhsnorPExDy4Ay",
+                "mimeType": "image/jpeg",
+                "size": "1212100"
+              },
+              {
+                "name": "PC3.jpg",
+                "type": "file",
+                "id": "1ffSWraea1A2fQHEdfb91GIGsuVpaSk12",
+                "mimeType": "image/jpeg",
+                "size": "2768062"
+              },
+              {
+                "name": "PC4.jpg",
+                "type": "file",
+                "id": "1dIRV7mvlR5f4ppUrR7IFssNad-BB4Mit",
+                "mimeType": "image/jpeg",
+                "size": "1297698"
+              },
+              {
+                "name": "PC3.jpg",
+                "type": "file",
+                "id": "1fwjlNgULS-nQAXnwWh11-nL6nWvovRoh",
+                "mimeType": "image/jpeg",
+                "size": "1452814"
+              },
+              {
+                "name": "PC3.jpg",
+                "type": "file",
+                "id": "101rgWjsiPxheZZPjJPR1tm2KgS1dGCkX",
+                "mimeType": "image/jpeg",
+                "size": "2746570"
+              },
+              {
+                "name": "PC3_2021-1.doc",
+                "type": "file",
+                "id": "1RFMMi80kItf-sNRozb7tTinrdRtiJLIr",
+                "mimeType": "application/msword",
+                "size": "72192"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "1q80zr-a8CD2yLLKu-ZJ2d1q_xtq8-dwY",
+                "mimeType": "image/jpeg",
+                "size": "2761156"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "16N0nLrew-myMVMdS4cNVUwKuv6WKo9VO",
+                "mimeType": "image/jpeg",
+                "size": "2683356"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "110wuwGyjllj4gTMZHaXmf1cFJxoRGktT",
+                "mimeType": "image/jpeg",
+                "size": "1410851"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "1SxReN5dn0GjLraqZfIA0zEawnTRzKLzm",
+                "mimeType": "image/jpeg",
+                "size": "1304525"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "1Ue1y9jpWVrumm_Vnla5H1OI9xkxe0-8d",
+                "mimeType": "image/jpeg",
+                "size": "2937194"
+              },
+              {
+                "name": "PC3.jpg",
+                "type": "file",
+                "id": "1ILGTqgCY082LVBCj7xakAGbjLZ-_rfNk",
+                "mimeType": "image/jpeg",
+                "size": "1397205"
+              },
+              {
+                "name": "PC2_2021-1.doc",
+                "type": "file",
+                "id": "18kJnCVdFbbtjk-m0cywabyUdYKyJLsW8",
+                "mimeType": "application/msword",
+                "size": "70144"
+              },
+              {
+                "name": "PC2.jpg",
+                "type": "file",
+                "id": "19SoOstkkmQTayezKjdpiLC_EKPTEEVAV",
+                "mimeType": "image/jpeg",
+                "size": "1164824"
+              },
+              {
+                "name": "PC4.jpg",
+                "type": "file",
+                "id": "1xppAmuvxz64eMzJlk-f6hJ8j8CYIe96m",
+                "mimeType": "image/jpeg",
+                "size": "1311216"
+              },
+              {
+                "name": "PC4_2021-1.doc",
+                "type": "file",
+                "id": "1tFryb1BUFlO1hg28yKKJWYuvgndNCj4i",
+                "mimeType": "application/msword",
+                "size": "83968"
+              },
+              {
+                "name": "PC4_2020-2",
+                "type": "file",
+                "id": "10dsTeFiPV1H1N2FqC9Ac1_JecoRSVONj",
+                "mimeType": "application/msword",
+                "size": "86528"
+              },
+              {
+                "name": "PC2_2020-2",
+                "type": "file",
+                "id": "1kocJE5ab96DZaGNUqAGDNJyGPW64V4hv",
+                "mimeType": "application/msword",
+                "size": "72704"
+              },
+              {
+                "name": "PC3_2020-2",
+                "type": "file",
+                "id": "1uauT1YdEXVv_eEWWu9RZIiFfE1V0O-E_",
+                "mimeType": "application/msword",
+                "size": "79872"
+              }
+            ],
+            "total_files": 22
+          },
+          {
+            "name": "PRACTICAS_DIRIGIDAS",
+            "type": "folder",
+            "id": "1xG8o9aQMdEZlkTnUbM7v0113DVxwXzAd",
+            "children": [
+              {
+                "name": "4ta-PRACTICA_dirigida-2021-I_.pdf",
+                "type": "file",
+                "id": "10NXy54a3ngOnMLVg5khhRQ4cfinhRSA9",
+                "mimeType": "application/pdf",
+                "size": "735855"
+              },
+              {
+                "name": "2DA-PRACTICA-dirigida-2019-I-.pdf",
+                "type": "file",
+                "id": "14-H7f0pG25khzyCsUSg72DzPK8vd_A49",
+                "mimeType": "application/pdf",
+                "size": "244403"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "16C9oXIJezpLtMNXMFpTO-nPm2V4RsLh6",
+            "children": [
+              {
+                "name": "Examen_Final_2022-I.doc.pdf",
+                "type": "file",
+                "id": "1k71dLxyZO9Y1z2dhyOknxNVfmFs_41K-",
+                "mimeType": "application/pdf",
+                "size": "87688"
+              },
+              {
+                "name": "Examen_Final_Virtual-_2021-I.doc",
+                "type": "file",
+                "id": "162uTJyuOTnaq1-euxqZidDkYoETPqTpW",
+                "mimeType": "application/msword",
+                "size": "67072"
+              },
+              {
+                "name": "Examen_Final_2020-II",
+                "type": "file",
+                "id": "1ZInpZmP9FUsUkhJYSk-HeZKbNKjbRlIf",
+                "mimeType": "application/msword",
+                "size": "72704"
+              },
+              {
+                "name": "Final(2).pdf",
+                "type": "file",
+                "id": "1GzWiCt7nmRMTFwHT6PQE1OukvZjY0oy3",
+                "mimeType": "application/pdf",
+                "size": "1680235"
+              },
+              {
+                "name": "Final(1).pdf",
+                "type": "file",
+                "id": "1SfzdDVTjSA0dWtMfZeSym0keAL87BGLE",
+                "mimeType": "application/pdf",
+                "size": "1652760"
+              },
+              {
+                "name": "Final(5).jpg",
+                "type": "file",
+                "id": "1Cl8-mgz6jkt7Y2EqMS60KokYCPGjY6wS",
+                "mimeType": "image/jpeg",
+                "size": "1274003"
+              },
+              {
+                "name": "Final(4).jpg",
+                "type": "file",
+                "id": "1uAbZVQnwonPu9fndyXWjanRQgt3c9OuX",
+                "mimeType": "image/jpeg",
+                "size": "1298003"
+              },
+              {
+                "name": "Final(3).jpg",
+                "type": "file",
+                "id": "1XWVOlIF7UZoI-f3EOb5CGog6-GPHKtPN",
+                "mimeType": "image/jpeg",
+                "size": "1274553"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1fggiNOeMK4zsLsArK95h6EE84XQ8WofT",
+            "children": [
+              {
+                "name": "Examen_Parcial_2022-I.pdf",
+                "type": "file",
+                "id": "1BofUgZ7_LCMrfSkox4Fe1jduG-KJFEY8",
+                "mimeType": "application/pdf",
+                "size": "128720"
+              },
+              {
+                "name": "Examen_Parcial_Virtual_-_2021-I.docx",
+                "type": "file",
+                "id": "1jsckYxBY8WpMcuh4kKjBLkKX4a0mKm3b",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "34314"
+              },
+              {
+                "name": "Examen_Parcial_2020-Ii",
+                "type": "file",
+                "id": "1TMXsbrYYC43JsGL5pmPKiQhQ46VdoLJB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "29538"
+              },
+              {
+                "name": "Parcial(5).jpg",
+                "type": "file",
+                "id": "1C9yay1zneinTDubemuECbPwSInrgUc-h",
+                "mimeType": "image/jpeg",
+                "size": "1088055"
+              },
+              {
+                "name": "Parcial(4).jpg",
+                "type": "file",
+                "id": "1P4cduh9QtpuBE0mYPlABo1rVBa90lKuI",
+                "mimeType": "image/jpeg",
+                "size": "1218155"
+              },
+              {
+                "name": "Parcial(3).jpg",
+                "type": "file",
+                "id": "1ZsQSkcXhtcv-iRpu-6-6cCaM1wiGh0U2",
+                "mimeType": "image/jpeg",
+                "size": "1190457"
+              },
+              {
+                "name": "Parcial(1).jpg",
+                "type": "file",
+                "id": "1o7JUqOhDcCG6_vAKFp4m5V9px22C6y7R",
+                "mimeType": "image/jpeg",
+                "size": "2773607"
+              },
+              {
+                "name": "Parcial(2).jpg",
+                "type": "file",
+                "id": "1myZWwwqHuO_AxEPBpCak2JJqumwn1igD",
+                "mimeType": "image/jpeg",
+                "size": "2933412"
+              }
+            ],
+            "total_files": 8
+          }
+        ],
+        "total_files": 65
+      }
+    ],
+    "total_files": 65
+  }
+}
