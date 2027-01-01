@@ -1,55 +1,466 @@
 {
   "course_id": "SI405",
-  "course_name": "Modelado_conceptual_de_datos",
+  "course_name": "Modelado_Conceptual_de_Datos",
   "id": "1yoUJNHPm3l7rLNJM471YcaanK80zG9hi",
-  "scanned_at": "2026-08-22T08:44:53.917555+00:00",
+  "scanned_at": "2027-01-01T03:47:12.696948+00:00",
   "tree": {
-    "name": "Modelado_conceptual_de_datos",
+    "name": "Modelado_Conceptual_de_Datos",
     "type": "folder",
     "id": "1yoUJNHPm3l7rLNJM471YcaanK80zG9hi",
     "children": [
       {
-        "name": "6243b3d93686ac0df4ef20106f9b4ee566dd[1].pdf",
+        "name": "Modelado_de_Datos_con_Robustez_y_Estabilidad_(Libro_de_Tino).pdf",
         "type": "file",
-        "id": "1RRBOW-AkQ4LgylLpLzldSePpexhlfH-p",
+        "id": "174_MKnkVrfQn98a-lkMGIwBgy2IdqrkQ",
         "mimeType": "application/pdf",
-        "size": "195881"
+        "size": "8022701"
       },
       {
-        "name": "3-conceptual[1].pdf",
+        "name": "La_Guía_Definitiva_para_Sobrevivir_con_Tino_en_MCD.pdf",
         "type": "file",
-        "id": "1WNbyU6Xg2_BU0Il7WFj7rBW_Q0dg_92a",
+        "id": "1owX8UEyf2B6xOygtmpAUPjOgUZ3YgNfz",
         "mimeType": "application/pdf",
-        "size": "532263"
+        "size": "344174"
       },
       {
-        "name": "Tino",
+        "name": "Guía_para_Ponderar_con_Tino.pdf",
+        "type": "file",
+        "id": "1iExRx8xpEX43bSbtI3-ssE1YiAREh6pi",
+        "mimeType": "application/pdf",
+        "size": "237386"
+      },
+      {
+        "name": "Modelado_de_Datos_(Apuntes_Misael).pdf",
+        "type": "file",
+        "id": "1lnx00VpcaT_QyQW1cHHXH6RsiHu_HuSg",
+        "mimeType": "application/pdf",
+        "size": "12965824"
+      },
+      {
+        "name": "Sílabo_SI405.pdf",
+        "type": "file",
+        "id": "1jjx7N4sxzGvnRRu2tYAaqWJA3mik-0H_",
+        "mimeType": "application/pdf",
+        "size": "117823"
+      },
+      {
+        "name": "Formatos_de_informes_-_Glen",
+        "type": "folder",
+        "id": "1F4FUbaY_OmxPfWcnl5GX5mOMDNI9FsQK",
+        "children": [
+          {
+            "name": "Informes_pasados",
+            "type": "folder",
+            "id": "1Q4YuBj9oG-WgpWwA8vmzsc44P3ZB7k_g",
+            "children": [
+              {
+                "name": "INFORME_FINAL.pdf",
+                "type": "file",
+                "id": "1qYUstr4GyRIBP1K1hBOjZbDbuD8AWjhI",
+                "mimeType": "application/pdf",
+                "size": "6089513"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Ejemplo_informe_4_(menos_graficos_con_Staruml).docx",
+            "type": "file",
+            "id": "1fNorm0DWct9OuNIVQNK9hojWcp-KTkGW",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "12958"
+          },
+          {
+            "name": "Plantilla_Entregable_2.docx",
+            "type": "file",
+            "id": "1IMbcNwV030i0eMZKwjFgjq94ofdXArCN",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "12278"
+          },
+          {
+            "name": "EJEMPLO_3ER_INFORME_(RELACIONES).xlsx",
+            "type": "file",
+            "id": "1TjGZZ13FQ8enzleWGnTh8dxyA-31rLy0",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": "37245"
+          },
+          {
+            "name": "Plantilla_Entregable_No.1.docx",
+            "type": "file",
+            "id": "1iJ5gSPzvOb0no8cVUajL6ua0L0bHGgfI",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "9152"
+          }
+        ],
+        "total_files": 5
+      },
+      {
+        "name": "Libros",
+        "type": "folder",
+        "id": "1tPXzkI0k_ssQ6lyHJDttJygl2Rwf9VvI",
+        "children": [
+          {
+            "name": "Conceptual_Modelling_in_Information_Systems_Engineering.pdf",
+            "type": "file",
+            "id": "1UH0ZAD-GFhAbyPhlCr6vID4lSij9-rg5",
+            "mimeType": "application/pdf",
+            "size": "3787391"
+          },
+          {
+            "name": "The_Semantic_Data_Dictionary_Approach_to_Data_Annotation_&_Integration",
+            "type": "file",
+            "id": "1RRBOW-AkQ4LgylLpLzldSePpexhlfH-p",
+            "mimeType": "application/pdf",
+            "size": "195881"
+          },
+          {
+            "name": "Diseño_Conceptual_-_Diseño_de_Bases_de_Datos",
+            "type": "file",
+            "id": "1WNbyU6Xg2_BU0Il7WFj7rBW_Q0dg_92a",
+            "mimeType": "application/pdf",
+            "size": "532263"
+          }
+        ],
+        "total_files": 3
+      },
+      {
+        "name": "Teoría",
         "type": "folder",
         "id": "1tHioySxcGRXi7o9ZioTUQWM29wK7zpVQ",
         "children": [
           {
-            "name": "LA_GUIA_DEFINITIVA_PARA_SOBREVIVIR_CON_TINO_EN_MCD.pdf",
-            "type": "file",
-            "id": "1owX8UEyf2B6xOygtmpAUPjOgUZ3YgNfz",
-            "mimeType": "application/pdf",
-            "size": "344174"
+            "name": "Material_Tino_26-2_(ORDENAR_URGENTEMENTE)",
+            "type": "folder",
+            "id": "1H-syhHuczti0fAmPvOrr3SfINIURx_LR",
+            "children": [
+              {
+                "name": "Examen-Susti-Modelado.docx",
+                "type": "file",
+                "id": "1lkNYYupVyl7oP8RmvDGwAEMh3tzUi2Hu",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "16274"
+              },
+              {
+                "name": "MONOGRAFIA.docx",
+                "type": "file",
+                "id": "1bYpPd4hpmKH3HqI1ln0pvVJtVgtEbOtP",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "13618"
+              },
+              {
+                "name": "parte4P-PPT-ARQUITECTURA-CALENDARIO.pdf",
+                "type": "file",
+                "id": "1KAOcDC-VxI-n0Bnxx_lbu3xkmveWKIEn",
+                "mimeType": "application/pdf",
+                "size": "392194"
+              },
+              {
+                "name": "parte4P-PPT-ARQUITECTURA-CTAEVE.pdf",
+                "type": "file",
+                "id": "1IV2mROPISjwvTiUBxHY-LgmVihygPJZf",
+                "mimeType": "application/pdf",
+                "size": "371619"
+              },
+              {
+                "name": "parte4C3C-PPT-ARQUITECTURA-REGLAS.pdf",
+                "type": "file",
+                "id": "1EYxPWhIm_txOd_RnXsFe6S6SMtnJ0VXx",
+                "mimeType": "application/pdf",
+                "size": "416580"
+              },
+              {
+                "name": "parte4C2B-PPT-ARQUITECTURA-TRAN.pdf",
+                "type": "file",
+                "id": "1qhoDSIgVszfVOFMuv700EM_w7BUFjYLq",
+                "mimeType": "application/pdf",
+                "size": "565263"
+              },
+              {
+                "name": "parte4C2A-PPT-ARQUITECTURA-PROD.pdf",
+                "type": "file",
+                "id": "17KPr4lvcgC7cHRSJlycyFg5e_4iRHSoZ",
+                "mimeType": "application/pdf",
+                "size": "558634"
+              },
+              {
+                "name": "parte4C1B-ppt-ARQUITECTURA-todo.pdf",
+                "type": "file",
+                "id": "1XvyPYpkusWCnTqQZSPyouF5hX7FkKExQ",
+                "mimeType": "application/pdf",
+                "size": "584172"
+              },
+              {
+                "name": "TAREA-04.docx",
+                "type": "file",
+                "id": "13zL8K5RCG_g9Sa8noNGxXZHcL1a4sevQ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "15683"
+              },
+              {
+                "name": "parte3-PPT-RELACION-PPT.pdf",
+                "type": "file",
+                "id": "1yuysRb9wSyegsxjUlY1LXFKBnw4s-des",
+                "mimeType": "application/pdf",
+                "size": "750671"
+              },
+              {
+                "name": "parte3-PPT-ENTIDAD-PPT.pdf",
+                "type": "file",
+                "id": "1j9tS33B-E_r7rybeh1yRdqFixPBzvtYb",
+                "mimeType": "application/pdf",
+                "size": "608290"
+              },
+              {
+                "name": "parte2B-PPT-Análisis-Parametro-PPT-Ejemplo.pdf",
+                "type": "file",
+                "id": "18wTtkFW_8h37QIjq5qsSAzAl82_SB8Nm",
+                "mimeType": "application/pdf",
+                "size": "278110"
+              },
+              {
+                "name": "parte2B-PPT-Análisis-Parametro-PPT.pdf",
+                "type": "file",
+                "id": "16s77IzBp5sUqXIGsUU2VroWBWwUrlsOa",
+                "mimeType": "application/pdf",
+                "size": "244472"
+              },
+              {
+                "name": "parte2B-PPT-Análisis-Dinamico-PPT.pdf",
+                "type": "file",
+                "id": "16pRQnAuCzOUCkG3vBgFk6X_DXDiKTOXL",
+                "mimeType": "application/pdf",
+                "size": "323299"
+              },
+              {
+                "name": "TAREA-03.docx",
+                "type": "file",
+                "id": "1XMvKe8oLPzpSggigWFayv67q6OBvdy9w",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "18649"
+              },
+              {
+                "name": "parte2B-Análisis-Método-HOLISTICO-PPT.pdf",
+                "type": "file",
+                "id": "13hQKpMgZYlYWj-Kwgjyp-Zt-dUzUXTwy",
+                "mimeType": "application/pdf",
+                "size": "309788"
+              },
+              {
+                "name": "parte2A2-Análisis-FUNDAM_-Total.ppt.pdf",
+                "type": "file",
+                "id": "1LbYV0jMsEyqJDh9VXsja5LnXnqkcvXlq",
+                "mimeType": "application/pdf",
+                "size": "416786"
+              },
+              {
+                "name": "parte2A1-Análisis-Tecnica2-Ing-Inf.ppt.pdf",
+                "type": "file",
+                "id": "1ZKU5tQrHKBFKy9Gy7R_QqosyPotTdgJ3",
+                "mimeType": "application/pdf",
+                "size": "440263"
+              },
+              {
+                "name": "parte2A1-Análisis-Tecnica1-Semant.ppt.pdf",
+                "type": "file",
+                "id": "1YKTMqU0ltyG78yqxIFJ7eRrlEeEXDzs4",
+                "mimeType": "application/pdf",
+                "size": "450124"
+              },
+              {
+                "name": "parque.pdf",
+                "type": "file",
+                "id": "1FjBSMdrkYC0QfG43_DNwfaa0vLlA8Mqc",
+                "mimeType": "application/pdf",
+                "size": "125294"
+              },
+              {
+                "name": "TAREA-02.docx",
+                "type": "file",
+                "id": "1GCAbh9T-76JWBdzUl09yH9j3fnDllrvA",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "23069"
+              },
+              {
+                "name": "parte1B3-Mod-Trans-Ejemp-PPT.pdf",
+                "type": "file",
+                "id": "1MP7u5PduAcHC5SjRLLO2iVxEQKmlH-kV",
+                "mimeType": "application/pdf",
+                "size": "173130"
+              },
+              {
+                "name": "parte1B2-Mod-Trans-Evento-Parque-PPT.pdf",
+                "type": "file",
+                "id": "1VhTMw8deKcQQJY5I__v9-pNFISFRu251",
+                "mimeType": "application/pdf",
+                "size": "788894"
+              },
+              {
+                "name": "parte1B1-Mod-Trans-Mision-Func-PPT.pdf",
+                "type": "file",
+                "id": "1Br4WFIzEkYhXgOOzCgCyfSypAE8wFp10",
+                "mimeType": "application/pdf",
+                "size": "779074"
+              },
+              {
+                "name": "parte1A2-Mod-Func.Ciclo-vida-PPT.pdf",
+                "type": "file",
+                "id": "1Gq32wkjVX8ccnT9Qi8WKWcGFO1T3cziA",
+                "mimeType": "application/pdf",
+                "size": "332917"
+              },
+              {
+                "name": "parte1A1-Mod-Func-Empresa-PPT.pdf",
+                "type": "file",
+                "id": "1wrJaXASzZENmf5O-obnyZcCK5uKoKjLS",
+                "mimeType": "application/pdf",
+                "size": "301843"
+              },
+              {
+                "name": "parte0-Introducción-2ppt.pdf",
+                "type": "file",
+                "id": "1lFarijvwVO5YyLqnH-aV57mOiUFrtpFa",
+                "mimeType": "application/pdf",
+                "size": "544047"
+              },
+              {
+                "name": "parte0-introduccion-1ppt.pdf",
+                "type": "file",
+                "id": "144ozj3Ivy9oETGMugxnqncfvprsGS9b1",
+                "mimeType": "application/pdf",
+                "size": "247169"
+              },
+              {
+                "name": "Parque-Vuelo.xlsx",
+                "type": "file",
+                "id": "1yHBX6__CpN1a3ft7g97Exg60BtNr756g",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "11580"
+              },
+              {
+                "name": "PRODUCTOS.pdf",
+                "type": "file",
+                "id": "1HN56UEXuOR1QMoOjCl6cijyqQzoSHac3",
+                "mimeType": "application/pdf",
+                "size": "72810"
+              },
+              {
+                "name": "METODOLOGIA-SI-405U.pdf",
+                "type": "file",
+                "id": "19_DVFsGQkHDJmY3ZMhAp8gdPMyFXR1xf",
+                "mimeType": "application/pdf",
+                "size": "30190"
+              },
+              {
+                "name": "tarea1.docx",
+                "type": "file",
+                "id": "1b3utTNZLBwKU1EOtRTw8H97N18KJtm_Y",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "12668"
+              }
+            ],
+            "total_files": 32
           },
           {
-            "name": "MD_Misael_Tino.pdf",
-            "type": "file",
-            "id": "1lnx00VpcaT_QyQW1cHHXH6RsiHu_HuSg",
-            "mimeType": "application/pdf",
-            "size": "12965824"
+            "name": "Glen_material_extra",
+            "type": "folder",
+            "id": "1l2M1H5AmtwO1VBKZ21SXi3Aovq7-hM7n",
+            "children": [
+              {
+                "name": "Modelado02.pdf",
+                "type": "file",
+                "id": "1_PrppEqiKfzH2tuAQAutjtoczUFKkEj1",
+                "mimeType": "application/pdf",
+                "size": "351457"
+              },
+              {
+                "name": "Modelado01b.pdf",
+                "type": "file",
+                "id": "1NJ4tKaYHVtMymIjPjC444KbHQocDjhge",
+                "mimeType": "application/pdf",
+                "size": "110935"
+              },
+              {
+                "name": "Modelado01a.pdf",
+                "type": "file",
+                "id": "1T7ybjMRxRVWTHsQ4BN8eBbPlqgpklUQZ",
+                "mimeType": "application/pdf",
+                "size": "715812"
+              }
+            ],
+            "total_files": 3
           },
           {
-            "name": "Libro_MCD.pdf",
+            "name": "10._Creación_de_Cuentas,_Fabricación_de_Productos_o_Servicios,_Cronogramas.pdf",
             "type": "file",
-            "id": "174_MKnkVrfQn98a-lkMGIwBgy2IdqrkQ",
+            "id": "1LAhVfBsWFI2RE-6WjpfngKSp756WIV2T",
             "mimeType": "application/pdf",
-            "size": "8022701"
+            "size": "400857"
+          },
+          {
+            "name": "9._Acciones,_Transacciones,_Políticas_y_Cuentas.pdf",
+            "type": "file",
+            "id": "1qatjpvcRI-hkf3MIgiZKPVzWuMq4B371",
+            "mimeType": "application/pdf",
+            "size": "782914"
+          },
+          {
+            "name": "8._Personas_y_Reglas_de_Negocio.pdf",
+            "type": "file",
+            "id": "1ahdq4UNmSo2iiMYJE_NqebvvagXDPhWX",
+            "mimeType": "application/pdf",
+            "size": "798091"
+          },
+          {
+            "name": "7._Cardinalidad,_Identificador_Único_y_Relaciones_Recursivas.pdf",
+            "type": "file",
+            "id": "1G7ZH2nBUibHAiQP4QEBt1AC2Kc5NEZ95",
+            "mimeType": "application/pdf",
+            "size": "444060"
+          },
+          {
+            "name": "6._Entidades_Semánticas_y_Relaciones.pdf",
+            "type": "file",
+            "id": "1nTKReOFtnJVNd5Vi3B3PcaAWHU6aYM97",
+            "mimeType": "application/pdf",
+            "size": "497756"
+          },
+          {
+            "name": "5._Secuencia_Metodológica,_Comportamiento.pdf",
+            "type": "file",
+            "id": "1zekaigWTXXtwRuwFcnDv192jGFR530LN",
+            "mimeType": "application/pdf",
+            "size": "328197"
+          },
+          {
+            "name": "4._Marco_Semántico-Ontológico,_Principios_del_Modelado_y_Atributos.pdf",
+            "type": "file",
+            "id": "1PfX91M05S8PHFgpv1C2IZE9uDMbgHWqC",
+            "mimeType": "application/pdf",
+            "size": "333328"
+          },
+          {
+            "name": "3._Eventos_y_Operaciones_de_Negocio.pdf",
+            "type": "file",
+            "id": "1BNewmX5biahjRuB8aOOnSuAHrYgoe79G",
+            "mimeType": "application/pdf",
+            "size": "396735"
+          },
+          {
+            "name": "2._Catálogo_de_Productos,_Misión-Función-Evento.pdf",
+            "type": "file",
+            "id": "11lw1oD_Lskbv1J9cvh17GTg5gXcvlEHt",
+            "mimeType": "application/pdf",
+            "size": "334888"
+          },
+          {
+            "name": "1._Arquitectura_de_Datos_y_Modelado_Empresarial.pdf",
+            "type": "file",
+            "id": "1NyMy1UqK0tWErDJhfsOwxRnatrG_Sc_Q",
+            "mimeType": "application/pdf",
+            "size": "507345"
           }
         ],
-        "total_files": 3
+        "total_files": 45
       },
       {
         "name": "Planchas",
@@ -57,10 +468,132 @@
         "id": "1nqOH_AN58lGPjpDwTJgOl8zUBL7nvXKZ",
         "children": [
           {
-            "name": "EP",
+            "name": "ES_(por_profe)",
             "type": "folder",
-            "id": "16EiFi84nNU2eo7HAY_EFQNwyAP_Ui5vo",
+            "id": "1OwOhG0JNxjVtZly_SsmF-tvVm1xMFFGe",
             "children": [
+              {
+                "name": "Prof._Tino",
+                "type": "folder",
+                "id": "14rzhbd7y_yI4MsfRBSPcoAsX96Q26m23",
+                "children": [
+                  {
+                    "name": "SI501_ES_20-2_Tino.pdf",
+                    "type": "file",
+                    "id": "1hmK-VT-7kYga37BuVUwFroD9uHQ8KRP6",
+                    "mimeType": "application/pdf",
+                    "size": "328655"
+                  },
+                  {
+                    "name": "SI501_ES_22-2_Tino_Sol..pdf",
+                    "type": "file",
+                    "id": "1ff1FunkA5OKMj0PEe-nkaLljkEnbT5x4",
+                    "mimeType": "application/pdf",
+                    "size": "201917"
+                  },
+                  {
+                    "name": "SI501_ES_18-2_Tino.jpg",
+                    "type": "file",
+                    "id": "1aBtjfyVl-6GzGAZR6KQjLmSx3AzoOegI",
+                    "mimeType": "image/jpeg",
+                    "size": "37720"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Prof._Glen",
+                "type": "folder",
+                "id": "1KlTa-NaN4AszAr53SpEBEvv8t6k92tIf",
+                "children": [
+                  {
+                    "name": "SI405_ES_26-2_Glen_Sol.pdf",
+                    "type": "file",
+                    "id": "1rD465lFR1T_Ruz9SyDrSMG1x_oYYnHar",
+                    "mimeType": "application/pdf",
+                    "size": "109690"
+                  },
+                  {
+                    "name": "SI405_ES_26-2_Glen.pdf",
+                    "type": "file",
+                    "id": "1jRfr1bX-NEcQ78kgLNgrjPxnOblu8dSl",
+                    "mimeType": "application/pdf",
+                    "size": "212734"
+                  },
+                  {
+                    "name": "SI405_ES_21-2_Glen.pdf",
+                    "type": "file",
+                    "id": "1Y0KAP1iS5iRz-WXQS4TTUE_dRokdt57-",
+                    "mimeType": "application/pdf",
+                    "size": "122767"
+                  },
+                  {
+                    "name": "SI405_ES_25-2_Glen.pdf",
+                    "type": "file",
+                    "id": "15eAJ3aRhMg3ebrdL0GuDGpkyh0RJzY7w",
+                    "mimeType": "application/pdf",
+                    "size": "212450"
+                  },
+                  {
+                    "name": "SI405_ES_26-1_Glen.pdf",
+                    "type": "file",
+                    "id": "1q6Gozs8FPaYFe114wHGHfjz90UjpcZcQ",
+                    "mimeType": "application/pdf",
+                    "size": "260181"
+                  },
+                  {
+                    "name": "SI405_ES_20-1_Glen.pdf",
+                    "type": "file",
+                    "id": "16wQtPw12uc1P9WtMmXO8OS1ny-qXNRHR",
+                    "mimeType": "application/pdf",
+                    "size": "111576"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "EP_(Compartido)",
+            "type": "folder",
+            "id": "174-r_jysMCLH7rDW_p8r-5KmsP7x4FxH",
+            "children": [
+              {
+                "name": "SI501_EP_26-1.pdf",
+                "type": "file",
+                "id": "1g0LLhtZ2g1px5xOyaDa7dSqIIv-TlXZW",
+                "mimeType": "application/pdf",
+                "size": "155982"
+              },
+              {
+                "name": "SI501_EP_26-2_Sol_(Glen).pdf",
+                "type": "file",
+                "id": "1xlHihaKkaWmWC1HLRy8wpGWH1-3C-HLA",
+                "mimeType": "application/pdf",
+                "size": "119435"
+              },
+              {
+                "name": "SI501_EP_26-2.pdf",
+                "type": "file",
+                "id": "1pYo_m4QUwk09YsHlK08Aso4bnsCPyVfS",
+                "mimeType": "application/pdf",
+                "size": "167565"
+              },
+              {
+                "name": "EP_24-2.pdf",
+                "type": "file",
+                "id": "1aVLE4tE4M8yk2lPsJs6n0LbQYCKvn73V",
+                "mimeType": "application/pdf",
+                "size": "248025"
+              },
+              {
+                "name": "EP_25-1.pdf",
+                "type": "file",
+                "id": "1K4b_NHASkM6TpDsEKUuImQFd33VLSnzE",
+                "mimeType": "application/pdf",
+                "size": "186080"
+              },
               {
                 "name": "EP_19-2.pdf",
                 "type": "file",
@@ -90,12 +623,118 @@
                 "size": "307956"
               }
             ],
-            "total_files": 4
+            "total_files": 9
+          },
+          {
+            "name": "EF_(Compartido)",
+            "type": "folder",
+            "id": "15yd6z8BhOPAVByuLIVaWpkRE7Rqjb4dJ",
+            "children": [
+              {
+                "name": "SI405_EF_26-2.pdf",
+                "type": "file",
+                "id": "1PYFDdcUkZGHzS5wnzRH21pFuy-KbSssX",
+                "mimeType": "application/pdf",
+                "size": "379425"
+              },
+              {
+                "name": "SI405_EF_26-2_Sol._(Glen).pdf",
+                "type": "file",
+                "id": "1y2DnSLBwKPDwFvS-oEc9NubXE5v7QGIh",
+                "mimeType": "application/pdf",
+                "size": "207486"
+              },
+              {
+                "name": "SI405_EF_26-1.pdf",
+                "type": "file",
+                "id": "1rjIifG27BBLxEP75SdOACwZGQa3Ot4Dp",
+                "mimeType": "application/pdf",
+                "size": "276045"
+              },
+              {
+                "name": "SI405_EF_26-1_Sol._(Glen).pdf",
+                "type": "file",
+                "id": "1kZ-XKMBrL2BjuU0wNr8vF-FYVrC9hYVO",
+                "mimeType": "application/pdf",
+                "size": "186866"
+              },
+              {
+                "name": "SI405_EF_25-1_Sol..pdf",
+                "type": "file",
+                "id": "1dEq_fYTTIA4vJxiA15AnaPBcut6Myfbt",
+                "mimeType": "application/pdf",
+                "size": "1372170"
+              },
+              {
+                "name": "SI405_EF_24-2_Sol.pdf",
+                "type": "file",
+                "id": "1OgJnJbLq1L10HyWHADFMMOp-SFbfEmdk",
+                "mimeType": "application/pdf",
+                "size": "433295"
+              },
+              {
+                "name": "SI405_EF_24-1.jpeg",
+                "type": "file",
+                "id": "1h5E4I4-Zrny3fAs9ITCHaLiYZSIBf17v",
+                "mimeType": "image/jpeg",
+                "size": "74613"
+              },
+              {
+                "name": "SI405_EF_23-2_Sol.pdf",
+                "type": "file",
+                "id": "1w0V5rtqrdnWuD8vGyvMESCFVwz7168XG",
+                "mimeType": "application/pdf",
+                "size": "553801"
+              },
+              {
+                "name": "SI405_EF_23-1.pdf",
+                "type": "file",
+                "id": "1xhtkEn_49QjZdLTWJYogNcpZYwNE6Cjf",
+                "mimeType": "application/pdf",
+                "size": "485867"
+              },
+              {
+                "name": "SI405_EF_21-2.pdf",
+                "type": "file",
+                "id": "1whRdKuWH4cQZpcHrpftxPZ2bIz28mDV7",
+                "mimeType": "application/pdf",
+                "size": "356799"
+              },
+              {
+                "name": "SI405_EF_20-2_Tino.pdf",
+                "type": "file",
+                "id": "1XPAEkGYDokq1v1RdfCwH3ZHT_7tiu7KR",
+                "mimeType": "application/pdf",
+                "size": "60928"
+              },
+              {
+                "name": "SI405_EF_20-2_Sol.pdf",
+                "type": "file",
+                "id": "1If7eSaiAJv8UxAnXeby1XiBczMCd4Bm1",
+                "mimeType": "application/pdf",
+                "size": "399174"
+              },
+              {
+                "name": "SI405_EF_20-1_Tino.pdf",
+                "type": "file",
+                "id": "1zLw3XjFwll2boHHmpXit-d6INlJvqAgl",
+                "mimeType": "application/pdf",
+                "size": "92029"
+              },
+              {
+                "name": "SI405_EF_19-2_Sol.pdf",
+                "type": "file",
+                "id": "1E_0rlkRIIboRwqYRus5lzwsZbKJWqLh6",
+                "mimeType": "application/pdf",
+                "size": "998225"
+              }
+            ],
+            "total_files": 14
           }
         ],
-        "total_files": 4
+        "total_files": 32
       }
     ],
-    "total_files": 9
+    "total_files": 90
   }
 }

@@ -2,7 +2,7 @@
   "course_id": "BRN01",
   "course_name": "Realidad_Nacional",
   "id": "1cSH-V8LGIB1dvYvqt_lG41VPUXHloPUU",
-  "scanned_at": "2026-08-22T08:51:33.621710+00:00",
+  "scanned_at": "2027-01-01T04:08:27.096029+00:00",
   "tree": {
     "name": "Realidad_Nacional",
     "type": "folder",
@@ -305,95 +305,473 @@
         "total_files": 24
       },
       {
-        "name": "Huerta",
+        "name": "Bibliografía_recomendada",
         "type": "folder",
-        "id": "1ZMZdlC2SMvHufn7RxO_TgHE9wNDBjpdP",
+        "id": "13DFFht_b1FPIdxFXbSjOM9settnRf2MB",
         "children": [
           {
-            "name": "PC's",
+            "name": "Infografía:_participacion_de_la_mujer,_jovenes_e_indigenas_en_el_Peru.pdf",
+            "type": "file",
+            "id": "1MCjoTSUY790oFlNB0bXbJ-z52wMYJcnz",
+            "mimeType": "application/pdf",
+            "size": "716689"
+          },
+          {
+            "name": "Infografía:_ciudadania_y_formas_de_participación.pdf",
+            "type": "file",
+            "id": "1HnHBDPdfxlcd0cdeT15hZOxGSWyWKGgK",
+            "mimeType": "application/pdf",
+            "size": "2835108"
+          },
+          {
+            "name": "Infografía:_democracia.pdf",
+            "type": "file",
+            "id": "1S3rwy7mvQ8_lE-UCAgYlmhWNA35KWdKG",
+            "mimeType": "application/pdf",
+            "size": "753250"
+          },
+          {
+            "name": "Declaracion_Universal_de_los_DDHH.pdf",
+            "type": "file",
+            "id": "1bCQ3QBFRzN0LsL8LWs5m1BiAHs410egu",
+            "mimeType": "application/pdf",
+            "size": "1579537"
+          },
+          {
+            "name": "Acceso_a_los_servicios_básicos_en_el_Peru:_Abril_2025-Mayo_2026.pdf",
+            "type": "file",
+            "id": "1gbOLlC742GhivVssiw7zSyh5-w2sgzZn",
+            "mimeType": "application/pdf",
+            "size": "9463118"
+          },
+          {
+            "name": "Peru:_Perfil_Sociodemografico_2017.pdf",
+            "type": "file",
+            "id": "1dPlH7TUGRmG52Junu9NwE3iGkaauwS5C",
+            "mimeType": "application/pdf",
+            "size": "1883311"
+          },
+          {
+            "name": "¿Un_nuevo_ciclo_de_corrupción_política_incontrolada?.pdf",
+            "type": "file",
+            "id": "1qY5XnXhuizWRFzB1jvAWW1wn_v68UEYN",
+            "mimeType": "application/pdf",
+            "size": "7023081"
+          },
+          {
+            "name": "Peru_1964-1994:_Economia,_sociedad_y_politica.pdf",
+            "type": "file",
+            "id": "1xa-CmgH79w9L0yN8Cca719HdJLTgsYm8",
+            "mimeType": "application/pdf",
+            "size": "1420803"
+          },
+          {
+            "name": "EL_SISTEMA_JURIDICO:_Introducción_al_derecho.pdf",
+            "type": "file",
+            "id": "1yrAIOovdYHb5QnWbyLungufdM6M8LJIB",
+            "mimeType": "application/pdf",
+            "size": "9792293"
+          },
+          {
+            "name": "LA_LETRA_DE_LA_LEY:_Historia_de_las_constituciones_del_Peru.pdf",
+            "type": "file",
+            "id": "1DoiOYBZilrWrvhaWkQnco-5_mHS6AdI0",
+            "mimeType": "application/pdf",
+            "size": "1958034"
+          },
+          {
+            "name": "Historia_de_la_corrupcion_el_el_Peru.pdf",
+            "type": "file",
+            "id": "1tCHpuxDGh0lLpy__R9LAAQsgclk3fsqa",
+            "mimeType": "application/pdf",
+            "size": "4892955"
+          },
+          {
+            "name": "Recomendacion_sobre_la_etica_de_la_IA.pdf",
+            "type": "file",
+            "id": "1cZldjmcf58QLdP0rxFRdGHbteNWM_BiJ",
+            "mimeType": "application/pdf",
+            "size": "5401979"
+          },
+          {
+            "name": "Introducción_al_analisis_del_derecho.pdf",
+            "type": "file",
+            "id": "1qzyRadbojFRmvo8Nsumu9h-DMqqcRfjL",
+            "mimeType": "application/pdf",
+            "size": "26195955"
+          },
+          {
+            "name": "Teoria_del_estado_y_el_derecho_constitucional.pdf",
+            "type": "file",
+            "id": "1a3B_m1lEWL4cQlOIg-bhMG0sdnoI1vqb",
+            "mimeType": "application/pdf",
+            "size": "4331484"
+          },
+          {
+            "name": "Para_que_sirve_realmente_la_etica.pdf",
+            "type": "file",
+            "id": "15yAYRg8qxrztD9VTnjA51Ec_GVreJrA9",
+            "mimeType": "application/pdf",
+            "size": "1334334"
+          },
+          {
+            "name": "1._Primera_Edición_Oficial_La_Constitución_y_Nuestros_Derechos.pdf.pdf",
+            "type": "file",
+            "id": "1ohIyf8GZSO7ZOVN6VVhRCuvOu2Tb9ywV",
+            "mimeType": "application/pdf",
+            "size": "4124076"
+          }
+        ],
+        "total_files": 16
+      },
+      {
+        "name": "BRN01_Silabo.pdf",
+        "type": "file",
+        "id": "1YJaO9LzDTFISgBqcaLFKwCNwfNuGBJm8",
+        "mimeType": "application/pdf",
+        "size": "178450"
+      },
+      {
+        "name": "Curotto",
+        "type": "folder",
+        "id": "1Tfk_BMFsCXsayAxWltvQTzBNfg1-rSKg",
+        "children": [
+          {
+            "name": "PC4",
             "type": "folder",
-            "id": "1x1SerHuMbt4tQxd4FgGzPTWoDEz53Pka",
+            "id": "1ElMYA2HymB7qQNzMQW3__hufdvEDUgoT",
             "children": [
               {
-                "name": "PC4",
+                "name": "BRN01_PC4_26-2_Curotto_X.jpg",
+                "type": "file",
+                "id": "1E0hWCUDdJEoKkT1QHLSZYlvyTVdtKmp1",
+                "mimeType": "image/jpeg",
+                "size": "307668"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1HU7RhdJieAvREE4IfGY3OsAzSPRyE4eo",
+            "children": [
+              {
+                "name": "BRN01_PC3_26-2_Curotto_X.pdf",
+                "type": "file",
+                "id": "1jib4q6f0s-d0oMXnSxvxLDSGePFVxTR8",
+                "mimeType": "application/pdf",
+                "size": "792793"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "14Ty7xZD4VgXQjzk7JalG5kJ1E8t36arM",
+            "children": [
+              {
+                "name": "BRN01_PC2_26-2_Curotto_X.pdf",
+                "type": "file",
+                "id": "1amCJujuX203HxV7D0gbriOvK8up2BVk6",
+                "mimeType": "application/pdf",
+                "size": "294653"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PE",
+            "type": "folder",
+            "id": "1U0j-CYBYZwdpjr2DYkdyzkbPzbGiEFXz",
+            "children": [
+              {
+                "name": "BRN01_PE_26-2_Curotto_X.docx",
+                "type": "file",
+                "id": "1Z_imNm1iTl43ec8j7sftUSfBLOkOPKTl",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "29661"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1Wt2BH2uWXfePE9urg5cV4KLiszqO9ltS",
+            "children": [
+              {
+                "name": "BRN01_PC1_26-2_Curotto_X.pdf",
+                "type": "file",
+                "id": "1LMQhQ0Cb_C993sjGsx3y97t2MwhdPpCZ",
+                "mimeType": "application/pdf",
+                "size": "252523"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1bCBc-eCHTDM5pFu-b9ryn5tMGNK2dZ1G",
+            "children": [
+              {
+                "name": "Semana_14",
                 "type": "folder",
-                "id": "1yvaDE0AE7dIMmJbdHkRoH9PBQBIw0sDb",
+                "id": "1MlmalbCven7YG7wb_DGLH40TU9NfoyNc",
                 "children": [
                   {
-                    "name": "BRN01_PC4_25-II",
-                    "type": "folder",
-                    "id": "1mTsjcQG619pVdww95Y_t8sjN7eporKUp",
-                    "children": [
-                      {
-                        "name": "Partidos_Políticos_Peruanos_e_Ideologías.pdf",
-                        "type": "file",
-                        "id": "1-L-omooyHQ95zmO9USj0_FhCyoUDQfwG",
-                        "mimeType": "application/pdf",
-                        "size": "469387"
-                      },
-                      {
-                        "name": "Nota.txt",
-                        "type": "file",
-                        "id": "1VvNWmQjBBjWVrEFrqDtlVJIBEg6jDWOJ",
-                        "mimeType": "text/plain",
-                        "size": "116"
-                      }
-                    ],
-                    "total_files": 2
+                    "name": "Realidad_Nacional_-_Semana_14.pdf",
+                    "type": "file",
+                    "id": "1bpQdNUpRLR6F2CA_dr6912CWIlNmT0kB",
+                    "mimeType": "application/pdf",
+                    "size": "831864"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "1x_TJXvr_GuVvzwyo3u0WUeaAm-Yxsqlx",
+                "children": [
+                  {
+                    "name": "Realidad_Nacional_-_Semana_13.pdf",
+                    "type": "file",
+                    "id": "165geMEwL7NitUj7XkBTfL9AWZI4heZot",
+                    "mimeType": "application/pdf",
+                    "size": "1004926"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1Kd0x-s578KO-OVfgxXE2-RvbwKvwIuh-",
+                "children": [
+                  {
+                    "name": "Realidad_Nacional_-_Semana_12.docx",
+                    "type": "file",
+                    "id": "1yJ6XAdZthUqIbaRjzu9SA6Q4MsqXS9Zj",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "43668"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_11",
+                "type": "folder",
+                "id": "1rsPnaQj_9qKuzX5rx-V5u2JeBLxiAHix",
+                "children": [
+                  {
+                    "name": "Realidad_Nacional_-_Semana_11.pptx",
+                    "type": "file",
+                    "id": "1fLczmJ7DlcA3NtXJUdVSTrAN28fM7H3P",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2784516"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1hrs_cuv_XkQosxlwODHH3nCYiOvZ5_cm",
+                "children": [
+                  {
+                    "name": "Foro:_Situación_actual_de_los_deberes_y_derechos_constituciones_en_el_Perú.txt",
+                    "type": "file",
+                    "id": "1aHP29Q_81SVXYtoroz4db7Km_iggz65D",
+                    "mimeType": "text/plain",
+                    "size": "909"
+                  },
+                  {
+                    "name": "Realidad_Nacional_-_Semana_10.pptx",
+                    "type": "file",
+                    "id": "1aVaH0mnf4ht83SzHKQXVzymGyIJAHp1L",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2431594"
                   }
                 ],
                 "total_files": 2
               },
               {
-                "name": "PC3",
+                "name": "Semana_9",
                 "type": "folder",
-                "id": "1YSEOd0Gp4q8xYXOPq2NunslECXwPFMBT",
+                "id": "1WFFqehc9IgunitbQOCYrgJN3oJx4Ghjy",
                 "children": [
                   {
-                    "name": "BRN01_PC3_25-II.pdf",
+                    "name": "Foro:_Constitución_Política_del_Perú.txt",
                     "type": "file",
-                    "id": "18ukSTXiaD2PP-A9cFzCkGDh9E53Q8aBr",
-                    "mimeType": "application/pdf",
-                    "size": "310261"
+                    "id": "1g_sz97KhxuUuKG20NcPaw2S4YtVM8tde",
+                    "mimeType": "text/plain",
+                    "size": "669"
+                  },
+                  {
+                    "name": "Realidad_Nacional_-_Semana_9.pptx",
+                    "type": "file",
+                    "id": "1ixBGHrDMqCZ1DCJauiHkhkIPR4Yl_WOJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2456620"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_6",
+                "type": "folder",
+                "id": "1D1TbEmOwMgfziVyzky3pByBWxulIPPmn",
+                "children": [
+                  {
+                    "name": "SESION_6_REALIDAD_NACCIONAL_TRABAJO_PRACTICO.docx",
+                    "type": "file",
+                    "id": "1sY6POAbD6zcX-A9YNLRTXo0H6_khMgtd",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "20858"
+                  },
+                  {
+                    "name": "Realidad_Nacional_-_Semana_6.pptx",
+                    "type": "file",
+                    "id": "1oRaRIfUS24CWBIFUAa3pZqJSt8ighrRJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2461345"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_5",
+                "type": "folder",
+                "id": "1V1EAVHL1IKkQWGfp5bTwVNHc0YJJibKz",
+                "children": [
+                  {
+                    "name": "SESION_5_TRABAJO_PRACTICO.docx",
+                    "type": "file",
+                    "id": "1SvVertU-7U-HBneYnmOKyganVYxygQIM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "17018"
+                  },
+                  {
+                    "name": "Realidad_Nacional_-_Semana_5.pptx",
+                    "type": "file",
+                    "id": "1zWZUL0gtZq5Xj9pUAcPAGdhxywl0lINb",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2589767"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_4",
+                "type": "folder",
+                "id": "17KK_RrF1sTpLRvTRDn_mhoRBc00UFxVC",
+                "children": [
+                  {
+                    "name": "Realidad_Nacional_-_Semana_4.pptx",
+                    "type": "file",
+                    "id": "1E5Ts3TnTUJkDexgKRGyFF7_kZKvaXAqf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2454623"
                   }
                 ],
                 "total_files": 1
               },
               {
-                "name": "PC2",
+                "name": "Semana_3",
                 "type": "folder",
-                "id": "1QGIsVwwuM6YfRajbX1gLSkUTi4B48-o7",
+                "id": "1sfAxP53XCSN6ro9SmWy8-G2QklVaKoW4",
                 "children": [
                   {
-                    "name": "BRN01_PC2_25-II.pdf",
+                    "name": "Realidad_Nacional_-_Semana_3.pptx",
                     "type": "file",
-                    "id": "1DgK5K81r7LYqYekQ9J65P97Y_ELs9lVq",
-                    "mimeType": "application/pdf",
-                    "size": "275274"
+                    "id": "1EvOiS_a3_TnXMdw3FTN6vr1h8PS0yUIl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2998685"
+                  },
+                  {
+                    "name": "Trabajo_grupal_tercera_semana.docx",
+                    "type": "file",
+                    "id": "1wICsDPI8AwwmDbEEGfSgt7qQ97DN_CRI",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "21488"
                   }
                 ],
-                "total_files": 1
+                "total_files": 2
               },
               {
-                "name": "PC1",
+                "name": "Semana_2",
                 "type": "folder",
-                "id": "1ZIth0SY9NfG-PvUCUvhlc6bR8QZZ3GxD",
+                "id": "1RC5TxlqQPCSc2RWqSGDK2xIZLUwBR1gi",
                 "children": [
                   {
-                    "name": "BRN01_PC1_25-II.pdf",
+                    "name": "Realidad_Nacional_-_Semana_2.pptx",
                     "type": "file",
-                    "id": "1YUKzJCA-bQLOi4a56WiY42l34z32kzZl",
+                    "id": "1KgcJfwO0u7we__WNWsYC8wdDl6XgLsEU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "3169429"
+                  },
+                  {
+                    "name": "ANALISIS_DE_CASO.docx",
+                    "type": "file",
+                    "id": "1fJCfZVaAWdmvHUZ_okfphXDifruyZ6q3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16260"
+                  },
+                  {
+                    "name": "Migración_interna_y_distribución_espacial.pdf",
+                    "type": "file",
+                    "id": "1hKTjq7rqhlEpTrvBtnWqgPfxyegxFIPC",
                     "mimeType": "application/pdf",
-                    "size": "258094"
+                    "size": "405562"
+                  },
+                  {
+                    "name": "CAP_2_Migracion,_urbanizacion_y_sistema_de_ciudades_en_el_Peru.pdf",
+                    "type": "file",
+                    "id": "1-lQD6JHy0RCvfgWDeGksKXLsK9paGLiP",
+                    "mimeType": "application/pdf",
+                    "size": "1961201"
                   }
                 ],
-                "total_files": 1
+                "total_files": 4
+              },
+              {
+                "name": "Semana_1",
+                "type": "folder",
+                "id": "1kcWK_kxSBx3yYXaI0_p5BSBuv6XeIN5s",
+                "children": [
+                  {
+                    "name": "Realidad_Nacional_-_Semana_1.pptx",
+                    "type": "file",
+                    "id": "1O8hPR_VEAEb8JDZPWpbPuxl0N3RTT-2y",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "286606"
+                  },
+                  {
+                    "name": "LECTURA_ACADÉMICA.docx",
+                    "type": "file",
+                    "id": "1ljZtFEUtEIA_lxb_Cp003KU0rTyfI5RH",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "33155"
+                  }
+                ],
+                "total_files": 2
               }
             ],
-            "total_files": 5
-          },
+            "total_files": 21
+          }
+        ],
+        "total_files": 26
+      },
+      {
+        "name": "Huerta",
+        "type": "folder",
+        "id": "1ZMZdlC2SMvHufn7RxO_TgHE9wNDBjpdP",
+        "children": [
           {
-            "name": "Diapositivas",
+            "name": "Teoría",
             "type": "folder",
             "id": "1pbBO_KRfRICLFUQ2Uqn-Ecs6UjfiRLN9",
             "children": [
@@ -464,6 +842,88 @@
             "total_files": 9
           },
           {
+            "name": "PC4",
+            "type": "folder",
+            "id": "1yvaDE0AE7dIMmJbdHkRoH9PBQBIw0sDb",
+            "children": [
+              {
+                "name": "BRN01_PC4_25-II",
+                "type": "folder",
+                "id": "1mTsjcQG619pVdww95Y_t8sjN7eporKUp",
+                "children": [
+                  {
+                    "name": "Partidos_Políticos_Peruanos_e_Ideologías.pdf",
+                    "type": "file",
+                    "id": "1-L-omooyHQ95zmO9USj0_FhCyoUDQfwG",
+                    "mimeType": "application/pdf",
+                    "size": "469387"
+                  },
+                  {
+                    "name": "Nota.txt",
+                    "type": "file",
+                    "id": "1VvNWmQjBBjWVrEFrqDtlVJIBEg6jDWOJ",
+                    "mimeType": "text/plain",
+                    "size": "116"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1YSEOd0Gp4q8xYXOPq2NunslECXwPFMBT",
+            "children": [
+              {
+                "name": "BRN01_PC3_25-II.pdf",
+                "type": "file",
+                "id": "18ukSTXiaD2PP-A9cFzCkGDh9E53Q8aBr",
+                "mimeType": "application/pdf",
+                "size": "310261"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "1QGIsVwwuM6YfRajbX1gLSkUTi4B48-o7",
+            "children": [
+              {
+                "name": "BRN01_PC2_25-II.pdf",
+                "type": "file",
+                "id": "1DgK5K81r7LYqYekQ9J65P97Y_ELs9lVq",
+                "mimeType": "application/pdf",
+                "size": "275274"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1ZIth0SY9NfG-PvUCUvhlc6bR8QZZ3GxD",
+            "children": [
+              {
+                "name": "BRN01_PC1_26-II_Huerta",
+                "type": "file",
+                "id": "1dm4BvvlkFMKI6_dImYo12kbCPRYgG-fq",
+                "mimeType": "application/pdf",
+                "size": "239501"
+              },
+              {
+                "name": "BRN01_PC1_25-II_Huerta",
+                "type": "file",
+                "id": "1YUKzJCA-bQLOi4a56WiY42l34z32kzZl",
+                "mimeType": "application/pdf",
+                "size": "258094"
+              }
+            ],
+            "total_files": 2
+          },
+          {
             "name": "Debates",
             "type": "folder",
             "id": "1L7fx1P6lusH2wGzPIDjCO6qBwtOdblm4",
@@ -515,14 +975,7 @@
             "total_files": 5
           }
         ],
-        "total_files": 19
-      },
-      {
-        "name": "Syllabus_rev_2025_I_BRN01_V_(1).doc",
-        "type": "file",
-        "id": "1aaragHc-AQuk5Oxbf6HTz3P7bn7wbtZc",
-        "mimeType": "application/msword",
-        "size": "242688"
+        "total_files": 20
       },
       {
         "name": "Huaringa",
@@ -718,60 +1171,60 @@
                 "id": "1D5czvYqBB8XuHRXReHO2ToUhMt2ZYLgI",
                 "children": [
                   {
-                    "name": "PC1_21-1_sec._W_solucionario",
-                    "type": "file",
-                    "id": "1AJbMfH5CKt1DsQJOzApG2gWJhUAohv9s",
-                    "mimeType": "application/pdf",
-                    "size": "361223"
-                  },
-                  {
-                    "name": "PC1_23-1_secc._Y",
-                    "type": "file",
-                    "id": "1uKmHicDtmrWU9-UP4tYEKZOJQqNJL_ee",
-                    "mimeType": "image/jpeg",
-                    "size": "418579"
-                  },
-                  {
-                    "name": "PC1_24-1_sec._X",
+                    "name": "BRN01_PC1_24-1_Mondragón_X.pdf",
                     "type": "file",
                     "id": "1YmJl6HnxK_Znb4SelC9LfkOD6Ec-itLU",
                     "mimeType": "application/pdf",
                     "size": "374203"
                   },
                   {
-                    "name": "PC1_23-2_sec_X",
-                    "type": "file",
-                    "id": "1bACiSs5sP5TDFUz4-Y7ilC3_QhLxZQuX",
-                    "mimeType": "image/jpeg",
-                    "size": "91626"
-                  },
-                  {
-                    "name": "PC_1_21-1_sec._W",
-                    "type": "file",
-                    "id": "1lmJ2p9HZndHe0oXnSjrEDFH54gBg0_gb",
-                    "mimeType": "application/pdf",
-                    "size": "176881"
-                  },
-                  {
-                    "name": "PC1_21-2_sec._W",
+                    "name": "BRN01_PC1_21-2_Mondragón_21-2_W.pdf",
                     "type": "file",
                     "id": "1rLJNYVX7g4gkwNgslkp6hFs12ZSqlyvp",
                     "mimeType": "application/pdf",
                     "size": "170458"
                   },
                   {
-                    "name": "PC1_20-2_sec._W",
+                    "name": "BRN01_PC1_23-1_Mondragón_Y.pdf",
+                    "type": "file",
+                    "id": "1uKmHicDtmrWU9-UP4tYEKZOJQqNJL_ee",
+                    "mimeType": "image/jpeg",
+                    "size": "418579"
+                  },
+                  {
+                    "name": "BRN01_PC1_23-2_Mondragón_23-2_X.pdf",
+                    "type": "file",
+                    "id": "1bACiSs5sP5TDFUz4-Y7ilC3_QhLxZQuX",
+                    "mimeType": "image/jpeg",
+                    "size": "91626"
+                  },
+                  {
+                    "name": "BRN01_PC1_21-1_Mondragón_W_Sol.pdf",
+                    "type": "file",
+                    "id": "1AJbMfH5CKt1DsQJOzApG2gWJhUAohv9s",
+                    "mimeType": "application/pdf",
+                    "size": "361223"
+                  },
+                  {
+                    "name": "BRN01_PC1_20-2_Mondragón_X.pdf",
+                    "type": "file",
+                    "id": "1kxZTRkiIh3YzIOXjtfnczjMwCSamXFuZ",
+                    "mimeType": "application/pdf",
+                    "size": "173315"
+                  },
+                  {
+                    "name": "BRN01_PC1_20-2_Mondragón_W.pdf",
                     "type": "file",
                     "id": "1ZbTMTDc0LJ4nuIjMEqBU1OY5hdladPCi",
                     "mimeType": "application/pdf",
                     "size": "161846"
                   },
                   {
-                    "name": "PC1_20-2_sec._X",
+                    "name": "BRN01_PC_1_21-1_Mondragón_W.pdf",
                     "type": "file",
-                    "id": "1kxZTRkiIh3YzIOXjtfnczjMwCSamXFuZ",
+                    "id": "1lmJ2p9HZndHe0oXnSjrEDFH54gBg0_gb",
                     "mimeType": "application/pdf",
-                    "size": "173315"
+                    "size": "176881"
                   }
                 ],
                 "total_files": 8
@@ -782,7 +1235,7 @@
                 "id": "1K6Dnpazg2B_LYzuNLfxjZuHAmBcL2X6n",
                 "children": [
                   {
-                    "name": "PC3_24-1_sec._x",
+                    "name": "BRN01_PC3_24-1_Mondragón_X.pdf",
                     "type": "file",
                     "id": "1XfYWQnuyLV5HM0zftlt6Oz9cGIJwG8BQ",
                     "mimeType": "application/pdf",
@@ -805,6 +1258,6 @@
         "size": "457022"
       }
     ],
-    "total_files": 76
+    "total_files": 119
   }
 }

@@ -1,0 +1,184 @@
+{
+  "course_id": "SI422",
+  "course_name": "Ciencia_Integrativa_de_Sistemas",
+  "id": "1v1r5nnVpK1ZvCnudYu3FQXi58cOtDVWu",
+  "scanned_at": "2027-01-01T03:48:49.443496+00:00",
+  "tree": {
+    "name": "Ciencia_Integrativa_de_Sistemas",
+    "type": "folder",
+    "id": "1v1r5nnVpK1ZvCnudYu3FQXi58cOtDVWu",
+    "children": [
+      {
+        "name": "Prof._Salas",
+        "type": "folder",
+        "id": "1UMCi_hPox9zXlJbSFfYBsXZM19sjp3HA",
+        "children": [
+          {
+            "name": "Silabo_Ciencia_Integrativa_Sistemas_Salas.docx",
+            "type": "file",
+            "id": "1U4PDOI0Koe8Zo5JrlAD-YkUxWo5YFB5n",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "35964"
+          },
+          {
+            "name": "Notas_del_curso",
+            "type": "file",
+            "id": "16hiFTGslFM2s3dfZsQJ0gOxLfUpAQVFslgayMf9AEzk",
+            "mimeType": "application/vnd.google-apps.document",
+            "size": "2116"
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1qQaxi1VJ1mMjNOS5w11RGFQsVDYug3vK",
+            "children": [
+              {
+                "name": "Guide_to_the_Systems_Engineering_Body_of_Knowledge",
+                "type": "file",
+                "id": "1UNxQAjyj2qD5yt_ZNrSzqK_TxbXL2FtT",
+                "mimeType": "application/pdf",
+                "size": "14720272"
+              },
+              {
+                "name": "Systems_Engineering_Handbook",
+                "type": "file",
+                "id": "1y6KS03n4TqGbeg18X8z64SWBcdME2k2F",
+                "mimeType": "application/pdf",
+                "size": "10127741"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Planchas",
+            "type": "folder",
+            "id": "1D23h2XAQ5luH6KRzhheBce57gq0ehhEu",
+            "children": [
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1V25a6rnEdD01oNZCaKvgWGBQTT9K2tkb",
+                "children": [
+                  {
+                    "name": "SI422_EF_SOLU_2026-II.pdf",
+                    "type": "file",
+                    "id": "112KPkJVxks_juiihGbtOZd9_8utkhLzA",
+                    "mimeType": "application/pdf",
+                    "size": "293930"
+                  },
+                  {
+                    "name": "SI422_EF_2026-II.pdf",
+                    "type": "file",
+                    "id": "1QCe1t2J3nyR_ZA1qL583FVCgWQMUeEwc",
+                    "mimeType": "application/pdf",
+                    "size": "46453"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1-o6_e2Fyb3QpYDLB2gIMmOl1BRjH3zlG",
+                "children": [
+                  {
+                    "name": "SI422_ES_2026-2",
+                    "type": "file",
+                    "id": "1sVJZf8YWimg9hCD-h62Z2uP_rpJWWMFdGFgYwGkE-tc",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "1198"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1ZPnoAAzgt5ujkenTD-2cALIMQPZoSw39",
+                "children": [
+                  {
+                    "name": "SI422_PC2_2026-2",
+                    "type": "file",
+                    "id": "1nUtEcfLS59OUp5sa6q2h2gKl9NWQS_6zSIDhA9KiESk",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "1024"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1KHYxYhtNh8OA3Dq05J66W7FQ_Ozyr8DE",
+                "children": [
+                  {
+                    "name": "SI422_EP_26-II.pdf",
+                    "type": "file",
+                    "id": "1B84G9bKIrDnzR3C9cEu5DCgZUyWnwGEK",
+                    "mimeType": "application/pdf",
+                    "size": "322357"
+                  },
+                  {
+                    "name": "SI422_EP_26-II_Solucion.pdf",
+                    "type": "file",
+                    "id": "1p-l2B99sdsQgMUe6tbl4c-r62KsOyeAZ",
+                    "mimeType": "application/pdf",
+                    "size": "323752"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1cvCCWV7oaQG4Mq0H5e_73y7yOpqlm8Bv",
+                "children": [
+                  {
+                    "name": "SI422_PC1_2026-2",
+                    "type": "file",
+                    "id": "1ipSoPfFgFm9X50cIAYVRjZjhcJ6BZdD2LVrJMoXk38Q",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "1045"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1F1NDHVnInyAohfRYnzMxcPsEVLemfm_l",
+            "children": [
+              {
+                "name": "3)_Relaciones_de_la_Ingeniería_de_Sistemas_con_Otras_Disciplinas",
+                "type": "file",
+                "id": "1XmK4Rq6yJrGzYi-n83b5QotbsvZqX5TX",
+                "mimeType": "application/pdf",
+                "size": "1881603"
+              },
+              {
+                "name": "2)_Gestión_de_Riesgos.pdf",
+                "type": "file",
+                "id": "1-kGC5A11pYZu43fjCZRUbughwuaSMZC6",
+                "mimeType": "application/pdf",
+                "size": "165910"
+              },
+              {
+                "name": "1)_Ciencia_de_Sistemas,_Pensamiento_Sistémico,_Ing_Sistemas,_Ciclo_de_Vida,_Procesos",
+                "type": "file",
+                "id": "1Kg3kww-Y-kkXs7IZbwmn01YG9YgKb1bk",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1732096"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 14
+      }
+    ],
+    "total_files": 14
+  }
+}

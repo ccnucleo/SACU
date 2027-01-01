@@ -2,14 +2,369 @@
   "course_id": "TE302",
   "course_name": "Diseño_Asistido_por_Computador",
   "id": "1uHqZ-_d0e9hrlTw04GhAnBbXyQL25f5W",
-  "scanned_at": "2026-08-22T08:45:31.256721+00:00",
+  "scanned_at": "2027-01-01T04:01:07.742803+00:00",
   "tree": {
     "name": "Diseño_Asistido_por_Computador",
     "type": "folder",
     "id": "1uHqZ-_d0e9hrlTw04GhAnBbXyQL25f5W",
     "children": [
       {
-        "name": "Muñoz",
+        "name": "Prof._Cieza",
+        "type": "folder",
+        "id": "1DzkZXNQXJUL9BBQlSlXoLcSKjTiX5V8G",
+        "children": [
+          {
+            "name": "PC3_-_DAC_Cieza-_Moncada_26-2.pdf",
+            "type": "file",
+            "id": "1XoVPWkbww3jcKY-SynTubWfIRhO0Vbl1",
+            "mimeType": "application/pdf",
+            "size": "1646986"
+          },
+          {
+            "name": "ACOTADO",
+            "type": "folder",
+            "id": "17ragt75TAMwfOTwbv3jo_vpYocxuBv76",
+            "children": [
+              {
+                "name": "EJEMPLO_ACOTADO.pdf",
+                "type": "file",
+                "id": "1TwEs-N8rDiqNUxDmzdAgNEIUwljhWqGv",
+                "mimeType": "application/pdf",
+                "size": "1375971"
+              },
+              {
+                "name": "Acotado-Normas.pps",
+                "type": "file",
+                "id": "19qIR8dsdeQ-FaEt2RuuQtNN3oxZYb-kO",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "143360"
+              },
+              {
+                "name": "CATIA-exercise-bookpdf_compress.pdf",
+                "type": "file",
+                "id": "193DOdd01MJTuqe_gVAtFkUY-tAIyLyss",
+                "mimeType": "application/pdf",
+                "size": "2135253"
+              },
+              {
+                "name": "30_Solidos_para_Inventor-Proyecciones.png",
+                "type": "file",
+                "id": "1EPqWC02Uf6P_rcnJQWYp0Z4Ac5mGurDx",
+                "mimeType": "image/png",
+                "size": "937705"
+              },
+              {
+                "name": "DAC-W-Nota1-2024-1_soluc.pdf",
+                "type": "file",
+                "id": "1DbmWxgVDVezQ7A8VsEv5cVahafQRY5uT",
+                "mimeType": "application/pdf",
+                "size": "220458"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "INVENTOR",
+            "type": "folder",
+            "id": "1XiHE3fhhhJguQAgy7VqC_Mg8RJZDTOap",
+            "children": [
+              {
+                "name": "view.htm",
+                "type": "file",
+                "id": "1Hr96IKlXxbpsZp9T2fB6yoZgF8b_0_eo",
+                "mimeType": "text/html",
+                "size": "154114"
+              },
+              {
+                "name": "15.jpg",
+                "type": "file",
+                "id": "1boenrw5pjNNmW2koGPoGsW5L8BPiHqB6",
+                "mimeType": "image/jpeg",
+                "size": "33337"
+              },
+              {
+                "name": "14.jpg",
+                "type": "file",
+                "id": "1V6bgMkE2v3w8_kNSggNNdErTVzR5ZlCu",
+                "mimeType": "image/jpeg",
+                "size": "33412"
+              },
+              {
+                "name": "13.jpg",
+                "type": "file",
+                "id": "12cbkwPhwHnaVfNqLM-39TA9Lmb00UPkv",
+                "mimeType": "image/jpeg",
+                "size": "40196"
+              },
+              {
+                "name": "12.png",
+                "type": "file",
+                "id": "1qdwWUpm5MIkiKgG9GoPowff7tNwXF9SL",
+                "mimeType": "image/png",
+                "size": "25014"
+              },
+              {
+                "name": "11.png",
+                "type": "file",
+                "id": "1lpH5PJIRvl1Zx78BD39dokLtUS1-oSXS",
+                "mimeType": "image/png",
+                "size": "286645"
+              },
+              {
+                "name": "10.png",
+                "type": "file",
+                "id": "1hLHvj4H6HgGaMWkTE-eruoRkQGx2-nE-",
+                "mimeType": "image/png",
+                "size": "311592"
+              },
+              {
+                "name": "9.jpg",
+                "type": "file",
+                "id": "1e351ZZhmoBS0J7wq5Lolcklp_ytnIU7Y",
+                "mimeType": "image/jpeg",
+                "size": "42972"
+              },
+              {
+                "name": "8.jpg",
+                "type": "file",
+                "id": "1_YuMnw2Pb_PPlFC7--fVO-TTw-VXD6B1",
+                "mimeType": "image/jpeg",
+                "size": "33792"
+              },
+              {
+                "name": "7.jpg",
+                "type": "file",
+                "id": "1WfmMY-YTrHut9l0caUW2q--qej7ueGpE",
+                "mimeType": "image/jpeg",
+                "size": "44037"
+              },
+              {
+                "name": "6.jpg",
+                "type": "file",
+                "id": "1PICo5o7_Z8drZJfpA6oy3V3TX_p95-hw",
+                "mimeType": "image/jpeg",
+                "size": "23206"
+              },
+              {
+                "name": "5.jpg",
+                "type": "file",
+                "id": "1qy-hVUKM6n6F8gb2FyPdKPsLXbjbhDfG",
+                "mimeType": "image/jpeg",
+                "size": "43587"
+              },
+              {
+                "name": "4.jpg",
+                "type": "file",
+                "id": "1CmO6hg7fZAjAPlCKO9ktZzb4tI9a2JLl",
+                "mimeType": "image/jpeg",
+                "size": "33991"
+              },
+              {
+                "name": "3.jpg",
+                "type": "file",
+                "id": "16pLrz2Lwwl-ntMMRPh9EssMnNvYbUm3p",
+                "mimeType": "image/jpeg",
+                "size": "28147"
+              },
+              {
+                "name": "2.jpg",
+                "type": "file",
+                "id": "1Cj4hdqos7H-ZDwmEOqxaePyU9nYPn7Xq",
+                "mimeType": "image/jpeg",
+                "size": "65151"
+              },
+              {
+                "name": "1.jpg",
+                "type": "file",
+                "id": "1Xt5DOY3ojhY2TlhY6akmGqtLnmIaPUQ6",
+                "mimeType": "image/jpeg",
+                "size": "25497"
+              },
+              {
+                "name": "simulac_dinamica_1.pdf",
+                "type": "file",
+                "id": "19PS6Lm4TQt2HdT_B4yXRDcyo25j_supD",
+                "mimeType": "application/pdf",
+                "size": "4915789"
+              }
+            ],
+            "total_files": 17
+          },
+          {
+            "name": "AJUSTES_Y_TOLERANCIAS",
+            "type": "folder",
+            "id": "1hkcsmVEuhGs70ubUsMcgZs0tDF4LzwUr",
+            "children": [
+              {
+                "name": "Fundamentos_Toler-ajustes.pdf",
+                "type": "file",
+                "id": "1Pl6f1xvUB8GUXOA-eKTYHsIC8oM69mYH",
+                "mimeType": "application/pdf",
+                "size": "1537794"
+              },
+              {
+                "name": "Ej-Tol-Ajust.pdf",
+                "type": "file",
+                "id": "1TE54mETXJbkvhKaFuaX0sg4VYf5dOv_P",
+                "mimeType": "application/pdf",
+                "size": "518676"
+              },
+              {
+                "name": "Tolerancias_y_ajustes1.tif",
+                "type": "file",
+                "id": "1gr0jjwZCL6oK4RDS_K6c3JlVi59SxfxA",
+                "mimeType": "image/tiff",
+                "size": "2915064"
+              },
+              {
+                "name": "Sistema_PASA-NO_PASA.docx",
+                "type": "file",
+                "id": "1LTubJnyLU03Tf5vd4aKVOIahV4iSxR17",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "2603675"
+              },
+              {
+                "name": "DAC-P2-Tolerancias-2017-1.pdf",
+                "type": "file",
+                "id": "1-sBCDknYPDGG2evgLuRqu32dcG61Y0lV",
+                "mimeType": "application/pdf",
+                "size": "691473"
+              },
+              {
+                "name": "EJERCICIO_DE_AJUSTES-Aceite1.pdf",
+                "type": "file",
+                "id": "1ihcrf2FleHeXag--gXL3h3alTkR2U8qE",
+                "mimeType": "application/pdf",
+                "size": "322812"
+              },
+              {
+                "name": "view.htm",
+                "type": "file",
+                "id": "1laQUL6esXfaxDryNirIS2V8UePH2yDoa",
+                "mimeType": "text/html",
+                "size": "154444"
+              },
+              {
+                "name": "Tolerancias_Geométricas.(no_vi_esto_en_mi_ciclo)pdf.pdf",
+                "type": "file",
+                "id": "1MlWSYe_Sw-JNNh0kBJCrSQ50h3OjXsxx",
+                "mimeType": "application/pdf",
+                "size": "1200140"
+              },
+              {
+                "name": "Tolerancias.pdf",
+                "type": "file",
+                "id": "1SbEQL9C-KDI3R56aFxjPMiBuuFAHYTO9",
+                "mimeType": "application/pdf",
+                "size": "2837360"
+              },
+              {
+                "name": "4.1_Tolerancias.pdf",
+                "type": "file",
+                "id": "17978iTEEkOSkKJ9QBAWM4__mKThiQ0lO",
+                "mimeType": "application/pdf",
+                "size": "252002"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "SECCIONES-CORTES",
+            "type": "folder",
+            "id": "17sjAEbfaMFkyxXlOehOUBD22faU9dNiH",
+            "children": [
+              {
+                "name": "DAC-W-PR3-2024-1_SOLUC.png",
+                "type": "file",
+                "id": "1POA8y3ZKpKCbXCD6rEKy56Ar0QGHrMLI",
+                "mimeType": "image/png",
+                "size": "75440"
+              },
+              {
+                "name": "secc.png",
+                "type": "file",
+                "id": "1Ha26Maxpd2J_L_E7cHuGRlHsUbD8f5fj",
+                "mimeType": "image/png",
+                "size": "700706"
+              },
+              {
+                "name": "vistas-cortes_-VARIANTES.png",
+                "type": "file",
+                "id": "1n8Ykuoz6C1jHL6zv45WQsODBMH-AUppO",
+                "mimeType": "image/png",
+                "size": "12685832"
+              },
+              {
+                "name": "DAC-P1-2018-2-Soluc.pdf",
+                "type": "file",
+                "id": "1z32KGuIlQ-ABhIUsnbUeziYSLLT6-HIi",
+                "mimeType": "application/pdf",
+                "size": "346301"
+              },
+              {
+                "name": "Soluc-DT2-pract-Cortes-secc-414-2014-2.jpg",
+                "type": "file",
+                "id": "1aBwtxMsTj6N7AkF0YKv5CeBX2bRHlskP",
+                "mimeType": "image/jpeg",
+                "size": "183243"
+              },
+              {
+                "name": "DAC-P1-2018-1-Soluc.pdf",
+                "type": "file",
+                "id": "1of_6WyLjSDRkeTDR0Ob3PxmailrXvdqN",
+                "mimeType": "application/pdf",
+                "size": "141894"
+              },
+              {
+                "name": "DT2-T2-Cortes-SOLUC-_2015-2.png",
+                "type": "file",
+                "id": "16tfXagJwF_TTdP7W5mCrt0rNQhTwDkdf",
+                "mimeType": "image/png",
+                "size": "527904"
+              },
+              {
+                "name": "Pract_Cortes_y_Secc-2015-1.pdf",
+                "type": "file",
+                "id": "1_qWeoyK6ZhFJHUGOpW_3o2IkQ6EUGriD",
+                "mimeType": "application/pdf",
+                "size": "221631"
+              },
+              {
+                "name": "Cortes_y_secciones_UNI_2019-2._Bogoliuv.pdf",
+                "type": "file",
+                "id": "1H2fqL1MR8bEjj9fs35UBhWnlX8E0bGcP",
+                "mimeType": "application/pdf",
+                "size": "1102471"
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "tipos_de_proyecciones.png",
+            "type": "file",
+            "id": "1E4dVxVGSrIyu88J3697lGsHwyRMZQsnv",
+            "mimeType": "image/png",
+            "size": "150946"
+          },
+          {
+            "name": "view_(1).htm",
+            "type": "file",
+            "id": "18V1Z7DGFhMA6qOT2kiKNgCc7Sxj8TGfc",
+            "mimeType": "text/html",
+            "size": "155237"
+          },
+          {
+            "name": "view.htm",
+            "type": "file",
+            "id": "1W1F8fUyWLKgzgF76kq5VpAQfU0hpSPN5",
+            "mimeType": "text/html",
+            "size": "154898"
+          }
+        ],
+        "total_files": 45
+      },
+      {
+        "name": "Prof._Muñoz",
         "type": "folder",
         "id": "1eH3cOHRGtLvdrV6dS259O5Oku2lfC-qH",
         "children": [
@@ -55,9 +410,9 @@
                   {
                     "name": "MONOGRAFIA-DAC_1.dwg",
                     "type": "file",
-                    "id": "1PbROK9jy9X2dgoOhOqv2U8CNcQvCRBk4",
+                    "id": "1fPzd_2FeQiLxMvKk9QAK8f0A0lzMxxM3",
                     "mimeType": "image/vnd.dwg",
-                    "size": "979500"
+                    "size": "956324"
                   },
                   {
                     "name": "INVESTIGACIÓN_DE_PIEZA.pdf",
@@ -963,356 +1318,8 @@
           }
         ],
         "total_files": 116
-      },
-      {
-        "name": "Cieza_de_León",
-        "type": "folder",
-        "id": "1DzkZXNQXJUL9BBQlSlXoLcSKjTiX5V8G",
-        "children": [
-          {
-            "name": "ACOTADO",
-            "type": "folder",
-            "id": "17ragt75TAMwfOTwbv3jo_vpYocxuBv76",
-            "children": [
-              {
-                "name": "EJEMPLO_ACOTADO.pdf",
-                "type": "file",
-                "id": "1TwEs-N8rDiqNUxDmzdAgNEIUwljhWqGv",
-                "mimeType": "application/pdf",
-                "size": "1375971"
-              },
-              {
-                "name": "Acotado-Normas.pps",
-                "type": "file",
-                "id": "19qIR8dsdeQ-FaEt2RuuQtNN3oxZYb-kO",
-                "mimeType": "application/vnd.ms-powerpoint",
-                "size": "143360"
-              },
-              {
-                "name": "CATIA-exercise-bookpdf_compress.pdf",
-                "type": "file",
-                "id": "193DOdd01MJTuqe_gVAtFkUY-tAIyLyss",
-                "mimeType": "application/pdf",
-                "size": "2135253"
-              },
-              {
-                "name": "30_Solidos_para_Inventor-Proyecciones.png",
-                "type": "file",
-                "id": "1EPqWC02Uf6P_rcnJQWYp0Z4Ac5mGurDx",
-                "mimeType": "image/png",
-                "size": "937705"
-              },
-              {
-                "name": "DAC-W-Nota1-2024-1_soluc.pdf",
-                "type": "file",
-                "id": "1DbmWxgVDVezQ7A8VsEv5cVahafQRY5uT",
-                "mimeType": "application/pdf",
-                "size": "220458"
-              }
-            ],
-            "total_files": 5
-          },
-          {
-            "name": "INVENTOR",
-            "type": "folder",
-            "id": "1XiHE3fhhhJguQAgy7VqC_Mg8RJZDTOap",
-            "children": [
-              {
-                "name": "view.htm",
-                "type": "file",
-                "id": "1Hr96IKlXxbpsZp9T2fB6yoZgF8b_0_eo",
-                "mimeType": "text/html",
-                "size": "154114"
-              },
-              {
-                "name": "15.jpg",
-                "type": "file",
-                "id": "1boenrw5pjNNmW2koGPoGsW5L8BPiHqB6",
-                "mimeType": "image/jpeg",
-                "size": "33337"
-              },
-              {
-                "name": "14.jpg",
-                "type": "file",
-                "id": "1V6bgMkE2v3w8_kNSggNNdErTVzR5ZlCu",
-                "mimeType": "image/jpeg",
-                "size": "33412"
-              },
-              {
-                "name": "13.jpg",
-                "type": "file",
-                "id": "12cbkwPhwHnaVfNqLM-39TA9Lmb00UPkv",
-                "mimeType": "image/jpeg",
-                "size": "40196"
-              },
-              {
-                "name": "12.png",
-                "type": "file",
-                "id": "1qdwWUpm5MIkiKgG9GoPowff7tNwXF9SL",
-                "mimeType": "image/png",
-                "size": "25014"
-              },
-              {
-                "name": "11.png",
-                "type": "file",
-                "id": "1lpH5PJIRvl1Zx78BD39dokLtUS1-oSXS",
-                "mimeType": "image/png",
-                "size": "286645"
-              },
-              {
-                "name": "10.png",
-                "type": "file",
-                "id": "1hLHvj4H6HgGaMWkTE-eruoRkQGx2-nE-",
-                "mimeType": "image/png",
-                "size": "311592"
-              },
-              {
-                "name": "9.jpg",
-                "type": "file",
-                "id": "1e351ZZhmoBS0J7wq5Lolcklp_ytnIU7Y",
-                "mimeType": "image/jpeg",
-                "size": "42972"
-              },
-              {
-                "name": "8.jpg",
-                "type": "file",
-                "id": "1_YuMnw2Pb_PPlFC7--fVO-TTw-VXD6B1",
-                "mimeType": "image/jpeg",
-                "size": "33792"
-              },
-              {
-                "name": "7.jpg",
-                "type": "file",
-                "id": "1WfmMY-YTrHut9l0caUW2q--qej7ueGpE",
-                "mimeType": "image/jpeg",
-                "size": "44037"
-              },
-              {
-                "name": "6.jpg",
-                "type": "file",
-                "id": "1PICo5o7_Z8drZJfpA6oy3V3TX_p95-hw",
-                "mimeType": "image/jpeg",
-                "size": "23206"
-              },
-              {
-                "name": "5.jpg",
-                "type": "file",
-                "id": "1qy-hVUKM6n6F8gb2FyPdKPsLXbjbhDfG",
-                "mimeType": "image/jpeg",
-                "size": "43587"
-              },
-              {
-                "name": "4.jpg",
-                "type": "file",
-                "id": "1CmO6hg7fZAjAPlCKO9ktZzb4tI9a2JLl",
-                "mimeType": "image/jpeg",
-                "size": "33991"
-              },
-              {
-                "name": "3.jpg",
-                "type": "file",
-                "id": "16pLrz2Lwwl-ntMMRPh9EssMnNvYbUm3p",
-                "mimeType": "image/jpeg",
-                "size": "28147"
-              },
-              {
-                "name": "2.jpg",
-                "type": "file",
-                "id": "1Cj4hdqos7H-ZDwmEOqxaePyU9nYPn7Xq",
-                "mimeType": "image/jpeg",
-                "size": "65151"
-              },
-              {
-                "name": "1.jpg",
-                "type": "file",
-                "id": "1Xt5DOY3ojhY2TlhY6akmGqtLnmIaPUQ6",
-                "mimeType": "image/jpeg",
-                "size": "25497"
-              },
-              {
-                "name": "simulac_dinamica_1.pdf",
-                "type": "file",
-                "id": "19PS6Lm4TQt2HdT_B4yXRDcyo25j_supD",
-                "mimeType": "application/pdf",
-                "size": "4915789"
-              }
-            ],
-            "total_files": 17
-          },
-          {
-            "name": "AJUSTES_Y_TOLERANCIAS",
-            "type": "folder",
-            "id": "1hkcsmVEuhGs70ubUsMcgZs0tDF4LzwUr",
-            "children": [
-              {
-                "name": "Fundamentos_Toler-ajustes.pdf",
-                "type": "file",
-                "id": "1Pl6f1xvUB8GUXOA-eKTYHsIC8oM69mYH",
-                "mimeType": "application/pdf",
-                "size": "1537794"
-              },
-              {
-                "name": "Ej-Tol-Ajust.pdf",
-                "type": "file",
-                "id": "1TE54mETXJbkvhKaFuaX0sg4VYf5dOv_P",
-                "mimeType": "application/pdf",
-                "size": "518676"
-              },
-              {
-                "name": "Tolerancias_y_ajustes1.tif",
-                "type": "file",
-                "id": "1gr0jjwZCL6oK4RDS_K6c3JlVi59SxfxA",
-                "mimeType": "image/tiff",
-                "size": "2915064"
-              },
-              {
-                "name": "Sistema_PASA-NO_PASA.docx",
-                "type": "file",
-                "id": "1LTubJnyLU03Tf5vd4aKVOIahV4iSxR17",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "2603675"
-              },
-              {
-                "name": "DAC-P2-Tolerancias-2017-1.pdf",
-                "type": "file",
-                "id": "1-sBCDknYPDGG2evgLuRqu32dcG61Y0lV",
-                "mimeType": "application/pdf",
-                "size": "691473"
-              },
-              {
-                "name": "EJERCICIO_DE_AJUSTES-Aceite1.pdf",
-                "type": "file",
-                "id": "1ihcrf2FleHeXag--gXL3h3alTkR2U8qE",
-                "mimeType": "application/pdf",
-                "size": "322812"
-              },
-              {
-                "name": "view.htm",
-                "type": "file",
-                "id": "1laQUL6esXfaxDryNirIS2V8UePH2yDoa",
-                "mimeType": "text/html",
-                "size": "154444"
-              },
-              {
-                "name": "Tolerancias_Geométricas.(no_vi_esto_en_mi_ciclo)pdf.pdf",
-                "type": "file",
-                "id": "1MlWSYe_Sw-JNNh0kBJCrSQ50h3OjXsxx",
-                "mimeType": "application/pdf",
-                "size": "1200140"
-              },
-              {
-                "name": "Tolerancias.pdf",
-                "type": "file",
-                "id": "1SbEQL9C-KDI3R56aFxjPMiBuuFAHYTO9",
-                "mimeType": "application/pdf",
-                "size": "2837360"
-              },
-              {
-                "name": "4.1_Tolerancias.pdf",
-                "type": "file",
-                "id": "17978iTEEkOSkKJ9QBAWM4__mKThiQ0lO",
-                "mimeType": "application/pdf",
-                "size": "252002"
-              }
-            ],
-            "total_files": 10
-          },
-          {
-            "name": "SECCIONES-CORTES",
-            "type": "folder",
-            "id": "17sjAEbfaMFkyxXlOehOUBD22faU9dNiH",
-            "children": [
-              {
-                "name": "DAC-W-PR3-2024-1_SOLUC.png",
-                "type": "file",
-                "id": "1POA8y3ZKpKCbXCD6rEKy56Ar0QGHrMLI",
-                "mimeType": "image/png",
-                "size": "75440"
-              },
-              {
-                "name": "secc.png",
-                "type": "file",
-                "id": "1Ha26Maxpd2J_L_E7cHuGRlHsUbD8f5fj",
-                "mimeType": "image/png",
-                "size": "700706"
-              },
-              {
-                "name": "vistas-cortes_-VARIANTES.png",
-                "type": "file",
-                "id": "1n8Ykuoz6C1jHL6zv45WQsODBMH-AUppO",
-                "mimeType": "image/png",
-                "size": "12685832"
-              },
-              {
-                "name": "DAC-P1-2018-2-Soluc.pdf",
-                "type": "file",
-                "id": "1z32KGuIlQ-ABhIUsnbUeziYSLLT6-HIi",
-                "mimeType": "application/pdf",
-                "size": "346301"
-              },
-              {
-                "name": "Soluc-DT2-pract-Cortes-secc-414-2014-2.jpg",
-                "type": "file",
-                "id": "1aBwtxMsTj6N7AkF0YKv5CeBX2bRHlskP",
-                "mimeType": "image/jpeg",
-                "size": "183243"
-              },
-              {
-                "name": "DAC-P1-2018-1-Soluc.pdf",
-                "type": "file",
-                "id": "1of_6WyLjSDRkeTDR0Ob3PxmailrXvdqN",
-                "mimeType": "application/pdf",
-                "size": "141894"
-              },
-              {
-                "name": "DT2-T2-Cortes-SOLUC-_2015-2.png",
-                "type": "file",
-                "id": "16tfXagJwF_TTdP7W5mCrt0rNQhTwDkdf",
-                "mimeType": "image/png",
-                "size": "527904"
-              },
-              {
-                "name": "Pract_Cortes_y_Secc-2015-1.pdf",
-                "type": "file",
-                "id": "1_qWeoyK6ZhFJHUGOpW_3o2IkQ6EUGriD",
-                "mimeType": "application/pdf",
-                "size": "221631"
-              },
-              {
-                "name": "Cortes_y_secciones_UNI_2019-2._Bogoliuv.pdf",
-                "type": "file",
-                "id": "1H2fqL1MR8bEjj9fs35UBhWnlX8E0bGcP",
-                "mimeType": "application/pdf",
-                "size": "1102471"
-              }
-            ],
-            "total_files": 9
-          },
-          {
-            "name": "tipos_de_proyecciones.png",
-            "type": "file",
-            "id": "1E4dVxVGSrIyu88J3697lGsHwyRMZQsnv",
-            "mimeType": "image/png",
-            "size": "150946"
-          },
-          {
-            "name": "view_(1).htm",
-            "type": "file",
-            "id": "18V1Z7DGFhMA6qOT2kiKNgCc7Sxj8TGfc",
-            "mimeType": "text/html",
-            "size": "155237"
-          },
-          {
-            "name": "view.htm",
-            "type": "file",
-            "id": "1W1F8fUyWLKgzgF76kq5VpAQfU0hpSPN5",
-            "mimeType": "text/html",
-            "size": "154898"
-          }
-        ],
-        "total_files": 44
       }
     ],
-    "total_files": 160
+    "total_files": 161
   }
 }

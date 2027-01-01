@@ -1,179 +1,254 @@
 {
   "course_id": "IA001",
-  "course_name": "Int._a_la_Inteligencia_Artificial",
+  "course_name": "Intr._a_la_Inteligencia_Artificial",
   "id": "1N5IamtdydjnX_sSDXozu4M1TS16L9HJs",
-  "scanned_at": "2026-08-22T08:37:18.242316+00:00",
+  "scanned_at": "2027-01-01T03:48:42.035705+00:00",
   "tree": {
-    "name": "Int._a_la_Inteligencia_Artificial",
+    "name": "Intr._a_la_Inteligencia_Artificial",
     "type": "folder",
     "id": "1N5IamtdydjnX_sSDXozu4M1TS16L9HJs",
     "children": [
       {
-        "name": "IA001_-_OPORTO",
+        "name": "Planchas",
         "type": "folder",
-        "id": "1idhVqQEFIEdtMGv-zkmXD9_pAlj-Y-QN",
+        "id": "1bhgnanG_AtHbTTJajb0vuUXfJa1tTuN_",
         "children": [
           {
-            "name": "Silabo_Introducción_a_la_Inteligencia_Artificial_2026-01.pdf",
-            "type": "file",
-            "id": "1RO7qed6MF3DzqLsdoPb211MePC1UzLxo",
-            "mimeType": "application/pdf",
-            "size": "299742"
+            "name": "EF",
+            "type": "folder",
+            "id": "1Uc4x3YDKYBL9aNxWqHoBWcbpwHsq8Wi6",
+            "children": [],
+            "total_files": 0
           },
           {
-            "name": "Practicas",
+            "name": "ES",
             "type": "folder",
-            "id": "1bhgnanG_AtHbTTJajb0vuUXfJa1tTuN_",
+            "id": "1Grnlu7WKhMRvIyJwH89JHKLA487rD0oK",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1IDaQrWKzKxmt5OW51Ttq9I8zXLyc6sE_",
             "children": [
               {
-                "name": "EP_2026-1.pdf",
+                "name": "IA001_EP_26-1.pdf",
                 "type": "file",
                 "id": "1zE8DuVVKUUyZG6msPGeZe_7Ta6NEtEqN",
                 "mimeType": "application/pdf",
                 "size": "388043"
-              },
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC4",
+            "type": "folder",
+            "id": "17IQGKPu-sdHpiorKr3NrBFKcKUMd0Ajt",
+            "children": [
               {
-                "name": "PC2.pdf",
+                "name": "IA001_PC4_26-1.pdf",
                 "type": "file",
-                "id": "1BcR7jVckv4R1K18rE44CRhurIDWYB1Gh",
+                "id": "12yiO1H2yXlUxWlttsLP7E-SsTaAGBjjm",
                 "mimeType": "application/pdf",
-                "size": "255186"
-              },
+                "size": "198735"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1PGNWvYie87lTjb13IsD14CbSX-ISNBuf",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PE",
+            "type": "folder",
+            "id": "1GNUhm424W-IvLOPHwUQrsXQBMmSd_t2S",
+            "children": [
               {
-                "name": "PC1.pdf",
-                "type": "file",
-                "id": "1V6was9PK-aTxHXt472_52m8wHt0yK1ni",
-                "mimeType": "application/pdf",
-                "size": "439182"
-              },
-              {
-                "name": "PE_IA001.jpeg",
+                "name": "IA001_PE_26-1.jpeg",
                 "type": "file",
                 "id": "1idUOACdU7UiJH4FriGHYG9AHynOhZDn0",
                 "mimeType": "image/jpeg",
                 "size": "54426"
               }
             ],
-            "total_files": 4
+            "total_files": 1
           },
           {
-            "name": "Trabajos",
+            "name": "PC2",
             "type": "folder",
-            "id": "1G3HZuHHkvLKV9oFyXiqZoWKLpDf2JXwp",
+            "id": "1D_RGLoAV6T03K7NxEGwC0opyptG_eqmN",
             "children": [
               {
-                "name": "Entregables_del_Trabajo_Final.pdf",
+                "name": "IA001_PC2_26-1.pdf",
                 "type": "file",
-                "id": "1qjp_7WFU0vVV8xBkSRUjWcaKssgTgIwZ",
+                "id": "1BcR7jVckv4R1K18rE44CRhurIDWYB1Gh",
                 "mimeType": "application/pdf",
-                "size": "144615"
-              },
-              {
-                "name": "Tarea_3._Diseño_de_Agentes.doc",
-                "type": "file",
-                "id": "14Xl-UOGaOGoxZMakpIVa-JJ49NYtCI-M",
-                "mimeType": "application/msword",
-                "size": "174080"
-              },
-              {
-                "name": "Tarea_2._Sentidos.docx",
-                "type": "file",
-                "id": "1J9tAfSkpJuitWnBR50NMoeoV49tJ8G6c",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "61998"
-              },
-              {
-                "name": "Tarea_1._Captcha.docx",
-                "type": "file",
-                "id": "1Elkl_JUHqAfrKbIJbnKLeRQIwtTQSyj9",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "14277"
+                "size": "255186"
               }
             ],
-            "total_files": 4
+            "total_files": 1
           },
           {
-            "name": "PPT'S",
+            "name": "PC1",
             "type": "folder",
-            "id": "1A5369TcQhmGfdRneyRJ67oUiiywBJVYT",
+            "id": "1qjk1EldrB8ZOz7qMBNYP_Rr8HSrhbjgp",
             "children": [
               {
-                "name": "class_09._Representación_del_Conocimiento.pdf",
+                "name": "IA001_PC1_26-1.pdf",
                 "type": "file",
-                "id": "12BiAeh3RaU8m3fIUQ2CbUOyBEtu6Ie46",
+                "id": "1V6was9PK-aTxHXt472_52m8wHt0yK1ni",
                 "mimeType": "application/pdf",
-                "size": "1988687"
-              },
-              {
-                "name": "class_00._Trabajo_Final.pdf",
-                "type": "file",
-                "id": "1u7iCdVSXf0YWgci6ty55jaUW_UABXcFr",
-                "mimeType": "application/pdf",
-                "size": "1661571"
-              },
-              {
-                "name": "class_08._Búsqueda_Informada.pdf",
-                "type": "file",
-                "id": "118JEqoGbRb7qPzXy7R5aWEpYlxqklDh5",
-                "mimeType": "application/pdf",
-                "size": "1041290"
-              },
-              {
-                "name": "class_07._Búsqueda_No_Informada.pdf",
-                "type": "file",
-                "id": "1_yYGrxZE7esDOWWvAE4AfY8v0JLWUhRZ",
-                "mimeType": "application/pdf",
-                "size": "1091011"
-              },
-              {
-                "name": "class_06._Agentes_de_Búsqueda.pdf",
-                "type": "file",
-                "id": "1yv_tYfkboJNhqB1kh0ahrCXZ_5l9ZHvI",
-                "mimeType": "application/pdf",
-                "size": "1719019"
-              },
-              {
-                "name": "class_05._Complejidad_Algoritmica.pdf",
-                "type": "file",
-                "id": "1ds3YbPZZRvSmusiu2h89UXNKj38mgvOK",
-                "mimeType": "application/pdf",
-                "size": "1107098"
-              },
-              {
-                "name": "class_04._Diseño_de_Agentes.pdf",
-                "type": "file",
-                "id": "1-NSgqw_4jlDxoA4vtpCRB34mnl9fOIr7",
-                "mimeType": "application/pdf",
-                "size": "662935"
-              },
-              {
-                "name": "class_03._Agentes_Inteligentes.pdf",
-                "type": "file",
-                "id": "1rtprU7VqlFgbiZcSPhz4iP7Kq2uee_Ro",
-                "mimeType": "application/pdf",
-                "size": "1437256"
-              },
-              {
-                "name": "class_02._Datos,_Información.pdf",
-                "type": "file",
-                "id": "1jZR2POnJ4Xa-kBuRkju_h52nHn8oDGmV",
-                "mimeType": "application/pdf",
-                "size": "1349749"
-              },
-              {
-                "name": "class_01._Introduccion_a_la_IA.pdf",
-                "type": "file",
-                "id": "1okByLgQicVh93UFC7me9F4B9pRthEIRl",
-                "mimeType": "application/pdf",
-                "size": "2007485"
+                "size": "439182"
               }
             ],
-            "total_files": 10
+            "total_files": 1
           }
         ],
-        "total_files": 19
+        "total_files": 5
+      },
+      {
+        "name": "Bibliografía_recomendada",
+        "type": "folder",
+        "id": "1GDnXAd-OuKtntRC27G_U5yQAcFzb5HDL",
+        "children": [
+          {
+            "name": "Inteligencia_Artificial:_Un_enfoque_moderno.pdf",
+            "type": "file",
+            "id": "1HSMcAvnjtSb-8qP-a7lXofoDd7vAGWU7",
+            "mimeType": "application/pdf",
+            "size": "17111705"
+          }
+        ],
+        "total_files": 1
+      },
+      {
+        "name": "Silabo_Introducción_a_la_Inteligencia_Artificial_2026-01.pdf",
+        "type": "file",
+        "id": "1RO7qed6MF3DzqLsdoPb211MePC1UzLxo",
+        "mimeType": "application/pdf",
+        "size": "299742"
+      },
+      {
+        "name": "Trabajos",
+        "type": "folder",
+        "id": "1G3HZuHHkvLKV9oFyXiqZoWKLpDf2JXwp",
+        "children": [
+          {
+            "name": "Entregables_del_Trabajo_Final.pdf",
+            "type": "file",
+            "id": "1qjp_7WFU0vVV8xBkSRUjWcaKssgTgIwZ",
+            "mimeType": "application/pdf",
+            "size": "144615"
+          },
+          {
+            "name": "Tarea_3._Diseño_de_Agentes.doc",
+            "type": "file",
+            "id": "14Xl-UOGaOGoxZMakpIVa-JJ49NYtCI-M",
+            "mimeType": "application/msword",
+            "size": "174080"
+          },
+          {
+            "name": "Tarea_2._Sentidos.docx",
+            "type": "file",
+            "id": "1J9tAfSkpJuitWnBR50NMoeoV49tJ8G6c",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "61998"
+          },
+          {
+            "name": "Tarea_1._Captcha.docx",
+            "type": "file",
+            "id": "1Elkl_JUHqAfrKbIJbnKLeRQIwtTQSyj9",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "14277"
+          }
+        ],
+        "total_files": 4
+      },
+      {
+        "name": "PPT'S",
+        "type": "folder",
+        "id": "1A5369TcQhmGfdRneyRJ67oUiiywBJVYT",
+        "children": [
+          {
+            "name": "class_09._Representación_del_Conocimiento.pdf",
+            "type": "file",
+            "id": "12BiAeh3RaU8m3fIUQ2CbUOyBEtu6Ie46",
+            "mimeType": "application/pdf",
+            "size": "1988687"
+          },
+          {
+            "name": "class_00._Trabajo_Final.pdf",
+            "type": "file",
+            "id": "1u7iCdVSXf0YWgci6ty55jaUW_UABXcFr",
+            "mimeType": "application/pdf",
+            "size": "1661571"
+          },
+          {
+            "name": "class_08._Búsqueda_Informada.pdf",
+            "type": "file",
+            "id": "118JEqoGbRb7qPzXy7R5aWEpYlxqklDh5",
+            "mimeType": "application/pdf",
+            "size": "1041290"
+          },
+          {
+            "name": "class_07._Búsqueda_No_Informada.pdf",
+            "type": "file",
+            "id": "1_yYGrxZE7esDOWWvAE4AfY8v0JLWUhRZ",
+            "mimeType": "application/pdf",
+            "size": "1091011"
+          },
+          {
+            "name": "class_06._Agentes_de_Búsqueda.pdf",
+            "type": "file",
+            "id": "1yv_tYfkboJNhqB1kh0ahrCXZ_5l9ZHvI",
+            "mimeType": "application/pdf",
+            "size": "1719019"
+          },
+          {
+            "name": "class_05._Complejidad_Algoritmica.pdf",
+            "type": "file",
+            "id": "1ds3YbPZZRvSmusiu2h89UXNKj38mgvOK",
+            "mimeType": "application/pdf",
+            "size": "1107098"
+          },
+          {
+            "name": "class_04._Diseño_de_Agentes.pdf",
+            "type": "file",
+            "id": "1-NSgqw_4jlDxoA4vtpCRB34mnl9fOIr7",
+            "mimeType": "application/pdf",
+            "size": "662935"
+          },
+          {
+            "name": "class_03._Agentes_Inteligentes.pdf",
+            "type": "file",
+            "id": "1rtprU7VqlFgbiZcSPhz4iP7Kq2uee_Ro",
+            "mimeType": "application/pdf",
+            "size": "1437256"
+          },
+          {
+            "name": "class_02._Datos,_Información.pdf",
+            "type": "file",
+            "id": "1jZR2POnJ4Xa-kBuRkju_h52nHn8oDGmV",
+            "mimeType": "application/pdf",
+            "size": "1349749"
+          },
+          {
+            "name": "class_01._Introduccion_a_la_IA.pdf",
+            "type": "file",
+            "id": "1okByLgQicVh93UFC7me9F4B9pRthEIRl",
+            "mimeType": "application/pdf",
+            "size": "2007485"
+          }
+        ],
+        "total_files": 10
       }
     ],
-    "total_files": 19
+    "total_files": 21
   }
 }

@@ -2,862 +2,14 @@
   "course_id": "GE502",
   "course_name": "Ingeniería_del_Trabajo_I",
   "id": "1ieXrRf--rTpjU1xshzYZZBfLouqK6J7d",
-  "scanned_at": "2026-08-22T08:39:36.469395+00:00",
+  "scanned_at": "2027-01-01T03:53:35.528004+00:00",
   "tree": {
     "name": "Ingeniería_del_Trabajo_I",
     "type": "folder",
     "id": "1ieXrRf--rTpjU1xshzYZZBfLouqK6J7d",
     "children": [
       {
-        "name": "Eguzquiza",
-        "type": "folder",
-        "id": "1KecBz_8khs2U-KDwFrykpkBvRAvCYrUv",
-        "children": [
-          {
-            "name": "TEORÍA",
-            "type": "folder",
-            "id": "1q9DxS53Q_lvNxg1xLZ4eRuXU1FBuWDAW",
-            "children": [
-              {
-                "name": "LIBROS",
-                "type": "folder",
-                "id": "1F6sLig7MaGDx-QfJIDWZZZDZW-5zMliv",
-                "children": [
-                  {
-                    "name": "Diaz_disposicion_planta.pdf",
-                    "type": "file",
-                    "id": "1fA-tgd9YZcZ1S4L59gYlsniLBMmB0j0a",
-                    "mimeType": "application/pdf",
-                    "size": "3659278"
-                  },
-                  {
-                    "name": "ESTUDIO_DEL_TRABAJO_ROBERTO_GARCIA_CRIOL.pdf",
-                    "type": "file",
-                    "id": "1icmTMk1NrSZ__CzsMHeYqvFeBVoQZUz_",
-                    "mimeType": "application/pdf",
-                    "size": "36861109"
-                  },
-                  {
-                    "name": "Manual_Del_Ingeniero_Industrial_Maynard.pdf",
-                    "type": "file",
-                    "id": "1GSTMto6q8eFzULbug6Mdw8l3faIbgGPB",
-                    "mimeType": "application/pdf",
-                    "size": "53639603"
-                  },
-                  {
-                    "name": "ALMACENES_PLANEACION_,_ORGANIZACION_Y_CONTROL_-_ALFONSO_GARCIA_CANTU.pdf",
-                    "type": "file",
-                    "id": "1aS7K04HZVWSLE1hXyDYfUj50MBYFMsJb",
-                    "mimeType": "application/pdf",
-                    "size": "28830069"
-                  },
-                  {
-                    "name": "Ingeniería_de_Métodos.pdf",
-                    "type": "file",
-                    "id": "1mtnBvqeUQ0fY7NtJgSfyJ7-VF2bfxPMu",
-                    "mimeType": "application/pdf",
-                    "size": "6493510"
-                  },
-                  {
-                    "name": "Direccion_de_la_Produccion_y_de_Operaciones.pdf",
-                    "type": "file",
-                    "id": "1adrJZHyceNE2ynlbJAnIh8woJC5B84tl",
-                    "mimeType": "application/pdf",
-                    "size": "8159744"
-                  }
-                ],
-                "total_files": 6
-              },
-              {
-                "name": "Materiales_por_semana",
-                "type": "folder",
-                "id": "185ikaJmeptLoVir7xJ2J_KKj710kn5B0",
-                "children": [
-                  {
-                    "name": "Semana_7",
-                    "type": "folder",
-                    "id": "1DOfWbgEwXu2jduz71fpqDNxIiqpOadUZ",
-                    "children": [
-                      {
-                        "name": "TAREA_Nº01,GE-502U,20-2.docx",
-                        "type": "file",
-                        "id": "1gDc5ObWxOrxFlLmKHg5XAnczNqo9F-jg",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "53417"
-                      },
-                      {
-                        "name": "TEST-Nº03_GE-502U_20-2.docx",
-                        "type": "file",
-                        "id": "1jMEnGcaE0sSdFVTl9-HnLnuZ_yNaCeeO",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "76872"
-                      },
-                      {
-                        "name": "INTRODUCCION_A_LA_DISTRIBUCION_DE_PLANTA.ppt",
-                        "type": "file",
-                        "id": "1-kjXnrukGT1OvVdRI_1MZ5cyI33xQhLx",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "467968"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "Semana_9",
-                    "type": "folder",
-                    "id": "1cldBm0EtO1tjUyml8hSKJP0LJolUuMPs",
-                    "children": [
-                      {
-                        "name": "FACTORES_DE_DISTRIBUCION.ppt",
-                        "type": "file",
-                        "id": "10R73fLDgnsVYQjM7ERU7t6PYU2yEdMek",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "1032192"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "Semana_6",
-                    "type": "folder",
-                    "id": "1Gr1b2U8wGALNPmcMHgWleTiwcaQWTF6R",
-                    "children": [
-                      {
-                        "name": "LOCALIZACION_DE_PLANTA-UNIDAD_SIETE.ppt",
-                        "type": "file",
-                        "id": "18ef0AUASvzjEzQ4vGqkfWZgzyKYV1HWM",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "1175040"
-                      },
-                      {
-                        "name": "PC2-GE-502U,_20-2.docx",
-                        "type": "file",
-                        "id": "14kbnCnS2tkr2jJ8TPgGdvyAGAnUxZgmQ",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "77583"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_5",
-                    "type": "folder",
-                    "id": "1vrZVAVr8gMOX7aTJXiC8W5mSIQ8slZfu",
-                    "children": [
-                      {
-                        "name": "MEDICION_DEL_TRABAJO_2.pptx",
-                        "type": "file",
-                        "id": "1Vd4jfzEzjwo3E9DKm8D-NVytLRcL0Kl1",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "3296010"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "Semana_8",
-                    "type": "folder",
-                    "id": "1Hmzyo9cWweTKg6UikzZrFHmmc7RqtioZ",
-                    "children": [],
-                    "total_files": 0
-                  },
-                  {
-                    "name": "Semana_4",
-                    "type": "folder",
-                    "id": "1ywKEn0Me5T78ZVDuQ-7CYrsFYIABvLuY",
-                    "children": [
-                      {
-                        "name": "ESTUDIO_DE_OTROS_DIAGRMAS.pptx",
-                        "type": "file",
-                        "id": "1xhXSMlmm51HX2mMijvwlPnv_MsWG7TJ5",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "2531242"
-                      },
-                      {
-                        "name": "TEST-Nº02_GE-502U_20-2.docx",
-                        "type": "file",
-                        "id": "1KYDLny3IkzRryjVSfBwhN9JAbAYqNbeL",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "75553"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_3",
-                    "type": "folder",
-                    "id": "1L1YEK3NMuboNth0JqNETG4MS0DYyiick",
-                    "children": [
-                      {
-                        "name": "DIAGRAMA_DE_RECORRIDO.pptx",
-                        "type": "file",
-                        "id": "18pxcU1WVd_OqufKakLAw4v6l7nYUjxiK",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "1913325"
-                      },
-                      {
-                        "name": "PC1,GE502U,20-2.docx",
-                        "type": "file",
-                        "id": "1eieBAdHTidqTx3d_epNv1j7OiRSEtj7I",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "81554"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_10",
-                    "type": "folder",
-                    "id": "1sONX_lNcuuorTarJrvblijpd6dkekNcR",
-                    "children": [
-                      {
-                        "name": "TEST_Nº_04_GE-502U,_20-2.docx",
-                        "type": "file",
-                        "id": "15xua4eX-vzUjEKnJeo_VrgF0rsCbWW8J",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "40927"
-                      },
-                      {
-                        "name": "ANALISIS_P_-_Q.ppt",
-                        "type": "file",
-                        "id": "1LDGs6YarZMpfftRoJ7NW46WpoA4EDEdl",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "1075200"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_14",
-                    "type": "folder",
-                    "id": "1TPFCwuJPVVxqNZTG9867taCxSj0TV44b",
-                    "children": [
-                      {
-                        "name": "PRESENTACION_DEL_TRABAJO_FINAL.pptx",
-                        "type": "file",
-                        "id": "15YNWeSDL07OdJIJZmUHudfaub68p5LzZ",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "56192"
-                      },
-                      {
-                        "name": "TEST_Nº_06_GE-502U,_20-2.docx",
-                        "type": "file",
-                        "id": "1V3PmwfI9-SJPK9DYPKS1m1pvwcjONcxU",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "1404938"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_16",
-                    "type": "folder",
-                    "id": "1_HfIHogB8qCFWet7kZ1tvIRCQ5hTTr7Q",
-                    "children": [
-                      {
-                        "name": "EXAMEN_FINAL.pptx",
-                        "type": "file",
-                        "id": "1QL8Whh7qnlN9OCfs1Yy9Mw9C3mi4wKBH",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "38475"
-                      },
-                      {
-                        "name": "EXFIGE502U-20-2.docx",
-                        "type": "file",
-                        "id": "1DuCWruCda2oE80d81Kb7ZckfVf2FsTVC",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "1019076"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_15",
-                    "type": "folder",
-                    "id": "1d6eEj4q_WF1EdA2PrluJuXRt6fdx1hGh",
-                    "children": [
-                      {
-                        "name": "SUTENTACION_DEL_TRABAJO_FINAL_(1).pptx",
-                        "type": "file",
-                        "id": "1k4R3dmiJlU8BdFtYAFQOQ_O6Lyl3A3WU",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "58637"
-                      },
-                      {
-                        "name": "SUTENTACION_DEL_TRABAJO_FINAL.pptx",
-                        "type": "file",
-                        "id": "1TbCPI-snG4U6eDJZ7yLvx9vpGfpVPd3H",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "58637"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_12",
-                    "type": "folder",
-                    "id": "17okGCIT91F52vg0kMTXGnp8f72Jl_3di",
-                    "children": [
-                      {
-                        "name": "EVALUACION_DE_ALTERNATIVA_DE_DISPOSICION_DE_PLANTA.ppt",
-                        "type": "file",
-                        "id": "1XLsrzgsnFzcW2bmH7UZtTvUxkpPXGBof",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "725504"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "Semana_2",
-                    "type": "folder",
-                    "id": "1KGN7a34Qvs1KNYYAa7ecVKKL5y9hBh3b",
-                    "children": [
-                      {
-                        "name": "ESTUDIO_DE_METODOS-ETAPAS_GE-502.pptx",
-                        "type": "file",
-                        "id": "1TMl4-r3rU_ZqADMGRlfuPAjsIbzkA52S",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "2772656"
-                      },
-                      {
-                        "name": "TEST-Nº01_GE-502U_20-2.docx",
-                        "type": "file",
-                        "id": "13YpH5kttiQDNpgP_8IFOlZJLtONJDfZM",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "73955"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_13",
-                    "type": "folder",
-                    "id": "1QBcGCEvXt-TaL4-_sVZpYAU7erTikvQi",
-                    "children": [
-                      {
-                        "name": "IMPLEMENTACION_DE_LA_ALTERNATIVA_ELEGIDA_(1).pptx",
-                        "type": "file",
-                        "id": "1vO5NizCjXB_UB9hay8BUvi_Oug4uPOwf",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "105812"
-                      },
-                      {
-                        "name": "PC4-GE-502U,_20-2.docx",
-                        "type": "file",
-                        "id": "1ISR9R3u4u0_1p3BvK8MzUlCsX0xYTvsL",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "565538"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_11",
-                    "type": "folder",
-                    "id": "1JCIvCdn5hVGP8T5njL_hFxoijsXP_t-0",
-                    "children": [
-                      {
-                        "name": "TEST_Nº_05_GE-502U,_20-2.docx",
-                        "type": "file",
-                        "id": "1v6NSzNam-T5IjeFLlvTmM5XsXLUGMdy2",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "47346"
-                      },
-                      {
-                        "name": "MANEJO_DE_MATERIALES_(1)_(1).ppt",
-                        "type": "file",
-                        "id": "1td-N-8viLsBaMxTNi73hcdaJQ5EIc0wc",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "353792"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "Semana_1",
-                    "type": "folder",
-                    "id": "1BJRkotEkWFRQBILDRrqpjqMphhMioKnF",
-                    "children": [
-                      {
-                        "name": "ORIGENES_DE_LA_EMPRESA.ppt",
-                        "type": "file",
-                        "id": "1EJFNvFAaUVnEOvQMMGXLkaQjqXe4ULAE",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "630784"
-                      },
-                      {
-                        "name": "PRODUCTIVIDADEN_LA_EMPRESA.pptx",
-                        "type": "file",
-                        "id": "1rKDW1AZHGjp1nkBflRRosQtVoRz6bNMl",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "6129581"
-                      },
-                      {
-                        "name": "FORMATO_DE_ELAB._DEL_TRABAJO_GE-502U,_20-1.docx",
-                        "type": "file",
-                        "id": "19HYb21aGSd9t3bu0oDZ5S3dN7c05Dvsu",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "25962"
-                      }
-                    ],
-                    "total_files": 3
-                  }
-                ],
-                "total_files": 29
-              },
-              {
-                "name": "PAUTAS,GE502U,_20-2,.docx",
-                "type": "file",
-                "id": "1vbAiKOyYLNRUhaiFpMBMNE743QtXyGIC",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "22348"
-              },
-              {
-                "name": "GE-502U-PROG._20-2(1).xlsx",
-                "type": "file",
-                "id": "1OXAhzaKFLdq_GK7gSo5JT5CPO0X-3s4N",
-                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                "size": "12252"
-              },
-              {
-                "name": "GE-502U-SILABO-20-2.docx",
-                "type": "file",
-                "id": "132TW3Q8WS9h2_1qzB3ZvpP6_ZmW1yw_R",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "74764"
-              },
-              {
-                "name": "MATERIAL_POSTPARCIAL.pdf",
-                "type": "file",
-                "id": "1RIllN4rm_XtIO-oNMltEOfAhFEvyrsCg",
-                "mimeType": "application/pdf",
-                "size": "67229219"
-              },
-              {
-                "name": "GE-502U,_20-2,INDICE_DEL_TRABAJO.docx",
-                "type": "file",
-                "id": "1aBVZHtc5piLnHr_bfitsPU4bZexKIQti",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "35989"
-              },
-              {
-                "name": "CARATULA_DELTRABAJO_20-2_E_INDICACIONES.docx",
-                "type": "file",
-                "id": "1v6g9vyK0tMVrfZpigFF3BZfivUW6Hhn7",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "21869"
-              }
-            ],
-            "total_files": 41
-          },
-          {
-            "name": "PLANCHITAS_EGUSQUIZA",
-            "type": "folder",
-            "id": "1CK-pUucSDe_rgSG5-HQoqIbmzJADDHcN",
-            "children": [
-              {
-                "name": "Test",
-                "type": "folder",
-                "id": "1bnSqm0P8uj2NYehXG6et1W8Nf3CFy4CC",
-                "children": [
-                  {
-                    "name": "TAREA_Nº_02_GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1NW-JVwV7bsrvB8jCbq43n6thkOnYwtdX",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "122251"
-                  },
-                  {
-                    "name": "TEST-Nº02_GE-502U_20-2.docx",
-                    "type": "file",
-                    "id": "1HX0s_J5Jt7u0gKsTHuQoY2h3_Xvgw_bT",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "75553"
-                  },
-                  {
-                    "name": "TEST-Nº01_GE-502U_20-2.docx",
-                    "type": "file",
-                    "id": "1LHAEvqx-rDW-ZhzWB_rgOIKjVOlMhyA9",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "71500"
-                  },
-                  {
-                    "name": "TEST_Nº_04_GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1gadB9SjfdgDwqfslU9kZG6T9dveOwPK6",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "40927"
-                  },
-                  {
-                    "name": "TEST_Nº_05_GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1Y8yWxqnpLNQjlSTRW2wPX6QgWfNeiD66",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "47346"
-                  },
-                  {
-                    "name": "TEST-Nº03_GE-502U_20-2.docx",
-                    "type": "file",
-                    "id": "1ssOTNd9DcJtNBYST5D7KivAWLbVzoVuJ",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "73222"
-                  },
-                  {
-                    "name": "TEST_Nº_06_GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1ldCvJrO2UyF5Lgu7vZdZ4b5QK80ild6t",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1404938"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "PC4",
-                "type": "folder",
-                "id": "1lmgPPegyqOZUotPBJq3-oVe1Ii3JemKo",
-                "children": [
-                  {
-                    "name": "PC4-GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1TVizte79ccjlWjHOdKXTU5XklbP7Liz8",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "565538"
-                  },
-                  {
-                    "name": "PC4-GE-502U,_20-2,_LINO_SOTA.docx",
-                    "type": "file",
-                    "id": "1p_huYWcr2PbScfdG2W4UVms92clyxCxr",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "571285"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SUSTI",
-                "type": "folder",
-                "id": "1gXFWGg6EQF4FEIpKEtIxyPICLRvec-8m",
-                "children": [
-                  {
-                    "name": "EGUZQUIZA_ES_2021-2.pdf",
-                    "type": "file",
-                    "id": "1yQGDJYxfnqkfaR5nEPub3GNgOL65oDaD",
-                    "mimeType": "application/pdf",
-                    "size": "463745"
-                  },
-                  {
-                    "name": "EGUZQUIZA_ES_2020-1.pdf",
-                    "type": "file",
-                    "id": "1fwcS7VWmTZnrUf_Brj23jsIp90PXhHwX",
-                    "mimeType": "application/pdf",
-                    "size": "510683"
-                  },
-                  {
-                    "name": "EXSUS-GE-502U,_20-1_PANTA_ORTEGA_LEONARD_TOMAS.docx",
-                    "type": "file",
-                    "id": "1esNJLkoTt8kq1DZrSHzS10r1mLzKvNTL",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "243448"
-                  },
-                  {
-                    "name": "LAU_ES_2021-1_(1).pdf",
-                    "type": "file",
-                    "id": "1DJdWM_KxqTNYTzHG2l7EPzwZodDbrcc0",
-                    "mimeType": "application/pdf",
-                    "size": "766640"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "PC2",
-                "type": "folder",
-                "id": "1ZxhZI7JM45Zpbku0AlGULCgPANDz65y3",
-                "children": [
-                  {
-                    "name": "PC2-GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "10V0noeUwuJ5mk45jMz3Yu9-kRk_40rY6",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "77583"
-                  },
-                  {
-                    "name": "EGUZQUIZA_PC2_2020-1_(1).pdf",
-                    "type": "file",
-                    "id": "1leVcwXd47_Qu_enyLLOZ3JV-vgfevLyY",
-                    "mimeType": "application/pdf",
-                    "size": "1039218"
-                  },
-                  {
-                    "name": "PC2-GE-502U,_20-1_PC4-GE502_15-2.docx",
-                    "type": "file",
-                    "id": "1hHg3-p1cplHCAc5L0V7hgoeAaaV4t9o7",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "653495"
-                  },
-                  {
-                    "name": "PC2-GE-502U,_21-1_(1).docx",
-                    "type": "file",
-                    "id": "1-QN7k8vrNEx5merZBWxwt-lfyp1ldKGx",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "617389"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "FINAL",
-                "type": "folder",
-                "id": "1WH4FnTI64P-uh-95LZcN_E4qIcdTmbAP",
-                "children": [
-                  {
-                    "name": "EXFIGE502U-20-2.docx",
-                    "type": "file",
-                    "id": "1tX_Do2XRI9iKcA0kR82ztYhXQFlbmSey",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1019076"
-                  },
-                  {
-                    "name": "FINAL_20-2_EGUSQUIZA.pdf",
-                    "type": "file",
-                    "id": "1yWbyRHzZvWrKjTIkO5xjkwC20QYzcPhd",
-                    "mimeType": "application/pdf",
-                    "size": "437449"
-                  },
-                  {
-                    "name": "SOLUCIONARIO_DE_EXAMEN_FINAL_DE_GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "106gu1njcERujOHTX06sxFX7r5a17vnOC",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1037295"
-                  },
-                  {
-                    "name": "EXFIGE502U-21-1,_LINO_SOTA.docx",
-                    "type": "file",
-                    "id": "1pC0VDi1q58rYpUZZPa4BrQIzryGnjuIP",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1383638"
-                  },
-                  {
-                    "name": "EGUZQUIZA_EF_2020-2.pdf",
-                    "type": "file",
-                    "id": "1gwKHtUf6EFSFSzy8w0tgKGUQgoXiQTZn",
-                    "mimeType": "application/pdf",
-                    "size": "1154033"
-                  },
-                  {
-                    "name": "EGUZQUIZA_EF_2021-1.pdf",
-                    "type": "file",
-                    "id": "1HPEJqEoIW4yIF59QXoKLBrXnEt6tvcJP",
-                    "mimeType": "application/pdf",
-                    "size": "957058"
-                  }
-                ],
-                "total_files": 6
-              },
-              {
-                "name": "PC3",
-                "type": "folder",
-                "id": "1Lkdb1ZPnFKt1Tpx8wJ2QIZwBlkRJqfxB",
-                "children": [
-                  {
-                    "name": "EGUZQUIZA_PC3_2020-1.pdf",
-                    "type": "file",
-                    "id": "1QZLVW0sqbYcLhwUm3C6GollYq-RW1uGZ",
-                    "mimeType": "application/pdf",
-                    "size": "770239"
-                  },
-                  {
-                    "name": "PC3-GE-502U,_20-1.docx",
-                    "type": "file",
-                    "id": "1cjunDtG7uFPaFqBJKRZWTmTSteaZlmYt",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "76271"
-                  },
-                  {
-                    "name": "PC3-GE-502U,_21-1.docx",
-                    "type": "file",
-                    "id": "1GInzE0_brm23pFOK1SwvetikICl77hMl",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1060040"
-                  },
-                  {
-                    "name": "EGUZQUIZA_PC3_2020-2.pdf",
-                    "type": "file",
-                    "id": "1wPzPh94r_z5fSGK91s8-zaYwLfvjKf_-",
-                    "mimeType": "application/pdf",
-                    "size": "669969"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "PLANCHITAS",
-                "type": "folder",
-                "id": "1iqf-N1y2e5RbtEhqL4gqWhhAQvbbB6X3",
-                "children": [
-                  {
-                    "name": "PC2-GE-502U,_21-1.docx",
-                    "type": "file",
-                    "id": "1em1Ktnoh0nsrPu8S6b1vdcNCtZHNH8Sz",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "617389"
-                  },
-                  {
-                    "name": "EXFIGE502U-21-1.docx",
-                    "type": "file",
-                    "id": "1yaYZW_05kUyNmxXMp7-hWhNLl8snfCip",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1121396"
-                  },
-                  {
-                    "name": "PC3-GE-502U,_21-1.docx",
-                    "type": "file",
-                    "id": "1OVDk-byfYMQtb1BjsYOMDpLxTZQexOex",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1060040"
-                  },
-                  {
-                    "name": "PC4-GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1ALrf4h0gYDggW685bVMRS7bv-35iPV_U",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "565548"
-                  },
-                  {
-                    "name": "PC1,GE502U,21-1.docx",
-                    "type": "file",
-                    "id": "1t0Jy1xc-lg9AWaoruUELKChgbMMxJM7B",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "924291"
-                  },
-                  {
-                    "name": "EXPA-GE-502U,_21-1.docx",
-                    "type": "file",
-                    "id": "1Gq5_HVfg0kBRl_GEEOn4XYzlFfgcbN1Q",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1429888"
-                  },
-                  {
-                    "name": "PRUEBA_DE_ENTRADA_GE-502U,_21-1.doc",
-                    "type": "file",
-                    "id": "1F14idsUll6sJWB-22w4RDzpOMKndNpZ2",
-                    "mimeType": "application/msword",
-                    "size": "80384"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "PC1",
-                "type": "folder",
-                "id": "1Ti8QUbelY3RgnNbRTR9Ob2DSx-ZTpg3P",
-                "children": [
-                  {
-                    "name": "PC1,GE502U,21-1.docx",
-                    "type": "file",
-                    "id": "1Z1Qq9gJS7s2xmUE52hssHGwmqveExV5p",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "82380"
-                  },
-                  {
-                    "name": "PC1,GE502U,20-2.docx",
-                    "type": "file",
-                    "id": "1VwEhhCWZK9LHwlfbfsFqCcLLyjMIuQ4Z",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "81554"
-                  },
-                  {
-                    "name": "EGUZQUIZA_PC1_2020-1.pdf",
-                    "type": "file",
-                    "id": "1fYJzIk5xGRZOtfNqzlQ73eXHOdwRMGJH",
-                    "mimeType": "application/pdf",
-                    "size": "658151"
-                  },
-                  {
-                    "name": "EGUZQUIZA_PC1_2022-1.pdf",
-                    "type": "file",
-                    "id": "1lamwDepcC40SMCwDG1DkMIl976aGIpZM",
-                    "mimeType": "application/pdf",
-                    "size": "966178"
-                  },
-                  {
-                    "name": "GE-502U_PC1-20-1.docx",
-                    "type": "file",
-                    "id": "1Wy37oD6DD1YCYF06oTqRWt4hy7v7hjUd",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "625777"
-                  }
-                ],
-                "total_files": 5
-              },
-              {
-                "name": "PARCIAL",
-                "type": "folder",
-                "id": "1_4cgJFdWWpZlSI0-GSkUA78H8V7PZ0mr",
-                "children": [
-                  {
-                    "name": "EGUZQUIZA_EP_2020-1.pdf",
-                    "type": "file",
-                    "id": "1xv4k8Bauq7mCSdDI_b8wkslwp_ILuYFU",
-                    "mimeType": "application/pdf",
-                    "size": "757718"
-                  },
-                  {
-                    "name": "Egúzquiza_EP_A_2021-1.pdf",
-                    "type": "file",
-                    "id": "1mkZ9qnkkD14khzVxBHLlMR_DDtV92g8z",
-                    "mimeType": "application/pdf",
-                    "size": "44819"
-                  },
-                  {
-                    "name": "EGUZQUIZA_EP-2021-2.pdf",
-                    "type": "file",
-                    "id": "1oWtLps-PTICLFc5eoq78jCvrxZN_pWIf",
-                    "mimeType": "application/pdf",
-                    "size": "885349"
-                  },
-                  {
-                    "name": "EXPA-GE-502U,_20-2.docx",
-                    "type": "file",
-                    "id": "1LEjcUvxeyRIS5_6yShBWVZlpHmiKVInL",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "75471"
-                  },
-                  {
-                    "name": "EXPA-GE-502U,_20-1.docx",
-                    "type": "file",
-                    "id": "16cRB9gkrxRIViiYqKd7axzBEjcKM2FYC",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "75320"
-                  },
-                  {
-                    "name": "EXPA-GE-502U,_21-1,_LINO_SOTA.docx",
-                    "type": "file",
-                    "id": "1A7HiwwGzRoIpNhHOOH8Esr5BVhonhwFM",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "1452665"
-                  },
-                  {
-                    "name": "Egúzquiza_EP_B_2021-1.pdf",
-                    "type": "file",
-                    "id": "1YAfSxJTwXEKBxvjLn0Abuekeblq__iIA",
-                    "mimeType": "application/pdf",
-                    "size": "143766"
-                  }
-                ],
-                "total_files": 7
-              }
-            ],
-            "total_files": 46
-          }
-        ],
-        "total_files": 87
-      },
-      {
-        "name": "Lau-Lostanau",
+        "name": "Prof._Lau-Lostanau_(ya_no_enseña_el_curso)",
         "type": "folder",
         "id": "1nQhbTlcS1vh6QX8RJDHGXE1pyNtF4eA9",
         "children": [
@@ -1622,8 +774,1338 @@
           }
         ],
         "total_files": 96
+      },
+      {
+        "name": "Prof._Revilla",
+        "type": "folder",
+        "id": "12DPKMYAziEAqt3cKw_m7jjDi11dWWInP",
+        "children": [
+          {
+            "name": "Talleres",
+            "type": "folder",
+            "id": "1yJ0BtoaKiz3iNDXKZ88gI-9lBW5oADiH",
+            "children": [
+              {
+                "name": "13.2_Matriz_Relacional_y_Diagrama_Relacional_SLP.pdf",
+                "type": "file",
+                "id": "17TYk0B7fx4-mtYMLcNii5yEy-6amxFgH",
+                "mimeType": "application/pdf",
+                "size": "410620"
+              },
+              {
+                "name": "13.1_Optimizacion_Layout_SLP.pdf",
+                "type": "file",
+                "id": "1nKA1UNsKVA6zKt5WR_41Q-s9BfC0yOCH",
+                "mimeType": "application/pdf",
+                "size": "100930"
+              },
+              {
+                "name": "13_Procesadora_de_lacas_SLP.pdf",
+                "type": "file",
+                "id": "1DFiiSNCkELVHdglolLDBTK7UXqqAz0J8",
+                "mimeType": "application/pdf",
+                "size": "86080"
+              },
+              {
+                "name": "12_Aplicacion_SLP.pdf",
+                "type": "file",
+                "id": "19EwB4eRx967wJ3mRhAqs-qPmGdd5nrZw",
+                "mimeType": "application/pdf",
+                "size": "68340"
+              },
+              {
+                "name": "11_Balotario_Metodo_Guerchet.pdf",
+                "type": "file",
+                "id": "1DNMgb0k4wh3pTFgAlkSiX-uv6eKGInvB",
+                "mimeType": "application/pdf",
+                "size": "124080"
+              },
+              {
+                "name": "10.1_Metodo_Guerchet.pdf",
+                "type": "file",
+                "id": "1m2Lz9AKPO4ulyZgaYKtpdUyfl09GtNi3",
+                "mimeType": "application/pdf",
+                "size": "342307"
+              },
+              {
+                "name": "10_Caso_Muebles_Modulares.pdf",
+                "type": "file",
+                "id": "1i8OFbdNWZdbd0FxkatHhXPlNyTtSg7Jh",
+                "mimeType": "application/pdf",
+                "size": "4014063"
+              },
+              {
+                "name": "09.2_Localizacion_de_planta_por_PE.pdf",
+                "type": "file",
+                "id": "1wXHvCCPcU3DGzAdg4weyfU3JPVXfQ1WR",
+                "mimeType": "application/pdf",
+                "size": "61539"
+              },
+              {
+                "name": "09.1_Metodos_de_localizacion_de_planta.pdf",
+                "type": "file",
+                "id": "1ZbmOop9Y93tpkLPVp4dPdd5cim77QXKe",
+                "mimeType": "application/pdf",
+                "size": "99050"
+              },
+              {
+                "name": "09_Analisis_Localizacion_de_Plantas.pdf",
+                "type": "file",
+                "id": "1VuaHKzzcvn5mkds3u1vUzaa_-J83WoZc",
+                "mimeType": "application/pdf",
+                "size": "31344"
+              },
+              {
+                "name": "06_Diagrama_Bimanual.pdf",
+                "type": "file",
+                "id": "1gzM7S9l-jqA9g90K8A_ZMLbSsCj9acNK",
+                "mimeType": "application/pdf",
+                "size": "200193"
+              },
+              {
+                "name": "05.1_Diagrama_Hombre_Maquina_(tarea).pdf",
+                "type": "file",
+                "id": "13oMtedgD_E2UbSMyxtpxN0xmusdFEhgD",
+                "mimeType": "application/pdf",
+                "size": "97226"
+              },
+              {
+                "name": "05_Diagrama_Hombre_Maquina.pdf",
+                "type": "file",
+                "id": "1aw5tsKyQQJSiCPSwY24w7ua2-0eeU6bu",
+                "mimeType": "application/pdf",
+                "size": "101768"
+              },
+              {
+                "name": "04_DAP_y_DR.pdf",
+                "type": "file",
+                "id": "1Ygql5PR5RdG7Vrt3LDsZrrQC4FvD93Gs",
+                "mimeType": "application/pdf",
+                "size": "36858"
+              },
+              {
+                "name": "03.1_EMPRESA_ECOENVASES_DAP.pdf",
+                "type": "file",
+                "id": "16hUFdWhW6m17Ob1b5nxi6CwkfbdzYGrb",
+                "mimeType": "application/pdf",
+                "size": "61696"
+              },
+              {
+                "name": "03_DOP_ENSAMBLE_DE_LLAVE.pdf",
+                "type": "file",
+                "id": "1E641r0wR_-lD2CxnedSj3Duoy1EedF5c",
+                "mimeType": "application/pdf",
+                "size": "114101"
+              },
+              {
+                "name": "02.1_DESARROLLO_DOP.pdf",
+                "type": "file",
+                "id": "1VJRBt7I6Rjx1rxvi8O3-W6_v5UHNFLhm",
+                "mimeType": "application/pdf",
+                "size": "32667"
+              },
+              {
+                "name": "02_CLASIFICACION_DE_ACTIVIDADES.pdf",
+                "type": "file",
+                "id": "1NcSiMC60sMEJIVONk9dP4nmS1k6J0kRK",
+                "mimeType": "application/pdf",
+                "size": "94189"
+              },
+              {
+                "name": "01.1_Tarea_Productividad.pdf",
+                "type": "file",
+                "id": "1uNBeEk9uOc9K02B6ZcsB0p9IxGKnGbM2",
+                "mimeType": "application/pdf",
+                "size": "4153298"
+              },
+              {
+                "name": "01_EJERCICIOS_PRODUCTIVIDAD_20262.pdf",
+                "type": "file",
+                "id": "1c2v9PcAdYChYkG1fkOims_rKqmmtupBV",
+                "mimeType": "application/pdf",
+                "size": "91912"
+              }
+            ],
+            "total_files": 20
+          },
+          {
+            "name": "Planchas",
+            "type": "folder",
+            "id": "1WMlVhylcpyQMIqYCxRCwbfRLWwrAhE-M",
+            "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "19FMifIPoqd2RJg4bOmJagVuyG_WNSpEO",
+                "children": [
+                  {
+                    "name": "GE502_ES_26-2_Revilla_(con_solu).pdf",
+                    "type": "file",
+                    "id": "1LlGE9HzCBEOgHXIsoUrZ408Hseehjva-",
+                    "mimeType": "application/pdf",
+                    "size": "1127023"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1O2uibYl6uZPUI27irBlB5kL-78_0Ne0p",
+                "children": [
+                  {
+                    "name": "GE502_EF_26-2_Revilla.pdf",
+                    "type": "file",
+                    "id": "1Lfm-nVJuKpnNC2keL8FmG71VB1bZgzKZ",
+                    "mimeType": "application/pdf",
+                    "size": "2613833"
+                  },
+                  {
+                    "name": "GE502_EF_26-1_Revilla",
+                    "type": "file",
+                    "id": "1vYg2zvUee7CwEbAna_UECCRGNfPKAhV4",
+                    "mimeType": "application/pdf",
+                    "size": "1093411"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1yhdHviZBu9yaPC0GDJrd0szl-O6p6Mlo",
+                "children": [
+                  {
+                    "name": "GE502_EF_26-2_Revilla.pdf",
+                    "type": "file",
+                    "id": "1PZwgMeNLEAJY71pOQ_s5JpN1Ppdes_KC",
+                    "mimeType": "application/pdf",
+                    "size": "407013"
+                  },
+                  {
+                    "name": "GE502_EF_26-1_Revilla",
+                    "type": "file",
+                    "id": "1K2McNO_ohrXAhRHxJOVztuYKDej3eHe7",
+                    "mimeType": "application/pdf",
+                    "size": "1110147"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1lQ2fuBBnKxuEaDdfvWlcb0QjUoQ7iEtw",
+                "children": [
+                  {
+                    "name": "GE502_PC4_26-2.pdf",
+                    "type": "file",
+                    "id": "1o0ySAsyTOoV_EJKZpfVr6xwHqIdTbUP8",
+                    "mimeType": "application/pdf",
+                    "size": "1893967"
+                  },
+                  {
+                    "name": "GE502_PC1_25-1_Revilla.pdf",
+                    "type": "file",
+                    "id": "1osKbfJWSRkEuBmWCy91sY4OTmNMjS6ao",
+                    "mimeType": "application/pdf",
+                    "size": "9353710"
+                  },
+                  {
+                    "name": "GE502_PC4_26-1_Revilla.pdf",
+                    "type": "file",
+                    "id": "1O1UWv8XGsx0qrgxeArVKsTXQ2rbfJlij",
+                    "mimeType": "application/pdf",
+                    "size": "1930843"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1VeVvH5YfvwwhGN0Z2ed8vGKqiSRI2bJj",
+                "children": [
+                  {
+                    "name": "GE502_PC3_25-1_a_25-2_Revilla",
+                    "type": "file",
+                    "id": "1o2sNavCDfwhdGRFfqREoGaszgGTEBfpv",
+                    "mimeType": "application/pdf",
+                    "size": "10010731"
+                  },
+                  {
+                    "name": "GE502_PC3_26-2_Revilla.pdf",
+                    "type": "file",
+                    "id": "1VgDk0Br3qHGwG5IUsxNcLPhnEwXvtF5P",
+                    "mimeType": "application/pdf",
+                    "size": "3141316"
+                  },
+                  {
+                    "name": "GE502_PC3_26-1_Revilla",
+                    "type": "file",
+                    "id": "1vVO7y5VrOPVBXDDXR-PFmP41oAiYorA4",
+                    "mimeType": "application/pdf",
+                    "size": "1848901"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1UUxHJuXjM_t79xgmgtz2Dqt_bTEAPzm6",
+                "children": [
+                  {
+                    "name": "GE502_PC2_25-1_a_26-1_Revilla.pdf",
+                    "type": "file",
+                    "id": "1TYPG6QZGYs5dm4Up4LlqaeSXbkX7MUmH",
+                    "mimeType": "application/pdf",
+                    "size": "9751056"
+                  },
+                  {
+                    "name": "GE502_PC2_26-2_Revilla_(Falta_croquis_del_DR).pdf",
+                    "type": "file",
+                    "id": "1hM9D1Ir-TVmHdmaeNP7Hw36CDo10R7fp",
+                    "mimeType": "application/pdf",
+                    "size": "1742838"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1ChelI5CTYj8asc_hj_upxwIhxtgT8Yvg",
+                "children": [
+                  {
+                    "name": "GE502_PC1_26-2_Revilla.pdf",
+                    "type": "file",
+                    "id": "1fsj7UgG_BqgCcP_xyAzRabh_2AWpF3GM",
+                    "mimeType": "application/pdf",
+                    "size": "2349477"
+                  },
+                  {
+                    "name": "GE502_PC1_26-1_a_25-1_Revilla.pdf",
+                    "type": "file",
+                    "id": "1iArFH24d9sQA-Y8AW9_B50iDnSIgxxBi",
+                    "mimeType": "application/pdf",
+                    "size": "16587521"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 15
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1bl5w3bsMjvojL81lYxeQ6GNTTi8_bH6v",
+            "children": [
+              {
+                "name": "15_Desarrollo_de_un_Diseño_y_Distribucion_en_una_Planta_Industrial.pdf",
+                "type": "file",
+                "id": "1S8ZlZAm1-E_j4EISsHaGwN558sKg22cR",
+                "mimeType": "application/pdf",
+                "size": "441623"
+              },
+              {
+                "name": "14_Distribucion_en_Planta_a_PDF.pdf",
+                "type": "file",
+                "id": "1Yq9xYMWRNPhY6U7j2VfdDfCDD95Cfm0z",
+                "mimeType": "application/pdf",
+                "size": "815535"
+              },
+              {
+                "name": "13_Matriz_relacional_de_actividades_a_PDF.pdf",
+                "type": "file",
+                "id": "17TsVVMlt29c4jq5_jZ4d9EQqQx7GQAb4",
+                "mimeType": "application/pdf",
+                "size": "1828627"
+              },
+              {
+                "name": "12_Distribucion_de_planta_-_Introduccion_al_metodo_SLP_a_pdf.pdf",
+                "type": "file",
+                "id": "1oJsF8cICTskShJSlVcIHvKoaT8sOroR6",
+                "mimeType": "application/pdf",
+                "size": "1304480"
+              },
+              {
+                "name": "11_Metodo_Guerchet_a_pdf.pdf",
+                "type": "file",
+                "id": "1aapPJckDyeQgVMGoV2XwIAs6rcUchRZL",
+                "mimeType": "application/pdf",
+                "size": "801302"
+              },
+              {
+                "name": "10_Introduccion_al_Diseño_y_disposición_de_planta.pdf",
+                "type": "file",
+                "id": "1a-CKy0i8CsWOJHPqX7N0FDjbnfiBzrHL",
+                "mimeType": "application/pdf",
+                "size": "2678926"
+              },
+              {
+                "name": "09_Localización_de_planta.pdf",
+                "type": "file",
+                "id": "16oSUc0E8vlTVen035NNTnnT8vKViPVgE",
+                "mimeType": "application/pdf",
+                "size": "1269997"
+              },
+              {
+                "name": "07.2_Economia_movimientos_Lau_2.pdf",
+                "type": "file",
+                "id": "1sbR-CvfkXUIdtM0ruq3qYYicIaObm0Ef",
+                "mimeType": "application/pdf",
+                "size": "1679883"
+              },
+              {
+                "name": "07.1_Economia_movimientos_Lau.pdf",
+                "type": "file",
+                "id": "1c7FPKyFBixTZAYTwVXYGqWdMRbNyjFqI",
+                "mimeType": "application/pdf",
+                "size": "1822697"
+              },
+              {
+                "name": "07_Diagrama_economia_de_movimientos_a_pdf.pdf",
+                "type": "file",
+                "id": "1tohukgBxEiyzkau-ZEdyda0PHwibpFFC",
+                "mimeType": "application/pdf",
+                "size": "1147372"
+              },
+              {
+                "name": "06_Diagrama_Bimanual_A_pdf.pdf",
+                "type": "file",
+                "id": "1gjLhayVhaaroO4-7UXBwasWmekGcYLX0",
+                "mimeType": "application/pdf",
+                "size": "1376257"
+              },
+              {
+                "name": "05.2_Diagrama_de_Recorrido.pdf",
+                "type": "file",
+                "id": "16csNnZPSzgXlAQcn1WpH1BRG4QP2ghRb",
+                "mimeType": "application/pdf",
+                "size": "2553680"
+              },
+              {
+                "name": "05.1_Diagrama_Hombre-Maquina.pdf",
+                "type": "file",
+                "id": "1Sq0PTuod-OkvsZ2tIMWsViHdwM5qJWZj",
+                "mimeType": "application/pdf",
+                "size": "1727293"
+              },
+              {
+                "name": "04_DAP.pdf",
+                "type": "file",
+                "id": "1dRrR8JtIz211RcpT4mSTr2AbsPoHGhK8",
+                "mimeType": "application/pdf",
+                "size": "1377798"
+              },
+              {
+                "name": "03_DOP_2026.pdf",
+                "type": "file",
+                "id": "1nHdMJTA_ttPHChDfWtBINPKbz6gQmPiq",
+                "mimeType": "application/pdf",
+                "size": "834520"
+              },
+              {
+                "name": "02_Estudio_de_metodos.pdf",
+                "type": "file",
+                "id": "1VhR0gWTa4wUGhps6KpG47TPCm-eZEToh",
+                "mimeType": "application/pdf",
+                "size": "1368369"
+              },
+              {
+                "name": "01_Introduccion_al_estudio_de_metodos_a_PDF.pdf",
+                "type": "file",
+                "id": "1lutHwKVbYf2U5YFt1MhwNSEGwi8c2xoX",
+                "mimeType": "application/pdf",
+                "size": "977891"
+              }
+            ],
+            "total_files": 17
+          }
+        ],
+        "total_files": 52
+      },
+      {
+        "name": "Prof._Egusquiza",
+        "type": "folder",
+        "id": "1KecBz_8khs2U-KDwFrykpkBvRAvCYrUv",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1q9DxS53Q_lvNxg1xLZ4eRuXU1FBuWDAW",
+            "children": [
+              {
+                "name": "LIBROS",
+                "type": "folder",
+                "id": "1F6sLig7MaGDx-QfJIDWZZZDZW-5zMliv",
+                "children": [
+                  {
+                    "name": "Diaz_disposicion_planta.pdf",
+                    "type": "file",
+                    "id": "1fA-tgd9YZcZ1S4L59gYlsniLBMmB0j0a",
+                    "mimeType": "application/pdf",
+                    "size": "3659278"
+                  },
+                  {
+                    "name": "ESTUDIO_DEL_TRABAJO_ROBERTO_GARCIA_CRIOL.pdf",
+                    "type": "file",
+                    "id": "1icmTMk1NrSZ__CzsMHeYqvFeBVoQZUz_",
+                    "mimeType": "application/pdf",
+                    "size": "36861109"
+                  },
+                  {
+                    "name": "Manual_Del_Ingeniero_Industrial_Maynard.pdf",
+                    "type": "file",
+                    "id": "1GSTMto6q8eFzULbug6Mdw8l3faIbgGPB",
+                    "mimeType": "application/pdf",
+                    "size": "53639603"
+                  },
+                  {
+                    "name": "ALMACENES_PLANEACION_,_ORGANIZACION_Y_CONTROL_-_ALFONSO_GARCIA_CANTU.pdf",
+                    "type": "file",
+                    "id": "1aS7K04HZVWSLE1hXyDYfUj50MBYFMsJb",
+                    "mimeType": "application/pdf",
+                    "size": "28830069"
+                  },
+                  {
+                    "name": "Ingeniería_de_Métodos.pdf",
+                    "type": "file",
+                    "id": "1mtnBvqeUQ0fY7NtJgSfyJ7-VF2bfxPMu",
+                    "mimeType": "application/pdf",
+                    "size": "6493510"
+                  },
+                  {
+                    "name": "Direccion_de_la_Produccion_y_de_Operaciones.pdf",
+                    "type": "file",
+                    "id": "1adrJZHyceNE2ynlbJAnIh8woJC5B84tl",
+                    "mimeType": "application/pdf",
+                    "size": "8159744"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "Materiales_por_semana",
+                "type": "folder",
+                "id": "185ikaJmeptLoVir7xJ2J_KKj710kn5B0",
+                "children": [
+                  {
+                    "name": "Semana_7",
+                    "type": "folder",
+                    "id": "1DOfWbgEwXu2jduz71fpqDNxIiqpOadUZ",
+                    "children": [
+                      {
+                        "name": "TAREA_Nº01,GE-502U,20-2.docx",
+                        "type": "file",
+                        "id": "1gDc5ObWxOrxFlLmKHg5XAnczNqo9F-jg",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "53417"
+                      },
+                      {
+                        "name": "TEST-Nº03_GE-502U_20-2.docx",
+                        "type": "file",
+                        "id": "1jMEnGcaE0sSdFVTl9-HnLnuZ_yNaCeeO",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "76872"
+                      },
+                      {
+                        "name": "INTRODUCCION_A_LA_DISTRIBUCION_DE_PLANTA.ppt",
+                        "type": "file",
+                        "id": "1-kjXnrukGT1OvVdRI_1MZ5cyI33xQhLx",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "467968"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_9",
+                    "type": "folder",
+                    "id": "1cldBm0EtO1tjUyml8hSKJP0LJolUuMPs",
+                    "children": [
+                      {
+                        "name": "FACTORES_DE_DISTRIBUCION.ppt",
+                        "type": "file",
+                        "id": "10R73fLDgnsVYQjM7ERU7t6PYU2yEdMek",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "1032192"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Semana_6",
+                    "type": "folder",
+                    "id": "1Gr1b2U8wGALNPmcMHgWleTiwcaQWTF6R",
+                    "children": [
+                      {
+                        "name": "LOCALIZACION_DE_PLANTA-UNIDAD_SIETE.ppt",
+                        "type": "file",
+                        "id": "18ef0AUASvzjEzQ4vGqkfWZgzyKYV1HWM",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "1175040"
+                      },
+                      {
+                        "name": "PC2-GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "14kbnCnS2tkr2jJ8TPgGdvyAGAnUxZgmQ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "77583"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_5",
+                    "type": "folder",
+                    "id": "1vrZVAVr8gMOX7aTJXiC8W5mSIQ8slZfu",
+                    "children": [
+                      {
+                        "name": "MEDICION_DEL_TRABAJO_2.pptx",
+                        "type": "file",
+                        "id": "1Vd4jfzEzjwo3E9DKm8D-NVytLRcL0Kl1",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "3296010"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Semana_8",
+                    "type": "folder",
+                    "id": "1Hmzyo9cWweTKg6UikzZrFHmmc7RqtioZ",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Semana_4",
+                    "type": "folder",
+                    "id": "1ywKEn0Me5T78ZVDuQ-7CYrsFYIABvLuY",
+                    "children": [
+                      {
+                        "name": "ESTUDIO_DE_OTROS_DIAGRMAS.pptx",
+                        "type": "file",
+                        "id": "1xhXSMlmm51HX2mMijvwlPnv_MsWG7TJ5",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2531242"
+                      },
+                      {
+                        "name": "TEST-Nº02_GE-502U_20-2.docx",
+                        "type": "file",
+                        "id": "1KYDLny3IkzRryjVSfBwhN9JAbAYqNbeL",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "75553"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_3",
+                    "type": "folder",
+                    "id": "1L1YEK3NMuboNth0JqNETG4MS0DYyiick",
+                    "children": [
+                      {
+                        "name": "DIAGRAMA_DE_RECORRIDO.pptx",
+                        "type": "file",
+                        "id": "18pxcU1WVd_OqufKakLAw4v6l7nYUjxiK",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1913325"
+                      },
+                      {
+                        "name": "PC1,GE502U,20-2.docx",
+                        "type": "file",
+                        "id": "1eieBAdHTidqTx3d_epNv1j7OiRSEtj7I",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "81554"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_10",
+                    "type": "folder",
+                    "id": "1sONX_lNcuuorTarJrvblijpd6dkekNcR",
+                    "children": [
+                      {
+                        "name": "TEST_Nº_04_GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "15xua4eX-vzUjEKnJeo_VrgF0rsCbWW8J",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "40927"
+                      },
+                      {
+                        "name": "ANALISIS_P_-_Q.ppt",
+                        "type": "file",
+                        "id": "1LDGs6YarZMpfftRoJ7NW46WpoA4EDEdl",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "1075200"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_14",
+                    "type": "folder",
+                    "id": "1TPFCwuJPVVxqNZTG9867taCxSj0TV44b",
+                    "children": [
+                      {
+                        "name": "PRESENTACION_DEL_TRABAJO_FINAL.pptx",
+                        "type": "file",
+                        "id": "15YNWeSDL07OdJIJZmUHudfaub68p5LzZ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "56192"
+                      },
+                      {
+                        "name": "TEST_Nº_06_GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "1V3PmwfI9-SJPK9DYPKS1m1pvwcjONcxU",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "1404938"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_16",
+                    "type": "folder",
+                    "id": "1_HfIHogB8qCFWet7kZ1tvIRCQ5hTTr7Q",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL.pptx",
+                        "type": "file",
+                        "id": "1QL8Whh7qnlN9OCfs1Yy9Mw9C3mi4wKBH",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "38475"
+                      },
+                      {
+                        "name": "EXFIGE502U-20-2.docx",
+                        "type": "file",
+                        "id": "1DuCWruCda2oE80d81Kb7ZckfVf2FsTVC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "1019076"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_15",
+                    "type": "folder",
+                    "id": "1d6eEj4q_WF1EdA2PrluJuXRt6fdx1hGh",
+                    "children": [
+                      {
+                        "name": "SUTENTACION_DEL_TRABAJO_FINAL_(1).pptx",
+                        "type": "file",
+                        "id": "1k4R3dmiJlU8BdFtYAFQOQ_O6Lyl3A3WU",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "58637"
+                      },
+                      {
+                        "name": "SUTENTACION_DEL_TRABAJO_FINAL.pptx",
+                        "type": "file",
+                        "id": "1TbCPI-snG4U6eDJZ7yLvx9vpGfpVPd3H",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "58637"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_12",
+                    "type": "folder",
+                    "id": "17okGCIT91F52vg0kMTXGnp8f72Jl_3di",
+                    "children": [
+                      {
+                        "name": "EVALUACION_DE_ALTERNATIVA_DE_DISPOSICION_DE_PLANTA.ppt",
+                        "type": "file",
+                        "id": "1XLsrzgsnFzcW2bmH7UZtTvUxkpPXGBof",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "725504"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Semana_2",
+                    "type": "folder",
+                    "id": "1KGN7a34Qvs1KNYYAa7ecVKKL5y9hBh3b",
+                    "children": [
+                      {
+                        "name": "ESTUDIO_DE_METODOS-ETAPAS_GE-502.pptx",
+                        "type": "file",
+                        "id": "1TMl4-r3rU_ZqADMGRlfuPAjsIbzkA52S",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2772656"
+                      },
+                      {
+                        "name": "TEST-Nº01_GE-502U_20-2.docx",
+                        "type": "file",
+                        "id": "13YpH5kttiQDNpgP_8IFOlZJLtONJDfZM",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "73955"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_13",
+                    "type": "folder",
+                    "id": "1QBcGCEvXt-TaL4-_sVZpYAU7erTikvQi",
+                    "children": [
+                      {
+                        "name": "IMPLEMENTACION_DE_LA_ALTERNATIVA_ELEGIDA_(1).pptx",
+                        "type": "file",
+                        "id": "1vO5NizCjXB_UB9hay8BUvi_Oug4uPOwf",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "105812"
+                      },
+                      {
+                        "name": "PC4-GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "1ISR9R3u4u0_1p3BvK8MzUlCsX0xYTvsL",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "565538"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_11",
+                    "type": "folder",
+                    "id": "1JCIvCdn5hVGP8T5njL_hFxoijsXP_t-0",
+                    "children": [
+                      {
+                        "name": "TEST_Nº_05_GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "1v6NSzNam-T5IjeFLlvTmM5XsXLUGMdy2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "47346"
+                      },
+                      {
+                        "name": "MANEJO_DE_MATERIALES_(1)_(1).ppt",
+                        "type": "file",
+                        "id": "1td-N-8viLsBaMxTNi73hcdaJQ5EIc0wc",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "353792"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Semana_1",
+                    "type": "folder",
+                    "id": "1BJRkotEkWFRQBILDRrqpjqMphhMioKnF",
+                    "children": [
+                      {
+                        "name": "ORIGENES_DE_LA_EMPRESA.ppt",
+                        "type": "file",
+                        "id": "1EJFNvFAaUVnEOvQMMGXLkaQjqXe4ULAE",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "630784"
+                      },
+                      {
+                        "name": "PRODUCTIVIDADEN_LA_EMPRESA.pptx",
+                        "type": "file",
+                        "id": "1rKDW1AZHGjp1nkBflRRosQtVoRz6bNMl",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "6129581"
+                      },
+                      {
+                        "name": "FORMATO_DE_ELAB._DEL_TRABAJO_GE-502U,_20-1.docx",
+                        "type": "file",
+                        "id": "19HYb21aGSd9t3bu0oDZ5S3dN7c05Dvsu",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "25962"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 29
+              },
+              {
+                "name": "PAUTAS,GE502U,_20-2,.docx",
+                "type": "file",
+                "id": "1vbAiKOyYLNRUhaiFpMBMNE743QtXyGIC",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "22348"
+              },
+              {
+                "name": "GE-502U-PROG._20-2(1).xlsx",
+                "type": "file",
+                "id": "1OXAhzaKFLdq_GK7gSo5JT5CPO0X-3s4N",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "12252"
+              },
+              {
+                "name": "GE-502U-SILABO-20-2.docx",
+                "type": "file",
+                "id": "132TW3Q8WS9h2_1qzB3ZvpP6_ZmW1yw_R",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "74764"
+              },
+              {
+                "name": "MATERIAL_POSTPARCIAL.pdf",
+                "type": "file",
+                "id": "1RIllN4rm_XtIO-oNMltEOfAhFEvyrsCg",
+                "mimeType": "application/pdf",
+                "size": "67229219"
+              },
+              {
+                "name": "GE-502U,_20-2,INDICE_DEL_TRABAJO.docx",
+                "type": "file",
+                "id": "1aBVZHtc5piLnHr_bfitsPU4bZexKIQti",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "35989"
+              },
+              {
+                "name": "CARATULA_DELTRABAJO_20-2_E_INDICACIONES.docx",
+                "type": "file",
+                "id": "1v6g9vyK0tMVrfZpigFF3BZfivUW6Hhn7",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "21869"
+              }
+            ],
+            "total_files": 41
+          },
+          {
+            "name": "Planchas",
+            "type": "folder",
+            "id": "1CK-pUucSDe_rgSG5-HQoqIbmzJADDHcN",
+            "children": [
+              {
+                "name": "PCs",
+                "type": "folder",
+                "id": "1r5a8J8RVjnqSZbsM6hi32wsQrazpQSh0",
+                "children": [
+                  {
+                    "name": "PE",
+                    "type": "folder",
+                    "id": "1WGME9eU-aSX02mKcxIHcOmwhYF9PxfMZ",
+                    "children": [
+                      {
+                        "name": "PE_21-2_Eguzquiza.pdf",
+                        "type": "file",
+                        "id": "1t5YRwPTYTO4sH7-EUUNYisIxABKdrxRN",
+                        "mimeType": "application/pdf",
+                        "size": "139603"
+                      },
+                      {
+                        "name": "PE_21-1_Eguzquiza.pdf",
+                        "type": "file",
+                        "id": "1IPaYXzFr5OMHB3qUjdhB_d-H8EvyCCHp",
+                        "mimeType": "application/pdf",
+                        "size": "194526"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "1lmgPPegyqOZUotPBJq3-oVe1Ii3JemKo",
+                    "children": [
+                      {
+                        "name": "PC4-GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "1TVizte79ccjlWjHOdKXTU5XklbP7Liz8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "565538"
+                      },
+                      {
+                        "name": "PC4-GE-502U,_20-2,_LINO_SOTA.docx",
+                        "type": "file",
+                        "id": "1p_huYWcr2PbScfdG2W4UVms92clyxCxr",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "571285"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1ZxhZI7JM45Zpbku0AlGULCgPANDz65y3",
+                    "children": [
+                      {
+                        "name": "PC2-GE-502U,_20-2.docx",
+                        "type": "file",
+                        "id": "10V0noeUwuJ5mk45jMz3Yu9-kRk_40rY6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "77583"
+                      },
+                      {
+                        "name": "EGUZQUIZA_PC2_2020-1_(1).pdf",
+                        "type": "file",
+                        "id": "1leVcwXd47_Qu_enyLLOZ3JV-vgfevLyY",
+                        "mimeType": "application/pdf",
+                        "size": "1039218"
+                      },
+                      {
+                        "name": "PC2-GE-502U,_20-1_PC4-GE502_15-2.docx",
+                        "type": "file",
+                        "id": "1hHg3-p1cplHCAc5L0V7hgoeAaaV4t9o7",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "653495"
+                      },
+                      {
+                        "name": "PC2-GE-502U,_21-1_(1).docx",
+                        "type": "file",
+                        "id": "1-QN7k8vrNEx5merZBWxwt-lfyp1ldKGx",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "617389"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC3",
+                    "type": "folder",
+                    "id": "1Lkdb1ZPnFKt1Tpx8wJ2QIZwBlkRJqfxB",
+                    "children": [
+                      {
+                        "name": "EGUZQUIZA_PC3_2020-1.pdf",
+                        "type": "file",
+                        "id": "1QZLVW0sqbYcLhwUm3C6GollYq-RW1uGZ",
+                        "mimeType": "application/pdf",
+                        "size": "770239"
+                      },
+                      {
+                        "name": "PC3-GE-502U,_20-1.docx",
+                        "type": "file",
+                        "id": "1cjunDtG7uFPaFqBJKRZWTmTSteaZlmYt",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "76271"
+                      },
+                      {
+                        "name": "PC3-GE-502U,_21-1.docx",
+                        "type": "file",
+                        "id": "1GInzE0_brm23pFOK1SwvetikICl77hMl",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "1060040"
+                      },
+                      {
+                        "name": "EGUZQUIZA_PC3_2020-2.pdf",
+                        "type": "file",
+                        "id": "1wPzPh94r_z5fSGK91s8-zaYwLfvjKf_-",
+                        "mimeType": "application/pdf",
+                        "size": "669969"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1Ti8QUbelY3RgnNbRTR9Ob2DSx-ZTpg3P",
+                    "children": [
+                      {
+                        "name": "PC1_21-1_Eguisquiza.pdf",
+                        "type": "file",
+                        "id": "1AZ7gCGsjJcdEK9US7NRK7W2QYJ71D97G",
+                        "mimeType": "application/pdf",
+                        "size": "246750"
+                      },
+                      {
+                        "name": "PC1_20-2_Eguzquiza.pdf",
+                        "type": "file",
+                        "id": "10R3CcAUivCTL8-UVsZnUKfIXxO1ve0bk",
+                        "mimeType": "application/pdf",
+                        "size": "262126"
+                      },
+                      {
+                        "name": "PC1_22-1_Eguzquiza.pdf",
+                        "type": "file",
+                        "id": "1lamwDepcC40SMCwDG1DkMIl976aGIpZM",
+                        "mimeType": "application/pdf",
+                        "size": "966178"
+                      },
+                      {
+                        "name": "PC1_20-1_Eguizquiza.pdf",
+                        "type": "file",
+                        "id": "1fYJzIk5xGRZOtfNqzlQ73eXHOdwRMGJH",
+                        "mimeType": "application/pdf",
+                        "size": "658151"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 16
+              },
+              {
+                "name": "MONOGRAFÍA_FINAL_GRUPO_7_ACARREO_DE_MATERIALES.pdf",
+                "type": "file",
+                "id": "16TXLtL1OE_tuFQeJBDQ66NmlHuzYRSHH",
+                "mimeType": "application/pdf",
+                "size": "1052338"
+              },
+              {
+                "name": "Tests",
+                "type": "folder",
+                "id": "1bnSqm0P8uj2NYehXG6et1W8Nf3CFy4CC",
+                "children": [
+                  {
+                    "name": "TAREA_Nº_02_GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1NW-JVwV7bsrvB8jCbq43n6thkOnYwtdX",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "122251"
+                  },
+                  {
+                    "name": "TEST-Nº02_GE-502U_20-2.docx",
+                    "type": "file",
+                    "id": "1HX0s_J5Jt7u0gKsTHuQoY2h3_Xvgw_bT",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "75553"
+                  },
+                  {
+                    "name": "TEST-Nº01_GE-502U_20-2.docx",
+                    "type": "file",
+                    "id": "1LHAEvqx-rDW-ZhzWB_rgOIKjVOlMhyA9",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "71500"
+                  },
+                  {
+                    "name": "TEST_Nº_04_GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1gadB9SjfdgDwqfslU9kZG6T9dveOwPK6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "40927"
+                  },
+                  {
+                    "name": "TEST_Nº_05_GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1Y8yWxqnpLNQjlSTRW2wPX6QgWfNeiD66",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "47346"
+                  },
+                  {
+                    "name": "TEST-Nº03_GE-502U_20-2.docx",
+                    "type": "file",
+                    "id": "1ssOTNd9DcJtNBYST5D7KivAWLbVzoVuJ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "73222"
+                  },
+                  {
+                    "name": "TEST_Nº_06_GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1ldCvJrO2UyF5Lgu7vZdZ4b5QK80ild6t",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1404938"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1gXFWGg6EQF4FEIpKEtIxyPICLRvec-8m",
+                "children": [
+                  {
+                    "name": "ES_21-2_Eguzquiza_Sol..pdf",
+                    "type": "file",
+                    "id": "1yQGDJYxfnqkfaR5nEPub3GNgOL65oDaD",
+                    "mimeType": "application/pdf",
+                    "size": "463745"
+                  },
+                  {
+                    "name": "EGUZQUIZA_ES_2020-1.pdf",
+                    "type": "file",
+                    "id": "1fwcS7VWmTZnrUf_Brj23jsIp90PXhHwX",
+                    "mimeType": "application/pdf",
+                    "size": "510683"
+                  },
+                  {
+                    "name": "EXSUS-GE-502U,_20-1_PANTA_ORTEGA_LEONARD_TOMAS.docx",
+                    "type": "file",
+                    "id": "1esNJLkoTt8kq1DZrSHzS10r1mLzKvNTL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "243448"
+                  },
+                  {
+                    "name": "LAU_ES_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "1DJdWM_KxqTNYTzHG2l7EPzwZodDbrcc0",
+                    "mimeType": "application/pdf",
+                    "size": "766640"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1_4cgJFdWWpZlSI0-GSkUA78H8V7PZ0mr",
+                "children": [
+                  {
+                    "name": "EGUZQUIZA_EP_2020-1.pdf",
+                    "type": "file",
+                    "id": "1xv4k8Bauq7mCSdDI_b8wkslwp_ILuYFU",
+                    "mimeType": "application/pdf",
+                    "size": "757718"
+                  },
+                  {
+                    "name": "Egúzquiza_EP_A_2021-1.pdf",
+                    "type": "file",
+                    "id": "1mkZ9qnkkD14khzVxBHLlMR_DDtV92g8z",
+                    "mimeType": "application/pdf",
+                    "size": "44819"
+                  },
+                  {
+                    "name": "EGUZQUIZA_EP-2021-2.pdf",
+                    "type": "file",
+                    "id": "1oWtLps-PTICLFc5eoq78jCvrxZN_pWIf",
+                    "mimeType": "application/pdf",
+                    "size": "885349"
+                  },
+                  {
+                    "name": "EXPA-GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1LEjcUvxeyRIS5_6yShBWVZlpHmiKVInL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "75471"
+                  },
+                  {
+                    "name": "EXPA-GE-502U,_20-1.docx",
+                    "type": "file",
+                    "id": "16cRB9gkrxRIViiYqKd7axzBEjcKM2FYC",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "75320"
+                  },
+                  {
+                    "name": "EXPA-GE-502U,_21-1,_LINO_SOTA.docx",
+                    "type": "file",
+                    "id": "1A7HiwwGzRoIpNhHOOH8Esr5BVhonhwFM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1452665"
+                  },
+                  {
+                    "name": "Egúzquiza_EP_B_2021-1.pdf",
+                    "type": "file",
+                    "id": "1YAfSxJTwXEKBxvjLn0Abuekeblq__iIA",
+                    "mimeType": "application/pdf",
+                    "size": "143766"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1WH4FnTI64P-uh-95LZcN_E4qIcdTmbAP",
+                "children": [
+                  {
+                    "name": "EF_20-2_Eguizquiza.pdf",
+                    "type": "file",
+                    "id": "1yWbyRHzZvWrKjTIkO5xjkwC20QYzcPhd",
+                    "mimeType": "application/pdf",
+                    "size": "437449"
+                  },
+                  {
+                    "name": "EF_21-2_Eguzquiza_Sol..pdf",
+                    "type": "file",
+                    "id": "1tvomOEstDzmhWCDq2HuLe2GXhgGngzJw",
+                    "mimeType": "application/pdf",
+                    "size": "1112537"
+                  },
+                  {
+                    "name": "EF_20-2_Eguzquiza_Sol..pdf",
+                    "type": "file",
+                    "id": "1gwKHtUf6EFSFSzy8w0tgKGUQgoXiQTZn",
+                    "mimeType": "application/pdf",
+                    "size": "1154033"
+                  },
+                  {
+                    "name": "EF_21-1_Eguzquiza.pdf",
+                    "type": "file",
+                    "id": "1HPEJqEoIW4yIF59QXoKLBrXnEt6tvcJP",
+                    "mimeType": "application/pdf",
+                    "size": "957058"
+                  },
+                  {
+                    "name": "EXFIGE502U-20-2.docx",
+                    "type": "file",
+                    "id": "1tX_Do2XRI9iKcA0kR82ztYhXQFlbmSey",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1019076"
+                  },
+                  {
+                    "name": "EXFIGE502U-21-1,_LINO_SOTA.docx",
+                    "type": "file",
+                    "id": "1pC0VDi1q58rYpUZZPa4BrQIzryGnjuIP",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1383638"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PLANCHITAS",
+                "type": "folder",
+                "id": "1iqf-N1y2e5RbtEhqL4gqWhhAQvbbB6X3",
+                "children": [
+                  {
+                    "name": "PC2-GE-502U,_21-1.docx",
+                    "type": "file",
+                    "id": "1em1Ktnoh0nsrPu8S6b1vdcNCtZHNH8Sz",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1137365"
+                  },
+                  {
+                    "name": "EXFIGE502U-21-1.docx",
+                    "type": "file",
+                    "id": "1yaYZW_05kUyNmxXMp7-hWhNLl8snfCip",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1121396"
+                  },
+                  {
+                    "name": "PC3-GE-502U,_21-1.docx",
+                    "type": "file",
+                    "id": "1OVDk-byfYMQtb1BjsYOMDpLxTZQexOex",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1060040"
+                  },
+                  {
+                    "name": "PC4-GE-502U,_20-2.docx",
+                    "type": "file",
+                    "id": "1ALrf4h0gYDggW685bVMRS7bv-35iPV_U",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "565548"
+                  },
+                  {
+                    "name": "PC1,GE502U,21-1.docx",
+                    "type": "file",
+                    "id": "1t0Jy1xc-lg9AWaoruUELKChgbMMxJM7B",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "924291"
+                  },
+                  {
+                    "name": "EXPA-GE-502U,_21-1.docx",
+                    "type": "file",
+                    "id": "1Gq5_HVfg0kBRl_GEEOn4XYzlFfgcbN1Q",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "1429888"
+                  },
+                  {
+                    "name": "PRUEBA_DE_ENTRADA_GE-502U,_21-1.doc",
+                    "type": "file",
+                    "id": "1F14idsUll6sJWB-22w4RDzpOMKndNpZ2",
+                    "mimeType": "application/msword",
+                    "size": "80384"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 48
+          }
+        ],
+        "total_files": 89
       }
     ],
-    "total_files": 183
+    "total_files": 237
   }
 }

@@ -1,10 +1,10 @@
 {
   "course_id": "SW101",
-  "course_name": "Intr._a_la_ingeniería_de_software",
+  "course_name": "Intr._a_la_Ingeniería_de_Software",
   "id": "1aicpZFkeh4JPJY8N5ZOFBo4b91AN69HG",
-  "scanned_at": "2026-08-22T08:38:12.405208+00:00",
+  "scanned_at": "2027-01-01T03:48:35.248209+00:00",
   "tree": {
-    "name": "Intr._a_la_ingeniería_de_software",
+    "name": "Intr._a_la_Ingeniería_de_Software",
     "type": "folder",
     "id": "1aicpZFkeh4JPJY8N5ZOFBo4b91AN69HG",
     "children": [
@@ -19,16 +19,59 @@
             "id": "1uP9TvXttEhOsBOu8zanZLcS8OvCPDpyu",
             "children": [
               {
+                "name": "ES",
+                "type": "folder",
+                "id": "1yvoyMQYxFVcVk6ox7LoWNbPZHoVWofIP",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1wfmZwrzrSRcV8DdkZ_IhXeBeUSI2PvCP",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "11wTiHC4o0BqrLRxAHFsrs8YDS2hJQjwL",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1stl0yXLjbU1PcTlxJp6knIPfkVZoxKeC",
+                "children": [
+                  {
+                    "name": "SW101_PC2_26-2.jpg",
+                    "type": "file",
+                    "id": "13I3NlSJULdJ97Vqv-PYt5nxBVdZHLqbN",
+                    "mimeType": "image/jpeg",
+                    "size": "3521382"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
                 "name": "PC3",
                 "type": "folder",
                 "id": "14ZkmDy9RABxg4Kp3nffhthW_T-Rpe3S6",
                 "children": [
                   {
-                    "name": "SW101_PC3_25-2.docx",
+                    "name": "SW101_PC3_25-2.pdf",
                     "type": "file",
-                    "id": "1kaqEn50QfoLnyz55-sWxvdf-gnQp7R2U",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "25432"
+                    "id": "1oROn5Nbm5rEn7QVgtDVTrBRPoasOcg2f",
+                    "mimeType": "application/pdf",
+                    "size": "87344"
+                  },
+                  {
+                    "name": "SW101_PC3_26-2.jpeg",
+                    "type": "file",
+                    "id": "1bw7upDXGyvTXp8UmeHGXe57mmwmWxwVN",
+                    "mimeType": "image/jpeg",
+                    "size": "204783"
                   },
                   {
                     "name": "SW101_PC3_24-2_Sol.pdf",
@@ -38,7 +81,7 @@
                     "size": "166478"
                   }
                 ],
-                "total_files": 2
+                "total_files": 3
               },
               {
                 "name": "EP",
@@ -74,6 +117,13 @@
                 "type": "folder",
                 "id": "10mkR9u7Tcjk60RAjDGfCGDrHmQQBHPP2",
                 "children": [
+                  {
+                    "name": "SW101_EF_24-1.pdf",
+                    "type": "file",
+                    "id": "1SpACOK0kZxzh3c8_NH3K8n4kPq_Nf13U",
+                    "mimeType": "application/pdf",
+                    "size": "240448"
+                  },
                   {
                     "name": "SW101_EF_26-1_Solucion.pdf",
                     "type": "file",
@@ -124,10 +174,10 @@
                     "size": "5105199"
                   }
                 ],
-                "total_files": 7
+                "total_files": 8
               }
             ],
-            "total_files": 12
+            "total_files": 15
           },
           {
             "name": "Sanchez",
@@ -177,6 +227,20 @@
                 "id": "1OPdabbcFcaZWWz68ZHCy9D4KqOMSAwmb",
                 "children": [
                   {
+                    "name": "SW101_ES_24-1.pdf",
+                    "type": "file",
+                    "id": "1ujwL4ZE-RGhp09C8CQrLtENVet4Sq5ed",
+                    "mimeType": "application/pdf",
+                    "size": "65772"
+                  },
+                  {
+                    "name": "SW101_ES_26-1_SOL.pdf",
+                    "type": "file",
+                    "id": "1i8aibu7tWmKqrRER_1hZgshleZPxs_hf",
+                    "mimeType": "application/pdf",
+                    "size": "91381"
+                  },
+                  {
                     "name": "SW101_ES_26-1",
                     "type": "file",
                     "id": "1WLruhcj8Ruw99Bp6hrbUcF_6S8LEE-PI",
@@ -184,7 +248,7 @@
                     "size": "151533"
                   }
                 ],
-                "total_files": 1
+                "total_files": 3
               },
               {
                 "name": "PC3",
@@ -237,6 +301,20 @@
                 "id": "1Ex5vnnm_EVddt5-7utRl9wZo1Bx7Jfx6",
                 "children": [
                   {
+                    "name": "SW101_EF_24-1.pdf",
+                    "type": "file",
+                    "id": "1QQWn0RErbx5SmjHi01UO5txh6qAIR8hN",
+                    "mimeType": "application/pdf",
+                    "size": "677803"
+                  },
+                  {
+                    "name": "SW101_EF_26-1_SOL.pdf",
+                    "type": "file",
+                    "id": "1j39dx4RR-Nu3qgbRMa81DwJSgPXUDpSg",
+                    "mimeType": "application/pdf",
+                    "size": "129097"
+                  },
+                  {
                     "name": "SW101_EF_26-1",
                     "type": "file",
                     "id": "1apN8ej1jk-7aINgtu3ySmw4WNci2r6pC",
@@ -244,13 +322,20 @@
                     "size": "173025"
                   }
                 ],
-                "total_files": 1
+                "total_files": 3
               },
               {
                 "name": "EP",
                 "type": "folder",
                 "id": "16yDIcnVQsovgLAc8x3mKrMQiXpnaW2IK",
                 "children": [
+                  {
+                    "name": "SW101_EP_24-1.pdf",
+                    "type": "file",
+                    "id": "1XUnQUb2GpzmAubk15d_ynujv2C0-ND2z",
+                    "mimeType": "application/pdf",
+                    "size": "66818"
+                  },
                   {
                     "name": "SW101_EP_26-1_SOL",
                     "type": "file",
@@ -266,10 +351,10 @@
                     "size": "183245"
                   }
                 ],
-                "total_files": 2
+                "total_files": 3
               }
             ],
-            "total_files": 10
+            "total_files": 15
           },
           {
             "name": "Expos",
@@ -301,7 +386,7 @@
             "total_files": 3
           }
         ],
-        "total_files": 25
+        "total_files": 33
       },
       {
         "name": "Observaciones",
@@ -316,18 +401,18 @@
         "id": "1eEoAtsu0xgwgt2XBVAmaA2z1HymYexcd",
         "children": [
           {
+            "name": "INGENIERÍA_DE_SOFTWARE_-_Ian_Somm.._ESPAÑOLpdf",
+            "type": "file",
+            "id": "1WA6IhkCFXYaL1t_MTlge4RpE0pHMmNrf",
+            "mimeType": "application/pdf",
+            "size": "11739376"
+          },
+          {
             "name": "Software-Engineering-9th-Edition-by-Ian-Sommerville.pdf",
             "type": "file",
             "id": "1NyiHutmuQKS0NjampY7KEN4QknsMEatH",
             "mimeType": "application/pdf",
             "size": "5397464"
-          },
-          {
-            "name": "INGENIERÍA_DE_SOFTWARE_-_Ian_Somm..pdf",
-            "type": "file",
-            "id": "1WA6IhkCFXYaL1t_MTlge4RpE0pHMmNrf",
-            "mimeType": "application/pdf",
-            "size": "11739376"
           },
           {
             "name": "Ingenieria_de_Software_Pressman.PDF",
@@ -679,6 +764,6 @@
         "size": "77513"
       }
     ],
-    "total_files": 74
+    "total_files": 82
   }
 }

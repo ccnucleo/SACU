@@ -2,12 +2,19 @@
   "course_id": "FB305",
   "course_name": "Estadística_y_probabilidades",
   "id": "16WESFV3l90UVc21MnSjbRZzD7Dh6GPT6",
-  "scanned_at": "2026-08-22T08:50:05.575167+00:00",
+  "scanned_at": "2027-01-01T04:06:06.040254+00:00",
   "tree": {
     "name": "Estadística_y_probabilidades",
     "type": "folder",
     "id": "16WESFV3l90UVc21MnSjbRZzD7Dh6GPT6",
     "children": [
+      {
+        "name": "Tabla_Probabilidades.pdf",
+        "type": "file",
+        "id": "1A-2R1vv2W_SWWaVuF2qVLWvQPHla0kwf",
+        "mimeType": "application/pdf",
+        "size": "443161"
+      },
       {
         "name": "Cuaderno_de_Estadística_Cutipa_(por_Erick_Flores).pdf",
         "type": "file",
@@ -21,419 +28,165 @@
         "id": "15AfEW3eKSv8RFKW3ivBVXr5oustVpVeC",
         "children": [
           {
-            "name": "Extras",
+            "name": "Prof._Ubeda",
             "type": "folder",
-            "id": "1e2twRjZ7_kxgCvQfLK7Bhu3FFWR2pd3A",
+            "id": "1T5nER5sNCRkkniV7gZRz9LT6Q9-N2W8A",
             "children": [
               {
-                "name": "2PCs-EstadyProb.pdf",
-                "type": "file",
-                "id": "1Y7nWznJ-SaTy-xVQfnwYMKdkF_0L1H2P",
-                "mimeType": "application/pdf",
-                "size": "5983813"
-              },
-              {
-                "name": "4PCs-EstadyProb.pdf",
-                "type": "file",
-                "id": "1fYLwgRK1LaoXeHy6rJiu5xOUNR3uQueS",
-                "mimeType": "application/pdf",
-                "size": "2364937"
-              },
-              {
-                "name": "1PCs-EstadyProb.pdf",
-                "type": "file",
-                "id": "1NZtvg8tqVxVPIjPyJKNMj8_NwT1ADnuY",
-                "mimeType": "application/pdf",
-                "size": "6763759"
-              },
-              {
-                "name": "FB305_PD2_PC3_20-2.pdf",
-                "type": "file",
-                "id": "1SDSUFp5Xrp_VEdn6L51jZV9Du0kvgsVW",
-                "mimeType": "application/pdf",
-                "size": "267180"
-              },
-              {
-                "name": "FB305_PD_PC3_20-2.pdf",
-                "type": "file",
-                "id": "1DqsXsIOnYwWjpQ-MAHabW3hz4hm4cmGU",
-                "mimeType": "application/pdf",
-                "size": "133741"
-              },
-              {
-                "name": "FB305_PC3_SinCiclo.jpg",
-                "type": "file",
-                "id": "1dUUUPhh2EMqAIG0Piqz5rwk1JHf3u-x6",
-                "mimeType": "image/jpeg",
-                "size": "75694"
-              },
-              {
-                "name": "FB305_PD_PC4_20-2.pdf",
-                "type": "file",
-                "id": "1-rvqz59UAigBUQ8OgmWqk9pesgMbFt8s",
-                "mimeType": "application/pdf",
-                "size": "438883"
-              },
-              {
-                "name": "PROBLEMAS-VARIABLE-ALEATORIA.pdf",
-                "type": "file",
-                "id": "1iPlLLSnsczZ58t83IuLx9pRa9DT_XPrU",
-                "mimeType": "application/pdf",
-                "size": "247464"
-              }
-            ],
-            "total_files": 8
-          },
-          {
-            "name": "Prof._Yolanda",
-            "type": "folder",
-            "id": "1gqPxUxLRuzrJg-X9eV2TYQ_5Bhsu9oDd",
-            "children": [
-              {
-                "name": "PE",
+                "name": "EP",
                 "type": "folder",
-                "id": "1NtcCTWVcv9fv8vvIPAvTe07IehtRkTC9",
+                "id": "1qjUaZbi-m5nu68clCy2p-Ic9Cr1hgueH",
                 "children": [
                   {
-                    "name": "FB305_PE_23-2_Yolanda.pdf",
+                    "name": "EP_SOLU_26-2.pdf",
                     "type": "file",
-                    "id": "1cF1pXIuD6ITktNRq0nFl1aiGmdNWECMg",
+                    "id": "1kxBuLoH632Mq29MhZgOgnd2YYtqmjm8E",
                     "mimeType": "application/pdf",
-                    "size": "251697"
+                    "size": "22237793"
                   },
                   {
-                    "name": "FB305_PE_24-1_Yolanda.pdf",
+                    "name": "EP_26-2.pdf",
                     "type": "file",
-                    "id": "1bIg0IrYJqLNf7V2lYvWVVy1st00Ye_Bm",
+                    "id": "1Y7HMtPiMTeFQoMbWazqxgBDtI2nHYT9h",
                     "mimeType": "application/pdf",
-                    "size": "106857"
+                    "size": "10193661"
                   }
                 ],
                 "total_files": 2
               },
               {
-                "name": "ES",
-                "type": "folder",
-                "id": "1vLmskGJJ6ijOAxpw5i5zlZwHGAbRnaX3",
-                "children": [
-                  {
-                    "name": "EP_SUSTI_18-2_U-W.pdf",
-                    "type": "file",
-                    "id": "18K6r3GfFmViMqoeh2mCYl-R0LX1Gn2U9",
-                    "mimeType": "application/pdf",
-                    "size": "196516"
-                  },
-                  {
-                    "name": "FB305_ES_23-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "16mvoTX59jQ4qsyr4gxxFTs8VjAUaztAQ",
-                    "mimeType": "application/pdf",
-                    "size": "498478"
-                  },
-                  {
-                    "name": "FB305_ES_23-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1uikM1y4OT9L7oljRtjFs-MGy_y9VJmVP",
-                    "mimeType": "application/pdf",
-                    "size": "193147"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "EF",
-                "type": "folder",
-                "id": "1mvA_p1qjgTKwp2bJtWmKVBm3hHlR4svR",
-                "children": [
-                  {
-                    "name": "FB305_EF_25-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1aFgwWMdmklaFGgEnQPhhNr5aCcTLvuFa",
-                    "mimeType": "application/pdf",
-                    "size": "235987"
-                  },
-                  {
-                    "name": "EP_FINAL_18-2_U-W.pdf",
-                    "type": "file",
-                    "id": "1Sqb4FOIwfkNKC_-pm6VLFuGNYrVRoKw-",
-                    "mimeType": "application/pdf",
-                    "size": "219638"
-                  },
-                  {
-                    "name": "EP_FINAL_18-1_U-W.pdf",
-                    "type": "file",
-                    "id": "1O07_H7jOCAKsBfc7lz7SIzttx2PVV_ZX",
-                    "mimeType": "application/pdf",
-                    "size": "135023"
-                  },
-                  {
-                    "name": "FB305_EF_23-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1Qe09CbWPz448Jd1D85WAcrSUg62t4BRt",
-                    "mimeType": "application/pdf",
-                    "size": "304940"
-                  },
-                  {
-                    "name": "FB305_EF_23-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1tk-11C53viAbYiU1l5tGhyRgtEDbGb5I",
-                    "mimeType": "application/pdf",
-                    "size": "135014"
-                  },
-                  {
-                    "name": "FB305_EF_24-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1m09v8MIuCiktKBduRwXlTKcVUFBbW3wH",
-                    "mimeType": "application/pdf",
-                    "size": "269360"
-                  }
-                ],
-                "total_files": 6
-              },
-              {
-                "name": "EP",
-                "type": "folder",
-                "id": "1YzU1hXz8gp9PDix1opWysg_AyeSD49ed",
-                "children": [
-                  {
-                    "name": "EP_PARCIAL_18-2_U-W_RES.pdf",
-                    "type": "file",
-                    "id": "1Sar824u-g44V3hP9xuLqCg6QyC_M_kCS",
-                    "mimeType": "application/pdf",
-                    "size": "5266798"
-                  },
-                  {
-                    "name": "EP_PARCIAL_18-2_U-W.pdf",
-                    "type": "file",
-                    "id": "17PqYcqiB-kiAuuujjVMwjVQJmEP4gaQU",
-                    "mimeType": "application/pdf",
-                    "size": "203310"
-                  },
-                  {
-                    "name": "EP_PARCIAL_18-1_U-W.pdf",
-                    "type": "file",
-                    "id": "1LdncHLqxJRlbybc3LF2VX9Y3h-18eosc",
-                    "mimeType": "application/pdf",
-                    "size": "203149"
-                  },
-                  {
-                    "name": "FB305_EP_22-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1uDnIAAjBAGPTp26zoVsQSUCylZF9kPwC",
-                    "mimeType": "application/pdf",
-                    "size": "413261"
-                  },
-                  {
-                    "name": "FB305_EP_23-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1cQfoeZyQfWV1eQC9Nt7nAYhll5w1I0b6",
-                    "mimeType": "application/pdf",
-                    "size": "434564"
-                  },
-                  {
-                    "name": "FB305_EP_23-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "10Ckaz0clO8H8nYAGnLbOmaHnf3Gm2tJp",
-                    "mimeType": "application/pdf",
-                    "size": "501120"
-                  },
-                  {
-                    "name": "FB305_EP_25-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1GYz5zYAtAI4l5ovdcrtQBQlTZ_t70i5q",
-                    "mimeType": "application/pdf",
-                    "size": "301184"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "PC4",
-                "type": "folder",
-                "id": "1YBlhzrvm8Ktr8mw-AxdPDN2MFJ0w7ZxG",
-                "children": [
-                  {
-                    "name": "EP_PC4_18-1_U-W.pdf",
-                    "type": "file",
-                    "id": "1A3qdR7cGOS01Zy-iq8_ur-ytlvnTP-B5",
-                    "mimeType": "application/pdf",
-                    "size": "106324"
-                  },
-                  {
-                    "name": "EP_PC4_18-2_U-W.pdf",
-                    "type": "file",
-                    "id": "1QYu5MnHJxiGaiypm8qs30CzU_Eox1y4Z",
-                    "mimeType": "application/pdf",
-                    "size": "157949"
-                  },
-                  {
-                    "name": "FB305_PC4_23-1_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1jBM1QAu1FICQ0i6XvMUjxQmy8zlqHP_n",
-                    "mimeType": "image/jpeg",
-                    "size": "230553"
-                  },
-                  {
-                    "name": "FB305_PC4_23-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1mUka5fTaT9-iavyTabL1ItUKnQT3l4Z6",
-                    "mimeType": "application/pdf",
-                    "size": "325062"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
                 "name": "PC3",
                 "type": "folder",
-                "id": "1FLG-8Ig7gA6OlV5psxXJJ1yGywwNyg-G",
+                "id": "1ML5SyVN54rnwIYEDr2cdamEtS4jZMNcK",
                 "children": [
                   {
-                    "name": "EP_PC3_18-2_U-W.pdf",
+                    "name": "PC3_SOLU_26-2.pdf",
                     "type": "file",
-                    "id": "1hwRqcVu8BJTV82BZssYcZYy-unhNMXLp",
+                    "id": "1NfcMtkacgLj53EOvacLAPtPtReQtBQRQ",
                     "mimeType": "application/pdf",
-                    "size": "121493"
+                    "size": "18689687"
                   },
                   {
-                    "name": "EP_PC3_18-1_U-W.pdf",
+                    "name": "PC3_26-2.pdf",
                     "type": "file",
-                    "id": "1dtDV_tfN-ideWvG2sp6XRqZ8mWU8ADOj",
+                    "id": "1sgm2MkWIni-JDbk6jc28rjwre0sqWBwY",
                     "mimeType": "application/pdf",
-                    "size": "120348"
-                  },
-                  {
-                    "name": "FB305_PC3_23-1_Yolanda_(otra_Seccion).jpeg",
-                    "type": "file",
-                    "id": "1IRthibwI4RMKHpEeYkMFUAEA5wb0nxUL",
-                    "mimeType": "image/jpeg",
-                    "size": "413745"
-                  },
-                  {
-                    "name": "FB305_PC3_23-2_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1v_JHlYhVCVvqcf3jm87rDcnt77v5pWkW",
-                    "mimeType": "image/jpeg",
-                    "size": "195505"
-                  },
-                  {
-                    "name": "FB305_PC3_23-1_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1nfAMKSwab4PZHmY2IIoNsZwNmi1_BP1U",
-                    "mimeType": "image/jpeg",
-                    "size": "494233"
-                  },
-                  {
-                    "name": "FB305_PC3_24-2_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1TNwEMz7FyXCtVweqIzAO3C-sC2QiicRj",
-                    "mimeType": "image/jpeg",
-                    "size": "82674"
+                    "size": "3510459"
                   }
                 ],
-                "total_files": 6
+                "total_files": 2
               },
               {
                 "name": "PC2",
                 "type": "folder",
-                "id": "1WUBjV142rPJ5m_H66VQjSIEzcZkNlw7b",
+                "id": "15FPiGAEuS1dEyoXk-QghU4YldrgmPkgv",
                 "children": [
                   {
-                    "name": "EP_PC2_18-1_U-W.pdf",
+                    "name": "PC2_SOLU_26-2.pdf",
                     "type": "file",
-                    "id": "1-6jkj6ywjdnzkBdYlk0fa8Jbs9hWjpKB",
+                    "id": "1r1yn-6DOg03A1qTGpPNkFlZ0Iow1_jDZ",
                     "mimeType": "application/pdf",
-                    "size": "101535"
+                    "size": "19017492"
                   },
                   {
-                    "name": "EP_PC2_18-2_U-W.pdf",
+                    "name": "PC2_26-2pdf",
                     "type": "file",
-                    "id": "1eRYOIGnEJi2RLRY5R5uWG3YjmmP6y3Xj",
+                    "id": "1dIooZUoJNcHuvoBP-Z5N0LMvj1peQ1um",
                     "mimeType": "application/pdf",
-                    "size": "191047"
-                  },
-                  {
-                    "name": "FB305_PC2_22-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1Tz-XHBAD5o7NnTuOB2v_8IlF2cF_UZol",
-                    "mimeType": "application/pdf",
-                    "size": "758241"
-                  },
-                  {
-                    "name": "FB305_PC2_23-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1DIFOZ4B34SNT8yZUjO4vov7BsjwwZItf",
-                    "mimeType": "application/pdf",
-                    "size": "357971"
-                  },
-                  {
-                    "name": "FB305_PC2_23-2_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1FjgypejDtNybdUyxJIPsubj_GqIMZGL7",
-                    "mimeType": "image/jpeg",
-                    "size": "212659"
-                  },
-                  {
-                    "name": "FB305_PC2_24-1_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1GSFDPO6L7fJNLDYfFwbs8ASVwhSXDV5A",
-                    "mimeType": "application/pdf",
-                    "size": "351368"
+                    "size": "198126"
                   }
                 ],
-                "total_files": 6
+                "total_files": 2
               },
               {
                 "name": "PC1",
                 "type": "folder",
-                "id": "1UbyLDoiEgyCvYZyAc2QQQ8LavIPFyie-",
+                "id": "1r1oJXDYYYL_vw5LD06gYDNhMkb8l39oo",
                 "children": [
                   {
-                    "name": "EP_PC1_18-2_U-W.pdf",
+                    "name": "PC1_SOLU_26-2.pdf",
                     "type": "file",
-                    "id": "1clz3Qe7VifIg-hRUWwC8QPt54Ok1XS3P",
+                    "id": "1pbDlSqzMsy6tLcYO2dEoVd4soPxgghuF",
                     "mimeType": "application/pdf",
-                    "size": "145453"
+                    "size": "14471742"
                   },
                   {
-                    "name": "EP_PC1_18-2_U-W_RES.pdf",
+                    "name": "PC1_26-2pdf",
                     "type": "file",
-                    "id": "1neAdr3DyMIeHxRTgqEPJweYvHM3SJZq4",
+                    "id": "1fQ-r4-HgsBLDgJlcIbFWC00jV36kMLCS",
                     "mimeType": "application/pdf",
-                    "size": "3477023"
-                  },
-                  {
-                    "name": "FB305_PC1_23-2_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1nkSs-qBn1SAKO9o4esbjwz8ziaurqbHt",
-                    "mimeType": "image/jpeg",
-                    "size": "126757"
-                  },
-                  {
-                    "name": "FB305_PC1_24-2_Yolanda.pdf",
-                    "type": "file",
-                    "id": "1lBbjgX5x2dmskHCUnVAoGW5SyxR16IdK",
-                    "mimeType": "application/pdf",
-                    "size": "211368"
-                  },
-                  {
-                    "name": "FB305_PC1_25-2_Yolanda.jpeg",
-                    "type": "file",
-                    "id": "1wh1dwP0f4YqKCDZSGEJD-sLKZjeiu_9p",
-                    "mimeType": "image/jpeg",
-                    "size": "95834"
+                    "size": "217719"
                   }
                 ],
-                "total_files": 5
+                "total_files": 2
               }
             ],
-            "total_files": 39
+            "total_files": 8
           },
           {
-            "name": "Prof._Yarko+Cutipa",
+            "name": "Prof._Yarko+Cutipa+Ubeda",
             "type": "folder",
             "id": "1BzdmqLxzvPU6Ywl7wf2tgjmZxwH1-7Ve",
             "children": [
+              {
+                "name": "Prof._Ubeda",
+                "type": "folder",
+                "id": "1_PMbmE0m60CubH-ek9bOEvI02PZ4GB5y",
+                "children": [
+                  {
+                    "name": "PC4",
+                    "type": "folder",
+                    "id": "1N9vhBMn5VbRf-TQ-How9JfLSS6A2nY5X",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "PC3",
+                    "type": "folder",
+                    "id": "1gwvbH-QsI8zlj_MJtsxw--WpjOia0Zhv",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1yeDTltVWsL_hwJP2iS6VrCdB2Tt8dI8T",
+                    "children": [
+                      {
+                        "name": "FB305_PC2_26-2_Ubeda_Sol..pdf",
+                        "type": "file",
+                        "id": "1H6h1c1JO48HZNx65v7LCtEWrKU6iRMiw",
+                        "mimeType": "application/pdf",
+                        "size": "19017492"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1rXj4FSsy0CY1RNIUNb4gjiuPt2l6iZs2",
+                    "children": [
+                      {
+                        "name": "FB305_PC1_26-2_Ubeda_Sol..pdf",
+                        "type": "file",
+                        "id": "1n8pVm8QroRKPmXu8EAUtnf4jkyc4eoXt",
+                        "mimeType": "application/pdf",
+                        "size": "14471742"
+                      },
+                      {
+                        "name": "FB305_PC1_26-2_Ubeda.pdf",
+                        "type": "file",
+                        "id": "1Idw226tv0f7jVMYPOuyuQyddVfIsCAMy",
+                        "mimeType": "application/pdf",
+                        "size": "668544"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              },
               {
                 "name": "ES",
                 "type": "folder",
@@ -539,32 +292,68 @@
                 "id": "1FUdCfV37fODq2z8PGlOC_MT_KrynlC-0",
                 "children": [
                   {
-                    "name": "EP_ENTRADA_17-1.pdf",
+                    "name": "FB305_PE_26-2_YarkoCutipaUbeda_Sol..pdf",
                     "type": "file",
-                    "id": "12V1dreJFmLtj6ow1OtVwZ17HObU7w9oc",
+                    "id": "1hkTd4FiiT9oorwj5o4hB-YrkHZPZhAVI",
                     "mimeType": "application/pdf",
-                    "size": "2036875"
+                    "size": "2281398"
                   },
                   {
-                    "name": "EP_ENTRADA_17-2_2.jpg",
+                    "name": "FB305_PE_22-1_YarkoCutipa.pdf",
                     "type": "file",
-                    "id": "14AR7mWoSkYLjG7m6R9t9SJXLLLf_eCGf",
-                    "mimeType": "image/jpeg",
-                    "size": "1189606"
-                  },
-                  {
-                    "name": "EP_ENTRADA_17-2.jpg",
-                    "type": "file",
-                    "id": "1xKtiVAluM9g85cNM-NgYwDiCgspkjov1",
-                    "mimeType": "image/jpeg",
-                    "size": "2642788"
-                  },
-                  {
-                    "name": "EP_ENTRADA_22-1.pdf",
-                    "type": "file",
-                    "id": "1Wir3x2N2IVohdRyOeZADSnOFmegCBKUi",
+                    "id": "1eT-azbFB9PNdCyK6gPTa-tja_skRtW2W",
                     "mimeType": "application/pdf",
                     "size": "417665"
+                  },
+                  {
+                    "name": "FB305_PE_22-2_YarkoCutipa.pdf",
+                    "type": "file",
+                    "id": "1Fs9H2-CfQUntgTTcC_cbyYnHCUQstHhG",
+                    "mimeType": "application/pdf",
+                    "size": "258843"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "16wNhKVLMC7xTQNrOBLg2pJWGKIZ2jwxm",
+                    "children": [
+                      {
+                        "name": "PE_19-2_Cutipa_Pt.2",
+                        "type": "file",
+                        "id": "1Btr238a-kDtigofH_OKT2qJu7YWxzW6_",
+                        "mimeType": "image/jpeg",
+                        "size": "294664"
+                      },
+                      {
+                        "name": "PE_19-2_Cutipa_Pt1",
+                        "type": "file",
+                        "id": "1jHB3B59-PzfCap9A7yYJOYJYy_Hey2Mb",
+                        "mimeType": "image/jpeg",
+                        "size": "266818"
+                      },
+                      {
+                        "name": "EP_ENTRADA_17-1.pdf",
+                        "type": "file",
+                        "id": "12V1dreJFmLtj6ow1OtVwZ17HObU7w9oc",
+                        "mimeType": "application/pdf",
+                        "size": "2036875"
+                      },
+                      {
+                        "name": "EP_ENTRADA_17-2_2.jpg",
+                        "type": "file",
+                        "id": "14AR7mWoSkYLjG7m6R9t9SJXLLLf_eCGf",
+                        "mimeType": "image/jpeg",
+                        "size": "1189606"
+                      },
+                      {
+                        "name": "EP_ENTRADA_17-2.jpg",
+                        "type": "file",
+                        "id": "1xKtiVAluM9g85cNM-NgYwDiCgspkjov1",
+                        "mimeType": "image/jpeg",
+                        "size": "2642788"
+                      }
+                    ],
+                    "total_files": 5
                   },
                   {
                     "name": "FB305_PE_21-2_Cutipa.pdf",
@@ -572,29 +361,36 @@
                     "id": "18LVzZLXHqMFygXW2lEuwql8Nf524m8aC",
                     "mimeType": "application/pdf",
                     "size": "301059"
-                  },
-                  {
-                    "name": "FB305_PE_22-2_Yarko.pdf",
-                    "type": "file",
-                    "id": "1Fs9H2-CfQUntgTTcC_cbyYnHCUQstHhG",
-                    "mimeType": "application/pdf",
-                    "size": "258843"
-                  },
-                  {
-                    "name": "FB305_PE_22-1_Yarko.pdf",
-                    "type": "file",
-                    "id": "1eT-azbFB9PNdCyK6gPTa-tja_skRtW2W",
-                    "mimeType": "application/pdf",
-                    "size": "417665"
                   }
                 ],
-                "total_files": 7
+                "total_files": 9
               },
               {
                 "name": "PC4",
                 "type": "folder",
                 "id": "1jP2sJYwUOK5mhlIQtLuhzxQ66kVpu_0N",
                 "children": [
+                  {
+                    "name": "FB305_PC4_26-2_YarkoCutipaUbeda_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1JTGnd3SGQ-Yhg46hT9vh6Qcy3f1NsgDQ",
+                    "mimeType": "application/pdf",
+                    "size": "18772839"
+                  },
+                  {
+                    "name": "FB305_PC4_26-2_YarkoCutipaUbeda.pdf",
+                    "type": "file",
+                    "id": "1vwjRIh5ZLb-HOaPxRkEI0GiXFHBNOHGf",
+                    "mimeType": "application/pdf",
+                    "size": "9494034"
+                  },
+                  {
+                    "name": "FB305_PC4_21-3_Cutipa.jpeg",
+                    "type": "file",
+                    "id": "1Cb51ulIEkA_RiLrfL50Cc5SEfn8KDH0P",
+                    "mimeType": "image/jpeg",
+                    "size": "110476"
+                  },
                   {
                     "name": "FB305_PC4_25-2_YarkoCutipa.pdf",
                     "type": "file",
@@ -750,7 +546,7 @@
                     "size": "450108"
                   }
                 ],
-                "total_files": 22
+                "total_files": 25
               },
               {
                 "name": "PC3",
@@ -758,7 +554,7 @@
                 "id": "1TWH0pAZH1zhXKmGb1yAZ-nxrhvYTh4Ah",
                 "children": [
                   {
-                    "name": "FB305_PC3_26-1_Z",
+                    "name": "FB305_PC3_26-1_YarkoCutipa.jpeg",
                     "type": "file",
                     "id": "1DN9Mnu5ibN_CGw6v-HpZIypqPuINJ_-y",
                     "mimeType": "image/jpeg",
@@ -920,7 +716,7 @@
                 "id": "1YEOrbCF90jiLk63p13LZhB9uNC5MSMiy",
                 "children": [
                   {
-                    "name": "FB305_PC2_26-1",
+                    "name": "FB305_PC2_26-1.jpeg",
                     "type": "file",
                     "id": "1KBXRdp8jRwRyjN0xY-inqJq_FwDwUgpe",
                     "mimeType": "image/jpeg",
@@ -1223,6 +1019,20 @@
                 "id": "1fxALFCX2opifcLfSeG7afjaQ8wLC3TAA",
                 "children": [
                   {
+                    "name": "FB305_EF_26-2_YarkoCutipaUbeda.pdf",
+                    "type": "file",
+                    "id": "1V6mUjkvLvsDlBpt1quqMXsmYhg9aaEgL",
+                    "mimeType": "application/pdf",
+                    "size": "1416367"
+                  },
+                  {
+                    "name": "FB305_EF_26-2_YarkoCutipaUbeda_Sol.pdf",
+                    "type": "file",
+                    "id": "1xuA6lEUEsy7RIksnFwQRj0X9DuqqEks2",
+                    "mimeType": "application/pdf",
+                    "size": "320451"
+                  },
+                  {
                     "name": "FB305_EF_26-1_YarkoCutipa",
                     "type": "file",
                     "id": "107T-2nNGpoFdFYMfKhO7z1bmtswid4aG",
@@ -1377,13 +1187,20 @@
                     "size": "4362138"
                   }
                 ],
-                "total_files": 22
+                "total_files": 24
               },
               {
                 "name": "EP",
                 "type": "folder",
                 "id": "16WaKvgidof6VepxxnRWT22RdeZkrSWCd",
                 "children": [
+                  {
+                    "name": "FB305_EP_26-2_(con_solucionario).pdf",
+                    "type": "file",
+                    "id": "14guNeTLOgsSTSBTaYYapX5OwPHTHZwEf",
+                    "mimeType": "application/pdf",
+                    "size": "32428815"
+                  },
                   {
                     "name": "FB305_EP_26-1_YarkoCutipa_Solucionario",
                     "type": "file",
@@ -1511,13 +1328,465 @@
                     "size": "60136"
                   }
                 ],
-                "total_files": 18
+                "total_files": 19
               }
             ],
-            "total_files": 145
+            "total_files": 156
+          },
+          {
+            "name": "Extras",
+            "type": "folder",
+            "id": "1e2twRjZ7_kxgCvQfLK7Bhu3FFWR2pd3A",
+            "children": [
+              {
+                "name": "2PCs-EstadyProb.pdf",
+                "type": "file",
+                "id": "1Y7nWznJ-SaTy-xVQfnwYMKdkF_0L1H2P",
+                "mimeType": "application/pdf",
+                "size": "5983813"
+              },
+              {
+                "name": "4PCs-EstadyProb.pdf",
+                "type": "file",
+                "id": "1fYLwgRK1LaoXeHy6rJiu5xOUNR3uQueS",
+                "mimeType": "application/pdf",
+                "size": "2364937"
+              },
+              {
+                "name": "1PCs-EstadyProb.pdf",
+                "type": "file",
+                "id": "1NZtvg8tqVxVPIjPyJKNMj8_NwT1ADnuY",
+                "mimeType": "application/pdf",
+                "size": "6763759"
+              },
+              {
+                "name": "FB305_PD2_PC3_20-2.pdf",
+                "type": "file",
+                "id": "1SDSUFp5Xrp_VEdn6L51jZV9Du0kvgsVW",
+                "mimeType": "application/pdf",
+                "size": "267180"
+              },
+              {
+                "name": "FB305_PD_PC3_20-2.pdf",
+                "type": "file",
+                "id": "1DqsXsIOnYwWjpQ-MAHabW3hz4hm4cmGU",
+                "mimeType": "application/pdf",
+                "size": "133741"
+              },
+              {
+                "name": "FB305_PC3_SinCiclo.jpg",
+                "type": "file",
+                "id": "1dUUUPhh2EMqAIG0Piqz5rwk1JHf3u-x6",
+                "mimeType": "image/jpeg",
+                "size": "75694"
+              },
+              {
+                "name": "FB305_PD_PC4_20-2.pdf",
+                "type": "file",
+                "id": "1-rvqz59UAigBUQ8OgmWqk9pesgMbFt8s",
+                "mimeType": "application/pdf",
+                "size": "438883"
+              },
+              {
+                "name": "PROBLEMAS-VARIABLE-ALEATORIA.pdf",
+                "type": "file",
+                "id": "1iPlLLSnsczZ58t83IuLx9pRa9DT_XPrU",
+                "mimeType": "application/pdf",
+                "size": "247464"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Prof._Yolanda",
+            "type": "folder",
+            "id": "1gqPxUxLRuzrJg-X9eV2TYQ_5Bhsu9oDd",
+            "children": [
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1NtcCTWVcv9fv8vvIPAvTe07IehtRkTC9",
+                "children": [
+                  {
+                    "name": "FB305_PE_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1cF1pXIuD6ITktNRq0nFl1aiGmdNWECMg",
+                    "mimeType": "application/pdf",
+                    "size": "251697"
+                  },
+                  {
+                    "name": "FB305_PE_24-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1bIg0IrYJqLNf7V2lYvWVVy1st00Ye_Bm",
+                    "mimeType": "application/pdf",
+                    "size": "106857"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1vLmskGJJ6ijOAxpw5i5zlZwHGAbRnaX3",
+                "children": [
+                  {
+                    "name": "EP_SUSTI_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "18K6r3GfFmViMqoeh2mCYl-R0LX1Gn2U9",
+                    "mimeType": "application/pdf",
+                    "size": "196516"
+                  },
+                  {
+                    "name": "FB305_ES_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "16mvoTX59jQ4qsyr4gxxFTs8VjAUaztAQ",
+                    "mimeType": "application/pdf",
+                    "size": "498478"
+                  },
+                  {
+                    "name": "FB305_ES_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1uikM1y4OT9L7oljRtjFs-MGy_y9VJmVP",
+                    "mimeType": "application/pdf",
+                    "size": "193147"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1mvA_p1qjgTKwp2bJtWmKVBm3hHlR4svR",
+                "children": [
+                  {
+                    "name": "FB305_EF_26-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1fqa8YtneukIsPx68DHJtoNt8fcqkCrPb",
+                    "mimeType": "image/jpeg",
+                    "size": "6952620"
+                  },
+                  {
+                    "name": "FB305_EF_25-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1aFgwWMdmklaFGgEnQPhhNr5aCcTLvuFa",
+                    "mimeType": "application/pdf",
+                    "size": "235987"
+                  },
+                  {
+                    "name": "EP_FINAL_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "1Sqb4FOIwfkNKC_-pm6VLFuGNYrVRoKw-",
+                    "mimeType": "application/pdf",
+                    "size": "219638"
+                  },
+                  {
+                    "name": "EP_FINAL_18-1_U-W.pdf",
+                    "type": "file",
+                    "id": "1O07_H7jOCAKsBfc7lz7SIzttx2PVV_ZX",
+                    "mimeType": "application/pdf",
+                    "size": "135023"
+                  },
+                  {
+                    "name": "FB305_EF_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1Qe09CbWPz448Jd1D85WAcrSUg62t4BRt",
+                    "mimeType": "application/pdf",
+                    "size": "304940"
+                  },
+                  {
+                    "name": "FB305_EF_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1tk-11C53viAbYiU1l5tGhyRgtEDbGb5I",
+                    "mimeType": "application/pdf",
+                    "size": "135014"
+                  },
+                  {
+                    "name": "FB305_EF_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1m09v8MIuCiktKBduRwXlTKcVUFBbW3wH",
+                    "mimeType": "application/pdf",
+                    "size": "269360"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1YzU1hXz8gp9PDix1opWysg_AyeSD49ed",
+                "children": [
+                  {
+                    "name": "EP_PARCIAL_18-2_U-W_RES.pdf",
+                    "type": "file",
+                    "id": "1Sar824u-g44V3hP9xuLqCg6QyC_M_kCS",
+                    "mimeType": "application/pdf",
+                    "size": "5266798"
+                  },
+                  {
+                    "name": "EP_PARCIAL_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "17PqYcqiB-kiAuuujjVMwjVQJmEP4gaQU",
+                    "mimeType": "application/pdf",
+                    "size": "203310"
+                  },
+                  {
+                    "name": "EP_PARCIAL_18-1_U-W.pdf",
+                    "type": "file",
+                    "id": "1LdncHLqxJRlbybc3LF2VX9Y3h-18eosc",
+                    "mimeType": "application/pdf",
+                    "size": "203149"
+                  },
+                  {
+                    "name": "FB305_EP_22-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1uDnIAAjBAGPTp26zoVsQSUCylZF9kPwC",
+                    "mimeType": "application/pdf",
+                    "size": "413261"
+                  },
+                  {
+                    "name": "FB305_EP_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1cQfoeZyQfWV1eQC9Nt7nAYhll5w1I0b6",
+                    "mimeType": "application/pdf",
+                    "size": "434564"
+                  },
+                  {
+                    "name": "FB305_EP_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "10Ckaz0clO8H8nYAGnLbOmaHnf3Gm2tJp",
+                    "mimeType": "application/pdf",
+                    "size": "501120"
+                  },
+                  {
+                    "name": "FB305_EP_25-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1GYz5zYAtAI4l5ovdcrtQBQlTZ_t70i5q",
+                    "mimeType": "application/pdf",
+                    "size": "301184"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1YBlhzrvm8Ktr8mw-AxdPDN2MFJ0w7ZxG",
+                "children": [
+                  {
+                    "name": "FB305_PC4_26-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1EUfEknSOk6sGAMvy0aePzA_cNfPr0CYw",
+                    "mimeType": "application/pdf",
+                    "size": "283434"
+                  },
+                  {
+                    "name": "EP_PC4_18-1_U-W.pdf",
+                    "type": "file",
+                    "id": "1A3qdR7cGOS01Zy-iq8_ur-ytlvnTP-B5",
+                    "mimeType": "application/pdf",
+                    "size": "106324"
+                  },
+                  {
+                    "name": "EP_PC4_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "1QYu5MnHJxiGaiypm8qs30CzU_Eox1y4Z",
+                    "mimeType": "application/pdf",
+                    "size": "157949"
+                  },
+                  {
+                    "name": "FB305_PC4_23-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1jBM1QAu1FICQ0i6XvMUjxQmy8zlqHP_n",
+                    "mimeType": "image/jpeg",
+                    "size": "230553"
+                  },
+                  {
+                    "name": "FB305_PC4_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1mUka5fTaT9-iavyTabL1ItUKnQT3l4Z6",
+                    "mimeType": "application/pdf",
+                    "size": "325062"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1FLG-8Ig7gA6OlV5psxXJJ1yGywwNyg-G",
+                "children": [
+                  {
+                    "name": "EP_PC3_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "1hwRqcVu8BJTV82BZssYcZYy-unhNMXLp",
+                    "mimeType": "application/pdf",
+                    "size": "121493"
+                  },
+                  {
+                    "name": "EP_PC3_18-1_U-W.pdf",
+                    "type": "file",
+                    "id": "1dtDV_tfN-ideWvG2sp6XRqZ8mWU8ADOj",
+                    "mimeType": "application/pdf",
+                    "size": "120348"
+                  },
+                  {
+                    "name": "FB305_PC3_23-1_Yolanda_(otra_Seccion).jpeg",
+                    "type": "file",
+                    "id": "1IRthibwI4RMKHpEeYkMFUAEA5wb0nxUL",
+                    "mimeType": "image/jpeg",
+                    "size": "413745"
+                  },
+                  {
+                    "name": "FB305_PC3_23-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1v_JHlYhVCVvqcf3jm87rDcnt77v5pWkW",
+                    "mimeType": "image/jpeg",
+                    "size": "195505"
+                  },
+                  {
+                    "name": "FB305_PC3_23-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1nfAMKSwab4PZHmY2IIoNsZwNmi1_BP1U",
+                    "mimeType": "image/jpeg",
+                    "size": "494233"
+                  },
+                  {
+                    "name": "FB305_PC3_24-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1TNwEMz7FyXCtVweqIzAO3C-sC2QiicRj",
+                    "mimeType": "image/jpeg",
+                    "size": "82674"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1WUBjV142rPJ5m_H66VQjSIEzcZkNlw7b",
+                "children": [
+                  {
+                    "name": "FB305_PC2_26-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1Poq0k2a56zXDBq_0PkcqofpeA8x_cEzM",
+                    "mimeType": "application/pdf",
+                    "size": "235484"
+                  },
+                  {
+                    "name": "FB305_PC2_25-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1B2vUsH94sDdFJVr4sWQsMPMX4t6pMzJ1",
+                    "mimeType": "application/pdf",
+                    "size": "256989"
+                  },
+                  {
+                    "name": "FB305_PC2_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1FVuUGuiuQhRzet5I4yKMKlkIK35szTzm",
+                    "mimeType": "application/pdf",
+                    "size": "291471"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1fvVVKCkCrteyhBY_hdaE69wH5b7eocuW",
+                    "children": [
+                      {
+                        "name": "EP_PC2_18-1_U-W.pdf",
+                        "type": "file",
+                        "id": "1-6jkj6ywjdnzkBdYlk0fa8Jbs9hWjpKB",
+                        "mimeType": "application/pdf",
+                        "size": "101535"
+                      },
+                      {
+                        "name": "EP_PC2_18-2_U-W.pdf",
+                        "type": "file",
+                        "id": "1eRYOIGnEJi2RLRY5R5uWG3YjmmP6y3Xj",
+                        "mimeType": "application/pdf",
+                        "size": "191047"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "FB305_PC2_22-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1Tz-XHBAD5o7NnTuOB2v_8IlF2cF_UZol",
+                    "mimeType": "application/pdf",
+                    "size": "758241"
+                  },
+                  {
+                    "name": "FB305_PC2_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1DIFOZ4B34SNT8yZUjO4vov7BsjwwZItf",
+                    "mimeType": "application/pdf",
+                    "size": "357971"
+                  },
+                  {
+                    "name": "FB305_PC2_23-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1FjgypejDtNybdUyxJIPsubj_GqIMZGL7",
+                    "mimeType": "image/jpeg",
+                    "size": "212659"
+                  },
+                  {
+                    "name": "FB305_PC2_24-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1GSFDPO6L7fJNLDYfFwbs8ASVwhSXDV5A",
+                    "mimeType": "application/pdf",
+                    "size": "351368"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1UbyLDoiEgyCvYZyAc2QQQ8LavIPFyie-",
+                "children": [
+                  {
+                    "name": "EP_PC1_18-2_U-W.pdf",
+                    "type": "file",
+                    "id": "1clz3Qe7VifIg-hRUWwC8QPt54Ok1XS3P",
+                    "mimeType": "application/pdf",
+                    "size": "145453"
+                  },
+                  {
+                    "name": "EP_PC1_18-2_U-W_RES.pdf",
+                    "type": "file",
+                    "id": "1neAdr3DyMIeHxRTgqEPJweYvHM3SJZq4",
+                    "mimeType": "application/pdf",
+                    "size": "3477023"
+                  },
+                  {
+                    "name": "FB305_PC1_23-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1nkSs-qBn1SAKO9o4esbjwz8ziaurqbHt",
+                    "mimeType": "image/jpeg",
+                    "size": "126757"
+                  },
+                  {
+                    "name": "FB305_PC1_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1lBbjgX5x2dmskHCUnVAoGW5SyxR16IdK",
+                    "mimeType": "application/pdf",
+                    "size": "211368"
+                  },
+                  {
+                    "name": "FB305_PC1_25-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1wh1dwP0f4YqKCDZSGEJD-sLKZjeiu_9p",
+                    "mimeType": "image/jpeg",
+                    "size": "95834"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 44
           }
         ],
-        "total_files": 192
+        "total_files": 216
       },
       {
         "name": "Teoría",
@@ -1525,14 +1794,419 @@
         "id": "1T1DMfgl2pWQOxuNLAWnlzW4fRgEuNdZP",
         "children": [
           {
-            "name": "Otro_Cuaderno_Yolanda.pdf",
+            "name": "PPTs_pasados",
+            "type": "folder",
+            "id": "1Hpkq_Gwh_VGRfDGB7R4vx-pFilzvJgjd",
+            "children": [
+              {
+                "name": "Semana_1_Introduccion.pdf",
+                "type": "file",
+                "id": "1pESPRnML9Pn4amFUF_swdRHRUeqe9yUv",
+                "mimeType": "application/pdf",
+                "size": "14519981"
+              },
+              {
+                "name": "Semana_3_Medidas_de_tendencia_central.pdf",
+                "type": "file",
+                "id": "14AcHBBuIHjKJm3_WwjliJvBlQACLDtnA",
+                "mimeType": "application/pdf",
+                "size": "2288041"
+              },
+              {
+                "name": "Semana_2_Tabla_de_Frecuencias.pdf",
+                "type": "file",
+                "id": "1MnM15vUE68-SQ_GKNjy6wnlVFM0XJ04j",
+                "mimeType": "application/pdf",
+                "size": "2746444"
+              },
+              {
+                "name": "Semana_2_Graficos.pdf",
+                "type": "file",
+                "id": "1w-bQxM_7o7nwJTBSJiBCuSc4scnRo68x",
+                "mimeType": "application/pdf",
+                "size": "2275059"
+              },
+              {
+                "name": "Semana_13.pdf",
+                "type": "file",
+                "id": "17nUfEg33i6qoYlZXm7YTRw3KGz73mZvp",
+                "mimeType": "application/pdf",
+                "size": "1501975"
+              },
+              {
+                "name": "Semana_15.pdf",
+                "type": "file",
+                "id": "1gaThD6fYT81Tx3zhwAjuqI_-BGRaQoLl",
+                "mimeType": "application/pdf",
+                "size": "2404594"
+              },
+              {
+                "name": "Semana_14.pdf",
+                "type": "file",
+                "id": "1uEAbi7m9SuWTdV9CE61PBfgb6pN3pu0D",
+                "mimeType": "application/pdf",
+                "size": "264526"
+              },
+              {
+                "name": "Semana_11.pdf",
+                "type": "file",
+                "id": "1jRxSOdC00BeLfLiv5llwHvHTJ0CWLvOH",
+                "mimeType": "application/pdf",
+                "size": "1123381"
+              },
+              {
+                "name": "Semana_10.pdf",
+                "type": "file",
+                "id": "18Ctd5OoeyjyQZsc-euG1UFjYABwKN0BR",
+                "mimeType": "application/pdf",
+                "size": "1054490"
+              },
+              {
+                "name": "Semana_7_Variable_Aleatoria.pdf",
+                "type": "file",
+                "id": "1wjLlmJMLbeS1HKKs_e20k_Dcu6X4mU52",
+                "mimeType": "application/pdf",
+                "size": "1972620"
+              },
+              {
+                "name": "Semana_6_Probabilidad_Condicional.pdf",
+                "type": "file",
+                "id": "13YOFhSZIOvzfdNxcdaIuGFX_RkJ8D5va",
+                "mimeType": "application/pdf",
+                "size": "1181566"
+              },
+              {
+                "name": "Semana_5_Conteo.pdf",
+                "type": "file",
+                "id": "1MJjXz2Unj78_jJ5maqnEjA43vOtrZvxX",
+                "mimeType": "application/pdf",
+                "size": "994389"
+              },
+              {
+                "name": "Semana_5_Probabilidades.pdf",
+                "type": "file",
+                "id": "1SgTEK1D5rfkZ8lhLm-10gJAIXcoii3s1",
+                "mimeType": "application/pdf",
+                "size": "1843855"
+              },
+              {
+                "name": "Semana_4_Dispersion_y_Asimetria.pdf",
+                "type": "file",
+                "id": "1ioMlyBgCsjxmEhy9gHYkGEx6ShmQLLsu",
+                "mimeType": "application/pdf",
+                "size": "1058448"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "LIBROS",
+            "type": "folder",
+            "id": "1zldraSD53svipo5i9WZzPrmWD2mDw4fZ",
+            "children": [
+              {
+                "name": "ESTADISTICA_GENERAL.pdf",
+                "type": "file",
+                "id": "1tGMHH5LYMX6Wf0EfX50p858TUHSPd2s0",
+                "mimeType": "application/pdf",
+                "size": "2694165"
+              },
+              {
+                "name": "Probabilidad_y_estadistica_CECYTECBC_Agosto_2007.pdf",
+                "type": "file",
+                "id": "1QJ5O5FewWLOhxvyJ4oIl-KjjRhNj1cUO",
+                "mimeType": "application/pdf",
+                "size": "2705020"
+              },
+              {
+                "name": "Estadistica_4edi_Spiegel_Con_programas_de_computación_completo.pdf",
+                "type": "file",
+                "id": "16j16kBaIqmDzfjGvaAOJkbXuV_iYEpZn",
+                "mimeType": "application/pdf",
+                "size": "5370539"
+              },
+              {
+                "name": "LIBRO-13-Estadistica-para-administracion-y-economia.pdf",
+                "type": "file",
+                "id": "17RdhJ7zLpnaCBrhNnKnV_8LgmAd89wBO",
+                "mimeType": "application/pdf",
+                "size": "7709465"
+              },
+              {
+                "name": "LIBRO_DE_BIOESTADISTICA_APLICADO_A_LA_INVESTIGACIÓN_CIENTIFICA_PDF.pdf",
+                "type": "file",
+                "id": "1ab5dp873M7BU10obv-6w4BEDI7UHz7rr",
+                "mimeType": "application/pdf",
+                "size": "5287161"
+              },
+              {
+                "name": "ESTADISTICA_APLICADA_A_ADMINISTRACION_schaum_2da_edicción.pdf",
+                "type": "file",
+                "id": "10Ofj9W0Sm9Zmrr2-V0fNXVJiavuCAZUT",
+                "mimeType": "application/pdf",
+                "size": "6507337"
+              },
+              {
+                "name": "Estadistica_Inferencial_1_para_Ingenieria_libro_completo.pdf",
+                "type": "file",
+                "id": "1KBbY-_6dpYtjXIpA0-c-4mMxQnCHxqzJ",
+                "mimeType": "application/pdf",
+                "size": "3708039"
+              },
+              {
+                "name": "Introduccion_a_la_Probabilidad_y_Estadistica_de_WILLIAM_MENDEHALL_COMPLETO.pdf",
+                "type": "file",
+                "id": "1_YbDV9H70CvwgU8TlSbCqzFxQ5WYhnG6",
+                "mimeType": "application/pdf",
+                "size": "8502103"
+              },
+              {
+                "name": "Introduccion_a_la_Probabilidad_y_Estadis.pdf",
+                "type": "file",
+                "id": "1k03q-9lCi4Eh_XTqWyVPiqliiBcMK696",
+                "mimeType": "application/pdf",
+                "size": "8325287"
+              },
+              {
+                "name": "Libro_de_Estadisticas_para_Administración_LIncoln_CHAO.pdf",
+                "type": "file",
+                "id": "1cudtlRZEnvMd0x8otDISSHhz9GX6_YuD",
+                "mimeType": "application/pdf",
+                "size": "17229317"
+              },
+              {
+                "name": "Estadística_aplicada_a_los_negocios_y_la_economía,_3ra_Edición.pdf",
+                "type": "file",
+                "id": "11I_DY2CWcCnYrpPC10ittjf-fY-v5Wsz",
+                "mimeType": "application/pdf",
+                "size": "51406779"
+              },
+              {
+                "name": "Estadística_-_Schaum_2da_Edición_(_PDFDrive_).pdf",
+                "type": "file",
+                "id": "1zOQfg_NZtV3fBZWS1EY_lLTkBEC3Ahkw",
+                "mimeType": "application/pdf",
+                "size": "101982567"
+              },
+              {
+                "name": "Estadistica_para_administracion_David_M.pdf",
+                "type": "file",
+                "id": "11FHrJdbVNjVZuCz6AKHYsBr6dPMyOmHW",
+                "mimeType": "application/pdf",
+                "size": "34200436"
+              },
+              {
+                "name": "ilide.info-montgomery-probabilidad-y-estadistica-2da-edic-1-al-.pdf",
+                "type": "file",
+                "id": "1rVrSkpU2roayp1QxTiXqGaI1RitP7SYZ",
+                "mimeType": "application/pdf",
+                "size": "107853501"
+              },
+              {
+                "name": "Estadistica_para_administracion_Jesus_Franco_Rodriguez_Libro_completo_2016.pdf",
+                "type": "file",
+                "id": "1rJa-9w1arUIvzkXun6y4tMuFcKR6OfJt",
+                "mimeType": "application/pdf",
+                "size": "14646862"
+              },
+              {
+                "name": "ESTADISTICA_Descriptiva_e_Inferencial_Corodoba_Zamora.pdf",
+                "type": "file",
+                "id": "1oZG3E6-zR8o38ak5AhY-3ntwI431Klyv",
+                "mimeType": "application/pdf",
+                "size": "27904604"
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Ubeda",
+            "type": "folder",
+            "id": "1sX1TZ3NZukt9sLX1J5T-5P8WjUPg7DEX",
+            "children": [
+              {
+                "name": "PPTs",
+                "type": "folder",
+                "id": "1_HmqG9jnnwJuJxMYklxM3I5mmvVyBFk7",
+                "children": [
+                  {
+                    "name": "Semana_15-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1t9Yi5WTgOgGwxAfdo6K-UM3HymOFurIC",
+                    "mimeType": "application/pdf",
+                    "size": "3377213"
+                  },
+                  {
+                    "name": "Semana_14-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1u17mmiYDTrVV-xdEom3AoqjaJHdqsOwr",
+                    "mimeType": "application/pdf",
+                    "size": "3390485"
+                  },
+                  {
+                    "name": "Semana_13-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1dmf1PhjMgpWgh8bIttcCxigbb-Kempjw",
+                    "mimeType": "application/pdf",
+                    "size": "2341307"
+                  },
+                  {
+                    "name": "Semana_11-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1roLB8tjuzw1ps-8lF1bo1MqFuTjj6oME",
+                    "mimeType": "application/pdf",
+                    "size": "2028231"
+                  },
+                  {
+                    "name": "Semana_12-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1xF8oHF1IUWd_v42kYiCeKHiJit0WsWP7",
+                    "mimeType": "application/pdf",
+                    "size": "2260660"
+                  },
+                  {
+                    "name": "Semana_10-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1mz9rHWD2s-pry8KW1g2zkcu6UPg88qgk",
+                    "mimeType": "application/pdf",
+                    "size": "2054986"
+                  },
+                  {
+                    "name": "Semana_9-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1J5OHS8AlVB1aYmIjEjoKusAPTT3MCZx2",
+                    "mimeType": "application/pdf",
+                    "size": "1889592"
+                  },
+                  {
+                    "name": "Semana_7-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "11c-3bs5zZ_-azYPIgwsaU4EgdVVn5wuo",
+                    "mimeType": "application/pdf",
+                    "size": "1383738"
+                  },
+                  {
+                    "name": "Semana_6-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1TucX4uFUO1KSQ9Hewuu5FOBY8Ls0jj55",
+                    "mimeType": "application/pdf",
+                    "size": "1410863"
+                  },
+                  {
+                    "name": "Semana_1-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1Mu3HzU8Cse-Gk3g5KDlWNV2dzMLF4-Y9",
+                    "mimeType": "application/pdf",
+                    "size": "2804201"
+                  },
+                  {
+                    "name": "Semana_2-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1STuSvKg4j47KWRKQq7wxsZe-VTmUe4eX",
+                    "mimeType": "application/pdf",
+                    "size": "2057905"
+                  },
+                  {
+                    "name": "Semana_5-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1Xf-vJ1_M6F_bo6R68ePprrJ2fjS9DDAn",
+                    "mimeType": "application/pdf",
+                    "size": "1619603"
+                  },
+                  {
+                    "name": "Semana_4-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1SWt07pgtdOdQvPQpF3vH4QSZC2OAOnkV",
+                    "mimeType": "application/pdf",
+                    "size": "1849541"
+                  },
+                  {
+                    "name": "Semana_3-_Estadística_y_Probabilidades-_Ubeda.pdf",
+                    "type": "file",
+                    "id": "1kW9SimdC6-IH8wXDnZGFdr_w993CnVbd",
+                    "mimeType": "application/pdf",
+                    "size": "2259605"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "Guía_de_ejercicios",
+                "type": "folder",
+                "id": "12M7JAfeN3O_ly1kj2RerhldNY2GGoR-K",
+                "children": [
+                  {
+                    "name": "Ejercicios_de_practica_calificada_probabilidades_y_diustribuciones_28-10-2026.pdf",
+                    "type": "file",
+                    "id": "1Wz7j5-iHSl6yeX-8duRufNmOy70KHBgS",
+                    "mimeType": "application/pdf",
+                    "size": "1636256"
+                  },
+                  {
+                    "name": "Guia_de_probabilidades_-_combinaciones_y_permutaciones.pdf",
+                    "type": "file",
+                    "id": "1nLAMgRbdgBPfq0gtkDPmMgqnSbyHYxXt",
+                    "mimeType": "application/pdf",
+                    "size": "290218"
+                  },
+                  {
+                    "name": "Guía_de_ejercicios_de_probabilidades.pdf",
+                    "type": "file",
+                    "id": "18KKcpdxE8TcmPj1c3FXEaeb_XedOsNjE",
+                    "mimeType": "application/pdf",
+                    "size": "181169"
+                  },
+                  {
+                    "name": "Guía_de_ejercicio_de_laboratorio_sobre_tablas_de_frecuencias_y_gráficos.pdf",
+                    "type": "file",
+                    "id": "1THNSAEhAGKGlcXEHJcRTFoXubDsVczbX",
+                    "mimeType": "application/pdf",
+                    "size": "236520"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "SPSS",
+                "type": "folder",
+                "id": "15eg6kxeGuyXP4Bsw1b0HqIL09WmHY1pe",
+                "children": [
+                  {
+                    "name": "Libro_Manual_Procesamiento_de_datos_y_análisis_estadistico_Utilizando_Spss_(práctico_para_Investigadores).pdf",
+                    "type": "file",
+                    "id": "1b3kcB41Zj4Az-dnrZ_Hs8amILKoXbEKG",
+                    "mimeType": "application/pdf",
+                    "size": "4723573"
+                  },
+                  {
+                    "name": "Analisis_estadistico_con_SPSS_14_Estadis.pdf",
+                    "type": "file",
+                    "id": "1Cv-MeyfKzhGCUQTWtJOS8VOn99jtKTcH",
+                    "mimeType": "application/pdf",
+                    "size": "6026001"
+                  },
+                  {
+                    "name": "Estadistica_con_SPSS_22_Nel_Quezada_Luci.pdf",
+                    "type": "file",
+                    "id": "11pZJVe5Os01g-9i7F_z0Jl2_MEDXpCYO",
+                    "mimeType": "application/pdf",
+                    "size": "23884728"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 21
+          },
+          {
+            "name": "Cuaderno_Yolanda_(By_Kishi).pdf",
             "type": "file",
             "id": "1Nyxaeh2muhc_q1tOhi3Ve72N4IlqUGI1",
             "mimeType": "application/pdf",
             "size": "11474198"
           },
           {
-            "name": "Cuaderno_Yolanda.pdf",
+            "name": "Cuaderno_Yolanda_(M._Lavado).pdf",
             "type": "file",
             "id": "1plizgvqcbBsm3i00iUFXH9pVue6V5LUT",
             "mimeType": "application/pdf",
@@ -1755,115 +2429,9 @@
             "id": "15I5tJN8cjEzBuvJj5Itoc6btQUr3I13N",
             "mimeType": "application/pdf",
             "size": "128566"
-          },
-          {
-            "name": "PPTs",
-            "type": "folder",
-            "id": "1Hpkq_Gwh_VGRfDGB7R4vx-pFilzvJgjd",
-            "children": [
-              {
-                "name": "Semana_1_Introduccion.pdf",
-                "type": "file",
-                "id": "1pESPRnML9Pn4amFUF_swdRHRUeqe9yUv",
-                "mimeType": "application/pdf",
-                "size": "14519981"
-              },
-              {
-                "name": "Semana_3_Medidas_de_tendencia_central.pdf",
-                "type": "file",
-                "id": "14AcHBBuIHjKJm3_WwjliJvBlQACLDtnA",
-                "mimeType": "application/pdf",
-                "size": "2288041"
-              },
-              {
-                "name": "Semana_2_Tabla_de_Frecuencias.pdf",
-                "type": "file",
-                "id": "1MnM15vUE68-SQ_GKNjy6wnlVFM0XJ04j",
-                "mimeType": "application/pdf",
-                "size": "2746444"
-              },
-              {
-                "name": "Semana_2_Graficos.pdf",
-                "type": "file",
-                "id": "1w-bQxM_7o7nwJTBSJiBCuSc4scnRo68x",
-                "mimeType": "application/pdf",
-                "size": "2275059"
-              },
-              {
-                "name": "Semana_13.pdf",
-                "type": "file",
-                "id": "17nUfEg33i6qoYlZXm7YTRw3KGz73mZvp",
-                "mimeType": "application/pdf",
-                "size": "1501975"
-              },
-              {
-                "name": "Semana_15.pdf",
-                "type": "file",
-                "id": "1gaThD6fYT81Tx3zhwAjuqI_-BGRaQoLl",
-                "mimeType": "application/pdf",
-                "size": "2404594"
-              },
-              {
-                "name": "Semana_14.pdf",
-                "type": "file",
-                "id": "1uEAbi7m9SuWTdV9CE61PBfgb6pN3pu0D",
-                "mimeType": "application/pdf",
-                "size": "264526"
-              },
-              {
-                "name": "Semana_11.pdf",
-                "type": "file",
-                "id": "1jRxSOdC00BeLfLiv5llwHvHTJ0CWLvOH",
-                "mimeType": "application/pdf",
-                "size": "1123381"
-              },
-              {
-                "name": "Semana_10.pdf",
-                "type": "file",
-                "id": "18Ctd5OoeyjyQZsc-euG1UFjYABwKN0BR",
-                "mimeType": "application/pdf",
-                "size": "1054490"
-              },
-              {
-                "name": "Semana_7_Variable_Aleatoria.pdf",
-                "type": "file",
-                "id": "1wjLlmJMLbeS1HKKs_e20k_Dcu6X4mU52",
-                "mimeType": "application/pdf",
-                "size": "1972620"
-              },
-              {
-                "name": "Semana_6_Probabilidad_Condicional.pdf",
-                "type": "file",
-                "id": "13YOFhSZIOvzfdNxcdaIuGFX_RkJ8D5va",
-                "mimeType": "application/pdf",
-                "size": "1181566"
-              },
-              {
-                "name": "Semana_5_Conteo.pdf",
-                "type": "file",
-                "id": "1MJjXz2Unj78_jJ5maqnEjA43vOtrZvxX",
-                "mimeType": "application/pdf",
-                "size": "994389"
-              },
-              {
-                "name": "Semana_5_Probabilidades.pdf",
-                "type": "file",
-                "id": "1SgTEK1D5rfkZ8lhLm-10gJAIXcoii3s1",
-                "mimeType": "application/pdf",
-                "size": "1843855"
-              },
-              {
-                "name": "Semana_4_Dispersion_y_Asimetria.pdf",
-                "type": "file",
-                "id": "1ioMlyBgCsjxmEhy9gHYkGEx6ShmQLLsu",
-                "mimeType": "application/pdf",
-                "size": "1058448"
-              }
-            ],
-            "total_files": 14
           }
         ],
-        "total_files": 46
+        "total_files": 83
       },
       {
         "name": "Sílabo_Estadística_y_Probabilidades.pdf",
@@ -1871,13 +2439,6 @@
         "id": "1Hljgqn7MI28TXgKd8qAjQyOHCULtBbeG",
         "mimeType": "application/pdf",
         "size": "145048"
-      },
-      {
-        "name": "TabProb_General-105_v2.pdf",
-        "type": "file",
-        "id": "1A-2R1vv2W_SWWaVuF2qVLWvQPHla0kwf",
-        "mimeType": "application/pdf",
-        "size": "443161"
       },
       {
         "name": "Bibliografía_recomendada",
@@ -1979,6 +2540,6 @@
         "total_files": 13
       }
     ],
-    "total_files": 254
+    "total_files": 315
   }
 }

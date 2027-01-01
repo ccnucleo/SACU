@@ -2,12 +2,57 @@
   "course_id": "SW501",
   "course_name": "Arquitectura_de_Computadoras_II",
   "id": "1MjhvvmAJmfo2SyZwCh85pGudg_ofLjo-",
-  "scanned_at": "2026-08-22T08:37:14.886796+00:00",
+  "scanned_at": "2027-01-01T03:51:16.386483+00:00",
   "tree": {
     "name": "Arquitectura_de_Computadoras_II",
     "type": "folder",
     "id": "1MjhvvmAJmfo2SyZwCh85pGudg_ofLjo-",
-    "children": [],
-    "total_files": 0
+    "children": [
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1IbLAGcR7_Y_csRY43iwf9fvGbKuQ7T1p",
+        "children": [
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "1cZ-7VunJAEWoCTumnkkQu9T1hC_albVa",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1cxmgTOMUWiP740c61zmtoidRN_hVIDnm",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1GKErzhigSfMR1B2CRz95KCNkjZr0KOm2",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "1P49bxQitQvjDvKOywgAGkRnte9t_7_BF",
+            "children": [
+              {
+                "name": "SW503_EF_26-1.pdf",
+                "type": "file",
+                "id": "1WzXw4otSRKset0swic_nQOUxhD-zJbSp",
+                "mimeType": "application/pdf",
+                "size": "400093"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      }
+    ],
+    "total_files": 1
   }
 }

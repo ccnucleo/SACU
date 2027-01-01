@@ -2,12 +2,358 @@
   "course_id": "SI601",
   "course_name": "Investigación_de_Operaciones_II",
   "id": "13EMo8qILFsWoGCgov3AARMdfNaBTs0Yo",
-  "scanned_at": "2026-08-22T08:44:22.834839+00:00",
+  "scanned_at": "2027-01-01T03:59:49.730099+00:00",
   "tree": {
     "name": "Investigación_de_Operaciones_II",
     "type": "folder",
     "id": "13EMo8qILFsWoGCgov3AARMdfNaBTs0Yo",
     "children": [
+      {
+        "name": "Ulfe",
+        "type": "folder",
+        "id": "1blkjBJg_IvIbpPKT9GKViQMfvynJeb4j",
+        "children": [
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1k5MOrWZzAN1jSSy6LNlp4Io7aVONp7Om",
+            "children": [
+              {
+                "name": "SI601_PC1_20-1_Ulfe.pdf",
+                "type": "file",
+                "id": "1SjcoMYdbgjsz_Dhc3zMlWBBttDhoU5A6",
+                "mimeType": "application/pdf",
+                "size": "290862"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 1
+      },
+      {
+        "name": "Canelo",
+        "type": "folder",
+        "id": "1IWUuvXfP2_uBpxMQ5ZI7WAxWxzvKFhQB",
+        "children": [
+          {
+            "name": "ES",
+            "type": "folder",
+            "id": "1Ur5J7Kmu-rTMkrTTmHqcyz1g3H0IkQX_",
+            "children": [
+              {
+                "name": "SI601_ES_21-1_Canelo.docx",
+                "type": "file",
+                "id": "1x2eKWQYj_8l1YDKQi0VPnbkKAtcr_iIu",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "66350"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC4",
+            "type": "folder",
+            "id": "1FH6HP8tQdoK1OVnn0i1dQrtYgLsh--fb",
+            "children": [
+              {
+                "name": "SI601_PC4_22-3_Canelo.pdf",
+                "type": "file",
+                "id": "1dy7xGAcWcA4e0Jbj0uGFuRunbD8xjdAj",
+                "mimeType": "application/pdf",
+                "size": "150857"
+              },
+              {
+                "name": "SI601_PC4_19-1_Canelo.pdf",
+                "type": "file",
+                "id": "1lCVDZgtNcsxSzZFH_VBdWCwW_YwiZxCY",
+                "mimeType": "application/pdf",
+                "size": "129668"
+              },
+              {
+                "name": "SI601_PC4_21-3_Canelo.docx",
+                "type": "file",
+                "id": "1T4wFei3hjBTBGbmUw9et-qXRr56YeCxV",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "65537"
+              },
+              {
+                "name": "SI601_PC4_24-3_Canelo.pdf",
+                "type": "file",
+                "id": "1bIXA3HYL7db221mvjePGyBIA2JA5zPlE",
+                "mimeType": "application/pdf",
+                "size": "404624"
+              },
+              {
+                "name": "SI601_PC4_25-2_Canelo.jpg",
+                "type": "file",
+                "id": "1NyTLEI-h0wG7YeuAgS2_7J-fqZsswwJw",
+                "mimeType": "image/jpeg",
+                "size": "251511"
+              },
+              {
+                "name": "SI601_PC4_20-2_Canelo.docx",
+                "type": "file",
+                "id": "1qQ_y01Fc0j4lZEdvx8WOoem9bQb-eNCp",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "66337"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "1zEARBYADKsUxLQmafB-cghf9C5ntAMqc",
+            "children": [
+              {
+                "name": "SI601_EF_24-3_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1O5ctabzvM5MaG-JDgt-NSWO9FVNtk_ts",
+                "mimeType": "application/pdf",
+                "size": "106684"
+              },
+              {
+                "name": "SI601_EF_24-3_Canelo.pdf",
+                "type": "file",
+                "id": "1_l7AAHj-FCn_-9ZhxomNfoFTWKetwdq8",
+                "mimeType": "application/pdf",
+                "size": "276470"
+              },
+              {
+                "name": "SI601_EF_20-1_Canelo.docx",
+                "type": "file",
+                "id": "1GURgT2hae7ZJMkIt9KJa1cbFsMtOeVkZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "66955"
+              },
+              {
+                "name": "SI601_EF_22-3_Canelo.pdf",
+                "type": "file",
+                "id": "15tHyGldk3kzWR2i0lei_OZqYn7g8-9kI",
+                "mimeType": "application/pdf",
+                "size": "1095102"
+              },
+              {
+                "name": "SI601_EF_21-3_Canelo.docx",
+                "type": "file",
+                "id": "1BwLFMv0N93Fxz6UY1ROPYnVsSwfsSLbG",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "65812"
+              },
+              {
+                "name": "SI601_EF_26-1_Canelo.pdf",
+                "type": "file",
+                "id": "1IkO7L8EJbjhPgwuj_p4eDU1wj072dhek",
+                "mimeType": "application/pdf",
+                "size": "351233"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1_unqpF62gjTvScRoHv0zp9PReOYYWBFF",
+            "children": [
+              {
+                "name": "SI601_EP_22-2_Canelo.pdf",
+                "type": "file",
+                "id": "1rxv1AfPPXRfFGpjBz6dEkdLkfliNgscQ",
+                "mimeType": "application/pdf",
+                "size": "378813"
+              },
+              {
+                "name": "SI601_EP_20-2_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1loPcLDyIiBxD-8A2eD0yXH0Untl5vQOz",
+                "mimeType": "application/pdf",
+                "size": "124590"
+              },
+              {
+                "name": "SI601_EP_20-2_Canelo.pdf",
+                "type": "file",
+                "id": "1L7MgLQ_1ncZkn_axfouvfitS-8tqRTJV",
+                "mimeType": "application/pdf",
+                "size": "130892"
+              },
+              {
+                "name": "SI601_EP_21-2_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1olMLtDGjOAfmRZrV63OuiecxtqhKCI_O",
+                "mimeType": "application/pdf",
+                "size": "1271093"
+              },
+              {
+                "name": "SI601_EP_21-2_Canelo.pdf",
+                "type": "file",
+                "id": "18uBOleAxAkrIKwyQrfHEE6pDqI50_kIW",
+                "mimeType": "application/pdf",
+                "size": "227588"
+              },
+              {
+                "name": "SI601_EP_21-3_Canelo.docx",
+                "type": "file",
+                "id": "1QYC2m7OA9lCxn-WYYh88T4TIsFgmFeLm",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "68903"
+              },
+              {
+                "name": "SI601_EP_24-3_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1c5lZmhcT9kfIvIXyCpvFZrCN0MyAiq4H",
+                "mimeType": "application/pdf",
+                "size": "66059"
+              },
+              {
+                "name": "SI601_EP_24-3_Canelo.pdf",
+                "type": "file",
+                "id": "16DeBA9r_6zBc_8vLuj_LYY4eio1EmC4A",
+                "mimeType": "application/pdf",
+                "size": "284284"
+              },
+              {
+                "name": "SI601_EP_24-2_Canelo.pdf",
+                "type": "file",
+                "id": "1IEitX7nEO_zQEbGEslLEkLBWIKqGAztQ",
+                "mimeType": "application/pdf",
+                "size": "263886"
+              },
+              {
+                "name": "SI601_EP_26-1_Canelo.pdf",
+                "type": "file",
+                "id": "1Z5DKJ0AhXKsUDcplvNY5DvwClGTgxwSJ",
+                "mimeType": "application/pdf",
+                "size": "305588"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1QsTkaLt8l3HKd1nFD3b3nRmno9i9fqwW",
+            "children": [
+              {
+                "name": "SI601_PC3_21-1_Canelo.docx",
+                "type": "file",
+                "id": "1EZ7K-B1SIfEsCJMVR-IgbJBnGe0kuppW",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "524949"
+              },
+              {
+                "name": "SI601_PC3_22-3_Canelo.pdf",
+                "type": "file",
+                "id": "1OSXfP8IqkzBXREVJa-OxA5E6t5Y73FWv",
+                "mimeType": "application/pdf",
+                "size": "1106041"
+              },
+              {
+                "name": "SI601_PC3_24-3_Canelo.pdf",
+                "type": "file",
+                "id": "1RIWLg8KrFdMo7qu-kY8CsMB-BzXK61Mt",
+                "mimeType": "application/pdf",
+                "size": "298835"
+              },
+              {
+                "name": "SI601_PC3_26-1_Canelo.pdf",
+                "type": "file",
+                "id": "1FGA4CHUtne6jsFrkbV1J_lD-9FqcSPXB",
+                "mimeType": "application/pdf",
+                "size": "194967"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "13Vx21xjwnGK3Ak-ypSUqZdnLkxRsrcB7",
+            "children": [
+              {
+                "name": "SI601_PC2_20-2_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1jJ_4H4-qmrcZ_X2kOwD9pWF74ax8G7Fd",
+                "mimeType": "application/pdf",
+                "size": "145158"
+              },
+              {
+                "name": "SI601_PC2_22-3_Canelo.pdf",
+                "type": "file",
+                "id": "1HFkIFEiYZxPlGdnfUvCyDDWdWmOOWQmc",
+                "mimeType": "application/pdf",
+                "size": "788883"
+              },
+              {
+                "name": "SI601_PC2_26-1_Canelo.pdf",
+                "type": "file",
+                "id": "1ckY11eRdFm9oa9pJ0TxKDbnF8Ff6wwtF",
+                "mimeType": "application/pdf",
+                "size": "160188"
+              },
+              {
+                "name": "SI601_PC2_18-3_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "11aw9NbBeQkjwmEnpCn8wATNgM22daCLX",
+                "mimeType": "application/pdf",
+                "size": "567166"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1hJwKIUdtQcjSKOV8FT_7DikwRzZevSC7",
+            "children": [
+              {
+                "name": "SI601_PC1_23-2_Canelo.pdf",
+                "type": "file",
+                "id": "18c5-OrCHC4Rtl27KYdZdq2xBAFw73UH1",
+                "mimeType": "application/pdf",
+                "size": "446452"
+              },
+              {
+                "name": "SI601_PC1_22-3_Canelo.pdf",
+                "type": "file",
+                "id": "113Z-iP1wTWPQkanZD0IkoW2kq6eQQPJu",
+                "mimeType": "application/pdf",
+                "size": "1375191"
+              },
+              {
+                "name": "SI601_PC1_24-3_Canelo.pdf",
+                "type": "file",
+                "id": "1DH69NQGKMtH4ymSd0E56qGRLLbfg83b9",
+                "mimeType": "application/pdf",
+                "size": "314533"
+              },
+              {
+                "name": "SI601_PC1_26-1_Canelo.pdf",
+                "type": "file",
+                "id": "1EogI_RRB1E03pa5Y-b7Zc68dNESDiEkg",
+                "mimeType": "application/pdf",
+                "size": "287048"
+              },
+              {
+                "name": "SI601_PC1_18-3_Canelo.pdf",
+                "type": "file",
+                "id": "12PE394fB_SIuOKbAIRi0PuzGUpR5-N0E",
+                "mimeType": "application/pdf",
+                "size": "146219"
+              },
+              {
+                "name": "SI601_PC1_18-3_Canelo_Sol.pdf",
+                "type": "file",
+                "id": "1JRQdZP_laRAzfA169JWqsBYTLPoNxsOa",
+                "mimeType": "application/pdf",
+                "size": "336236"
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 37
+      },
       {
         "name": "Libros",
         "type": "folder",
@@ -1000,15 +1346,141 @@
                 "id": "1XcIfv2-Oq-k2QdZLeaimq5C3t2KwM1WZ",
                 "mimeType": "application/octet-stream",
                 "size": "200"
+              },
+              {
+                "name": "JOBHELP.HL_",
+                "type": "file",
+                "id": "18wIkNxv9hKTZbprR58kgVFSzakbQEuqP",
+                "mimeType": "application/octet-stream",
+                "size": "41584"
+              },
+              {
+                "name": "IGP.GP_",
+                "type": "file",
+                "id": "1WCtEkm4WhVBs8Ga7m5aZxpji1-RN9Qe1",
+                "mimeType": "application/octet-stream",
+                "size": "256"
+              },
+              {
+                "name": "CPMHELP.HL_",
+                "type": "file",
+                "id": "1kWL-xBPfySknyaz_rheHbk_X-EjKQYK6",
+                "mimeType": "application/octet-stream",
+                "size": "93625"
+              },
+              {
+                "name": "NLPHELP.HL_",
+                "type": "file",
+                "id": "18yW6-pulRtdPazpbrbXTq3stHIwQlv4l",
+                "mimeType": "application/octet-stream",
+                "size": "43472"
+              },
+              {
+                "name": "SETUPKIT.DL_",
+                "type": "file",
+                "id": "1iBAFZ9tlH-pZUJh_CiADYspDr1KuxFAx",
+                "mimeType": "application/octet-stream",
+                "size": "3657"
+              },
+              {
+                "name": "MKP.EX_",
+                "type": "file",
+                "id": "1sojf4vcc6sVoqk6zkhTUN4CuNixYe0LZ",
+                "mimeType": "application/octet-stream",
+                "size": "64005"
+              },
+              {
+                "name": "CMDIALOG.VB_",
+                "type": "file",
+                "id": "1UPbXLwkGT5jXg0ufC6pniT5CojKoRdm5",
+                "mimeType": "application/octet-stream",
+                "size": "10865"
+              },
+              {
+                "name": "JOB.EX_",
+                "type": "file",
+                "id": "1uilzXpfsQwT6DSxJ80IZo_7K_KDartcz",
+                "mimeType": "application/octet-stream",
+                "size": "88641"
+              },
+              {
+                "name": "P_CHART.QC_",
+                "type": "file",
+                "id": "19eFUjFkv5rElJcyjpmhWfFdoQd5vA6Iq",
+                "mimeType": "application/octet-stream",
+                "size": "791"
+              },
+              {
+                "name": "MKP1.MK_",
+                "type": "file",
+                "id": "1NHK9ICUhLeZYzPSpxoROA2pfa4wsN8wp",
+                "mimeType": "application/octet-stream",
+                "size": "130"
+              },
+              {
+                "name": "QCC.EX_",
+                "type": "file",
+                "id": "1jmhdROEJrZOB_2sxFmK0az65uP8pQgr3",
+                "mimeType": "application/octet-stream",
+                "size": "218478"
+              },
+              {
+                "name": "SPANTREE.NE_",
+                "type": "file",
+                "id": "1ApnDZTEGgbS5h_wEBfAbw_FmtGa-6acb",
+                "mimeType": "application/octet-stream",
+                "size": "295"
+              },
+              {
+                "name": "C_CHART.QC_",
+                "type": "file",
+                "id": "1xHPFNTNq-LQWBg7CAS9FoyOdjCdaY5Gw",
+                "mimeType": "application/octet-stream",
+                "size": "630"
+              },
+              {
+                "name": "PRRS.IT_",
+                "type": "file",
+                "id": "1lai1BuZmMbCUimlviLXtgAtn7Il5FHEl",
+                "mimeType": "application/octet-stream",
+                "size": "387"
+              },
+              {
+                "name": "DTREE.DA_",
+                "type": "file",
+                "id": "1DUs0gPUydiEOU65rspFQRIzEJ_vsI9gd",
+                "mimeType": "application/octet-stream",
+                "size": "711"
               }
             ],
-            "total_files": 100
+            "total_files": 115
           },
           {
             "name": "EP",
             "type": "folder",
             "id": "1pkNueKssXofc97gIFiJ-AxyGZiPOTFMq",
             "children": [
+              {
+                "name": "SI601_EP_25-1_Luján_V.pdf",
+                "type": "file",
+                "id": "1K72wZ5KhToUirD4TfHtKZki-LPn8FGUF",
+                "mimeType": "application/pdf",
+                "size": "157737"
+              },
+              {
+                "name": "SI601_EP_25-2_Luján_V.jpg",
+                "type": "file",
+                "id": "1XwlBHW0iQE_4Q2TxRltTfNa8FOm-UROm",
+                "mimeType": "image/jpeg",
+                "size": "242324"
+              },
+              {
+                "name": "SI601_EP_25-2_Luján_Sol.pdf",
+                "type": "file",
+                "id": "1Ru572Fd4LONKdFNbU8L_CPHRNGqO-HUf",
+                "mimeType": "application/pdf",
+                "size": "970630"
+              },
               {
                 "name": "SI601V_EP_24-1.pdf",
                 "type": "file",
@@ -1045,7 +1517,7 @@
                 "size": "88612"
               }
             ],
-            "total_files": 5
+            "total_files": 8
           },
           {
             "name": "PC3",
@@ -1257,7 +1729,7 @@
             "size": "371763"
           }
         ],
-        "total_files": 162
+        "total_files": 180
       },
       {
         "name": "MEDINA",
@@ -1269,6 +1741,20 @@
             "type": "folder",
             "id": "1ByaupLO1OlIAzlWcHmHzanh_Ym6WMdG8",
             "children": [
+              {
+                "name": "SI601_PC3_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1igh4bsByYWD2UxATFUlV4Xwr2fWz3Ovi",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "56375"
+              },
+              {
+                "name": "SI601_PC3_22-1_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1zuWY444MG5RLFDm-u2MVoigs-uTO7QtY",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "102850"
+              },
               {
                 "name": "RAMOS_RAMOS_ANTHONY_JOSEPH_-_Práctica_N°3_IO2.xlsx",
                 "type": "file",
@@ -1284,13 +1770,27 @@
                 "size": "23622"
               }
             ],
-            "total_files": 2
+            "total_files": 4
           },
           {
             "name": "PC2",
             "type": "folder",
             "id": "1Ayk251uw4R8NFd6hUcNyDjeQzdai1r_C",
             "children": [
+              {
+                "name": "SI601_PC2_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1D0Bk9n_VzQ41NRq-WUdiBxUxxYzwjHmW",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "164221"
+              },
+              {
+                "name": "SI601_PC2_26-2_Medina.pdf",
+                "type": "file",
+                "id": "1oVoWx961W2Begamj-j8iAKkDpfQ5rcDh",
+                "mimeType": "application/pdf",
+                "size": "319144"
+              },
               {
                 "name": "PRACTICA_CALIFICADA_N°_2_SI-601_Y_2020_-_II_SOLUCION.xlsx",
                 "type": "file",
@@ -1313,20 +1813,42 @@
                 "size": "99770"
               }
             ],
-            "total_files": 3
+            "total_files": 5
           },
           {
             "name": "PC4",
             "type": "folder",
             "id": "1KUkxLGCRANUFa71X6T5oi95XEhplOI1t",
-            "children": [],
-            "total_files": 0
+            "children": [
+              {
+                "name": "SI601_PC4_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1SP1iOItdlUZ7haDijzFzhXi-u_9uvyTY",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "193603"
+              },
+              {
+                "name": "SI601_PC4_22-1_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1HD4RUltLbA4g--vj-HGmQVSXEh-H0-BJ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "135978"
+              }
+            ],
+            "total_files": 2
           },
           {
             "name": "PC1",
             "type": "folder",
             "id": "1rM63cK9vwn2UiWnsKa2qgPP8h8OOXXdX",
             "children": [
+              {
+                "name": "SI601_PC1_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "19_3mnlnVVHYnu2kQWkVJZZkc6j6NfVmD",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "1688162"
+              },
               {
                 "name": "PRACTICA_CALIFICA_N°1_SOLUCIÓN.pdf",
                 "type": "file",
@@ -1370,13 +1892,27 @@
                 "size": "780810"
               }
             ],
-            "total_files": 6
+            "total_files": 7
           },
           {
             "name": "ES",
             "type": "folder",
             "id": "1JPVTJabD5mRStW0DtNab1oHUQLfDV99X",
             "children": [
+              {
+                "name": "SI601_ES_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1RnIzReS_5h0K6OhjIsJgKwgWzexjQ4RP",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "79400"
+              },
+              {
+                "name": "SI601_ES_22-1_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1cpZXtucgkfasCo9GUgmg9Sa681K0KltO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "744888"
+              },
               {
                 "name": "Examen_Sustitutorio_SI601_W_2024-II.docx",
                 "type": "file",
@@ -1392,13 +1928,34 @@
                 "size": "95289"
               }
             ],
-            "total_files": 2
+            "total_files": 4
           },
           {
             "name": "EF",
             "type": "folder",
             "id": "11EJcxZ4oYf6la3ASpGoPNL9a-7M0RIxX",
             "children": [
+              {
+                "name": "SI601_EF_23-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1Dalt8UD7ku5rPWHv6zzunZK3MelI5T3o",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "113398"
+              },
+              {
+                "name": "SI601_EF_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1EPN9rffZ-jfrglhVG0E2jECeJRNdtTgT",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "106059"
+              },
+              {
+                "name": "SI601_EF_22-1_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1oaeCtJL2Aid5WcQzIwZub1d5DFY_uRpm",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "65839"
+              },
               {
                 "name": "SOLUCION_EF_SI601_W_2024-II.xlsx",
                 "type": "file",
@@ -1414,13 +1971,34 @@
                 "size": "24140"
               }
             ],
-            "total_files": 2
+            "total_files": 5
           },
           {
             "name": "EP",
             "type": "folder",
             "id": "1N2Xgbu888ys9KnlhmlALqjUSFPNNbXkx",
             "children": [
+              {
+                "name": "SI601_EP_22-2_Medina_Sol.xlsx",
+                "type": "file",
+                "id": "1PSBcEtp6B49QDgJyzwqo5JqZnBEVbYwz",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "292975"
+              },
+              {
+                "name": "SI601_EP_21-1_Medina.xlsx",
+                "type": "file",
+                "id": "19pcPh6tAI_BrWJrcnOi3rk3uEzqGp7Gc",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "150770"
+              },
+              {
+                "name": "SI601_EP_26-2_Medina.pdf",
+                "type": "file",
+                "id": "1FdgsY7WlCpzCGpyVwKDa4lseZVh9BDRX",
+                "mimeType": "application/pdf",
+                "size": "195201"
+              },
               {
                 "name": "EXAMEN_PARCIAL_SI-601_Y_2020-2.docx",
                 "type": "file",
@@ -1464,7 +2042,7 @@
                 "size": "73121"
               }
             ],
-            "total_files": 6
+            "total_files": 9
           },
           {
             "name": "Para_Teoria_de_Cola.xlsx",
@@ -1523,9 +2101,9 @@
             "size": "10910949"
           }
         ],
-        "total_files": 29
+        "total_files": 44
       }
     ],
-    "total_files": 194
+    "total_files": 265
   }
 }

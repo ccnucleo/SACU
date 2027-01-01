@@ -2,14 +2,266 @@
   "course_id": "HU102",
   "course_name": "Desarrollo_Personal",
   "id": "1IOg7XRmwKL5cUgK15MDzSDqGdtgLpZg6",
-  "scanned_at": "2026-08-22T08:47:48.701388+00:00",
+  "scanned_at": "2027-01-01T04:03:11.445437+00:00",
   "tree": {
     "name": "Desarrollo_Personal",
     "type": "folder",
     "id": "1IOg7XRmwKL5cUgK15MDzSDqGdtgLpZg6",
     "children": [
       {
-        "name": "material_antiguito",
+        "name": "Prof._Doris",
+        "type": "folder",
+        "id": "13eCE3IgzEvrVgFlQCOioOikgovs2NzIH",
+        "children": [
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1coJNRE_52DmzXBo6RN8PCvYlaZXF2m1C",
+            "children": [
+              {
+                "name": "HU102_PC1_26-2_Doris.jpg",
+                "type": "file",
+                "id": "1RJ_izXhDjqj4GkL4izIHHADK4aOqlGUL",
+                "mimeType": "image/jpeg",
+                "size": "115200"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC4",
+            "type": "folder",
+            "id": "18tQ14w-EXjFHNHAk6VyEzgRNW179HHU9",
+            "children": [
+              {
+                "name": "PC4_25-2_Doris.jpg",
+                "type": "file",
+                "id": "1smJlLfRU_Tq9hjoi7Wg16VUMpzXkjuhE",
+                "mimeType": "image/jpeg",
+                "size": "4391022"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1fMEDi8mHPLD3EfQfQR3t1LXYPrGWrcU0",
+            "children": [
+              {
+                "name": "PC3_25-2_Doris.jpg",
+                "type": "file",
+                "id": "1hd2jA45CUc6WgHqul8r4RRSbZE3RwlAq",
+                "mimeType": "image/jpeg",
+                "size": "2890434"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 3
+      },
+      {
+        "name": "Prof._Hiromoto",
+        "type": "folder",
+        "id": "1RwIg1KN2Pu54oqtY1V2LXVzIJTIac6Wx",
+        "children": [
+          {
+            "name": "00_TEXTO_BASE_-_Comportamiento-Organizacional-Stephen-Robbins-13a-Edicion.pdf",
+            "type": "file",
+            "id": "158Cqse-iMOFeerQHTQuUuCPTurhSnoPr",
+            "mimeType": "application/pdf",
+            "size": "11968219"
+          },
+          {
+            "name": "Monografía_2",
+            "type": "folder",
+            "id": "1A2jATfpYps4UgclGuezKszGt7I27kKM3",
+            "children": [
+              {
+                "name": "Intructivo_para_monografia_02.pdf",
+                "type": "file",
+                "id": "1LjMW7-g1wIrdSWjf9oMIF6cnqzCnmZX3",
+                "mimeType": "application/pdf",
+                "size": "89411"
+              },
+              {
+                "name": "Guia_del_PMBOK_sexta_edicion_espanol.pdf",
+                "type": "file",
+                "id": "1jWq64R_vdlx3dzIU-13sHqq9xFjzqYrG",
+                "mimeType": "application/pdf",
+                "size": "3389162"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Monografía_1",
+            "type": "folder",
+            "id": "1G-A_HPk5ig-5If7AiEGWWLjZ39z5ekWv",
+            "children": [
+              {
+                "name": "Monografia_01_-_Plan_de_vida.docx",
+                "type": "file",
+                "id": "1Dzm_VQlyuRjwuaLOcgeTn46eWJ_lZjkw",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "889623"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Planchas",
+            "type": "folder",
+            "id": "1GnvGbOGsaME_LENbQMAEsknK8F4iSt0y",
+            "children": [
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1r5y6oKypBK8E3BQ6lwHwEfDXgblsG2mM",
+                "children": [
+                  {
+                    "name": "PC3_sec._X",
+                    "type": "file",
+                    "id": "1GYqR0GYab_D-G24HSWoYYydJ8c84Q24E",
+                    "mimeType": "application/pdf",
+                    "size": "63094"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1xgTQs_pDuQfkMtb3WTiP7clLCM5o8hLu",
+                "children": [
+                  {
+                    "name": "Prueba_de_Entrada_HU102X.pdf",
+                    "type": "file",
+                    "id": "1LEwS7uR-liZ3b183KyF8mPCvqN05GvB-",
+                    "mimeType": "application/pdf",
+                    "size": "58099"
+                  },
+                  {
+                    "name": "PE_2022-1",
+                    "type": "file",
+                    "id": "1U_e1SX1DST0gbuZ9YIEUISXUFTuFxN0r",
+                    "mimeType": "application/pdf",
+                    "size": "109404"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1H2q127gWGTlMvnv_NDalGqGMcYrqeaQV",
+                "children": [
+                  {
+                    "name": "PC2_22-1",
+                    "type": "file",
+                    "id": "1mPBJXQna9TNxnzrhkaKebMrzZ4jRfKuO",
+                    "mimeType": "application/pdf",
+                    "size": "70324"
+                  },
+                  {
+                    "name": "PC2_21-2",
+                    "type": "file",
+                    "id": "1WDjwW_oOrkQRIIDf-CRDw88Zde-utjvO",
+                    "mimeType": "application/pdf",
+                    "size": "70553"
+                  },
+                  {
+                    "name": "PC2_26-I.jpeg",
+                    "type": "file",
+                    "id": "11vXaHMU1xHCiiOdShwAxyKc1ByYTW18N",
+                    "mimeType": "image/jpeg",
+                    "size": "137520"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1NId4ptjx-U_2ucuuSvWClA-BVXBFVfR7",
+                "children": [
+                  {
+                    "name": "PC1_22-1",
+                    "type": "file",
+                    "id": "1OFyLbsxpWeO_arNkkBZrEn85v6-NrKlh",
+                    "mimeType": "application/pdf",
+                    "size": "70929"
+                  },
+                  {
+                    "name": "PC1_21-2",
+                    "type": "file",
+                    "id": "1NoBF1sHWbXJ0OC_xi0jvbdDVlyAAt2uO",
+                    "mimeType": "application/pdf",
+                    "size": "70542"
+                  },
+                  {
+                    "name": "PC_1_20-1",
+                    "type": "file",
+                    "id": "1DiV7XGfREvTxcBB-yMky8MxPeArckDsZ",
+                    "mimeType": "image/jpeg",
+                    "size": "45493"
+                  },
+                  {
+                    "name": "PC1_26-1.jpeg",
+                    "type": "file",
+                    "id": "16vJcPAu9urzrGnhSJU52hil_dijS-I8i",
+                    "mimeType": "image/jpeg",
+                    "size": "132031"
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 10
+          }
+        ],
+        "total_files": 14
+      },
+      {
+        "name": "Prof._Linares",
+        "type": "folder",
+        "id": "1yrybK0DnU9C4Xovnjb4-KClCCiePrhmz",
+        "children": [
+          {
+            "name": "Material_2026-2",
+            "type": "folder",
+            "id": "1lUcwSdpxJIudJ848QHgueaNAWGYoCRAI",
+            "children": [
+              {
+                "name": "Horario_semanal_2026-2.xlsx",
+                "type": "file",
+                "id": "1n1rbt9-OnMiiNYCUplTW4NvWL5EtxdfG",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "16973"
+              },
+              {
+                "name": "1._Introducción",
+                "type": "file",
+                "id": "1Bz-EGvtOs3WvECTO71hAFQQZHaUcp8Fc",
+                "mimeType": "application/pdf",
+                "size": "855267"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "DESARROLLO_PERSONAL_FIIS_2026-1_v2.pdf",
+            "type": "file",
+            "id": "1NtgxDksmjzXQACK1sEX6MbDIRVEFTD7s",
+            "mimeType": "application/pdf",
+            "size": "4782337"
+          }
+        ],
+        "total_files": 3
+      },
+      {
+        "name": "Material_Antiguo_(no_es_necesaria_su_revisión)",
         "type": "folder",
         "id": "1khECMfnpEutpeARBxmZpiHDJGFg4s9VH",
         "children": [
@@ -87,53 +339,7 @@
         "total_files": 10
       },
       {
-        "name": "Doris",
-        "type": "folder",
-        "id": "13eCE3IgzEvrVgFlQCOioOikgovs2NzIH",
-        "children": [
-          {
-            "name": "PC's",
-            "type": "folder",
-            "id": "1YmEcDGJ4ohPfdqnFWyFQxnEixwbZJTF3",
-            "children": [
-              {
-                "name": "PC4",
-                "type": "folder",
-                "id": "18tQ14w-EXjFHNHAk6VyEzgRNW179HHU9",
-                "children": [
-                  {
-                    "name": "PC4_25-2_Doris.jpg",
-                    "type": "file",
-                    "id": "1smJlLfRU_Tq9hjoi7Wg16VUMpzXkjuhE",
-                    "mimeType": "image/jpeg",
-                    "size": "4391022"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC3",
-                "type": "folder",
-                "id": "1fMEDi8mHPLD3EfQfQR3t1LXYPrGWrcU0",
-                "children": [
-                  {
-                    "name": "PC3_25-2_Doris.jpg",
-                    "type": "file",
-                    "id": "1hd2jA45CUc6WgHqul8r4RRSbZE3RwlAq",
-                    "mimeType": "image/jpeg",
-                    "size": "2890434"
-                  }
-                ],
-                "total_files": 1
-              }
-            ],
-            "total_files": 2
-          }
-        ],
-        "total_files": 2
-      },
-      {
-        "name": "Raquel_Chávarri",
+        "name": "Prof._Chávarri",
         "type": "folder",
         "id": "1JPv-j_La9J_P_d0ZY8Qm1xciekcPdHms",
         "children": [
@@ -513,169 +719,7 @@
         "total_files": 44
       },
       {
-        "name": "Hiromoto",
-        "type": "folder",
-        "id": "1RwIg1KN2Pu54oqtY1V2LXVzIJTIac6Wx",
-        "children": [
-          {
-            "name": "00_TEXTO_BASE_-_Comportamiento-Organizacional-Stephen-Robbins-13a-Edicion.pdf",
-            "type": "file",
-            "id": "158Cqse-iMOFeerQHTQuUuCPTurhSnoPr",
-            "mimeType": "application/pdf",
-            "size": "11968219"
-          },
-          {
-            "name": "Monografía_2",
-            "type": "folder",
-            "id": "1A2jATfpYps4UgclGuezKszGt7I27kKM3",
-            "children": [
-              {
-                "name": "Intructivo_para_monografia_02.pdf",
-                "type": "file",
-                "id": "1LjMW7-g1wIrdSWjf9oMIF6cnqzCnmZX3",
-                "mimeType": "application/pdf",
-                "size": "89411"
-              },
-              {
-                "name": "Guia_del_PMBOK_sexta_edicion_espanol.pdf",
-                "type": "file",
-                "id": "1jWq64R_vdlx3dzIU-13sHqq9xFjzqYrG",
-                "mimeType": "application/pdf",
-                "size": "3389162"
-              }
-            ],
-            "total_files": 2
-          },
-          {
-            "name": "Monografía_1",
-            "type": "folder",
-            "id": "1G-A_HPk5ig-5If7AiEGWWLjZ39z5ekWv",
-            "children": [
-              {
-                "name": "Monografia_01_-_Plan_de_vida.docx",
-                "type": "file",
-                "id": "1Dzm_VQlyuRjwuaLOcgeTn46eWJ_lZjkw",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "889623"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "Planchas",
-            "type": "folder",
-            "id": "1GnvGbOGsaME_LENbQMAEsknK8F4iSt0y",
-            "children": [
-              {
-                "name": "PC3",
-                "type": "folder",
-                "id": "1r5y6oKypBK8E3BQ6lwHwEfDXgblsG2mM",
-                "children": [
-                  {
-                    "name": "PC3_sec._X",
-                    "type": "file",
-                    "id": "1GYqR0GYab_D-G24HSWoYYydJ8c84Q24E",
-                    "mimeType": "application/pdf",
-                    "size": "63094"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PE",
-                "type": "folder",
-                "id": "1xgTQs_pDuQfkMtb3WTiP7clLCM5o8hLu",
-                "children": [
-                  {
-                    "name": "Prueba_de_Entrada_HU102X.pdf",
-                    "type": "file",
-                    "id": "1LEwS7uR-liZ3b183KyF8mPCvqN05GvB-",
-                    "mimeType": "application/pdf",
-                    "size": "58099"
-                  },
-                  {
-                    "name": "PE_2022-1",
-                    "type": "file",
-                    "id": "1U_e1SX1DST0gbuZ9YIEUISXUFTuFxN0r",
-                    "mimeType": "application/pdf",
-                    "size": "109404"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "PC2",
-                "type": "folder",
-                "id": "1H2q127gWGTlMvnv_NDalGqGMcYrqeaQV",
-                "children": [
-                  {
-                    "name": "PC2_22-1",
-                    "type": "file",
-                    "id": "1mPBJXQna9TNxnzrhkaKebMrzZ4jRfKuO",
-                    "mimeType": "application/pdf",
-                    "size": "70324"
-                  },
-                  {
-                    "name": "PC2_21-2",
-                    "type": "file",
-                    "id": "1WDjwW_oOrkQRIIDf-CRDw88Zde-utjvO",
-                    "mimeType": "application/pdf",
-                    "size": "70553"
-                  },
-                  {
-                    "name": "PC2_26-I.jpeg",
-                    "type": "file",
-                    "id": "11vXaHMU1xHCiiOdShwAxyKc1ByYTW18N",
-                    "mimeType": "image/jpeg",
-                    "size": "137520"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC1",
-                "type": "folder",
-                "id": "1NId4ptjx-U_2ucuuSvWClA-BVXBFVfR7",
-                "children": [
-                  {
-                    "name": "PC1_22-1",
-                    "type": "file",
-                    "id": "1OFyLbsxpWeO_arNkkBZrEn85v6-NrKlh",
-                    "mimeType": "application/pdf",
-                    "size": "70929"
-                  },
-                  {
-                    "name": "PC1_21-2",
-                    "type": "file",
-                    "id": "1NoBF1sHWbXJ0OC_xi0jvbdDVlyAAt2uO",
-                    "mimeType": "application/pdf",
-                    "size": "70542"
-                  },
-                  {
-                    "name": "PC_1_20-1",
-                    "type": "file",
-                    "id": "1DiV7XGfREvTxcBB-yMky8MxPeArckDsZ",
-                    "mimeType": "image/jpeg",
-                    "size": "45493"
-                  },
-                  {
-                    "name": "PC1_26-1.jpeg",
-                    "type": "file",
-                    "id": "16vJcPAu9urzrGnhSJU52hil_dijS-I8i",
-                    "mimeType": "image/jpeg",
-                    "size": "132031"
-                  }
-                ],
-                "total_files": 4
-              }
-            ],
-            "total_files": 10
-          }
-        ],
-        "total_files": 14
-      },
-      {
-        "name": "Rildo",
+        "name": "Prof._Rildo",
         "type": "folder",
         "id": "1sTtiCgWHrW8IbLqMN-jPLBLM7k29kfY0",
         "children": [
@@ -1806,8 +1850,15 @@
           }
         ],
         "total_files": 83
+      },
+      {
+        "name": "HU102_Sílabo_2026-1",
+        "type": "file",
+        "id": "1EglTdCa8wFMWzaRiKPemOIN9ygaelngN",
+        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "75131"
       }
     ],
-    "total_files": 153
+    "total_files": 158
   }
 }

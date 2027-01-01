@@ -31,7 +31,7 @@ const HARDCODED_SCHEDULE_LINKS: ScheduleLinkOption[] = [
     id: 'siga',
     name: 'Portal SIGA (UNI)',
     subtitle: 'Generador de horarios del Portal SIGA',
-    url: 'https://harrypc2023.github.io/portal-siga/horarios/generador.html',
+    url: 'https://siga.pe/',
     badgeText: 'SIGA',
     gradient: '',
     icon: LogoSiga
@@ -109,8 +109,8 @@ export function ScheduleGeneratorWidget() {
                   type="button"
                   onClick={() => handleOpenLink(item.url)}
                   className={`w-full group/item flex items-center gap-3 p-2.5 rounded-xl transition-all duration-200 cursor-pointer text-left relative overflow-hidden ${isFirst
-                      ? 'bg-gradient-to-r from-purple-950/80 via-slate-900/90 to-purple-900/60 border border-purple-400/50 shadow-[0_0_15px_rgba(168,85,247,0.25)] hover:shadow-[0_0_20px_rgba(168,85,247,0.45)] hover:border-purple-300'
-                      : 'bg-slate-900/80 hover:bg-purple-950/70 border border-white/5 hover:border-purple-400/50'
+                    ? 'bg-gradient-to-r from-purple-950/80 via-slate-900/90 to-purple-900/60 border border-purple-400/50 shadow-[0_0_15px_rgba(168,85,247,0.25)] hover:shadow-[0_0_20px_rgba(168,85,247,0.45)] hover:border-purple-300'
+                    : 'bg-slate-900/80 hover:bg-purple-950/70 border border-white/5 hover:border-purple-400/50'
                     }`}
                 >
                   {/* Efecto de brillo de barrido (Shine Beam) para el primer item */}
@@ -121,8 +121,8 @@ export function ScheduleGeneratorWidget() {
                   {/* Borde sutil acentuado */}
                   <div
                     className={`absolute left-0 top-0 bottom-0 w-1 transition-opacity ${isFirst
-                        ? 'bg-gradient-to-b from-amber-400 via-purple-400 to-pink-500 opacity-100'
-                        : 'bg-gradient-to-b from-purple-400 to-pink-500 opacity-0 group-hover/item:opacity-100'
+                      ? 'bg-gradient-to-b from-amber-400 via-purple-400 to-pink-500 opacity-100'
+                      : 'bg-gradient-to-b from-purple-400 to-pink-500 opacity-0 group-hover/item:opacity-100'
                       }`}
                   />
 
@@ -161,8 +161,8 @@ export function ScheduleGeneratorWidget() {
                   {/* Ícono de enlace externo */}
                   <ExternalLink
                     className={`w-3.5 h-3.5 group-hover/item:translate-x-0.5 transition-all shrink-0 ${isFirst
-                        ? 'text-purple-300 group-hover/item:text-white'
-                        : 'text-purple-400/70 group-hover/item:text-purple-200'
+                      ? 'text-purple-300 group-hover/item:text-white'
+                      : 'text-purple-400/70 group-hover/item:text-purple-200'
                       }`}
                   />
                 </button>

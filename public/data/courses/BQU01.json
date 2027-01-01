@@ -2,25 +2,690 @@
   "course_id": "BQU01",
   "course_name": "Química_I",
   "id": "11zwqJfH6X5lLKE8YZFs0pOG4TEV5mSaw",
-  "scanned_at": "2026-08-22T08:52:34.219746+00:00",
+  "scanned_at": "2027-01-01T04:09:32.804619+00:00",
   "tree": {
     "name": "Química_I",
     "type": "folder",
     "id": "11zwqJfH6X5lLKE8YZFs0pOG4TEV5mSaw",
     "children": [
       {
-        "name": "Formulario_quimica_ordenado_FINAL_latex.pdf",
+        "name": "Formulario_Química_(LaTeX).pdf",
         "type": "file",
         "id": "1V8LQ8O11BCeIdtiKEEPSFqBuW89Ge2jz",
         "mimeType": "application/pdf",
         "size": "313952"
       },
       {
+        "name": "Bibliografía",
+        "type": "folder",
+        "id": "1KMQWmHis_dTtaUm2yza2PMKYir_SLj8e",
+        "children": [
+          {
+            "name": "Enlace_químico-Universidad_Politécnica_de_Cartagéna",
+            "type": "file",
+            "id": "1d7m_qmbXK5bxoejIMcoMN1dR4SI2MQDX",
+            "mimeType": "application/pdf",
+            "size": "8127148"
+          },
+          {
+            "name": "Whitten-Química-10°_Edición_2014.pdf",
+            "type": "file",
+            "id": "19t7DRnAUXvOSj38371wJOFM3ht_cr3In",
+            "mimeType": "application/pdf",
+            "size": "20035048"
+          },
+          {
+            "name": "Atkins-Química_inorgánica-4°_Edición.pdf",
+            "type": "file",
+            "id": "1KLyGF6qFtIFqEONybXn4pLbWVNBBtGKY",
+            "mimeType": "application/pdf",
+            "size": "18883235"
+          },
+          {
+            "name": "Petrucci-Química_general-10°_Edición_2011.pdf",
+            "type": "file",
+            "id": "1lPUslGRMejt2lu3FGSJvUAmw_TM3Wb5v",
+            "mimeType": "application/pdf",
+            "size": "58770686"
+          },
+          {
+            "name": "Chang-Química-11°_Edicion_2013.pdf",
+            "type": "file",
+            "id": "1gZuP7D9BvJRDyTpFmyRe82XsbRH74ivP",
+            "mimeType": "application/pdf",
+            "size": "76618830"
+          },
+          {
+            "name": "Brown-Química_La_Ciencia_Central-9°_Edición_2004.pdf",
+            "type": "file",
+            "id": "1utoKmn1yNOT5KjGkd9fCSdcj8FPjnFFf",
+            "mimeType": "application/pdf",
+            "size": "55155276"
+          },
+          {
+            "name": "Problemas_resueltos_de_balance_de_ecuaciones_químicas.pdf",
+            "type": "file",
+            "id": "1uPQW_cm5EL5YSBU8O0y0T5x6S-NVeQMG",
+            "mimeType": "application/pdf",
+            "size": "7905708"
+          }
+        ],
+        "total_files": 7
+      },
+      {
+        "name": "Dirigidas",
+        "type": "folder",
+        "id": "1YGUhap-xEK2_5cr3yL1JEceFXMgm9tje",
+        "children": [
+          {
+            "name": "W_EJERCICIOS_RESUELTOS_CINETICA-_BQU01-W_2026-I.pdf",
+            "type": "file",
+            "id": "1W2TELiSopI_Fds_fAcT9lzQVqGXFyQOR",
+            "mimeType": "application/pdf",
+            "size": "642667"
+          },
+          {
+            "name": "2026-I_W_EJERCICIOS_RESUELTOS_EQUILIBRIO_QUÍMICO_y_EQUILIBRIO_IÓNICO_(1).pdf",
+            "type": "file",
+            "id": "1egkeutOG-TmGUpP9L2v9MsJX58LxOj2j",
+            "mimeType": "application/pdf",
+            "size": "1505844"
+          },
+          {
+            "name": "Seminario_PC3_Alcantara",
+            "type": "file",
+            "id": "1n3kiw-li_MSuv9aGr9UCuli8GzUiZSya",
+            "mimeType": "application/pdf",
+            "size": "260502"
+          },
+          {
+            "name": "Seminario_1_Rosario.pdf",
+            "type": "file",
+            "id": "1gyqOHyOiIv80jcM8imsh3Rq2pCSyOUmp",
+            "mimeType": "application/pdf",
+            "size": "235418"
+          },
+          {
+            "name": "Seminario_4_Cinética_química_Rosario.pdf",
+            "type": "file",
+            "id": "1mNg6HJGo4tX3-KfDnFQriC4HYjIShtFZ",
+            "mimeType": "application/pdf",
+            "size": "1769148"
+          },
+          {
+            "name": "Seminario_2_Química_general_Rosario",
+            "type": "file",
+            "id": "1PTs9i_es0Os6LKf61ztnHPCLpu4DzJgi",
+            "mimeType": "application/pdf",
+            "size": "1275310"
+          },
+          {
+            "name": "Repaso_PC1_Alcantara",
+            "type": "file",
+            "id": "1LG8v9LVPR2sKI7biOazZz8vFYH-6_Y_W",
+            "mimeType": "application/pdf",
+            "size": "108636"
+          },
+          {
+            "name": "Problemas_de_equilibrio_químico_Alcantara.pdf",
+            "type": "file",
+            "id": "1inhEipdy4aXhWL1_EXsXDazf5iuDs5fz",
+            "mimeType": "application/pdf",
+            "size": "181683"
+          },
+          {
+            "name": "Seminario_REM,_NC,_CE,_TP,_EQ.pdf",
+            "type": "file",
+            "id": "1_1_e96ueIAWtMohmforoLQafic_AG5Iv",
+            "mimeType": "application/pdf",
+            "size": "174100"
+          },
+          {
+            "name": "Ejercicios_de_teória_atómica,_mecánica_cuántica_y_configuración_electrónica_Petra.pdf",
+            "type": "file",
+            "id": "1MjvTcp5e3_eMiurk76fOvt1hAM7eusaB",
+            "mimeType": "application/pdf",
+            "size": "543388"
+          },
+          {
+            "name": "Ejercicios_Electroquimica_Petra_Sol",
+            "type": "file",
+            "id": "1vIBl-OXtDjrqsJlbUJEnIkypXpYgBlpY",
+            "mimeType": "application/pdf",
+            "size": "1716330"
+          },
+          {
+            "name": "Seminario_PC4_Cinetica_química_Petra",
+            "type": "file",
+            "id": "1HjvIr_BobnMG-R8Wetzne1uy4g6szvZR",
+            "mimeType": "application/pdf",
+            "size": "336542"
+          },
+          {
+            "name": "Practica_Dirigida_N°3_Petra.pdf",
+            "type": "file",
+            "id": "1OwkjcEtbqArdRAZoanELck1BR_0D_EQN",
+            "mimeType": "image/jpeg",
+            "size": "743908"
+          },
+          {
+            "name": "Practica_Dirigida_N°2_Petra_Sol.pdf",
+            "type": "file",
+            "id": "1OpyZQBlV_4aoF1aipkjsGtJxSPUe6W4W",
+            "mimeType": "application/pdf",
+            "size": "770934"
+          },
+          {
+            "name": "Practica_Dirigida_N°3_Susana.pdf",
+            "type": "file",
+            "id": "1hZdtOHSNXHJqZaJNgA8uppw7U1F3oEWf",
+            "mimeType": "application/pdf",
+            "size": "604552"
+          },
+          {
+            "name": "Ejercicios_de_exceso_de_aire_Petra.pdf",
+            "type": "file",
+            "id": "1azMR386-94UFw10OAJLRAw6jjN99qkJh",
+            "mimeType": "application/pdf",
+            "size": "324284"
+          },
+          {
+            "name": "Seminario_PC2_Petra",
+            "type": "file",
+            "id": "1ts1CkeytmGYhQzwZEBNV44lR-PBQVdQe",
+            "mimeType": "application/pdf",
+            "size": "1473183"
+          },
+          {
+            "name": "Seminario_PC3_Petra",
+            "type": "file",
+            "id": "1JKSPrEo17VCxlR5ku54FnXd1ZS3zwDxC",
+            "mimeType": "application/pdf",
+            "size": "308747"
+          },
+          {
+            "name": "Problemas_de_propiedades_coligativas_Fukuda.pdf",
+            "type": "file",
+            "id": "14XK9HeLZI7O-REByJxtNmpXvnDbMUTDA",
+            "mimeType": "application/pdf",
+            "size": "247067"
+          },
+          {
+            "name": "Ejercicios_de_sólidos,_líquidos_y_gases_Alcantara.pdf",
+            "type": "file",
+            "id": "1yyrWHZRuk_Un7M9vB56sXAQKxMkWnq9J",
+            "mimeType": "application/pdf",
+            "size": "79218"
+          },
+          {
+            "name": "Problemas_de_cinética_y_equilibrio_químico_Bilma.pdf",
+            "type": "file",
+            "id": "1p-GJ_wk_RlOSpfMGt_pwiPGm-QrwUmiC",
+            "mimeType": "application/pdf",
+            "size": "502700"
+          },
+          {
+            "name": "Ejercicios_de_enlace_químico_Rosario.pdf",
+            "type": "file",
+            "id": "1WZQvc3EJsZ_ed9epk0eboaJV_jqYoEj_",
+            "mimeType": "application/pdf",
+            "size": "244901"
+          },
+          {
+            "name": "Ejercicios_de_enlace_químico_Petra_Sol.pdf",
+            "type": "file",
+            "id": "1zAg3_3WAOa52mc2XcPxM8aNK0KasjQ9s",
+            "mimeType": "application/pdf",
+            "size": "440721"
+          },
+          {
+            "name": "Problemas_de_FIM_Fukuda.pdf",
+            "type": "file",
+            "id": "1n3HrDORxzLAqyx2WkLlQl1eKNkvQpD9y",
+            "mimeType": "application/pdf",
+            "size": "44754"
+          },
+          {
+            "name": "Compendio_de_la_4°_dirigida.pdf",
+            "type": "file",
+            "id": "14fRQa3mQ5m2406WdsdknkVydJP5-5-ju",
+            "mimeType": "application/pdf",
+            "size": "327476"
+          },
+          {
+            "name": "Compendio_de_la_3°_dirigida.pdf",
+            "type": "file",
+            "id": "1vt5GCry4EKMoCTbDdDbHfzCqTa9kM2jy",
+            "mimeType": "application/pdf",
+            "size": "274619"
+          },
+          {
+            "name": "Compendio_de_la_1°_dirigida.pdf",
+            "type": "file",
+            "id": "1XjlsMuO-JOByj6kfeV4EGLWmmg_R8ZQB",
+            "mimeType": "application/pdf",
+            "size": "1084588"
+          },
+          {
+            "name": "Compendio_de_la_2°_dirigida.pdf",
+            "type": "file",
+            "id": "1U4IZVjl--0jFcmiwfmJKw_Xll7_mXcrC",
+            "mimeType": "application/pdf",
+            "size": "307067"
+          },
+          {
+            "name": "Problemas_de_estequiometria_Rosario.pdf",
+            "type": "file",
+            "id": "1xA1NvzG4FRhlfP9ztNtSNqT_b4GcQmrF",
+            "mimeType": "application/pdf",
+            "size": "249311"
+          },
+          {
+            "name": "Practica_Dirigida_N°1_Petra.pdf",
+            "type": "file",
+            "id": "1_VAsatd0gT9tkQuxfD3W__CNuohqN05s",
+            "mimeType": "application/pdf",
+            "size": "224910"
+          },
+          {
+            "name": "Problemas_resueltos_de_estequiometría_Petra",
+            "type": "file",
+            "id": "1ZJ7NjsoJPzD43c4iFL0cTb2Uw8jzVpjy",
+            "mimeType": "application/pdf",
+            "size": "368061"
+          },
+          {
+            "name": "Ejercicios_resueltos_del_átomo_cuantizado_Petra.pdf",
+            "type": "file",
+            "id": "1vtuHZvA5K7QkwSpdzeyF3TPaPxfwTiUr",
+            "mimeType": "application/pdf",
+            "size": "471769"
+          },
+          {
+            "name": "Practica_Dirigida_N°4_Susana.pdf",
+            "type": "file",
+            "id": "1R8GFw6Gc5lZ27aH_oq4BCflVsCkRZIw3",
+            "mimeType": "application/pdf",
+            "size": "371414"
+          },
+          {
+            "name": "Practica_Dirigida_N°2_Alcantara.pdf",
+            "type": "file",
+            "id": "1rqWQVxN_LPw5kGh4I-Lnu7cl4ZCHnYAA",
+            "mimeType": "application/pdf",
+            "size": "167419"
+          },
+          {
+            "name": "Problemas_de_Acidos_y_Bases_25-2.pdf",
+            "type": "file",
+            "id": "1joU_N9FQd50WTkf-tczwUqBwbMiy3jCR",
+            "mimeType": "application/pdf",
+            "size": "208719"
+          },
+          {
+            "name": "Problemas_de_Acidos_y_Bases_s.f..pdf",
+            "type": "file",
+            "id": "1IxIiXyGe5H5pxP-q7LkNgI0W9YJwioBu",
+            "mimeType": "application/pdf",
+            "size": "521449"
+          },
+          {
+            "name": "Problemas_de_Equilibrio_Químico.pdf",
+            "type": "file",
+            "id": "1tUurXoVdOAWHgxDLP9sZfNrTYrUbfer_",
+            "mimeType": "application/pdf",
+            "size": "90335"
+          },
+          {
+            "name": "Problemas_de_Equilibrio_Iónico.pdf",
+            "type": "file",
+            "id": "1e5no9ZzUR4Mhd-yY6lS_Ylqe58GPVDF-",
+            "mimeType": "application/pdf",
+            "size": "266723"
+          },
+          {
+            "name": "Problemas_del_átomo_cuántico_Bilma-Chafloque.pdf",
+            "type": "file",
+            "id": "15Yq6SLQsCj5pkcmiSL1-XmeEsocKcM6A",
+            "mimeType": "application/pdf",
+            "size": "2008059"
+          },
+          {
+            "name": "Ejercicios_de_estequiometria_y_balance_ion_electrón_.pdf",
+            "type": "file",
+            "id": "15PusIcff1zwvBv1D1_6hk1NQUOgn0ZvD",
+            "mimeType": "application/pdf",
+            "size": "97868"
+          },
+          {
+            "name": "Ejercicios_de_termodinámica_y_termoquimica.pdf",
+            "type": "file",
+            "id": "1UBw1rXE6AjcazpAikh_2pWkljyTYJ_Cf",
+            "mimeType": "application/pdf",
+            "size": "298811"
+          },
+          {
+            "name": "Ejercicios_de_termoquímica.pdf",
+            "type": "file",
+            "id": "1TOaWzA_T7ytdROZqgc3fE9qlAtICAJ3_",
+            "mimeType": "application/pdf",
+            "size": "510583"
+          },
+          {
+            "name": "Practica_Dirgida_N°1_Valenzuela.pdf",
+            "type": "file",
+            "id": "1kDI9EZrBPCwmSbjk1qCN2MqRhJuHhBiw",
+            "mimeType": "application/pdf",
+            "size": "2649309"
+          },
+          {
+            "name": "Ejercicios_de_cinética_química",
+            "type": "file",
+            "id": "1RSKiFfwCoMcPVyiZRTAH9BbDJx9uEYuB",
+            "mimeType": "application/pdf",
+            "size": "191720"
+          },
+          {
+            "name": "Ejercicio_resuelto_de_efecto_fotoeléctrico.pdf",
+            "type": "file",
+            "id": "15nlY9hAnHW6KjqNmlMHI91cgHnRsJXun",
+            "mimeType": "application/pdf",
+            "size": "202596"
+          },
+          {
+            "name": "Problemas_propuestos_de_Estequiometria_y_Redox.pdf",
+            "type": "file",
+            "id": "1TLUq-sGGdx7PyWcv-5nJUQh1jkcq3Et0",
+            "mimeType": "application/pdf",
+            "size": "82930"
+          },
+          {
+            "name": "Problemas_de_balance_de_materia",
+            "type": "file",
+            "id": "1rPFLU2xGVe3UmKpU6CBi8U34gyXBGR7X",
+            "mimeType": "application/pdf",
+            "size": "503449"
+          },
+          {
+            "name": "Repaso_EP",
+            "type": "file",
+            "id": "1zp9g3dwaON2gN5MFL0HQP3RifQGGhuL0",
+            "mimeType": "application/pdf",
+            "size": "124402"
+          },
+          {
+            "name": "Problemas_variados_-_23-2.pdf",
+            "type": "file",
+            "id": "1vVs8k9vLQfiFXa2pHEbDgVfYpiQso-I6",
+            "mimeType": "application/pdf",
+            "size": "8668282"
+          }
+        ],
+        "total_files": 49
+      },
+      {
+        "name": "Planchas_(EP/EF/ES)",
+        "type": "folder",
+        "id": "1YuGzzZmZ7yfPWukwFv8C7tf4-QRDSBQo",
+        "children": [
+          {
+            "name": "ES",
+            "type": "folder",
+            "id": "1TS6DuQ3fkCAw74yduVMFxwxot6GqtC3Y",
+            "children": [
+              {
+                "name": "Solucionario_del_examen_sustitutorio_de_química_I-2025-2_(1).docx",
+                "type": "file",
+                "id": "1L78WtXPQL-WFpR7i43-UZfon51ce4vcB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "359171"
+              },
+              {
+                "name": "Examen_Sust._de_Química_I-2025-1.docx",
+                "type": "file",
+                "id": "1uX1tFgU0Ht8ZDMiXFVGxKVS4MJG1gi-v",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "228684"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Repasos-Asesorias",
+            "type": "folder",
+            "id": "1mF_XV6uEOybQI7AE5BUjEmx1kUrLuXjv",
+            "children": [
+              {
+                "name": "Asesoría_EF_26-2.pdf",
+                "type": "file",
+                "id": "1H8aJq7JugDUE2ZCb4ojqlb0e_ojHZ4FB",
+                "mimeType": "application/pdf",
+                "size": "1521904"
+              },
+              {
+                "name": "Asesoria_Quimica",
+                "type": "file",
+                "id": "1k6X3FXnfIaJaAiX1e4adzwjz4W7dIZMP",
+                "mimeType": "application/pdf",
+                "size": "878396"
+              },
+              {
+                "name": "Repaso_EP_(3).pdf",
+                "type": "file",
+                "id": "1vphDMA17N3rKnaPFzv_c6tDa1KTBwl6F",
+                "mimeType": "application/pdf",
+                "size": "3684199"
+              },
+              {
+                "name": "Repaso_EP_(2).pdf",
+                "type": "file",
+                "id": "1GYLds9yT6Mb5iGL8133uKVbHZ1a5xES7",
+                "mimeType": "application/pdf",
+                "size": "3817047"
+              },
+              {
+                "name": "Repaso_EP_(1).pdf",
+                "type": "file",
+                "id": "1sUR3hCjlSCE5R4eArdS-3FIx7dzLupH0",
+                "mimeType": "application/pdf",
+                "size": "3410430"
+              },
+              {
+                "name": "Asesoria_EP_25-2",
+                "type": "file",
+                "id": "1-gH47UqDiAkKrR8gVxPATXV5i04iqtFz",
+                "mimeType": "application/pdf",
+                "size": "7063029"
+              },
+              {
+                "name": "Repaso_PC4",
+                "type": "file",
+                "id": "1OVHYes86YzH9h37Vae85s7qzYyRP3aOs",
+                "mimeType": "application/pdf",
+                "size": "4915124"
+              },
+              {
+                "name": "Repaso_de_enlace_covalente",
+                "type": "file",
+                "id": "1Di-18bMWCVN_nCSVql8yC7EOOmj5wuvJ",
+                "mimeType": "application/pdf",
+                "size": "3580978"
+              },
+              {
+                "name": "Repaso_PC1.pdf",
+                "type": "file",
+                "id": "1eGNOOt31QUUXllCnNqMLBBS5KljY9Hm-",
+                "mimeType": "application/pdf",
+                "size": "7264228"
+              },
+              {
+                "name": "Repaso_para_las_parciales.pdf",
+                "type": "file",
+                "id": "1gCcU3xu8kZSIoMHygZWDoU07VKbl4_qY",
+                "mimeType": "application/pdf",
+                "size": "1466228"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "18k-BxgeXSJYfflVBSvvPyRy6FISFQFIn",
+            "children": [
+              {
+                "name": "Problemas_resueltos_Examen_final_variados.pdf",
+                "type": "file",
+                "id": "13xKLPXFAcd-q4H1xYdv7Lz40JsFN3x4S",
+                "mimeType": "application/pdf",
+                "size": "909376"
+              },
+              {
+                "name": "BQU01_EF_26-1_Sol.pdf",
+                "type": "file",
+                "id": "1sFBzKhUfjrT_wlczE9oHLeQJoD1DGiKb",
+                "mimeType": "application/pdf",
+                "size": "345420"
+              },
+              {
+                "name": "Tarea_para_el_final_(Bilma-s.f.).pdf",
+                "type": "file",
+                "id": "19xIwZ_JNmEUhtlmJKEa09IUG5h7aHWjU",
+                "mimeType": "application/pdf",
+                "size": "228318"
+              },
+              {
+                "name": "BQU01_EF_24-1_(incompleto).pdf",
+                "type": "file",
+                "id": "1ZHY2BQPHv2FcLQcFDvYUfVoCFJZL8Onp",
+                "mimeType": "application/pdf",
+                "size": "117958"
+              },
+              {
+                "name": "BQU01_EF_23-2.pdf",
+                "type": "file",
+                "id": "1r3OvslPx2iYUC3USFbeH2rRE1gEWD_IV",
+                "mimeType": "application/pdf",
+                "size": "401387"
+              },
+              {
+                "name": "BQU01_EF_26-1.pdf",
+                "type": "file",
+                "id": "14vKCxi4FDWVvu00OQ9ZnfaM6lCu1fgnk",
+                "mimeType": "application/pdf",
+                "size": "346055"
+              },
+              {
+                "name": "BQU01_EF_25-1_Sol.pdf",
+                "type": "file",
+                "id": "13HqZuEfOVI-A-9cH0zFLuvJ5HeOMQmaK",
+                "mimeType": "application/pdf",
+                "size": "1499936"
+              },
+              {
+                "name": "BQU01_EF_25-1.pdf",
+                "type": "file",
+                "id": "1JNAKfZYHwKPNVwbksuU8PoqOPaYN3DE3",
+                "mimeType": "application/pdf",
+                "size": "427143"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1_sL2lmigwClFpuSKn8JLfx5_X4bqvMhX",
+            "children": [
+              {
+                "name": "BQU01_EP_26-2.pdf",
+                "type": "file",
+                "id": "1OZfHjIGgtfDTG14dhDanfgSTBinYBTRC",
+                "mimeType": "application/pdf",
+                "size": "474178"
+              },
+              {
+                "name": "BQU01_EP_26-2_Sol.pdf",
+                "type": "file",
+                "id": "1Q2tEPpVpcl3pEHnAGgPImc-IFnTzq6am",
+                "mimeType": "application/pdf",
+                "size": "432234"
+              },
+              {
+                "name": "BQU01_EP_23-2_Sol.pdf",
+                "type": "file",
+                "id": "1KgJ8A85XWUWPQ9JgivuKt2leUJwjNjnO",
+                "mimeType": "application/pdf",
+                "size": "3027913"
+              },
+              {
+                "name": "BQU01_EP_23-2.pdf",
+                "type": "file",
+                "id": "1rUi86_NBoKWnAh2WjWNV38PSXZtdqhZz",
+                "mimeType": "application/pdf",
+                "size": "455052"
+              },
+              {
+                "name": "BQU01_EP_24-1_Sol.pdf",
+                "type": "file",
+                "id": "1rz5sop3NJ9qwmyHmVK_bdlg6A5DmI98I",
+                "mimeType": "application/pdf",
+                "size": "1537949"
+              },
+              {
+                "name": "BQU01_EP_24-1.pdf",
+                "type": "file",
+                "id": "1pUBFUHIkkIE3rX2kBGGVBcZAsuOcr7dn",
+                "mimeType": "application/pdf",
+                "size": "500911"
+              },
+              {
+                "name": "BQU01_EP_25-2",
+                "type": "file",
+                "id": "1tTkU6YX3d1P0pda7ATT7Wy3PHp2erCzt",
+                "mimeType": "application/pdf",
+                "size": "382968"
+              },
+              {
+                "name": "BQU01_EP_25-1_Sol.pdf",
+                "type": "file",
+                "id": "1JgNJ_JwB9dJlWQERkQtJTsxCvUzsyhg1",
+                "mimeType": "application/pdf",
+                "size": "530320"
+              },
+              {
+                "name": "BQU01_EP_25-1.pdf",
+                "type": "file",
+                "id": "1CmC6HpdJUA-FrstyyYQYlVto88A0BaZN",
+                "mimeType": "application/pdf",
+                "size": "405093"
+              },
+              {
+                "name": "BQU01_EP_26-1_Sol.pdf",
+                "type": "file",
+                "id": "15F4ZGmuA-BzwTB4nJPxBcnGc9iOhwYix",
+                "mimeType": "application/pdf",
+                "size": "380065"
+              },
+              {
+                "name": "BQU01_EP_26-1.pdf",
+                "type": "file",
+                "id": "1HIP1lnisQjnXaum2WhhYLlYKhfmqmWXQ",
+                "mimeType": "application/pdf",
+                "size": "346452"
+              }
+            ],
+            "total_files": 11
+          }
+        ],
+        "total_files": 31
+      },
+      {
         "name": "Formulario_química_(Completo).pdf",
         "type": "file",
-        "id": "1gjmND73TAnoxk5uVqa4hIt2VR8jBLyn6",
+        "id": "1fLrMFKv3OT6Azx5mb4FTaUgGPNW64NEE",
         "mimeType": "application/pdf",
-        "size": "608040"
+        "size": "615827"
       },
       {
         "name": "BQU01_Silabo",
@@ -891,6 +1556,13 @@
                 "id": "1zqrdaavb2QUVBtPFcASaFXfdpjaz5CRx",
                 "children": [
                   {
+                    "name": "BQU01_ES_26-1_Bilma-Chafloque.pdf",
+                    "type": "file",
+                    "id": "1DdUPLGrGz-ht0MCU784mRzFG7UgYTJSR",
+                    "mimeType": "application/pdf",
+                    "size": "530367"
+                  },
+                  {
                     "name": "BQU01_ES_25-2_Bilma-Chafloque_Sol.pdf",
                     "type": "file",
                     "id": "14eREDdxwh-173dHvujKNXzk1L9HoaZ5c",
@@ -940,7 +1612,7 @@
                     "size": "187943"
                   }
                 ],
-                "total_files": 7
+                "total_files": 8
               },
               {
                 "name": "EP",
@@ -1279,13 +1951,28 @@
                 "total_files": 2
               }
             ],
-            "total_files": 72
+            "total_files": 73
           },
           {
             "name": "Erik_Valenzuela",
             "type": "folder",
             "id": "18xtuFJKnx_ggAb5wIpQ3qBXXd119wk9e",
             "children": [
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1ZN92l6lqOc3PMtyPN8GthKVcICT6jEy0",
+                "children": [
+                  {
+                    "name": "BQU01_PC1_26-2_Valenzuela.jpg",
+                    "type": "file",
+                    "id": "1eQeYGRl98DNEG1l4csKhB2ICCqhHbgmr",
+                    "mimeType": "image/jpeg",
+                    "size": "187471"
+                  }
+                ],
+                "total_files": 1
+              },
               {
                 "name": "ES",
                 "type": "folder",
@@ -1307,6 +1994,13 @@
                 "id": "1bp0sm-sO4Y-4R_k1P8VSJCF9XuM_yiWt",
                 "children": [
                   {
+                    "name": "BQU01_PC2_26-1_Valenzuela.pdf",
+                    "type": "file",
+                    "id": "1He9nIrrYP85bBfU7qH55oHBGmseBfxwE",
+                    "mimeType": "application/pdf",
+                    "size": "795196"
+                  },
+                  {
                     "name": "BQU01_PC2_23-2_Valenzuela.pdf",
                     "type": "file",
                     "id": "1gBzTHe_XUfyEfHtANQebtxH8DZt2Lt4s",
@@ -1314,7 +2008,7 @@
                     "size": "170953"
                   }
                 ],
-                "total_files": 1
+                "total_files": 2
               },
               {
                 "name": "Teoría",
@@ -1416,13 +2110,49 @@
                 "total_files": 13
               }
             ],
-            "total_files": 15
+            "total_files": 17
           },
           {
             "name": "Rosario_Reyes",
             "type": "folder",
             "id": "15Re8bQwi1rO1GIe5wZSGTI6GuK-rDjO3",
             "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1kmSxaAYod1XkHAXRrEowK0vm-svnLaVm",
+                "children": [
+                  {
+                    "name": "SUSTITUTORIO_BQU_01_Y_resuelto.pdf",
+                    "type": "file",
+                    "id": "1my6w9gzIQedw0al4etjjf4Aq7dx-Y577",
+                    "mimeType": "application/pdf",
+                    "size": "324091"
+                  },
+                  {
+                    "name": "SUSTITUTORIO_BQU_01_Y.pdf",
+                    "type": "file",
+                    "id": "1r7VdC0LNI7bGvyoExOIqXCnhA3dgHfCf",
+                    "mimeType": "application/pdf",
+                    "size": "106414"
+                  },
+                  {
+                    "name": "BQU01Y_ES_26-1.pdf",
+                    "type": "file",
+                    "id": "1FxCnqbYctd78OvtMFzVV7-fcOH5fcFLo",
+                    "mimeType": "application/pdf",
+                    "size": "1694486"
+                  },
+                  {
+                    "name": "BQU01Y_ES_26-1_SOL.pdf",
+                    "type": "file",
+                    "id": "1yNJvpOmyv03AOcraUcxvQD7ulCHEP6uB",
+                    "mimeType": "application/pdf",
+                    "size": "514462"
+                  }
+                ],
+                "total_files": 4
+              },
               {
                 "name": "PC4",
                 "type": "folder",
@@ -1630,6 +2360,13 @@
                 "id": "1RrQwn06sZSkvo9ry9LjZubj36i-QID9q",
                 "children": [
                   {
+                    "name": "Equilibrio_s-l-v.pdf",
+                    "type": "file",
+                    "id": "10NAy7dP1u_ovu_7wUjO8Mv7RL6l3aTGH",
+                    "mimeType": "application/pdf",
+                    "size": "4723780"
+                  },
+                  {
                     "name": "Enlace_Químico_GEOMETRÍA_MOLECULAR.pdf",
                     "type": "file",
                     "id": "1r7ztu3X1sPWoQkrMSdsZV-3hD6_9z4_G",
@@ -1805,7 +2542,7 @@
                     "size": "480207"
                   }
                 ],
-                "total_files": 25
+                "total_files": 26
               },
               {
                 "name": "Tests_laboratorio",
@@ -1844,7 +2581,7 @@
                 "total_files": 4
               }
             ],
-            "total_files": 52
+            "total_files": 57
           },
           {
             "name": "Daniel_Alcántara",
@@ -2580,401 +3317,7 @@
             "total_files": 91
           }
         ],
-        "total_files": 294
-      },
-      {
-        "name": "Prácticas_dirigidas",
-        "type": "folder",
-        "id": "1YGUhap-xEK2_5cr3yL1JEceFXMgm9tje",
-        "children": [
-          {
-            "name": "Seminario_PC3_Alcantara",
-            "type": "file",
-            "id": "1n3kiw-li_MSuv9aGr9UCuli8GzUiZSya",
-            "mimeType": "application/pdf",
-            "size": "260502"
-          },
-          {
-            "name": "Seminario_1_Rosario.pdf",
-            "type": "file",
-            "id": "1gyqOHyOiIv80jcM8imsh3Rq2pCSyOUmp",
-            "mimeType": "application/pdf",
-            "size": "235418"
-          },
-          {
-            "name": "Seminario_4_Cinética_química_Rosario.pdf",
-            "type": "file",
-            "id": "1mNg6HJGo4tX3-KfDnFQriC4HYjIShtFZ",
-            "mimeType": "application/pdf",
-            "size": "1769148"
-          },
-          {
-            "name": "Seminario_2_Química_general_Rosario",
-            "type": "file",
-            "id": "1PTs9i_es0Os6LKf61ztnHPCLpu4DzJgi",
-            "mimeType": "application/pdf",
-            "size": "1275310"
-          },
-          {
-            "name": "Repaso_PC1_Alcantara",
-            "type": "file",
-            "id": "1LG8v9LVPR2sKI7biOazZz8vFYH-6_Y_W",
-            "mimeType": "application/pdf",
-            "size": "108636"
-          },
-          {
-            "name": "Problemas_de_equilibrio_químico_Alcantara.pdf",
-            "type": "file",
-            "id": "1inhEipdy4aXhWL1_EXsXDazf5iuDs5fz",
-            "mimeType": "application/pdf",
-            "size": "181683"
-          },
-          {
-            "name": "Seminario_REM,_NC,_CE,_TP,_EQ.pdf",
-            "type": "file",
-            "id": "1_1_e96ueIAWtMohmforoLQafic_AG5Iv",
-            "mimeType": "application/pdf",
-            "size": "174100"
-          },
-          {
-            "name": "Ejercicios_de_teória_atómica,_mecánica_cuántica_y_configuración_electrónica_Petra.pdf",
-            "type": "file",
-            "id": "1MjvTcp5e3_eMiurk76fOvt1hAM7eusaB",
-            "mimeType": "application/pdf",
-            "size": "543388"
-          },
-          {
-            "name": "Ejercicios_Electroquimica_Petra_Sol",
-            "type": "file",
-            "id": "1vIBl-OXtDjrqsJlbUJEnIkypXpYgBlpY",
-            "mimeType": "application/pdf",
-            "size": "1716330"
-          },
-          {
-            "name": "Seminario_PC4_Cinetica_química_Petra",
-            "type": "file",
-            "id": "1HjvIr_BobnMG-R8Wetzne1uy4g6szvZR",
-            "mimeType": "application/pdf",
-            "size": "336542"
-          },
-          {
-            "name": "Practica_Dirigida_N°3_Petra.pdf",
-            "type": "file",
-            "id": "1OwkjcEtbqArdRAZoanELck1BR_0D_EQN",
-            "mimeType": "image/jpeg",
-            "size": "743908"
-          },
-          {
-            "name": "Practica_Dirigida_N°2_Petra_Sol.pdf",
-            "type": "file",
-            "id": "1OpyZQBlV_4aoF1aipkjsGtJxSPUe6W4W",
-            "mimeType": "application/pdf",
-            "size": "770934"
-          },
-          {
-            "name": "Practica_Dirigida_N°3_Susana.pdf",
-            "type": "file",
-            "id": "1hZdtOHSNXHJqZaJNgA8uppw7U1F3oEWf",
-            "mimeType": "application/pdf",
-            "size": "604552"
-          },
-          {
-            "name": "Ejercicios_de_exceso_de_aire_Petra.pdf",
-            "type": "file",
-            "id": "1azMR386-94UFw10OAJLRAw6jjN99qkJh",
-            "mimeType": "application/pdf",
-            "size": "324284"
-          },
-          {
-            "name": "Seminario_PC2_Petra",
-            "type": "file",
-            "id": "1ts1CkeytmGYhQzwZEBNV44lR-PBQVdQe",
-            "mimeType": "application/pdf",
-            "size": "1473183"
-          },
-          {
-            "name": "Seminario_PC3_Petra",
-            "type": "file",
-            "id": "1JKSPrEo17VCxlR5ku54FnXd1ZS3zwDxC",
-            "mimeType": "application/pdf",
-            "size": "308747"
-          },
-          {
-            "name": "Problemas_de_propiedades_coligativas_Fukuda.pdf",
-            "type": "file",
-            "id": "14XK9HeLZI7O-REByJxtNmpXvnDbMUTDA",
-            "mimeType": "application/pdf",
-            "size": "247067"
-          },
-          {
-            "name": "Ejercicios_de_sólidos,_líquidos_y_gases_Alcantara.pdf",
-            "type": "file",
-            "id": "1yyrWHZRuk_Un7M9vB56sXAQKxMkWnq9J",
-            "mimeType": "application/pdf",
-            "size": "79218"
-          },
-          {
-            "name": "Problemas_de_cinética_y_equilibrio_químico_Bilma.pdf",
-            "type": "file",
-            "id": "1p-GJ_wk_RlOSpfMGt_pwiPGm-QrwUmiC",
-            "mimeType": "application/pdf",
-            "size": "502700"
-          },
-          {
-            "name": "Ejercicios_de_enlace_químico_Rosario.pdf",
-            "type": "file",
-            "id": "1WZQvc3EJsZ_ed9epk0eboaJV_jqYoEj_",
-            "mimeType": "application/pdf",
-            "size": "244901"
-          },
-          {
-            "name": "Ejercicios_de_enlace_químico_Petra_Sol.pdf",
-            "type": "file",
-            "id": "1zAg3_3WAOa52mc2XcPxM8aNK0KasjQ9s",
-            "mimeType": "application/pdf",
-            "size": "440721"
-          },
-          {
-            "name": "Problemas_de_FIM_Fukuda.pdf",
-            "type": "file",
-            "id": "1n3HrDORxzLAqyx2WkLlQl1eKNkvQpD9y",
-            "mimeType": "application/pdf",
-            "size": "44754"
-          },
-          {
-            "name": "Compendio_de_la_4°_dirigida.pdf",
-            "type": "file",
-            "id": "14fRQa3mQ5m2406WdsdknkVydJP5-5-ju",
-            "mimeType": "application/pdf",
-            "size": "327476"
-          },
-          {
-            "name": "Compendio_de_la_3°_dirigida.pdf",
-            "type": "file",
-            "id": "1vt5GCry4EKMoCTbDdDbHfzCqTa9kM2jy",
-            "mimeType": "application/pdf",
-            "size": "274619"
-          },
-          {
-            "name": "Compendio_de_la_1°_dirigida.pdf",
-            "type": "file",
-            "id": "1XjlsMuO-JOByj6kfeV4EGLWmmg_R8ZQB",
-            "mimeType": "application/pdf",
-            "size": "1084588"
-          },
-          {
-            "name": "Compendio_de_la_2°_dirigida.pdf",
-            "type": "file",
-            "id": "1U4IZVjl--0jFcmiwfmJKw_Xll7_mXcrC",
-            "mimeType": "application/pdf",
-            "size": "307067"
-          },
-          {
-            "name": "Problemas_de_estequiometria_Rosario.pdf",
-            "type": "file",
-            "id": "1xA1NvzG4FRhlfP9ztNtSNqT_b4GcQmrF",
-            "mimeType": "application/pdf",
-            "size": "249311"
-          },
-          {
-            "name": "Practica_Dirigida_N°1_Petra.pdf",
-            "type": "file",
-            "id": "1_VAsatd0gT9tkQuxfD3W__CNuohqN05s",
-            "mimeType": "application/pdf",
-            "size": "224910"
-          },
-          {
-            "name": "Problemas_resueltos_de_estequiometría_Petra",
-            "type": "file",
-            "id": "1ZJ7NjsoJPzD43c4iFL0cTb2Uw8jzVpjy",
-            "mimeType": "application/pdf",
-            "size": "368061"
-          },
-          {
-            "name": "Ejercicios_resueltos_del_átomo_cuantizado_Petra.pdf",
-            "type": "file",
-            "id": "1vtuHZvA5K7QkwSpdzeyF3TPaPxfwTiUr",
-            "mimeType": "application/pdf",
-            "size": "471769"
-          },
-          {
-            "name": "Practica_Dirigida_N°4_Susana.pdf",
-            "type": "file",
-            "id": "1R8GFw6Gc5lZ27aH_oq4BCflVsCkRZIw3",
-            "mimeType": "application/pdf",
-            "size": "371414"
-          },
-          {
-            "name": "Practica_Dirigida_N°2_Alcantara.pdf",
-            "type": "file",
-            "id": "1rqWQVxN_LPw5kGh4I-Lnu7cl4ZCHnYAA",
-            "mimeType": "application/pdf",
-            "size": "167419"
-          },
-          {
-            "name": "Problemas_de_Acidos_y_Bases_25-2.pdf",
-            "type": "file",
-            "id": "1joU_N9FQd50WTkf-tczwUqBwbMiy3jCR",
-            "mimeType": "application/pdf",
-            "size": "208719"
-          },
-          {
-            "name": "Problemas_de_Acidos_y_Bases_s.f..pdf",
-            "type": "file",
-            "id": "1IxIiXyGe5H5pxP-q7LkNgI0W9YJwioBu",
-            "mimeType": "application/pdf",
-            "size": "521449"
-          },
-          {
-            "name": "Problemas_de_Equilibrio_Químico.pdf",
-            "type": "file",
-            "id": "1tUurXoVdOAWHgxDLP9sZfNrTYrUbfer_",
-            "mimeType": "application/pdf",
-            "size": "90335"
-          },
-          {
-            "name": "Problemas_de_Equilibrio_Iónico.pdf",
-            "type": "file",
-            "id": "1e5no9ZzUR4Mhd-yY6lS_Ylqe58GPVDF-",
-            "mimeType": "application/pdf",
-            "size": "266723"
-          },
-          {
-            "name": "Problemas_del_átomo_cuántico_Bilma-Chafloque.pdf",
-            "type": "file",
-            "id": "15Yq6SLQsCj5pkcmiSL1-XmeEsocKcM6A",
-            "mimeType": "application/pdf",
-            "size": "2008059"
-          },
-          {
-            "name": "Ejercicios_de_estequiometria_y_balance_ion_electrón_.pdf",
-            "type": "file",
-            "id": "15PusIcff1zwvBv1D1_6hk1NQUOgn0ZvD",
-            "mimeType": "application/pdf",
-            "size": "97868"
-          },
-          {
-            "name": "Ejercicios_de_termodinámica_y_termoquimica.pdf",
-            "type": "file",
-            "id": "1UBw1rXE6AjcazpAikh_2pWkljyTYJ_Cf",
-            "mimeType": "application/pdf",
-            "size": "298811"
-          },
-          {
-            "name": "Ejercicios_de_termoquímica.pdf",
-            "type": "file",
-            "id": "1TOaWzA_T7ytdROZqgc3fE9qlAtICAJ3_",
-            "mimeType": "application/pdf",
-            "size": "510583"
-          },
-          {
-            "name": "Practica_Dirgida_N°1_Valenzuela.pdf",
-            "type": "file",
-            "id": "1kDI9EZrBPCwmSbjk1qCN2MqRhJuHhBiw",
-            "mimeType": "application/pdf",
-            "size": "2649309"
-          },
-          {
-            "name": "Ejercicios_de_cinética_química",
-            "type": "file",
-            "id": "1RSKiFfwCoMcPVyiZRTAH9BbDJx9uEYuB",
-            "mimeType": "application/pdf",
-            "size": "191720"
-          },
-          {
-            "name": "Ejercicio_resuelto_de_efecto_fotoeléctrico.pdf",
-            "type": "file",
-            "id": "15nlY9hAnHW6KjqNmlMHI91cgHnRsJXun",
-            "mimeType": "application/pdf",
-            "size": "202596"
-          },
-          {
-            "name": "Problemas_propuestos_de_Estequiometria_y_Redox.pdf",
-            "type": "file",
-            "id": "1TLUq-sGGdx7PyWcv-5nJUQh1jkcq3Et0",
-            "mimeType": "application/pdf",
-            "size": "82930"
-          },
-          {
-            "name": "Problemas_de_balance_de_materia",
-            "type": "file",
-            "id": "1rPFLU2xGVe3UmKpU6CBi8U34gyXBGR7X",
-            "mimeType": "application/pdf",
-            "size": "503449"
-          },
-          {
-            "name": "Repaso_EP",
-            "type": "file",
-            "id": "1zp9g3dwaON2gN5MFL0HQP3RifQGGhuL0",
-            "mimeType": "application/pdf",
-            "size": "124402"
-          },
-          {
-            "name": "Problemas_variados_-_23-2.pdf",
-            "type": "file",
-            "id": "1vVs8k9vLQfiFXa2pHEbDgVfYpiQso-I6",
-            "mimeType": "application/pdf",
-            "size": "8668282"
-          }
-        ],
-        "total_files": 47
-      },
-      {
-        "name": "Bibliografía_Recomendada",
-        "type": "folder",
-        "id": "1KMQWmHis_dTtaUm2yza2PMKYir_SLj8e",
-        "children": [
-          {
-            "name": "Enlace_químico-Universidad_Politécnica_de_Cartagéna",
-            "type": "file",
-            "id": "1d7m_qmbXK5bxoejIMcoMN1dR4SI2MQDX",
-            "mimeType": "application/pdf",
-            "size": "8127148"
-          },
-          {
-            "name": "Whitten-Química-10°_Edición_2014.pdf",
-            "type": "file",
-            "id": "19t7DRnAUXvOSj38371wJOFM3ht_cr3In",
-            "mimeType": "application/pdf",
-            "size": "20035048"
-          },
-          {
-            "name": "Atkins-Química_inorgánica-4°_Edición.pdf",
-            "type": "file",
-            "id": "1KLyGF6qFtIFqEONybXn4pLbWVNBBtGKY",
-            "mimeType": "application/pdf",
-            "size": "18883235"
-          },
-          {
-            "name": "Petrucci-Química_general-10°_Edición_2011.pdf",
-            "type": "file",
-            "id": "1lPUslGRMejt2lu3FGSJvUAmw_TM3Wb5v",
-            "mimeType": "application/pdf",
-            "size": "58770686"
-          },
-          {
-            "name": "Chang-Química-11°_Edicion_2013.pdf",
-            "type": "file",
-            "id": "1gZuP7D9BvJRDyTpFmyRe82XsbRH74ivP",
-            "mimeType": "application/pdf",
-            "size": "76618830"
-          },
-          {
-            "name": "Brown-Química_La_Ciencia_Central-9°_Edición_2004.pdf",
-            "type": "file",
-            "id": "1utoKmn1yNOT5KjGkd9fCSdcj8FPjnFFf",
-            "mimeType": "application/pdf",
-            "size": "55155276"
-          },
-          {
-            "name": "Problemas_resueltos_de_balance_de_ecuaciones_químicas.pdf",
-            "type": "file",
-            "id": "1uPQW_cm5EL5YSBU8O0y0T5x6S-NVeQMG",
-            "mimeType": "application/pdf",
-            "size": "7905708"
-          }
-        ],
-        "total_files": 7
+        "total_files": 302
       },
       {
         "name": "Guías_de_laboratorio",
@@ -3069,220 +3412,6 @@
         "total_files": 12
       },
       {
-        "name": "Planchas_generales",
-        "type": "folder",
-        "id": "1YuGzzZmZ7yfPWukwFv8C7tf4-QRDSBQo",
-        "children": [
-          {
-            "name": "Repasos-Asesorias",
-            "type": "folder",
-            "id": "1mF_XV6uEOybQI7AE5BUjEmx1kUrLuXjv",
-            "children": [
-              {
-                "name": "Asesoria_Quimica",
-                "type": "file",
-                "id": "1k6X3FXnfIaJaAiX1e4adzwjz4W7dIZMP",
-                "mimeType": "application/pdf",
-                "size": "878396"
-              },
-              {
-                "name": "Repaso_EP_(3).pdf",
-                "type": "file",
-                "id": "1vphDMA17N3rKnaPFzv_c6tDa1KTBwl6F",
-                "mimeType": "application/pdf",
-                "size": "3684199"
-              },
-              {
-                "name": "Repaso_EP_(2).pdf",
-                "type": "file",
-                "id": "1GYLds9yT6Mb5iGL8133uKVbHZ1a5xES7",
-                "mimeType": "application/pdf",
-                "size": "3817047"
-              },
-              {
-                "name": "Repaso_EP_(1).pdf",
-                "type": "file",
-                "id": "1sUR3hCjlSCE5R4eArdS-3FIx7dzLupH0",
-                "mimeType": "application/pdf",
-                "size": "3410430"
-              },
-              {
-                "name": "Asesoria_EP_25-2",
-                "type": "file",
-                "id": "1-gH47UqDiAkKrR8gVxPATXV5i04iqtFz",
-                "mimeType": "application/pdf",
-                "size": "7063029"
-              },
-              {
-                "name": "Repaso_PC4",
-                "type": "file",
-                "id": "1OVHYes86YzH9h37Vae85s7qzYyRP3aOs",
-                "mimeType": "application/pdf",
-                "size": "4915124"
-              },
-              {
-                "name": "Repaso_de_enlace_covalente",
-                "type": "file",
-                "id": "1Di-18bMWCVN_nCSVql8yC7EOOmj5wuvJ",
-                "mimeType": "application/pdf",
-                "size": "3580978"
-              },
-              {
-                "name": "Repaso_PC1.pdf",
-                "type": "file",
-                "id": "1eGNOOt31QUUXllCnNqMLBBS5KljY9Hm-",
-                "mimeType": "application/pdf",
-                "size": "7264228"
-              },
-              {
-                "name": "Repaso_para_las_parciales.pdf",
-                "type": "file",
-                "id": "1gCcU3xu8kZSIoMHygZWDoU07VKbl4_qY",
-                "mimeType": "application/pdf",
-                "size": "1466228"
-              }
-            ],
-            "total_files": 9
-          },
-          {
-            "name": "EF",
-            "type": "folder",
-            "id": "18k-BxgeXSJYfflVBSvvPyRy6FISFQFIn",
-            "children": [
-              {
-                "name": "Problemas_resueltos_Examen_final_variados.pdf",
-                "type": "file",
-                "id": "13xKLPXFAcd-q4H1xYdv7Lz40JsFN3x4S",
-                "mimeType": "application/pdf",
-                "size": "909376"
-              },
-              {
-                "name": "BQU01_EF_26-1_Sol.pdf",
-                "type": "file",
-                "id": "1sFBzKhUfjrT_wlczE9oHLeQJoD1DGiKb",
-                "mimeType": "application/pdf",
-                "size": "345420"
-              },
-              {
-                "name": "Tarea_para_el_final_(Bilma-s.f.).pdf",
-                "type": "file",
-                "id": "19xIwZ_JNmEUhtlmJKEa09IUG5h7aHWjU",
-                "mimeType": "application/pdf",
-                "size": "228318"
-              },
-              {
-                "name": "BQU01_EF_24-1_(incompleto).pdf",
-                "type": "file",
-                "id": "1ZHY2BQPHv2FcLQcFDvYUfVoCFJZL8Onp",
-                "mimeType": "application/pdf",
-                "size": "117958"
-              },
-              {
-                "name": "BQU01_EF_23-2.pdf",
-                "type": "file",
-                "id": "1r3OvslPx2iYUC3USFbeH2rRE1gEWD_IV",
-                "mimeType": "application/pdf",
-                "size": "401387"
-              },
-              {
-                "name": "BQU01_EF_26-1.pdf",
-                "type": "file",
-                "id": "14vKCxi4FDWVvu00OQ9ZnfaM6lCu1fgnk",
-                "mimeType": "application/pdf",
-                "size": "346055"
-              },
-              {
-                "name": "BQU01_EF_25-1_Sol.pdf",
-                "type": "file",
-                "id": "13HqZuEfOVI-A-9cH0zFLuvJ5HeOMQmaK",
-                "mimeType": "application/pdf",
-                "size": "1499936"
-              },
-              {
-                "name": "BQU01_EF_25-1.pdf",
-                "type": "file",
-                "id": "1JNAKfZYHwKPNVwbksuU8PoqOPaYN3DE3",
-                "mimeType": "application/pdf",
-                "size": "427143"
-              }
-            ],
-            "total_files": 8
-          },
-          {
-            "name": "EP",
-            "type": "folder",
-            "id": "1_sL2lmigwClFpuSKn8JLfx5_X4bqvMhX",
-            "children": [
-              {
-                "name": "BQU01_EP_23-2_Sol.pdf",
-                "type": "file",
-                "id": "1KgJ8A85XWUWPQ9JgivuKt2leUJwjNjnO",
-                "mimeType": "application/pdf",
-                "size": "3027913"
-              },
-              {
-                "name": "BQU01_EP_23-2.pdf",
-                "type": "file",
-                "id": "1rUi86_NBoKWnAh2WjWNV38PSXZtdqhZz",
-                "mimeType": "application/pdf",
-                "size": "455052"
-              },
-              {
-                "name": "BQU01_EP_24-1_Sol.pdf",
-                "type": "file",
-                "id": "1rz5sop3NJ9qwmyHmVK_bdlg6A5DmI98I",
-                "mimeType": "application/pdf",
-                "size": "1537949"
-              },
-              {
-                "name": "BQU01_EP_24-1.pdf",
-                "type": "file",
-                "id": "1pUBFUHIkkIE3rX2kBGGVBcZAsuOcr7dn",
-                "mimeType": "application/pdf",
-                "size": "500911"
-              },
-              {
-                "name": "BQU01_EP_25-2",
-                "type": "file",
-                "id": "1tTkU6YX3d1P0pda7ATT7Wy3PHp2erCzt",
-                "mimeType": "application/pdf",
-                "size": "382968"
-              },
-              {
-                "name": "BQU01_EP_25-1_Sol.pdf",
-                "type": "file",
-                "id": "1JgNJ_JwB9dJlWQERkQtJTsxCvUzsyhg1",
-                "mimeType": "application/pdf",
-                "size": "530320"
-              },
-              {
-                "name": "BQU01_EP_25-1.pdf",
-                "type": "file",
-                "id": "1CmC6HpdJUA-FrstyyYQYlVto88A0BaZN",
-                "mimeType": "application/pdf",
-                "size": "405093"
-              },
-              {
-                "name": "BQU01_EP_26-1_Sol.pdf",
-                "type": "file",
-                "id": "15F4ZGmuA-BzwTB4nJPxBcnGc9iOhwYix",
-                "mimeType": "application/pdf",
-                "size": "380065"
-              },
-              {
-                "name": "BQU01_EP_26-1.pdf",
-                "type": "file",
-                "id": "1HIP1lnisQjnXaum2WhhYLlYKhfmqmWXQ",
-                "mimeType": "application/pdf",
-                "size": "346452"
-              }
-            ],
-            "total_files": 9
-          }
-        ],
-        "total_files": 26
-      },
-      {
         "name": "Cuaderno_de_quimica.pdf",
         "type": "file",
         "id": "1eek-fz8VFLLew_WMq4mdwzMIU9Xcq1pk",
@@ -3290,6 +3419,6 @@
         "size": "26445052"
       }
     ],
-    "total_files": 391
+    "total_files": 406
   }
 }

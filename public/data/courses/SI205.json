@@ -2,2154 +2,322 @@
   "course_id": "SI205",
   "course_name": "Algoritmia_y_estructura_de_datos",
   "id": "1v7kfRxH4GU-T70VZY8b9aKRA6YAlWnYB",
-  "scanned_at": "2026-08-22T08:46:59.167906+00:00",
+  "scanned_at": "2027-01-01T04:02:20.799769+00:00",
   "tree": {
     "name": "Algoritmia_y_estructura_de_datos",
     "type": "folder",
     "id": "1v7kfRxH4GU-T70VZY8b9aKRA6YAlWnYB",
     "children": [
       {
-        "name": "Códigos_para_no_jalar",
-        "type": "file",
-        "id": "1WMHpRRuCXCjd2Wc_-NpNYiavdvDjPq8PzPFWiJ5Vims",
-        "mimeType": "application/vnd.google-apps.document",
-        "size": "1024"
-      },
-      {
-        "name": "Planchas",
+        "name": "Prof._Anival",
         "type": "folder",
-        "id": "129pTw4sLudWbHRs60JfZeo3kM2WhJbm1",
+        "id": "1buq8qsDnZgkNALnwbniYwBuGZ4VXkZZy",
         "children": [
           {
-            "name": "PC2",
-            "type": "folder",
-            "id": "1XbmOSlAliZj3OD-A_sJgCq7fFjLJksw5",
-            "children": [
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "17hKZv5wRH5R-4s_7zeNrgHbpmI2hISga",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1bXSe4ciEEfcnWo_dOoeJ-m5xnooXoHhR",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47356"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1SDuxPZxfBMZUHtktMycfa4NG4N2bUmVt",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "89461"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1gfWIexZFiA3cjgaeYMF1eprqLAtsuxCW",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "83823"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "Soluciones",
-                "type": "folder",
-                "id": "1zhCrssMUyzTNHvr-30TQN_8g5OmPaC3D",
-                "children": [
-                  {
-                    "name": "21-1",
-                    "type": "folder",
-                    "id": "1GhcAb4kiAUIUmK2CbnZmadb25HqWvNLJ",
-                    "children": [
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1vOtGnfPGdwiFRAt82RRveX7MV8Mcbk7W",
-                        "mimeType": "application/octet-stream",
-                        "size": "1384"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "22-2",
-                    "type": "folder",
-                    "id": "18s65ArDthRGKIKC-6P7Ur1GFh_Eud7B2",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1AoD6SgKsrA1NJcvdpKZsTyjdtpp3SEW9",
-                        "mimeType": "application/octet-stream",
-                        "size": "1768"
-                      },
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1RuvfICgl6VjCt9spTAI8GMS8APCWPApN",
-                        "mimeType": "application/octet-stream",
-                        "size": "1468"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1jbfeZ7NTzYJ-FIV9W9DDRgDmFSOPeyIP",
-                        "mimeType": "application/octet-stream",
-                        "size": "2288"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "21-2",
-                    "type": "folder",
-                    "id": "11G0A-hT8CUlhW_SlARNAtwFPk_TU40uk",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1hm1jGgLfaShXd2GCo4Nl5TNQ3ZHe-gyv",
-                        "mimeType": "application/octet-stream",
-                        "size": "718"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "20-2",
-                    "type": "folder",
-                    "id": "1-s4i3Klhlmy4TeXQlwzOazWRJtd0qHEr",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1Vw7N2sgoOFCkKU4Xtj6CF9rJFlnrsBMu",
-                        "mimeType": "application/octet-stream",
-                        "size": "1453"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "16-3",
-                    "type": "folder",
-                    "id": "1AOSqs6oCkNVlvGOrJMJmkDtltPdSZoS1",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1zbVr15fbgo1oGswL0woTFOAZka7dIZaz",
-                        "mimeType": "application/octet-stream",
-                        "size": "1453"
-                      }
-                    ],
-                    "total_files": 1
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1-ds7cT7cAzVAeeyMUihKR35eaJrA7pn8",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1ZCNdHLFYXQJ-s7GykRjGqUHXl8QXSCQL",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "92563"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1w_SYdLKorZFac85vmQ0XgGK4GLdZ3wRW",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "48695"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1HSegaKGKCYJfwNfezYM-u3fHYkoGyUR0",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47102"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1hfgOnK9S76EoyHtXCnzc2y_lS_uvt_0V",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1y756kTIg8lHMLoiffU7Hq7lC9v6L567F",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "64141"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1ViwYDpcplJ6qSms3d5GDWhcI4mNnLzNQ",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "50024"
-                  },
-                  {
-                    "name": "UNI-SI205-PC2-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "10obl4pWRM6UAYH2Gm6LZlc-3usJ1AUXa",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "49801"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC2_S.F..pdf",
-                "type": "file",
-                "id": "1M-Elpc_CzazbCIgYCH7om7CtosxUuscA",
-                "mimeType": "application/pdf",
-                "size": "723922"
-              },
-              {
-                "name": "PC2_15-2.pdf",
-                "type": "file",
-                "id": "1w5gDOIx_KqzkoQDFm1U2KqVcrwORwaFd",
-                "mimeType": "application/pdf",
-                "size": "1025325"
-              },
-              {
-                "name": "Compendio_PC2.pdf",
-                "type": "file",
-                "id": "1glDSKTs6Ft0F94ot_0ihHYbyfXqrDoAQ",
-                "mimeType": "application/pdf",
-                "size": "745824"
-              },
-              {
-                "name": "PC2_20-2.pdf",
-                "type": "file",
-                "id": "1iDh-d0Wi6nCtQECi7erLr1TyveryJ00u",
-                "mimeType": "application/pdf",
-                "size": "356540"
-              },
-              {
-                "name": "PC2_17-2.jpg",
-                "type": "file",
-                "id": "133LZhLCxq9NRV3Wi3Ua_8utPvh3CJ8fu",
-                "mimeType": "image/jpeg",
-                "size": "3045144"
-              },
-              {
-                "name": "PC2_20-1.pdf",
-                "type": "file",
-                "id": "19NfM3N2OISMJvRYF-uAnDa2jbbL_Hxho",
-                "mimeType": "application/pdf",
-                "size": "387211"
-              },
-              {
-                "name": "PC2_19-3.jpg",
-                "type": "file",
-                "id": "1FqSeafjPFYX4IMA5ZwI8M7FTUHa8C__o",
-                "mimeType": "image/jpeg",
-                "size": "66605"
-              },
-              {
-                "name": "PC2_21-1.pdf",
-                "type": "file",
-                "id": "1NszmuPIoTeaWRTTrVBQCVYoNzV_QzugL",
-                "mimeType": "application/pdf",
-                "size": "372306"
-              },
-              {
-                "name": "PC2_17-1.pdf",
-                "type": "file",
-                "id": "1i8Zay-OhXysEJ6e5BrK9fpZuLf-5s-av",
-                "mimeType": "application/pdf",
-                "size": "921033"
-              },
-              {
-                "name": "PC2_21-2.pdf",
-                "type": "file",
-                "id": "145cVHibGqOsdwxTmEDh6r_ZkSm-YKB2C",
-                "mimeType": "application/pdf",
-                "size": "468812"
-              },
-              {
-                "name": "PC2_16-2.pdf",
-                "type": "file",
-                "id": "1j8HYvZCnxQg1eS4LB6ZZpposC5Pv6_z7",
-                "mimeType": "application/pdf",
-                "size": "1122359"
-              },
-              {
-                "name": "PC2_16-3.pdf",
-                "type": "file",
-                "id": "1YEtPMfFEwGA4moYP_zOOTk4OA7hqgUFp",
-                "mimeType": "application/pdf",
-                "size": "789913"
-              },
-              {
-                "name": "PC2_22-2.pdf",
-                "type": "file",
-                "id": "1UXr0qKVjwUOHQTYfgNcf0VZpfiEJx3uO",
-                "mimeType": "application/pdf",
-                "size": "1737835"
-              },
-              {
-                "name": "PC2_18-1.jpg",
-                "type": "file",
-                "id": "1rGQSqlwCjqxT7NQqfogXKP4xnCepKelv",
-                "mimeType": "image/jpeg",
-                "size": "4217941"
-              }
-            ],
-            "total_files": 30
+            "name": "Semana_15_Estructuras_dinamicas_pt2.pdf",
+            "type": "file",
+            "id": "16JhlPh0DF9W-nzPueFsePE7qr5h4-305",
+            "mimeType": "application/pdf",
+            "size": "2294453"
           },
           {
-            "name": "PC3",
-            "type": "folder",
-            "id": "1saVEnORDyVhssAf4HItANQ7-LYqr65nw",
-            "children": [
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "1ufjstAvjxJTYMioX3yeMZMggUAUl9CYH",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1BX5IKNcJi8FeZYWYIf0ikASXbv_5Sv6w",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47662"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1ZRyAPCv1rKx-4I7tu4De_wq27PslXtxg",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46866"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "15S636ySbVkMGHDFt5at4gxTsIa_MwUy3",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46741"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1ScsqaLjmZin1ShuSGY2ssU9xel7nLZuC",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1ff6BF4yhybSDFa7YAefcy1ygG8aT5gxe",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "48993"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "13AFmpJldfA3EJJIaVAV3aY5xVG64sKbo",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46787"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1Kbg1AsjrtYDqKnmAEQsduz_5qn_DlA-2",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47852"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1e_HSwE3fQfWnzzxZCsgeRwrEx_6Q8BOI",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1WtWtgjsNsuR43sU1E-JzdZTuht2DBQK_",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46860"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1KMGSnJJ9TtiFZdSYjh1L7kgNUH-Q1hjZ",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46871"
-                  },
-                  {
-                    "name": "UNI-SI205-PC3-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1s_IeALfTvQVgTVPBAHslZeKmq6PCrdqO",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "50879"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC3_S.F..pdf",
-                "type": "file",
-                "id": "1FEqH7p-n3hbjaLhiYJ1N9cAr_yMhzjhM",
-                "mimeType": "application/pdf",
-                "size": "590579"
-              },
-              {
-                "name": "PC3_16-3.pdf",
-                "type": "file",
-                "id": "1hI7Vd9mjFtuDt8XmMXVImUfrOliVUf0f",
-                "mimeType": "application/pdf",
-                "size": "987080"
-              },
-              {
-                "name": "PC3_20-1.pdf",
-                "type": "file",
-                "id": "1sAzvtb1EXJPGoG8zD6El1Qs5mPhsDsmr",
-                "mimeType": "application/pdf",
-                "size": "481331"
-              },
-              {
-                "name": "PC3_compendio.pdf",
-                "type": "file",
-                "id": "1HYu1y0HPXFD2XJHq6lUVXQig6jV2Byvf",
-                "mimeType": "application/pdf",
-                "size": "1129974"
-              },
-              {
-                "name": "PC3_16-2.pdf",
-                "type": "file",
-                "id": "15Tp3FhjUxYduQP2SUwq0EBvd_A8AZULs",
-                "mimeType": "application/pdf",
-                "size": "643905"
-              },
-              {
-                "name": "PC3_22-2.pdf",
-                "type": "file",
-                "id": "1OLI21au8Cgl5839IPLv7eUkmg3yKZMqF",
-                "mimeType": "application/pdf",
-                "size": "1338966"
-              },
-              {
-                "name": "PC3_19-3.jpg",
-                "type": "file",
-                "id": "1whC-NPuCwoE_1JuPGNZK2H61TYWj1Jao",
-                "mimeType": "image/jpeg",
-                "size": "63689"
-              },
-              {
-                "name": "PC3_21-2.pdf",
-                "type": "file",
-                "id": "1D-5DTrUiF2MiajnMsmbvcVM6_Oqs4PAX",
-                "mimeType": "application/pdf",
-                "size": "352262"
-              },
-              {
-                "name": "PC3_22-1.pdf",
-                "type": "file",
-                "id": "1cABIL8zXScnz2kZo3wDE9_B22AF8D_QW",
-                "mimeType": "application/pdf",
-                "size": "362472"
-              },
-              {
-                "name": "PC3_17-1.jpg",
-                "type": "file",
-                "id": "1A3PiNSnvkzyp0oyIfo6O8LyVipcgL2s-",
-                "mimeType": "image/jpeg",
-                "size": "2655938"
-              }
-            ],
-            "total_files": 19
+            "name": "Semana_14_Estructuras_dinamicas_pt1.pdf",
+            "type": "file",
+            "id": "1fmh0cQzsvtMgaxeaUSRNWYH2aOFvju8Z",
+            "mimeType": "application/pdf",
+            "size": "489501"
           },
           {
-            "name": "PC4",
-            "type": "folder",
-            "id": "1UA_EB4scj_tD04K6jH2YZMKK1MgiSE7m",
-            "children": [
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "1OFORpgF9QvKMI-O7IwYwehcV3TQwU74a",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "11bYVZAeGzwtzcoxZMbwMDV0SpI2WTC-I",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "73361"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1VjMSr89_knV3hF7q361RjgN1gCxB7SXj",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47008"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1-uIWOwWMtUe9vxcj-qFB4FK-kRFkHGLJ",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46841"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC4_22-1",
-                "type": "folder",
-                "id": "1v-Ah1EIFkwVrE3-WM-lb6_-0UrPHOpTJ",
-                "children": [
-                  {
-                    "name": "ALUMNOS.TXT",
-                    "type": "file",
-                    "id": "1q_u34m98VsXQnie6xJwoMyOA5P0xH9ko",
-                    "mimeType": "text/plain",
-                    "size": "82"
-                  },
-                  {
-                    "name": "PC4_22-1.pdf",
-                    "type": "file",
-                    "id": "11hDQxqlOLhg7VYaIAFi817CBQGIDSBkY",
-                    "mimeType": "application/pdf",
-                    "size": "322009"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "PC4_22-2",
-                "type": "folder",
-                "id": "1Z_n2ngBJy5dV3hWPX00WJi-qR-hOtdYy",
-                "children": [
-                  {
-                    "name": "ALUMNOS.TXT",
-                    "type": "file",
-                    "id": "12RBp2Fx5QwuylKC7ROC86DTyYO_EkOVy",
-                    "mimeType": "text/plain",
-                    "size": "100"
-                  },
-                  {
-                    "name": "PC4_22-2.pdf",
-                    "type": "file",
-                    "id": "1nsVZ-alKGyUYjHL_793-As53LNWXIIUY",
-                    "mimeType": "application/pdf",
-                    "size": "1341634"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1oZ09Wi01bcG2Ix3GnIRnniKzG43yWoa7",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1TLZG7o9s7uq3XCZZsWv25LWwPTOOp2vl",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "50503"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "17WNKQNIxxsg1zqlbd4lle_vyV0kY2YEF",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47746"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1tq2o_-g4ac50uKH8mBaBikN5kkmvblvm",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "48335"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1dp70tWPVOAytqJFMvbQMlATAXR0s9K6l",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1BdGHVqtCa8Si3r1WTz6iSP1sgEgQuj_z",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46597"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1MHNnRsJ8xIxiLgW09diGBjbg8qMkBRAX",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46971"
-                  },
-                  {
-                    "name": "UNI-SI205-PC4-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1EI9DZ9I5JTcivYF6OvTHHi646Tgs_zVw",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "48104"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC4_S.F..pdf",
-                "type": "file",
-                "id": "1CUYvXZYVZZb7rsNkrcMD-9TVVS2WOPTL",
-                "mimeType": "application/pdf",
-                "size": "1541131"
-              },
-              {
-                "name": "PC4_19-3.jpg",
-                "type": "file",
-                "id": "1VeiknZcFkeZoKKMLTE4qCuSFnbhij-OJ",
-                "mimeType": "image/jpeg",
-                "size": "70597"
-              },
-              {
-                "name": "PC4_21-1.pdf",
-                "type": "file",
-                "id": "1pcyS6lxJzfyLU7Ts8lY0sL-VP6j2S0hv",
-                "mimeType": "application/pdf",
-                "size": "282464"
-              },
-              {
-                "name": "PC4_17-2.jpg",
-                "type": "file",
-                "id": "1Qo_kUqXSQMOM_zncgAzazPAoh7aWLkl5",
-                "mimeType": "image/jpeg",
-                "size": "2720427"
-              },
-              {
-                "name": "PC4_16-2.pdf",
-                "type": "file",
-                "id": "1NsLs3oIsLjOEd5feeftyhW091Yi-M1u5",
-                "mimeType": "application/pdf",
-                "size": "968353"
-              },
-              {
-                "name": "PC4_16-3.pdf",
-                "type": "file",
-                "id": "1fJvlfJ0bYaiExbN3q7TbSGLK_JVndiU9",
-                "mimeType": "application/pdf",
-                "size": "595777"
-              },
-              {
-                "name": "PC4_20-2.pdf",
-                "type": "file",
-                "id": "1HJBXwzQIDTR77K84iC_-swSqYNu5yTv5",
-                "mimeType": "application/pdf",
-                "size": "456660"
-              }
-            ],
-            "total_files": 20
+            "name": "Semana_11_Archivos.pdf",
+            "type": "file",
+            "id": "1XDF1j_GqWqLGRsAmGY4deqBninxM8I1c",
+            "mimeType": "application/pdf",
+            "size": "1619037"
           },
           {
-            "name": "PE",
+            "name": "Semana_7_Registros.pdf",
+            "type": "file",
+            "id": "1IoTUmX185KpWY6ihFJn6iNpsq8lYJSHu",
+            "mimeType": "application/pdf",
+            "size": "457968"
+          },
+          {
+            "name": "Semana_6_Cadenas.pdf",
+            "type": "file",
+            "id": "1gpx2pvPav9A_tb6kj5RJenk1mrc9Pv-Q",
+            "mimeType": "application/pdf",
+            "size": "2127717"
+          },
+          {
+            "name": "Semana_2_Estructura_de_control_pt2.pdf",
+            "type": "file",
+            "id": "1LbH7Tqm27yKRiRRIzJpqPCCQhEc31Xo9",
+            "mimeType": "application/pdf",
+            "size": "704796"
+          },
+          {
+            "name": "Semana_1_Estructura_de_control_pt1.pdf",
+            "type": "file",
+            "id": "1HPV82X234QYLcmIHF6-8OIBjp1Cv3-EO",
+            "mimeType": "application/pdf",
+            "size": "1010359"
+          },
+          {
+            "name": "Semana_13_Archivos_texto_general.pdf",
+            "type": "file",
+            "id": "1dpv4uPMlGeMWzfgWDlFxDXL3dRj37VfT",
+            "mimeType": "application/pdf",
+            "size": "894476"
+          },
+          {
+            "name": "Semana_12_Archivos_texto.pdf",
+            "type": "file",
+            "id": "1s4v7spvLXLG_jmnnJohcU23xETU0MPHu",
+            "mimeType": "application/pdf",
+            "size": "738887"
+          },
+          {
+            "name": "Semana_10_Subprogramas_recursivas.pdf",
+            "type": "file",
+            "id": "1gL4JdGz07xHHElaQAPA3GDVn9OrQsZLH",
+            "mimeType": "application/pdf",
+            "size": "1518528"
+          },
+          {
+            "name": "Semana_9_Subprogramas.pdf",
+            "type": "file",
+            "id": "1BKmRjZXmd40TmkGNuIXRoi2FqLjv1tW-",
+            "mimeType": "application/pdf",
+            "size": "1649932"
+          },
+          {
+            "name": "Semana_5_Ordenamiento_de_datos.pdf",
+            "type": "file",
+            "id": "1d05025XQ406apcCou-s5OFc4LSOiClO1",
+            "mimeType": "application/pdf",
+            "size": "656270"
+          },
+          {
+            "name": "Semana_4_Arreglos_bidimensionales.pdf",
+            "type": "file",
+            "id": "16onrmYdOFzAl4IjbPwtHBggJv0eph_kr",
+            "mimeType": "application/pdf",
+            "size": "713213"
+          },
+          {
+            "name": "Semana_3_Arreglos_unidimensionales.pdf",
+            "type": "file",
+            "id": "1kaOG2pV-PrJg2pZ69JaoqZgLYUf7jhZM",
+            "mimeType": "application/pdf",
+            "size": "977658"
+          }
+        ],
+        "total_files": 14
+      },
+      {
+        "name": "Prof._Audante",
+        "type": "folder",
+        "id": "1-N_9fBByLMmPiKh0JUn2m5fdT1tCi45t",
+        "children": [
+          {
+            "name": "10._Árboles.pdf",
+            "type": "file",
+            "id": "1GGSuB_n0n6A6sGmZbTSlZBuGYMoJtrMy",
+            "mimeType": "application/pdf",
+            "size": "676879"
+          },
+          {
+            "name": "9._Punteros.pdf",
+            "type": "file",
+            "id": "1TpTFZyaI8MkkL8aTq_KHlUhN6bxXhi4b",
+            "mimeType": "application/pdf",
+            "size": "1152210"
+          },
+          {
+            "name": "8._Recursividad.pdf",
+            "type": "file",
+            "id": "1NIgo6zoTIhI5oxEtiGl3xAK76tSqlZmr",
+            "mimeType": "application/pdf",
+            "size": "522456"
+          },
+          {
+            "name": "7._Funciones.pdf",
+            "type": "file",
+            "id": "1kokjxznfPvxuMhCKHNDTNkCKqAcKLkM9",
+            "mimeType": "application/pdf",
+            "size": "883048"
+          },
+          {
+            "name": "6._Cadenas_y_Registros.pdf",
+            "type": "file",
+            "id": "19vfUCGwh-V0p-7LBH7UAxXPej9p_KjwT",
+            "mimeType": "application/pdf",
+            "size": "955313"
+          },
+          {
+            "name": "5._Arreglos.pdf",
+            "type": "file",
+            "id": "1hIYONJ0znvBP6fu_QuXZpMttnZdKs67_",
+            "mimeType": "application/pdf",
+            "size": "1281961"
+          },
+          {
+            "name": "4._Instrucciones_Repetitivas.pdf",
+            "type": "file",
+            "id": "1iPBjSSMhBFvcGtk77KrolrgPlEdaUQ9M",
+            "mimeType": "application/pdf",
+            "size": "599574"
+          },
+          {
+            "name": "3._Estructuras_de_Control.pdf",
+            "type": "file",
+            "id": "10xap4NAtywULc5zyKW-VYWqX99eKDMz9",
+            "mimeType": "application/pdf",
+            "size": "321139"
+          },
+          {
+            "name": "2._Instrucciones_Selectivas.pdf",
+            "type": "file",
+            "id": "1rWadYEGANW60LtJkrqarLpHB4tgGJczG",
+            "mimeType": "application/pdf",
+            "size": "837380"
+          },
+          {
+            "name": "1._Presentación.pdf",
+            "type": "file",
+            "id": "1ZRIPK-bGOT-_PzVsGplBLVgZV__gBQsO",
+            "mimeType": "application/pdf",
+            "size": "287879"
+          }
+        ],
+        "total_files": 10
+      },
+      {
+        "name": "SI205_Silabo.pdf",
+        "type": "file",
+        "id": "1f5xqbNKRBTQbVc9jypc2OaX8GucQzdXG",
+        "mimeType": "application/pdf",
+        "size": "146840"
+      },
+      {
+        "name": "Prof._Acosta",
+        "type": "folder",
+        "id": "1sZ5qTXfctAJxublR7rwko_PEq-JJb1i6",
+        "children": [
+          {
+            "name": "Teoría",
             "type": "folder",
-            "id": "1HLT4oDsRjrgMUDQKbwCHfHz3Wrpi93uO",
+            "id": "10jpGijQK5AT4qXPa8ld3WQdIIJ7tMKuE",
             "children": [
               {
-                "name": "24-2",
-                "type": "folder",
-                "id": "122lS82oMUNbsaJK738_CVBKGlgV_jvYw",
-                "children": [
-                  {
-                    "name": "SOLUCION_PE",
-                    "type": "folder",
-                    "id": "1SC1JizdzaQEj-IqLDdcIJyHUSOIztIiC",
-                    "children": [
-                      {
-                        "name": "PDEseccx",
-                        "type": "folder",
-                        "id": "1zCII4ueHuXEu_IYa9B39U_R9EKKqwcn0",
-                        "children": [
-                          {
-                            "name": "prob3.cpp",
-                            "type": "file",
-                            "id": "1JAX3ro3fciNkkXNH65Rcv5MbN3HRnm4N",
-                            "mimeType": "application/octet-stream",
-                            "size": "372"
-                          },
-                          {
-                            "name": "prob1.cpp",
-                            "type": "file",
-                            "id": "1fpQkmqqM0_N1Wy1WfPYeEcHrMlg8e1xK",
-                            "mimeType": "application/octet-stream",
-                            "size": "806"
-                          },
-                          {
-                            "name": "prob2.cpp",
-                            "type": "file",
-                            "id": "13ZG3IDRIBd54GljOO5BEkYfWvMCLtFEY",
-                            "mimeType": "application/octet-stream",
-                            "size": "581"
-                          }
-                        ],
-                        "total_files": 3
-                      },
-                      {
-                        "name": "PDE",
-                        "type": "folder",
-                        "id": "1-mi9a_3jeAQv5aTChcbetay5nnY1MmHc",
-                        "children": [
-                          {
-                            "name": "solprob3.cpp",
-                            "type": "file",
-                            "id": "1OGcMuzAVgVlfu0UhwkQiSmT9Ni6drhAf",
-                            "mimeType": "application/octet-stream",
-                            "size": "471"
-                          },
-                          {
-                            "name": "solprob2.cpp",
-                            "type": "file",
-                            "id": "14A691gpQAFObteOst3wrNDDIFDq8lNy7",
-                            "mimeType": "application/octet-stream",
-                            "size": "604"
-                          },
-                          {
-                            "name": "solprob1.cpp",
-                            "type": "file",
-                            "id": "1Gk2-0TRH6aLFRfldQwJOJ8WYBAm6hzm_",
-                            "mimeType": "application/octet-stream",
-                            "size": "510"
-                          }
-                        ],
-                        "total_files": 3
-                      }
-                    ],
-                    "total_files": 6
-                  },
-                  {
-                    "name": "UNI-ALGOR-PDE-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1mYNB3pxYFeRvuiPcP4Ck3SSXUAO2sRYl",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46571"
-                  },
-                  {
-                    "name": "UNI-ALGOR-PDE-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1KZsm12yh1htSqbJnvTpU9iZ_uz9eR_uC",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46502"
-                  },
-                  {
-                    "name": "UNI-ALGORX-PDE-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1GHd2w-1XCAMWwL8uuNZLaAzkSAwkAXn9",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47084"
-                  }
-                ],
-                "total_files": 9
+                "name": "Algoritmia_Estructura_Datos_semana_15(Árbol_Binario).pdf",
+                "type": "file",
+                "id": "1w3_LYaD2-g_pFctBnjKDBFiAZnWDaBMP",
+                "mimeType": "application/pdf",
+                "size": "304450"
               },
               {
-                "name": "PE_20-1.pdf",
+                "name": "Algoritmia_Estructura_Datos_semana_13(Estructuras_Dinamicas).pdf",
                 "type": "file",
-                "id": "1n2dZ8u_S2_FK4TOVU3NZSWrPmllt33aX",
+                "id": "1kP88mdL2oA5FPAfDz-ID-wR1v_HuBw7D",
                 "mimeType": "application/pdf",
-                "size": "305673"
+                "size": "390022"
               },
               {
-                "name": "PE_22-2.pdf",
+                "name": "Algoritmia_Estructura_Datos_semana_1(Instrucciones_secuenciales_selectivas).pdf",
                 "type": "file",
-                "id": "1UeAvlFX5A5ygor_BU3IBZdHIK1bklDX7",
+                "id": "1XzW7UONkInvqkI6m8rfW0NpvXBHmZmN_",
                 "mimeType": "application/pdf",
-                "size": "171217"
+                "size": "269861"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_14(Eliminacion_Insercion).pdf",
+                "type": "file",
+                "id": "1xsVbBfPoDkPdx4LPrr5Zf0qW1N1zIJhZ",
+                "mimeType": "application/pdf",
+                "size": "207471"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_11(Recursividad).pdf",
+                "type": "file",
+                "id": "1BzDNExTK-QkEQ-6uWglI74Tamp5FDOOr",
+                "mimeType": "application/pdf",
+                "size": "250070"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_10(Funciones).pdf",
+                "type": "file",
+                "id": "1OemE30HHV2CCM7kXzBlRAfN6nzLrs_1g",
+                "mimeType": "application/pdf",
+                "size": "363833"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_9(Cadenas).pdf",
+                "type": "file",
+                "id": "1OClmJhSLyiL0BcVIX64AWm7x1r2wDg06",
+                "mimeType": "application/pdf",
+                "size": "263066"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_7(Registros)_Falta_MOdificar.pdf",
+                "type": "file",
+                "id": "1feZLukTmiLkq06I4ix7swljuIPXvH5HT",
+                "mimeType": "application/pdf",
+                "size": "240274"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_6(Arreglos_Multidimensionales).pdf",
+                "type": "file",
+                "id": "11HG2q8WmuZtxXf3GnCsu2XawsFCAZMYm",
+                "mimeType": "application/pdf",
+                "size": "267002"
+              },
+              {
+                "name": "Algoritmia_Esturctura_Datos_semana_3-5(Arreglos_Unidimensionales).pdf",
+                "type": "file",
+                "id": "1QlBYA4jqrVS8Tdii5ZyqNFYOVRMJP7l0",
+                "mimeType": "application/pdf",
+                "size": "264994"
+              },
+              {
+                "name": "Algoritmia_Estructura_Datos_semana_2(Instrucciones_Repetitivas).pdf",
+                "type": "file",
+                "id": "1H4vzAeOwvIarKwA7KhxZI9zQ0f7GEVin",
+                "mimeType": "application/pdf",
+                "size": "351385"
               }
             ],
             "total_files": 11
           },
           {
-            "name": "ES",
+            "name": "Lista_de_ejercicios",
             "type": "folder",
-            "id": "1f3x1KC-ILJx8bWyHGh0dST_fnmI4NSax",
+            "id": "12sWnZJtsY1phjV9QyIdocOqIdsbIxwFd",
             "children": [
               {
-                "name": "Soluciones",
-                "type": "folder",
-                "id": "1Pf2i86RbeCHA1jXfC1jjM9e59Fyj3pVI",
-                "children": [
-                  {
-                    "name": "20-1",
-                    "type": "folder",
-                    "id": "1YjTKBhFZpdz1aElkud-FrGahzHG9ySMO",
-                    "children": [
-                      {
-                        "name": "pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1g2taW3WIwB3BevANmFv37G5ckkHb9qo2",
-                        "mimeType": "application/octet-stream",
-                        "size": "2709"
-                      },
-                      {
-                        "name": "pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1bhsjvsE3QrJ01N6pEprbxBRXo2BWyn8o",
-                        "mimeType": "application/octet-stream",
-                        "size": "1746"
-                      },
-                      {
-                        "name": "pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1rC1jQpbvXGXFdjhUK4zNcYPNZHIpSnlE",
-                        "mimeType": "application/octet-stream",
-                        "size": "1204"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "22-1",
-                    "type": "folder",
-                    "id": "1G2YvgaK8L_cZ77LjnwRIT-Q0iQBInOvV",
-                    "children": [
-                      {
-                        "name": "pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1D0B_2dV86FH6snHYwX5HzPeL96aSFW-N",
-                        "mimeType": "application/octet-stream",
-                        "size": "1029"
-                      },
-                      {
-                        "name": "pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1d_dKPQ0-Mpg9mIJnWVBj7ZKGuMHiID6I",
-                        "mimeType": "application/octet-stream",
-                        "size": "577"
-                      },
-                      {
-                        "name": "pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1dpYwTyQl72KCOEW_x-iVlv1N4tR6kZwd",
-                        "mimeType": "application/octet-stream",
-                        "size": "2295"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "19-2",
-                    "type": "folder",
-                    "id": "1FCTHRB1QfxWwcLn6Q1MariGpuTh2mAOK",
-                    "children": [
-                      {
-                        "name": "pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1pHT_fQpDnqFhwTDD0_J6f_XVXcKD65kh",
-                        "mimeType": "application/octet-stream",
-                        "size": "1108"
-                      },
-                      {
-                        "name": "pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1QuSVR_dANjKH0W33f7lx7N5yywAzfQzs",
-                        "mimeType": "application/octet-stream",
-                        "size": "3084"
-                      },
-                      {
-                        "name": "pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1xglPKntz3kMiwmCEz-ef1tuOEd16CPzq",
-                        "mimeType": "application/octet-stream",
-                        "size": "1204"
-                      }
-                    ],
-                    "total_files": 3
-                  }
-                ],
-                "total_files": 9
-              },
-              {
-                "name": "ES_22-2",
-                "type": "folder",
-                "id": "1tA9ACRLgWKq7UuCdov_JmvTJWN0gyIdZ",
-                "children": [
-                  {
-                    "name": "NOTAS.TXT",
-                    "type": "file",
-                    "id": "1myuLAW9MmYUYfynRewKZpiFlKueUlKHv",
-                    "mimeType": "text/plain",
-                    "size": "64"
-                  },
-                  {
-                    "name": "SUSTITUTORIO.TXT",
-                    "type": "file",
-                    "id": "1zR14fYPSzwjKLGRhKVMFTH9_c3mPZz6q",
-                    "mimeType": "text/plain",
-                    "size": "24"
-                  },
-                  {
-                    "name": "ES_22-2.pdf",
-                    "type": "file",
-                    "id": "1tBWK5OyyU1IVKFB7WqU5kNgxWE0_8smm",
-                    "mimeType": "application/pdf",
-                    "size": "1258516"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "ES_22-1",
-                "type": "folder",
-                "id": "1Iil1WDjsoH4y8I8NlJljPWuR4us4L5XU",
-                "children": [
-                  {
-                    "name": "COVID19.TXT",
-                    "type": "file",
-                    "id": "1N1ykvDkO-l0lrNsJgULPkSK1wpH3BX5c",
-                    "mimeType": "text/plain",
-                    "size": "109"
-                  },
-                  {
-                    "name": "ES_22-1.pdf",
-                    "type": "file",
-                    "id": "1oxkJjTTEOrzYcwAw_ldlUDBT_xiK7tQh",
-                    "mimeType": "application/pdf",
-                    "size": "896290"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1_k2c6t0OhFOyTVmCG6rWexMAVtb_QcYz",
-                "children": [
-                  {
-                    "name": "ES_24-2_Sol..rar",
-                    "type": "file",
-                    "id": "1EOskbNCNz1o3lMXOe8lK4d1jfqpH-GfV",
-                    "mimeType": "application/x-rar",
-                    "size": "588"
-                  },
-                  {
-                    "name": "UNI-SI205-ES-2024-2-P1.pptx",
-                    "type": "file",
-                    "id": "1j47DiHLFB3yeLtaYR4O_iUgYHsA8U2Z-",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "50975"
-                  },
-                  {
-                    "name": "UNI-SI205-ES-2024-2-P2.pptx",
-                    "type": "file",
-                    "id": "1IKHz9WUEm8gfrhFzVPGtEBr0NMUdkbvK",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "70705"
-                  },
-                  {
-                    "name": "UNI-SI205-ES-2-2024-P3.pptx",
-                    "type": "file",
-                    "id": "16S6mP2htl5a45XiO1MOR7iuEWmqTeI5K",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "49592"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1eHyAqCvd1ePol8NnvWdHJx7DWsmNR2qY",
-                "children": [
-                  {
-                    "name": "ES_25-1_Sol..pdf",
-                    "type": "file",
-                    "id": "1lXobCBrPNKef9kktoTkHtKsEqzaUZzEu",
-                    "mimeType": "application/pdf",
-                    "size": "57125"
-                  },
-                  {
-                    "name": "ES_25-1.pdf",
-                    "type": "file",
-                    "id": "1f69FGMbGMhgH7uASMmOu1AFefti_nBHr",
-                    "mimeType": "application/pdf",
-                    "size": "333521"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "ES_17-2.jpg",
+                "name": "Ejercicios_de_la_semana_3.pdf",
                 "type": "file",
-                "id": "1Inw4-ok141slY1NZlW08dZUyFjBhz0uL",
-                "mimeType": "image/jpeg",
-                "size": "3307854"
-              },
-              {
-                "name": "ES_20-1.pdf",
-                "type": "file",
-                "id": "1Ol-h_sa-KANx7e6FBoFKKadavuFeJLnX",
+                "id": "1YuejEPIcTNS6TbzU7J7lFIkPMAXehDd0",
                 "mimeType": "application/pdf",
-                "size": "430390"
+                "size": "194525"
               },
               {
-                "name": "ES_19-2.jpg",
+                "name": "Ejercicios_de_la_semana_2.pdf",
                 "type": "file",
-                "id": "1qIEUoONdkraMHvyK-H-ni-GHZNZbieEh",
-                "mimeType": "image/jpeg",
-                "size": "71727"
+                "id": "1K5q73uiIE-NP7ZQHaXkwf9pQF_0wkmHo",
+                "mimeType": "application/pdf",
+                "size": "185795"
+              },
+              {
+                "name": "Algoritmia_y_Estructura_de_Datos-Lista_de_ejercicios-semana_1.pdf",
+                "type": "file",
+                "id": "1rnDoU0XLvhnhCNd6ildx4jOv27PtZS97",
+                "mimeType": "application/pdf",
+                "size": "23418"
               }
             ],
-            "total_files": 23
+            "total_files": 3
           },
-          {
-            "name": "PC1",
-            "type": "folder",
-            "id": "1ud-Em64PulU6oU2jTmJql5oM9Nluw7G2",
-            "children": [
-              {
-                "name": "26-1",
-                "type": "folder",
-                "id": "1FOvZHrRC_SOg6lOPGZ9byP8fyotYnByr",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1QZGrnz5qDDe_3IbNSguHjzd_EDS2xOVI",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47018"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1jvGVxt19g7_flT0tN7xVf53IK7ocqe5H",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47039"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1_bG5nFRrTSbKh01U_Kjau8-VBxQq8op1",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46639"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "1pcjB6qBnjYit7DBf1yZedKz2tpdFWfrs",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1CSos5rTF05Lz-p3lhsa4LM4V96SrlT-u",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "49441"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "14fR4B2AvdIA82B2H9iMK_1DZZGVrhoEq",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47418"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1I4xM4tSrKuzcKe2HXxf7toDlR1cGoDAV",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46632"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "Soluciones",
-                "type": "folder",
-                "id": "1U0R5Hxui3O8xy8OK71znLDA3vckk1gV6",
-                "children": [
-                  {
-                    "name": "21-1",
-                    "type": "folder",
-                    "id": "12oFznVVaq5jZyt4eGbdAq1IL_Zy00SuZ",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1U4OuIVQltp6qQAR6_aXoOyKyDKb7ac-y",
-                        "mimeType": "application/octet-stream",
-                        "size": "945"
-                      },
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "16fo2U5ca7wmCiJPLFD-X6xo_lk_0qiWg",
-                        "mimeType": "application/octet-stream",
-                        "size": "733"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1gesIIJW9WWP9xqOJTpjGY33fjJ30erth",
-                        "mimeType": "application/octet-stream",
-                        "size": "1355"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "22-2",
-                    "type": "folder",
-                    "id": "1jRvZTHXkQbOk47nbY8DqX-XRBU57UwY4",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "13k-n2rGdDEQ51X2o3o7vXxUlwXDy7dYB",
-                        "mimeType": "application/octet-stream",
-                        "size": "1980"
-                      },
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1hkOh8ZcduBzBdzp288fYz6hOOqx--oHr",
-                        "mimeType": "application/octet-stream",
-                        "size": "1474"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1O2qpKt0pGH2rWpHgG3yj8dyQc7G29lJ1",
-                        "mimeType": "application/octet-stream",
-                        "size": "1060"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "22-1",
-                    "type": "folder",
-                    "id": "1-OvVkf5xSYpRfZ1l8urLJKovssIRA-gt",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "14ldUvL1U-Ppl7w8BigBqrpX8WIbiCpgX",
-                        "mimeType": "application/octet-stream",
-                        "size": "1407"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1hRW4_bV38Yx3HwjkdkPwH0nbOM4q6B-w",
-                        "mimeType": "application/octet-stream",
-                        "size": "1008"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "20-2",
-                    "type": "folder",
-                    "id": "1ZyWz_Sj5yZLhyvnEewOoUdV-37piPUT6",
-                    "children": [
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1KQMnT8JZZCqu58hD1iTCNuQ3_3Hf0OBE",
-                        "mimeType": "application/octet-stream",
-                        "size": "1347"
-                      },
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1xSA6SWpRaCdfZksyUAfaVPkuijEU2wg2",
-                        "mimeType": "application/octet-stream",
-                        "size": "2387"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1lrxdWb-rnN6tPhvvd57GOyvZBJHsAE-X",
-                        "mimeType": "application/octet-stream",
-                        "size": "868"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "21-2",
-                    "type": "folder",
-                    "id": "1JnOlRyxxlmmJIT3McMje0mPCGmn4IZVx",
-                    "children": [
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1P7qSaB7X3nk8I3CZ9LVGeBmnVvzq7Vkw",
-                        "mimeType": "application/octet-stream",
-                        "size": "1417"
-                      },
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "19lENXukZ65xpp6f4i1hcMkDxXcxqL1g8",
-                        "mimeType": "application/octet-stream",
-                        "size": "1071"
-                      },
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1oY0uBdrBfmE59S2eIQduCJWTg_96Mi6Q",
-                        "mimeType": "application/octet-stream",
-                        "size": "1744"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "20-1",
-                    "type": "folder",
-                    "id": "1XI0nJupflMLfF_poK3Q8mH-jpxT6rmmd",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "13ZN95TuQrW6MB5T0v0NVOIKukCRKlvLq",
-                        "mimeType": "application/octet-stream",
-                        "size": "1576"
-                      },
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1skJJT9ezQboC28TS6t_sAHbXlopZoa0e",
-                        "mimeType": "application/octet-stream",
-                        "size": "753"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1ixGzvaOaQTQtpf9qOuwD5mI3Kub6mZIa",
-                        "mimeType": "application/octet-stream",
-                        "size": "844"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "18-2",
-                    "type": "folder",
-                    "id": "10CGgEESBjl8x5Po2IjgY4-zpldVa_4uU",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1vCRrX0sGo-QzYebmQguuVlvHV1Qn2fBQ",
-                        "mimeType": "application/octet-stream",
-                        "size": "1080"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "19-3",
-                    "type": "folder",
-                    "id": "1g6iz5MadpwIYI3QLFqp7VEl_B956Etj6",
-                    "children": [
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1J5LvIsjFwPF4XvamGm6oBBtseMltcxCC",
-                        "mimeType": "application/octet-stream",
-                        "size": "1080"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "17-2",
-                    "type": "folder",
-                    "id": "1Z0F_HjFghWZE4KFYNXkoySMMBpw5YYer",
-                    "children": [
-                      {
-                        "name": "Pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1rG6hLGiezmd-63b64It-mC-GWyNO0iSp",
-                        "mimeType": "application/octet-stream",
-                        "size": "1362"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "16-3",
-                    "type": "folder",
-                    "id": "1qvTXoYhOcJiTZP37JpMzHu7jVMxzBfyw",
-                    "children": [
-                      {
-                        "name": "Pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1kZWSvo-00V0z5nMZVQGmORAtpz0AvRo0",
-                        "mimeType": "application/octet-stream",
-                        "size": "1407"
-                      },
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1x0P2sEXDqPphNmOZc7wMQCiJeWCZSt5m",
-                        "mimeType": "application/octet-stream",
-                        "size": "1058"
-                      }
-                    ],
-                    "total_files": 2
-                  }
-                ],
-                "total_files": 22
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1GlXcJR0eO2xwKdRR4mpOUAGJSTu2rlHI",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_1.pdf",
-                    "type": "file",
-                    "id": "1PV1f6QuejN0_x2gqweFa1JhCvmVH_l24",
-                    "mimeType": "application/pdf",
-                    "size": "107291"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_3.pdf",
-                    "type": "file",
-                    "id": "1KYdqbi-iab6PRvEKJ5_AzJZ7qzmveBsw",
-                    "mimeType": "application/pdf",
-                    "size": "231480"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_2.pdf",
-                    "type": "file",
-                    "id": "1i_EUEVxtQd3K8FCAXyEN0oQZMWS_qLwo",
-                    "mimeType": "application/pdf",
-                    "size": "98382"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1_bCUllMg-ullIRJFMGAmEXn6WxcbXtSG",
-                "children": [
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1qTkX2sIGi-BnJIHzxm_-Kc5tRiYH94sI",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47295"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "18dVPZLK5hzFboC8iIw3Y5Qcq6Ei2wgh-",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46668"
-                  },
-                  {
-                    "name": "UNI-SI205-PC1-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1_owIX4OmfMA4ipYEFUxZYXOVsBE3G7_H",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47400"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "PC1_S.F..pdf",
-                "type": "file",
-                "id": "1dZE0NxWIqWULtjwqvS6A5e16h8-nC1Az",
-                "mimeType": "application/pdf",
-                "size": "194095"
-              },
-              {
-                "name": "PC1_22-2.pdf",
-                "type": "file",
-                "id": "13geDWnYoHE5uEKmczOyFCDcOw1YrhZpI",
-                "mimeType": "application/pdf",
-                "size": "1446086"
-              },
-              {
-                "name": "PC1_15-2.pdf",
-                "type": "file",
-                "id": "1heh_wKZdqAefT9pAkpyb_ehKCSVaJHwf",
-                "mimeType": "application/pdf",
-                "size": "668708"
-              },
-              {
-                "name": "PC1_16-3.pdf",
-                "type": "file",
-                "id": "1n13wvMq2CcTBLSjF3sRiKQADMcVVW3a0",
-                "mimeType": "application/pdf",
-                "size": "697038"
-              },
-              {
-                "name": "PC1_18-2.pdf",
-                "type": "file",
-                "id": "1e4bQGulNhgDGBgKOAq6ZpSmH0BlHZsBJ",
-                "mimeType": "application/pdf",
-                "size": "202932"
-              },
-              {
-                "name": "PC1_19-3.jpg",
-                "type": "file",
-                "id": "1r49eYTZ0hdVoG_IklzMb6NcJtaXq918N",
-                "mimeType": "image/jpeg",
-                "size": "58676"
-              },
-              {
-                "name": "PC1_22-1.pdf",
-                "type": "file",
-                "id": "1gBter2ENA0tdESKnGkNTtls2pSEmORnC",
-                "mimeType": "application/pdf",
-                "size": "1679041"
-              },
-              {
-                "name": "PC1_17-1.pdf",
-                "type": "file",
-                "id": "1RmcGqfbSSKtlJ7Wqv7GwuM3FrerCRbJi",
-                "mimeType": "application/pdf",
-                "size": "613027"
-              },
-              {
-                "name": "PC1_21-1.pdf",
-                "type": "file",
-                "id": "1poAUTgCvKcwfsECOvIpYexcTAZ3Qvc5A",
-                "mimeType": "application/pdf",
-                "size": "372054"
-              },
-              {
-                "name": "PC1_20-1.pdf",
-                "type": "file",
-                "id": "1c6gH-AO4mHEmcD9nlipMaHHRD3Bs5iLT",
-                "mimeType": "application/pdf",
-                "size": "344285"
-              },
-              {
-                "name": "PC1_20-2.pdf",
-                "type": "file",
-                "id": "1MV1WQyJwCCYvyobewpYsdN8S13M-0TMM",
-                "mimeType": "application/pdf",
-                "size": "415732"
-              },
-              {
-                "name": "Compendio_PC1.pdf",
-                "type": "file",
-                "id": "1GDx6K1oYmAGBplJ9cK6hr1EWXIVaRZ4_",
-                "mimeType": "application/pdf",
-                "size": "899185"
-              },
-              {
-                "name": "PC1_16-2.pdf",
-                "type": "file",
-                "id": "1m9Xm8h5lwqBLsot_jdtEvGBLAnerKAeK",
-                "mimeType": "application/pdf",
-                "size": "949559"
-              },
-              {
-                "name": "PC1_17-2.pdf",
-                "type": "file",
-                "id": "1JQRNmPR11ktG4wzwdNvDlaHCdJNcc5t1",
-                "mimeType": "application/pdf",
-                "size": "140718"
-              },
-              {
-                "name": "PC1_14-2.pdf",
-                "type": "file",
-                "id": "1H5B2L8dze26gV5KpsSnlf5VunbwUXTd-",
-                "mimeType": "application/pdf",
-                "size": "143265"
-              }
-            ],
-            "total_files": 49
-          },
-          {
-            "name": "EP",
-            "type": "folder",
-            "id": "1AJjau0srdFQPc4eXyjGuPM_bg3GViXWq",
-            "children": [
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "16m6j7WYWa1d144eqMv4k7fyLktBYKyr5",
-                "children": [
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1qMFjjJcSN5XDjxcNM9gBqrc8XAwvtQGM",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "124803"
-                  },
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1JLgENsdAdIXU8yoSQmSZZGzkwKnXe9rh",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "102639"
-                  },
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1ZOBy5jOibvwyTbH87V1IieP_HMklIqMG",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "134428"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "Soluciones",
-                "type": "folder",
-                "id": "1rkN2kxRPWm82uaKJwix0WOPcN5NpO8LZ",
-                "children": [
-                  {
-                    "name": "21-2",
-                    "type": "folder",
-                    "id": "1Pk9Z7GgzavT3vO5IQqsUGblfwJnTLtAS",
-                    "children": [
-                      {
-                        "name": "Parcial_-_2021_II_-_Solucionario.pdf",
-                        "type": "file",
-                        "id": "1DtROMXQbPNHPtv4lAeJldkt2WgwpobOe",
-                        "mimeType": "application/pdf",
-                        "size": "134118"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "22-2",
-                    "type": "folder",
-                    "id": "1RV9gnjZKjVqjJdVE4zHxQichYJxLVjpm",
-                    "children": [
-                      {
-                        "name": "Pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1mvUlG0ItstgobZdXNwS-pSf8-EP6YRF1",
-                        "mimeType": "application/octet-stream",
-                        "size": "5147"
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "19-3",
-                    "type": "folder",
-                    "id": "1YHyt9PKRztznw3qRl_G0AhoVBFWg0YaE",
-                    "children": [
-                      {
-                        "name": "Pregunta_3",
-                        "type": "folder",
-                        "id": "1zsy2ezOd4z2g37IAYUoOBmnO81BXYamd",
-                        "children": [
-                          {
-                            "name": "EX_PARCIAL_19-III_p3.cpp",
-                            "type": "file",
-                            "id": "1yvFmef8n0MUpMZQwkkd6todqJdkbLklY",
-                            "mimeType": "application/octet-stream",
-                            "size": "404"
-                          }
-                        ],
-                        "total_files": 1
-                      }
-                    ],
-                    "total_files": 1
-                  },
-                  {
-                    "name": "16-2",
-                    "type": "folder",
-                    "id": "1Cf-mjikGU615rx2gpE2k80lCEBzsLiQd",
-                    "children": [
-                      {
-                        "name": "Pregunta_3",
-                        "type": "folder",
-                        "id": "112Iirgwu01ERFWyJXihSlem5raCdShxX",
-                        "children": [
-                          {
-                            "name": "EX_PARCIAL_16-II_p2.cpp",
-                            "type": "file",
-                            "id": "1Qi7fj34snOoj6Rba7t3VCHmJO22LcIQK",
-                            "mimeType": "application/octet-stream",
-                            "size": "1797"
-                          }
-                        ],
-                        "total_files": 1
-                      }
-                    ],
-                    "total_files": 1
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "18BGpSvxdPRkxWjXsi2zAHvzAUplIoU4r",
-                "children": [
-                  {
-                    "name": "EP_25-1_Sol..pdf",
-                    "type": "file",
-                    "id": "16G5crMA0lQDEknDLj5OFyHVIryYLqNGt",
-                    "mimeType": "application/pdf",
-                    "size": "56034"
-                  },
-                  {
-                    "name": "EP_25-1.pdf",
-                    "type": "file",
-                    "id": "13IbVGU9u0H8qBSBNs_27Ra0vMq_CNuKT",
-                    "mimeType": "application/pdf",
-                    "size": "361111"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1SXXA-CcHj5HcdUTmqOCZD1Kr9YRyjFgC",
-                "children": [
-                  {
-                    "name": "EP_24-2_Sol..rar",
-                    "type": "file",
-                    "id": "10GZ0reSF_RjwScsBynVadD5LaRjbKPek",
-                    "mimeType": "application/x-rar",
-                    "size": "2116"
-                  },
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "13O3e-2r8aTD6RqqEE7h9fW4BP0p-Ui8D",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46858"
-                  },
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "11-hjdI2K3RcRNGX7N7B4NdCqk0_JTF7Q",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "84295"
-                  },
-                  {
-                    "name": "UNI-SI205-EP-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1sthHvyCELJtF4ZkC-w6UPeJ1NuKVtOYU",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "51242"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "EP_24-1.pdf",
-                "type": "file",
-                "id": "1T5RwlqmNXcWTkN6p8w9ZM9Nry2B9K0rb",
-                "mimeType": "application/pdf",
-                "size": "1493330"
-              },
-              {
-                "name": "EP_16-3.pdf",
-                "type": "file",
-                "id": "1eHGpSf5rGWGo02-BIvOaDGQVUuL4BZuN",
-                "mimeType": "application/pdf",
-                "size": "666121"
-              },
-              {
-                "name": "EP_20-2.pdf",
-                "type": "file",
-                "id": "1rhLo-TrLWMrJlfaEa1k9AchqiUWCdLT5",
-                "mimeType": "application/pdf",
-                "size": "316080"
-              },
-              {
-                "name": "EP_17-2.jpg",
-                "type": "file",
-                "id": "1nJCe2tucgzrcjovIKFGt0PFTHmqMEtHH",
-                "mimeType": "image/jpeg",
-                "size": "3013402"
-              },
-              {
-                "name": "EP_15-2.pdf",
-                "type": "file",
-                "id": "1UPRjPBSF0Rre2yIjDTmMac-3SMDRIOjw",
-                "mimeType": "application/pdf",
-                "size": "690623"
-              },
-              {
-                "name": "EP_22-1.pdf",
-                "type": "file",
-                "id": "1qSxMWfK10UsTKqmNNdwIeSMotO_tE9ds",
-                "mimeType": "application/pdf",
-                "size": "839952"
-              },
-              {
-                "name": "EP_16-2.pdf",
-                "type": "file",
-                "id": "1ClCIM4FMugj261G6EpMZtmwVe0zCAJ3W",
-                "mimeType": "application/pdf",
-                "size": "1115070"
-              },
-              {
-                "name": "EP_17-1.pdf",
-                "type": "file",
-                "id": "1qYmRneqNL6yGlJGrK0EDtcIWmUzME8Ui",
-                "mimeType": "application/pdf",
-                "size": "1529902"
-              },
-              {
-                "name": "EP_21-2.pdf",
-                "type": "file",
-                "id": "1yS2--zxe_ecL2Rvm2KzYp4LJ--oOZBP0",
-                "mimeType": "application/pdf",
-                "size": "400015"
-              },
-              {
-                "name": "Compendio_EP.pdf",
-                "type": "file",
-                "id": "1ymCGge2MiUwb2sQ1iuYEmoA_qy63sCAI",
-                "mimeType": "application/pdf",
-                "size": "4589518"
-              },
-              {
-                "name": "EP_18-1.jpg",
-                "type": "file",
-                "id": "1-xCX5A1sK3j7k418HRmgov3UXYcnKQgw",
-                "mimeType": "image/jpeg",
-                "size": "272371"
-              },
-              {
-                "name": "EP_20-1.pdf",
-                "type": "file",
-                "id": "1qOdR6nzJBMG1MoWqPnf-nnFbo8hIi6SM",
-                "mimeType": "application/pdf",
-                "size": "400501"
-              },
-              {
-                "name": "EP_21-1.pdf",
-                "type": "file",
-                "id": "1gTP1IvCaVpeyrZw5ADOh3HVTHJgANU1g",
-                "mimeType": "application/pdf",
-                "size": "165195"
-              },
-              {
-                "name": "EP_22-2.pdf",
-                "type": "file",
-                "id": "1P4fFmKZJBucSRhfpMTfUADV2C-aHkpdH",
-                "mimeType": "application/pdf",
-                "size": "1425608"
-              },
-              {
-                "name": "EP_19-3.jpg",
-                "type": "file",
-                "id": "1i_VOCVhFNfckPTNtuL67avhhvchMgywn",
-                "mimeType": "image/jpeg",
-                "size": "57899"
-              }
-            ],
-            "total_files": 28
-          },
-          {
-            "name": "EF",
-            "type": "folder",
-            "id": "134W2ayCqUYA_dybK5eI9kIhcW-EHvcu2",
-            "children": [
-              {
-                "name": "25-2",
-                "type": "folder",
-                "id": "1lb4ZOOP_7VUkHtoJp_FHKxuAstE8elee",
-                "children": [
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "1zxNjGJ0jJlbB-VdibGjmtNnt9HWFNVnX",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47466"
-                  },
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1t0SGfTz4EIiCaLthKPRz2MBTagJXbc7m",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46571"
-                  },
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1gaPjE_lcJlzoP4FKw50KjVQlDylAPKEq",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "47692"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "Soluciones",
-                "type": "folder",
-                "id": "1fRixEgMus77HM3ZeZOBZ731WvwesFP9L",
-                "children": [
-                  {
-                    "name": "22_-_1",
-                    "type": "folder",
-                    "id": "1keeVc4NoxHESIZMtsqugKYGxhP8kdVyz",
-                    "children": [
-                      {
-                        "name": "pregunta_3.cpp",
-                        "type": "file",
-                        "id": "1jwFA3N1fvTMWOZOlGfgSvShmr-BZvQAP",
-                        "mimeType": "application/octet-stream",
-                        "size": "962"
-                      },
-                      {
-                        "name": "pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1zyZM9EOG9QlNtDUCnjriw2MoG87Acvim",
-                        "mimeType": "application/octet-stream",
-                        "size": "1894"
-                      },
-                      {
-                        "name": "ALGORITMIA.TXT",
-                        "type": "file",
-                        "id": "1D1n9XLIkwBr2eFLpLNFVUA3CvY-iteqA",
-                        "mimeType": "text/plain",
-                        "size": "40"
-                      },
-                      {
-                        "name": "pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1E--olSBpp1YDWKuTDA2OPagiBr9PuGuB",
-                        "mimeType": "application/octet-stream",
-                        "size": "1694"
-                      },
-                      {
-                        "name": "VENTAS.TXT",
-                        "type": "file",
-                        "id": "1pZSfgh0-ldNzZ_uRs9WneWaop6Q6miy2",
-                        "mimeType": "text/plain",
-                        "size": "281"
-                      }
-                    ],
-                    "total_files": 5
-                  },
-                  {
-                    "name": "21-_2",
-                    "type": "folder",
-                    "id": "1oelVioRHGnK4fdg_t190zmV3OD0IxQV_",
-                    "children": [
-                      {
-                        "name": "pregunta_2.cpp",
-                        "type": "file",
-                        "id": "1h69zCB9tlfa8Zne6ixQEsiZbgJogHsEQ",
-                        "mimeType": "application/octet-stream",
-                        "size": "2911"
-                      },
-                      {
-                        "name": "pregunta_1.cpp",
-                        "type": "file",
-                        "id": "1DqIKysjNfwzw0E-jazPcADpeIUXIerkE",
-                        "mimeType": "application/octet-stream",
-                        "size": "1331"
-                      },
-                      {
-                        "name": "ALUMNOS2.txt",
-                        "type": "file",
-                        "id": "1w29ink1qHNBvimsoaiK3DaWD2nK0Ao1N",
-                        "mimeType": "text/plain",
-                        "size": "66"
-                      },
-                      {
-                        "name": "FRASES.txt",
-                        "type": "file",
-                        "id": "14PW3NI4qiZQatjrJHkK9M6EkHyvrPhw6",
-                        "mimeType": "text/plain",
-                        "size": "130"
-                      }
-                    ],
-                    "total_files": 4
-                  }
-                ],
-                "total_files": 9
-              },
-              {
-                "name": "EF_22-1",
-                "type": "folder",
-                "id": "11aDlAGhWXEifNkXEyG8CpeWH-4GELrB3",
-                "children": [
-                  {
-                    "name": "EF_22-1.pdf",
-                    "type": "file",
-                    "id": "13K4FUaHknlqO-LWbWm4hjNsZ1yOYlnSy",
-                    "mimeType": "application/pdf",
-                    "size": "383734"
-                  },
-                  {
-                    "name": "VENTAS.TXT",
-                    "type": "file",
-                    "id": "1tnMIZxLftu_g5MWX-wbeBj_0_rM-fNZQ",
-                    "mimeType": "text/plain",
-                    "size": "281"
-                  },
-                  {
-                    "name": "ALGORITMIA.TXT",
-                    "type": "file",
-                    "id": "1TQtfnzxV1Lv8HFNoPZOxSfDfo3g7FiEq",
-                    "mimeType": "text/plain",
-                    "size": "40"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "EF_22-2",
-                "type": "folder",
-                "id": "15b_spRWT9X8TiEbGXjCDDukQgICG4LUf",
-                "children": [
-                  {
-                    "name": "NOTAS.TXT",
-                    "type": "file",
-                    "id": "1vWB274fjJKRp_L_43k3yp3MU7S3xy0dV",
-                    "mimeType": "text/plain",
-                    "size": "68"
-                  },
-                  {
-                    "name": "EF_22-2.pdf",
-                    "type": "file",
-                    "id": "1sf90WfiQoqnwBZoQENO7aVIkvusRPCrw",
-                    "mimeType": "application/pdf",
-                    "size": "961790"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "25-1",
-                "type": "folder",
-                "id": "1NXDmXRqIol3amZ_9bLK2zOsCM-8aED74",
-                "children": [
-                  {
-                    "name": "EF_25-1_Sol..pdf",
-                    "type": "file",
-                    "id": "1WciFZFU9OPOyD6VF8-5pT_gQ-UpIwkJo",
-                    "mimeType": "application/pdf",
-                    "size": "60509"
-                  },
-                  {
-                    "name": "EF_25-1.pdf",
-                    "type": "file",
-                    "id": "1O0IBgnGK0OItNPUz9OBktU4oCSWZ04Tk",
-                    "mimeType": "application/pdf",
-                    "size": "328322"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "24-2",
-                "type": "folder",
-                "id": "1FvGTmUtwUhIS2t8Fms63abMQJO5tgmFp",
-                "children": [
-                  {
-                    "name": "EF_24-2_Sol..rar",
-                    "type": "file",
-                    "id": "1fJ80VN6DCwGoKo-dFn3x-NNYaNjJw6sj",
-                    "mimeType": "application/x-rar",
-                    "size": "535881"
-                  },
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_3.pptx",
-                    "type": "file",
-                    "id": "1-aSEl5PBQkA5Sgmyja5yoki-wwKcQK4K",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "476403"
-                  },
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_2.pptx",
-                    "type": "file",
-                    "id": "1ciTnqU33NSlyxHM3HKACZ6tSdWfe2PE1",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "76395"
-                  },
-                  {
-                    "name": "UNI-SI205-EF-Pregunta_1.pptx",
-                    "type": "file",
-                    "id": "14ffU_Ohg17BhgT3j6QaH1kiBdSmozGd8",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "46633"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "EF_24-1.pdf",
-                "type": "file",
-                "id": "1kwqWnUvaM-D33_OK9cbIi6kFPSUeUq9W",
-                "mimeType": "application/pdf",
-                "size": "1632401"
-              },
-              {
-                "name": "EF_16-3.pdf",
-                "type": "file",
-                "id": "1Ue1XQMcKTVl08nmUTU8OgKVPskYFY2Mu",
-                "mimeType": "application/pdf",
-                "size": "1134527"
-              },
-              {
-                "name": "EF_20-2.pdf",
-                "type": "file",
-                "id": "12lLncgOASNcLt6iY0yVCpTexoQP4dYb7",
-                "mimeType": "application/pdf",
-                "size": "414464"
-              },
-              {
-                "name": "EF_21-2.pdf",
-                "type": "file",
-                "id": "1VedXEXWXl0wmWw9XuSE--yBQi9hOQ41V",
-                "mimeType": "application/pdf",
-                "size": "318536"
-              },
-              {
-                "name": "EF_16-2.pdf",
-                "type": "file",
-                "id": "15xV6nGA2IF91U5qgAQphCqOY4217y7xv",
-                "mimeType": "application/pdf",
-                "size": "1260422"
-              },
-              {
-                "name": "EF_19-3.jpg",
-                "type": "file",
-                "id": "17sbqPiV38lrBgtxlyBWDVRsWQQaeftT4",
-                "mimeType": "image/jpeg",
-                "size": "67661"
-              },
-              {
-                "name": "EF_20-1.pdf",
-                "type": "file",
-                "id": "1Z44URfIsRJQ5C3Xe501yBoQv64hjeVxU",
-                "mimeType": "application/pdf",
-                "size": "383239"
-              }
-            ],
-            "total_files": 30
-          }
-        ],
-        "total_files": 210
-      },
-      {
-        "name": "Material_Sotelo",
-        "type": "folder",
-        "id": "1EPiBh7j5qL-9wZaO0JohlFTsiShelREq",
-        "children": [
-          {
-            "name": "UNI-SI205U-11-Archivos.pdf",
-            "type": "file",
-            "id": "1s8w0F-8nADsxJBcDnMd_z5uuu7P46OSO",
-            "mimeType": "application/pdf",
-            "size": "826257"
-          },
-          {
-            "name": "UNI-SI205U-10-Funciones_recursivas.pdf",
-            "type": "file",
-            "id": "1f-JAtB_d1qm1TIBwxC0mT0NgPnoDQOZd",
-            "mimeType": "application/pdf",
-            "size": "592581"
-          },
-          {
-            "name": "UNI-SI205U-09-Funciones.pdf",
-            "type": "file",
-            "id": "1BEQwtgMr3D8_RSmQ3Jx8h_culifhcl9B",
-            "mimeType": "application/pdf",
-            "size": "606496"
-          },
-          {
-            "name": "UNI-SI205U-08-Registros.pdf",
-            "type": "file",
-            "id": "1vKYbhFcz0pv7tFn45Gni6XQkjtju6TT-",
-            "mimeType": "application/pdf",
-            "size": "347396"
-          },
-          {
-            "name": "UNI-SI205U-07-Cadena_de_caracteres.pdf",
-            "type": "file",
-            "id": "1zyRPeL77jxEQbBGzGYvgB3Jj-aE6EDL0",
-            "mimeType": "application/pdf",
-            "size": "972066"
-          },
-          {
-            "name": "UNI-SI205U-06-Arreglos_multidimensionales.pdf",
-            "type": "file",
-            "id": "14gxG_omVwNNfdJXDYWEBBrrNcm_XExkB",
-            "mimeType": "application/pdf",
-            "size": "289750"
-          },
-          {
-            "name": "UNI-SI205U-05-Ordenamiento_y_búsqueda.pdf",
-            "type": "file",
-            "id": "1Uumpd7SQRo9e3fVB2pU2xnAbODcNHZU7",
-            "mimeType": "application/pdf",
-            "size": "916119"
-          },
-          {
-            "name": "UNI-SI205U-04-Arreglos.pdf",
-            "type": "file",
-            "id": "1ovfH70PZ1-9FP34ghiMcA5vp25G1vSB1",
-            "mimeType": "application/pdf",
-            "size": "763940"
-          },
-          {
-            "name": "UNI-SI205U-03-Estructuras_de_control_-_Iteración.pdf",
-            "type": "file",
-            "id": "12g4iPim3lyR8I3X_fnoRrciSOxyvRnxk",
-            "mimeType": "application/pdf",
-            "size": "814558"
-          },
-          {
-            "name": "UNI-SI205U-02-Estructuras_de_control_-_Secuencia_y_selección.pdf",
-            "type": "file",
-            "id": "12oc3Sv3NbSuDkWeWFhJsS5l4CAmlTKPT",
-            "mimeType": "application/pdf",
-            "size": "856091"
-          },
-          {
-            "name": "UNI-SI205U-01-Introducción.pdf",
-            "type": "file",
-            "id": "17mMK29BHmGeAOeqnooBZBklHUblupwcF",
-            "mimeType": "application/pdf",
-            "size": "848474"
-          },
-          {
-            "name": "UNI-SI205U-12-Punteros_y_estructuras_dinámicas-último.pdf",
-            "type": "file",
-            "id": "1c-jvh-BdWWH-7gqM1MwFzxO-i9GKLRTQ",
-            "mimeType": "application/pdf",
-            "size": "644591"
-          }
-        ],
-        "total_files": 12
-      },
-      {
-        "name": "Material_Acosta",
-        "type": "folder",
-        "id": "1sZ5qTXfctAJxublR7rwko_PEq-JJb1i6",
-        "children": [
           {
             "name": "Examenes",
             "type": "folder",
@@ -2840,7 +1008,7 @@
                     "type": "file",
                     "id": "1AD0HpRfwL0booebCe9Qa2HizzDA9BndZ",
                     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "12830"
+                    "size": "8399"
                   },
                   {
                     "name": "Semana_5_ejemplo1.cpp",
@@ -3036,6 +1204,13 @@
                 "id": "1qDmfuKud5QJNIm5gBe2o1hTEzKv9U3cM",
                 "children": [
                   {
+                    "name": "Ejercicios_de_la_semana_2.docx",
+                    "type": "file",
+                    "id": "1o4gFITGpserAgzB0Snt0l6Hz2-kCraHQ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "9560"
+                  },
+                  {
                     "name": "Semana_2_ejemplo_5.cpp",
                     "type": "file",
                     "id": "1MBILp8-d6gJ-FdRpcyaS6fw2VGX5Q3u1",
@@ -3048,13 +1223,6 @@
                     "id": "1Xow53HDGgXYxM1Jk6npTGxDgvrvLrkdH",
                     "mimeType": "application/octet-stream",
                     "size": "743"
-                  },
-                  {
-                    "name": "Ejercicios_de_la_semana_2.docx",
-                    "type": "file",
-                    "id": "1o4gFITGpserAgzB0Snt0l6Hz2-kCraHQ",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "12602"
                   },
                   {
                     "name": "Semana_2_ejemplo_6.cpp",
@@ -3321,6 +1489,13 @@
                 "id": "1pZP1gUeBig7-HQdfR53NArUOtJ1RjtHu",
                 "children": [
                   {
+                    "name": "Lista_de_ejercicios_de_la_semana_12.docx",
+                    "type": "file",
+                    "id": "1-4UpzX-fUu-W5d_B7ROQNQDnXfMZTprD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "9982"
+                  },
+                  {
                     "name": "ALUMNOS.TXT",
                     "type": "file",
                     "id": "1kkRAs3ammCgOOeVl4ZvWS63zzcXBSf6Z",
@@ -3445,13 +1620,6 @@
                     "id": "1MkrPKLRGpoKxZHErnL74zJwB-AyfmA-9",
                     "mimeType": "application/octet-stream",
                     "size": "1041"
-                  },
-                  {
-                    "name": "Lista_de_ejercicios_de_la_semana_12.docx",
-                    "type": "file",
-                    "id": "1-4UpzX-fUu-W5d_B7ROQNQDnXfMZTprD",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "14932"
                   }
                 ],
                 "total_files": 19
@@ -4203,9 +2371,1620 @@
             "total_files": 69
           }
         ],
-        "total_files": 243
+        "total_files": 257
+      },
+      {
+        "name": "Prof._Sotelo",
+        "type": "folder",
+        "id": "1EPiBh7j5qL-9wZaO0JohlFTsiShelREq",
+        "children": [
+          {
+            "name": "UNI-SI205U-11-Archivos.pdf",
+            "type": "file",
+            "id": "1s8w0F-8nADsxJBcDnMd_z5uuu7P46OSO",
+            "mimeType": "application/pdf",
+            "size": "826257"
+          },
+          {
+            "name": "UNI-SI205U-10-Funciones_recursivas.pdf",
+            "type": "file",
+            "id": "1f-JAtB_d1qm1TIBwxC0mT0NgPnoDQOZd",
+            "mimeType": "application/pdf",
+            "size": "592581"
+          },
+          {
+            "name": "UNI-SI205U-09-Funciones.pdf",
+            "type": "file",
+            "id": "1BEQwtgMr3D8_RSmQ3Jx8h_culifhcl9B",
+            "mimeType": "application/pdf",
+            "size": "606496"
+          },
+          {
+            "name": "UNI-SI205U-08-Registros.pdf",
+            "type": "file",
+            "id": "1vKYbhFcz0pv7tFn45Gni6XQkjtju6TT-",
+            "mimeType": "application/pdf",
+            "size": "347396"
+          },
+          {
+            "name": "UNI-SI205U-07-Cadena_de_caracteres.pdf",
+            "type": "file",
+            "id": "1zyRPeL77jxEQbBGzGYvgB3Jj-aE6EDL0",
+            "mimeType": "application/pdf",
+            "size": "972066"
+          },
+          {
+            "name": "UNI-SI205U-06-Arreglos_multidimensionales.pdf",
+            "type": "file",
+            "id": "14gxG_omVwNNfdJXDYWEBBrrNcm_XExkB",
+            "mimeType": "application/pdf",
+            "size": "289750"
+          },
+          {
+            "name": "UNI-SI205U-05-Ordenamiento_y_búsqueda.pdf",
+            "type": "file",
+            "id": "1Uumpd7SQRo9e3fVB2pU2xnAbODcNHZU7",
+            "mimeType": "application/pdf",
+            "size": "916119"
+          },
+          {
+            "name": "UNI-SI205U-04-Arreglos.pdf",
+            "type": "file",
+            "id": "1ovfH70PZ1-9FP34ghiMcA5vp25G1vSB1",
+            "mimeType": "application/pdf",
+            "size": "763940"
+          },
+          {
+            "name": "UNI-SI205U-03-Estructuras_de_control_-_Iteración.pdf",
+            "type": "file",
+            "id": "12g4iPim3lyR8I3X_fnoRrciSOxyvRnxk",
+            "mimeType": "application/pdf",
+            "size": "814558"
+          },
+          {
+            "name": "UNI-SI205U-02-Estructuras_de_control_-_Secuencia_y_selección.pdf",
+            "type": "file",
+            "id": "12oc3Sv3NbSuDkWeWFhJsS5l4CAmlTKPT",
+            "mimeType": "application/pdf",
+            "size": "856091"
+          },
+          {
+            "name": "UNI-SI205U-01-Introducción.pdf",
+            "type": "file",
+            "id": "17mMK29BHmGeAOeqnooBZBklHUblupwcF",
+            "mimeType": "application/pdf",
+            "size": "848474"
+          },
+          {
+            "name": "UNI-SI205U-12-Punteros_y_estructuras_dinámicas-último.pdf",
+            "type": "file",
+            "id": "1c-jvh-BdWWH-7gqM1MwFzxO-i9GKLRTQ",
+            "mimeType": "application/pdf",
+            "size": "644591"
+          }
+        ],
+        "total_files": 12
+      },
+      {
+        "name": "Códigos_para_no_jalar",
+        "type": "file",
+        "id": "1WMHpRRuCXCjd2Wc_-NpNYiavdvDjPq8PzPFWiJ5Vims",
+        "mimeType": "application/vnd.google-apps.document",
+        "size": "1024"
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "129pTw4sLudWbHRs60JfZeo3kM2WhJbm1",
+        "children": [
+          {
+            "name": "SI205_Plantilla_Examen.pptx",
+            "type": "file",
+            "id": "1psVet1hls8oLnpVGf25no5vGIR6SZZS9",
+            "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+            "size": "47039"
+          },
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "1XbmOSlAliZj3OD-A_sJgCq7fFjLJksw5",
+            "children": [
+              {
+                "name": "SI205_PC2_22-2_Sol",
+                "type": "folder",
+                "id": "1zhCrssMUyzTNHvr-30TQN_8g5OmPaC3D",
+                "children": [
+                  {
+                    "name": "SI205_PC2_22-2_Sol_P3.cpp",
+                    "type": "file",
+                    "id": "1AoD6SgKsrA1NJcvdpKZsTyjdtpp3SEW9",
+                    "mimeType": "application/octet-stream",
+                    "size": "1768"
+                  },
+                  {
+                    "name": "SI205_PC2_22-2_Sol_P2.cpp",
+                    "type": "file",
+                    "id": "1RuvfICgl6VjCt9spTAI8GMS8APCWPApN",
+                    "mimeType": "application/octet-stream",
+                    "size": "1468"
+                  },
+                  {
+                    "name": "SI205_PC2_22-2_Sol_P1.cpp",
+                    "type": "file",
+                    "id": "1jbfeZ7NTzYJ-FIV9W9DDRgDmFSOPeyIP",
+                    "mimeType": "application/octet-stream",
+                    "size": "2288"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SI205_PC2_26-2.pdf",
+                "type": "file",
+                "id": "1uhn37b7ZJXKYYT7A6Qr6RpVanODtT1M5",
+                "mimeType": "application/pdf",
+                "size": "255966"
+              },
+              {
+                "name": "SI205_PC2_26-1.pdf",
+                "type": "file",
+                "id": "1JcK2aHdS9GhR12oSfDkRisjg6BXf6zTm",
+                "mimeType": "application/pdf",
+                "size": "312053"
+              },
+              {
+                "name": "SI205_PC2_25-1.pdf",
+                "type": "file",
+                "id": "1Dcz_hmZmryeP05EZKg1MOi5tLVCIatY_",
+                "mimeType": "application/pdf",
+                "size": "276643"
+              },
+              {
+                "name": "SI205_PC2_25-2.pdf",
+                "type": "file",
+                "id": "1HyI5Rel-n6m5RMfLuqBjuYHtaajFrn63",
+                "mimeType": "application/pdf",
+                "size": "301033"
+              },
+              {
+                "name": "SI205_PC2_24-2.pdf",
+                "type": "file",
+                "id": "19u3qpg9vv-TEah5wQSYwYwK0fC5kMuSP",
+                "mimeType": "application/pdf",
+                "size": "249286"
+              },
+              {
+                "name": "SI205_PC2_24-1.pdf",
+                "type": "file",
+                "id": "1QAJ5GA1dVuN8kQTiE0m2ybFjhD8R95CY",
+                "mimeType": "application/pdf",
+                "size": "299876"
+              },
+              {
+                "name": "SI205_PC2_23-2.pdf",
+                "type": "file",
+                "id": "1I8mp8PEbRKep0TlghzqvUqRDXC5zWxJ3",
+                "mimeType": "application/pdf",
+                "size": "50916"
+              },
+              {
+                "name": "SI205_PC2_23-1.pdf",
+                "type": "file",
+                "id": "1LAw4UX_t4kGmNvGcqRlOwn5OotuQmGPD",
+                "mimeType": "application/pdf",
+                "size": "54107"
+              },
+              {
+                "name": "SI205_PC2_22-2.pdf",
+                "type": "file",
+                "id": "1UXr0qKVjwUOHQTYfgNcf0VZpfiEJx3uO",
+                "mimeType": "application/pdf",
+                "size": "1737835"
+              },
+              {
+                "name": "SI205_PC2_22-1.pdf",
+                "type": "file",
+                "id": "1DNNvUSs-nflKPoD-0OKrQ4X5akH74vtL",
+                "mimeType": "application/pdf",
+                "size": "79879"
+              },
+              {
+                "name": "SI205_PC2_21-2.pdf",
+                "type": "file",
+                "id": "145cVHibGqOsdwxTmEDh6r_ZkSm-YKB2C",
+                "mimeType": "application/pdf",
+                "size": "468812"
+              },
+              {
+                "name": "SI205_PC2_21-1.pdf",
+                "type": "file",
+                "id": "1NszmuPIoTeaWRTTrVBQCVYoNzV_QzugL",
+                "mimeType": "application/pdf",
+                "size": "372306"
+              },
+              {
+                "name": "SI205_PC2_20-2.pdf",
+                "type": "file",
+                "id": "1iDh-d0Wi6nCtQECi7erLr1TyveryJ00u",
+                "mimeType": "application/pdf",
+                "size": "356540"
+              },
+              {
+                "name": "SI205_PC2_20-1.pdf",
+                "type": "file",
+                "id": "19NfM3N2OISMJvRYF-uAnDa2jbbL_Hxho",
+                "mimeType": "application/pdf",
+                "size": "387211"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "161z04cuil3z-XcuG7wMn6WWBE_55ZDwL",
+                "children": [
+                  {
+                    "name": "ST221_PC2_S.F..pdf",
+                    "type": "file",
+                    "id": "1M-Elpc_CzazbCIgYCH7om7CtosxUuscA",
+                    "mimeType": "application/pdf",
+                    "size": "723922"
+                  },
+                  {
+                    "name": "ST221_Compendio_PC2s.pdf",
+                    "type": "file",
+                    "id": "1glDSKTs6Ft0F94ot_0ihHYbyfXqrDoAQ",
+                    "mimeType": "application/pdf",
+                    "size": "745824"
+                  },
+                  {
+                    "name": "SI205_PC2_19-3.jpg",
+                    "type": "file",
+                    "id": "1FqSeafjPFYX4IMA5ZwI8M7FTUHa8C__o",
+                    "mimeType": "image/jpeg",
+                    "size": "66605"
+                  },
+                  {
+                    "name": "ST221_PC2_18-1.jpg",
+                    "type": "file",
+                    "id": "1rGQSqlwCjqxT7NQqfogXKP4xnCepKelv",
+                    "mimeType": "image/jpeg",
+                    "size": "4217941"
+                  },
+                  {
+                    "name": "ST221_PC2_17-2.jpg",
+                    "type": "file",
+                    "id": "133LZhLCxq9NRV3Wi3Ua_8utPvh3CJ8fu",
+                    "mimeType": "image/jpeg",
+                    "size": "3045144"
+                  },
+                  {
+                    "name": "ST221_PC2_17-1.pdf",
+                    "type": "file",
+                    "id": "1i8Zay-OhXysEJ6e5BrK9fpZuLf-5s-av",
+                    "mimeType": "application/pdf",
+                    "size": "921033"
+                  },
+                  {
+                    "name": "ST221_PC2_16-3.pdf",
+                    "type": "file",
+                    "id": "1YEtPMfFEwGA4moYP_zOOTk4OA7hqgUFp",
+                    "mimeType": "application/pdf",
+                    "size": "789913"
+                  },
+                  {
+                    "name": "ST221_PC2_16-2.pdf",
+                    "type": "file",
+                    "id": "1j8HYvZCnxQg1eS4LB6ZZpposC5Pv6_z7",
+                    "mimeType": "application/pdf",
+                    "size": "1122359"
+                  },
+                  {
+                    "name": "ST221_PC2_15-2.pdf",
+                    "type": "file",
+                    "id": "1w5gDOIx_KqzkoQDFm1U2KqVcrwORwaFd",
+                    "mimeType": "application/pdf",
+                    "size": "1025325"
+                  }
+                ],
+                "total_files": 9
+              }
+            ],
+            "total_files": 26
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1saVEnORDyVhssAf4HItANQ7-LYqr65nw",
+            "children": [
+              {
+                "name": "SI205_PC3_26-2.pdf",
+                "type": "file",
+                "id": "1ht7-nzj0TiahXxlt59PehKTwGVnUGP_e",
+                "mimeType": "application/pdf",
+                "size": "259332"
+              },
+              {
+                "name": "SI205_PC3_25-2.pdf",
+                "type": "file",
+                "id": "1TXo4-6DOFn3af3r_ZTdOhCdEdWwBAezF",
+                "mimeType": "application/pdf",
+                "size": "124473"
+              },
+              {
+                "name": "SI205_PC3_25-1.pdf",
+                "type": "file",
+                "id": "1L7UeFLqLyVBUc7_7Yn65S4S32fo78_7u",
+                "mimeType": "application/pdf",
+                "size": "157346"
+              },
+              {
+                "name": "SI205_PC3_24-2.pdf",
+                "type": "file",
+                "id": "1jJ-QBBbFBut8PPCVLhhU8xQPNjFr1hJ9",
+                "mimeType": "application/pdf",
+                "size": "242558"
+              },
+              {
+                "name": "SI205_PC3_23-2.pdf",
+                "type": "file",
+                "id": "1opfRVviyEGE_STFBQQdvOr9T-X557eeU",
+                "mimeType": "application/pdf",
+                "size": "47079"
+              },
+              {
+                "name": "SI205_PC3_23-1.pdf",
+                "type": "file",
+                "id": "1sMoFfEZoMa8S4fr2-qJ4BPQKb3Y5V6Yz",
+                "mimeType": "application/pdf",
+                "size": "299485"
+              },
+              {
+                "name": "SI205_PC3_22-2.pdf",
+                "type": "file",
+                "id": "1OLI21au8Cgl5839IPLv7eUkmg3yKZMqF",
+                "mimeType": "application/pdf",
+                "size": "1338966"
+              },
+              {
+                "name": "SI205_PC3_22-1.pdf",
+                "type": "file",
+                "id": "1cABIL8zXScnz2kZo3wDE9_B22AF8D_QW",
+                "mimeType": "application/pdf",
+                "size": "362472"
+              },
+              {
+                "name": "SI205_PC3_21-2.pdf",
+                "type": "file",
+                "id": "1D-5DTrUiF2MiajnMsmbvcVM6_Oqs4PAX",
+                "mimeType": "application/pdf",
+                "size": "352262"
+              },
+              {
+                "name": "SI205_PC3_21-1.pdf",
+                "type": "file",
+                "id": "1Yf91G7jHgXuiGNznUMWjcO0ia-X-aAA9",
+                "mimeType": "application/pdf",
+                "size": "43412"
+              },
+              {
+                "name": "SI205_PC3_20-2.pdf",
+                "type": "file",
+                "id": "1sAzvtb1EXJPGoG8zD6El1Qs5mPhsDsmr",
+                "mimeType": "application/pdf",
+                "size": "481331"
+              },
+              {
+                "name": "SI205_PC3_20-1.pdf",
+                "type": "file",
+                "id": "1wzI4oowwFn1TX0nCirWfBU_wHcF1RK_-",
+                "mimeType": "application/pdf",
+                "size": "432584"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "14gsUB8BjeQbYG8qAnAjefw36N-mMd9rv",
+                "children": [
+                  {
+                    "name": "ST221_PC3_S.F..pdf",
+                    "type": "file",
+                    "id": "1FEqH7p-n3hbjaLhiYJ1N9cAr_yMhzjhM",
+                    "mimeType": "application/pdf",
+                    "size": "590579"
+                  },
+                  {
+                    "name": "ST221_Compendio_PC3s.pdf",
+                    "type": "file",
+                    "id": "1HYu1y0HPXFD2XJHq6lUVXQig6jV2Byvf",
+                    "mimeType": "application/pdf",
+                    "size": "1129974"
+                  },
+                  {
+                    "name": "ST221_PC3_16-2.pdf",
+                    "type": "file",
+                    "id": "15Tp3FhjUxYduQP2SUwq0EBvd_A8AZULs",
+                    "mimeType": "application/pdf",
+                    "size": "643905"
+                  },
+                  {
+                    "name": "ST221_PC3_16-3.pdf",
+                    "type": "file",
+                    "id": "1hI7Vd9mjFtuDt8XmMXVImUfrOliVUf0f",
+                    "mimeType": "application/pdf",
+                    "size": "987080"
+                  },
+                  {
+                    "name": "ST221_PC3_17-1.jpg",
+                    "type": "file",
+                    "id": "1A3PiNSnvkzyp0oyIfo6O8LyVipcgL2s-",
+                    "mimeType": "image/jpeg",
+                    "size": "2655938"
+                  },
+                  {
+                    "name": "ST221_PC3_19-3.jpg",
+                    "type": "file",
+                    "id": "1whC-NPuCwoE_1JuPGNZK2H61TYWj1Jao",
+                    "mimeType": "image/jpeg",
+                    "size": "63689"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 18
+          },
+          {
+            "name": "PC4",
+            "type": "folder",
+            "id": "1UA_EB4scj_tD04K6jH2YZMKK1MgiSE7m",
+            "children": [
+              {
+                "name": "SI205_PC4_26-1.pdf",
+                "type": "file",
+                "id": "17dfWQ4U2ob3X42weViyUOyztnBmzmTDf",
+                "mimeType": "application/pdf",
+                "size": "235867"
+              },
+              {
+                "name": "SI205_PC4_25-2.pdf",
+                "type": "file",
+                "id": "1Rw78oSvvcvw-LxBTwsbtyTNyfAS3Nht3",
+                "mimeType": "application/pdf",
+                "size": "439038"
+              },
+              {
+                "name": "SI205_PC4_25-1.pdf",
+                "type": "file",
+                "id": "1hmlclOPKbNFU01I6LUzUV8Z-MKgfrPxo",
+                "mimeType": "application/pdf",
+                "size": "479309"
+              },
+              {
+                "name": "SI205_PC4_24-2.pdf",
+                "type": "file",
+                "id": "1RBXTF8QB0nMuXD-N2mQH91-unZRxc7MI",
+                "mimeType": "application/pdf",
+                "size": "402392"
+              },
+              {
+                "name": "SI205_PC4_24-1.pdf",
+                "type": "file",
+                "id": "1UIKb2oVhvPxVNbRryxbjFNtpjfnKhMxF",
+                "mimeType": "application/pdf",
+                "size": "80332"
+              },
+              {
+                "name": "SI205_PC4_23-2.pdf",
+                "type": "file",
+                "id": "1jSQAQOw5ElLQKI6PTtsv7_4XYGd_UdGJ",
+                "mimeType": "application/pdf",
+                "size": "97086"
+              },
+              {
+                "name": "SI205_PC4_23-1.pdf",
+                "type": "file",
+                "id": "1OwRb-UGxJ-TyV5U7UwEeGPLJ4kDntB7g",
+                "mimeType": "application/pdf",
+                "size": "79627"
+              },
+              {
+                "name": "SI205_PC4_22-2.pdf",
+                "type": "file",
+                "id": "1Y6kbHPJA5Pe_4Ccm05hAtJqA-OLThUo1",
+                "mimeType": "application/pdf",
+                "size": "1362107"
+              },
+              {
+                "name": "SI205_PC4_22-1.pdf",
+                "type": "file",
+                "id": "1Ag65_AMKbkkF9CZWUTmebFQPmxj1ShZi",
+                "mimeType": "application/pdf",
+                "size": "340458"
+              },
+              {
+                "name": "SI205_PC4_21-2.pdf",
+                "type": "file",
+                "id": "1gdt6HRg0jiSXuXrZJvG1HMYwUH6TOOfK",
+                "mimeType": "application/pdf",
+                "size": "78604"
+              },
+              {
+                "name": "SI205_PC4_21-1.pdf",
+                "type": "file",
+                "id": "1pcyS6lxJzfyLU7Ts8lY0sL-VP6j2S0hv",
+                "mimeType": "application/pdf",
+                "size": "282464"
+              },
+              {
+                "name": "SI205_PC4_20-2.pdf",
+                "type": "file",
+                "id": "1HJBXwzQIDTR77K84iC_-swSqYNu5yTv5",
+                "mimeType": "application/pdf",
+                "size": "456660"
+              },
+              {
+                "name": "SI205_PC4_20-1.pdf",
+                "type": "file",
+                "id": "1wvtJSmy9YEQNRMNcCyt0k0Eimb8n4yqo",
+                "mimeType": "application/pdf",
+                "size": "460750"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "1oJBA_DoXYZjxXCvH9VoLS-4AXQxrCYiv",
+                "children": [
+                  {
+                    "name": "ST221_PC4_S.F.pdf",
+                    "type": "file",
+                    "id": "1CUYvXZYVZZb7rsNkrcMD-9TVVS2WOPTL",
+                    "mimeType": "application/pdf",
+                    "size": "1541131"
+                  },
+                  {
+                    "name": "SI205_PC4_19-3.jpg",
+                    "type": "file",
+                    "id": "1VeiknZcFkeZoKKMLTE4qCuSFnbhij-OJ",
+                    "mimeType": "image/jpeg",
+                    "size": "70597"
+                  },
+                  {
+                    "name": "SI205_PC4_19-2.pdf",
+                    "type": "file",
+                    "id": "1k1b1MvfLAZ0qMjUGDxfn5wJ1L1gBQMXm",
+                    "mimeType": "application/pdf",
+                    "size": "50209"
+                  },
+                  {
+                    "name": "SI205_PC4_19-1.pdf",
+                    "type": "file",
+                    "id": "1yDx4BlAkKwjSB4FOSzyo-cAYVstzpHJR",
+                    "mimeType": "application/pdf",
+                    "size": "31641"
+                  },
+                  {
+                    "name": "ST221_PC4_17-2.jpg",
+                    "type": "file",
+                    "id": "1Qo_kUqXSQMOM_zncgAzazPAoh7aWLkl5",
+                    "mimeType": "image/jpeg",
+                    "size": "2720427"
+                  },
+                  {
+                    "name": "ST221_PC4_16-3.pdf",
+                    "type": "file",
+                    "id": "1fJvlfJ0bYaiExbN3q7TbSGLK_JVndiU9",
+                    "mimeType": "application/pdf",
+                    "size": "595777"
+                  },
+                  {
+                    "name": "ST221_PC4_16-2.pdf",
+                    "type": "file",
+                    "id": "1NsLs3oIsLjOEd5feeftyhW091Yi-M1u5",
+                    "mimeType": "application/pdf",
+                    "size": "968353"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "SI205_PC4_26-2.pdf",
+                "type": "file",
+                "id": "1aU9Lam_x9ImFKTkfOKhc5OwCjIR_SEyQ",
+                "mimeType": "application/pdf",
+                "size": "119708"
+              }
+            ],
+            "total_files": 21
+          },
+          {
+            "name": "PE",
+            "type": "folder",
+            "id": "1HLT4oDsRjrgMUDQKbwCHfHz3Wrpi93uO",
+            "children": [
+              {
+                "name": "SI205_PE_26-1.pdf",
+                "type": "file",
+                "id": "19Ln-g1AM0wEGygoXrVU7aOQcn5K5vs3w",
+                "mimeType": "application/pdf",
+                "size": "1175367"
+              },
+              {
+                "name": "SI205_PE_24-2_Sol",
+                "type": "folder",
+                "id": "122lS82oMUNbsaJK738_CVBKGlgV_jvYw",
+                "children": [
+                  {
+                    "name": "SI205_PE_24-2_Sol_P3.cpp",
+                    "type": "file",
+                    "id": "1OGcMuzAVgVlfu0UhwkQiSmT9Ni6drhAf",
+                    "mimeType": "application/octet-stream",
+                    "size": "471"
+                  },
+                  {
+                    "name": "SI205_PE_24-2_Sol_P2.cpp",
+                    "type": "file",
+                    "id": "14A691gpQAFObteOst3wrNDDIFDq8lNy7",
+                    "mimeType": "application/octet-stream",
+                    "size": "604"
+                  },
+                  {
+                    "name": "SI205_PE_24-2_Sol_P1.cpp",
+                    "type": "file",
+                    "id": "1Gk2-0TRH6aLFRfldQwJOJ8WYBAm6hzm_",
+                    "mimeType": "application/octet-stream",
+                    "size": "510"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "SI205_PE_26-2.pdf",
+                "type": "file",
+                "id": "1jJW9D-x1qlFderfYP8Itrwf4apjH_1XW",
+                "mimeType": "application/pdf",
+                "size": "476984"
+              },
+              {
+                "name": "SI205_PE_25-1.pdf",
+                "type": "file",
+                "id": "1YyXngVmErWvVJj43vt3nzrxWpXgcpwal",
+                "mimeType": "application/pdf",
+                "size": "300286"
+              },
+              {
+                "name": "SI205_PE_24-2.pdf",
+                "type": "file",
+                "id": "1Tw3lQRNjMBiGu8MM8Lj96BdXCILyEpFI",
+                "mimeType": "application/pdf",
+                "size": "229859"
+              },
+              {
+                "name": "SI205_PE_24-1.pdf",
+                "type": "file",
+                "id": "1JMpqNewfJtr4QrxgyR4k2vmjCwS4Qzk5",
+                "mimeType": "application/pdf",
+                "size": "79630"
+              },
+              {
+                "name": "SI205_PE_22-2.pdf",
+                "type": "file",
+                "id": "1UeAvlFX5A5ygor_BU3IBZdHIK1bklDX7",
+                "mimeType": "application/pdf",
+                "size": "171217"
+              },
+              {
+                "name": "SI205_PE_21-2.pdf",
+                "type": "file",
+                "id": "15-CO2fOGeo6072-7hX3yOgPArq-N6Nqv",
+                "mimeType": "application/pdf",
+                "size": "79871"
+              },
+              {
+                "name": "SI205_PE_20-1.pdf",
+                "type": "file",
+                "id": "1n2dZ8u_S2_FK4TOVU3NZSWrPmllt33aX",
+                "mimeType": "application/pdf",
+                "size": "305673"
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "ES",
+            "type": "folder",
+            "id": "1f3x1KC-ILJx8bWyHGh0dST_fnmI4NSax",
+            "children": [
+              {
+                "name": "SI205_ES_25-1_Sol.pdf",
+                "type": "file",
+                "id": "1lXobCBrPNKef9kktoTkHtKsEqzaUZzEu",
+                "mimeType": "application/pdf",
+                "size": "57125"
+              },
+              {
+                "name": "SI205_ES_25-1.pdf",
+                "type": "file",
+                "id": "1f69FGMbGMhgH7uASMmOu1AFefti_nBHr",
+                "mimeType": "application/pdf",
+                "size": "333521"
+              },
+              {
+                "name": "SI205_ES_24-2_Sol.rar",
+                "type": "file",
+                "id": "1EOskbNCNz1o3lMXOe8lK4d1jfqpH-GfV",
+                "mimeType": "application/x-rar",
+                "size": "588"
+              },
+              {
+                "name": "SI205_ES_24-2.pdf",
+                "type": "file",
+                "id": "1SMBxN_73SjpcAZ_WIdsXV6lyYpB29onD",
+                "mimeType": "application/pdf",
+                "size": "298911"
+              },
+              {
+                "name": "SI205_ES_26-2.pdf",
+                "type": "file",
+                "id": "1toQ5V07A8OV8iBPDasNBtO_BDSs2d7ow",
+                "mimeType": "application/pdf",
+                "size": "71491"
+              },
+              {
+                "name": "SI205_ES_26-1.pdf",
+                "type": "file",
+                "id": "1CxaA5tGncOXkjunXlsvC7nV9fZZ6q6Ka",
+                "mimeType": "application/pdf",
+                "size": "172526"
+              },
+              {
+                "name": "SI205_ES_25-2.pdf",
+                "type": "file",
+                "id": "1CV9yTQOwlQ2jk2gyfcTk1YdvnA99c7kC",
+                "mimeType": "application/pdf",
+                "size": "333508"
+              },
+              {
+                "name": "SI205_ES_24-1.pdf",
+                "type": "file",
+                "id": "1quqcWRubEsNIPetwkN6cDEREBzdxUCYU",
+                "mimeType": "application/pdf",
+                "size": "98034"
+              },
+              {
+                "name": "SI205_ES_23-2.pdf",
+                "type": "file",
+                "id": "14af8JJCQ4uV5ZYuhGyT-41cR8PBUV78C",
+                "mimeType": "application/pdf",
+                "size": "79571"
+              },
+              {
+                "name": "SI205_ES_23-1.pdf",
+                "type": "file",
+                "id": "1ZJ7EIl9z-gsj0xLu3_8wBEPhjOhg2vI2",
+                "mimeType": "application/pdf",
+                "size": "81042"
+              },
+              {
+                "name": "SI205_ES_22-2.pdf",
+                "type": "file",
+                "id": "1yKAuzWJ2SAm2-TGf_K63_nRcHeai5e8N",
+                "mimeType": "application/pdf",
+                "size": "1573572"
+              },
+              {
+                "name": "SI205_ES_22-1.pdf",
+                "type": "file",
+                "id": "1RoHMELdvmUt5gio7IFXKTVHF-1hy9jdl",
+                "mimeType": "application/pdf",
+                "size": "1900789"
+              },
+              {
+                "name": "SI205_ES_20-2.pdf",
+                "type": "file",
+                "id": "14pp-qt8M2eQLvgkhiaEAY89j9oZ-Ihoi",
+                "mimeType": "application/pdf",
+                "size": "430390"
+              },
+              {
+                "name": "SI205_ES_20-1.pdf",
+                "type": "file",
+                "id": "1Ol-h_sa-KANx7e6FBoFKKadavuFeJLnX",
+                "mimeType": "application/pdf",
+                "size": "430390"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "14rytKhhA9DvHDfBd_hP9vhVNKtEn9KGB",
+                "children": [
+                  {
+                    "name": "SI205_ES_19-2.jpg",
+                    "type": "file",
+                    "id": "1qIEUoONdkraMHvyK-H-ni-GHZNZbieEh",
+                    "mimeType": "image/jpeg",
+                    "size": "71727"
+                  },
+                  {
+                    "name": "ST221_ES_17-2.jpg",
+                    "type": "file",
+                    "id": "1Inw4-ok141slY1NZlW08dZUyFjBhz0uL",
+                    "mimeType": "image/jpeg",
+                    "size": "3307854"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Soluciones",
+                "type": "folder",
+                "id": "1Pf2i86RbeCHA1jXfC1jjM9e59Fyj3pVI",
+                "children": [
+                  {
+                    "name": "SI205_ES_22-1_Sol",
+                    "type": "folder",
+                    "id": "1G2YvgaK8L_cZ77LjnwRIT-Q0iQBInOvV",
+                    "children": [
+                      {
+                        "name": "SI205_ES_22-1_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "1d_dKPQ0-Mpg9mIJnWVBj7ZKGuMHiID6I",
+                        "mimeType": "application/octet-stream",
+                        "size": "577"
+                      },
+                      {
+                        "name": "SI205_ES_22-1_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1dpYwTyQl72KCOEW_x-iVlv1N4tR6kZwd",
+                        "mimeType": "application/octet-stream",
+                        "size": "2295"
+                      },
+                      {
+                        "name": "SI205_ES_22-1_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1D0B_2dV86FH6snHYwX5HzPeL96aSFW-N",
+                        "mimeType": "application/octet-stream",
+                        "size": "1029"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_ES_20-1_Sol",
+                    "type": "folder",
+                    "id": "1YjTKBhFZpdz1aElkud-FrGahzHG9ySMO",
+                    "children": [
+                      {
+                        "name": "SI205_ES_20-1_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "1rC1jQpbvXGXFdjhUK4zNcYPNZHIpSnlE",
+                        "mimeType": "application/octet-stream",
+                        "size": "1204"
+                      },
+                      {
+                        "name": "SI205_ES_20-1_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1bhsjvsE3QrJ01N6pEprbxBRXo2BWyn8o",
+                        "mimeType": "application/octet-stream",
+                        "size": "1746"
+                      },
+                      {
+                        "name": "SI205_ES_20-1_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1g2taW3WIwB3BevANmFv37G5ckkHb9qo2",
+                        "mimeType": "application/octet-stream",
+                        "size": "2709"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_ES_19-2_Sol",
+                    "type": "folder",
+                    "id": "1FCTHRB1QfxWwcLn6Q1MariGpuTh2mAOK",
+                    "children": [
+                      {
+                        "name": "SI205_ES_19-2_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "1pHT_fQpDnqFhwTDD0_J6f_XVXcKD65kh",
+                        "mimeType": "application/octet-stream",
+                        "size": "1108"
+                      },
+                      {
+                        "name": "SI205_ES_19-2_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1xglPKntz3kMiwmCEz-ef1tuOEd16CPzq",
+                        "mimeType": "application/octet-stream",
+                        "size": "1204"
+                      },
+                      {
+                        "name": "SI205_ES_19-2_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1QuSVR_dANjKH0W33f7lx7N5yywAzfQzs",
+                        "mimeType": "application/octet-stream",
+                        "size": "3084"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 9
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1ud-Em64PulU6oU2jTmJql5oM9Nluw7G2",
+            "children": [
+              {
+                "name": "SI205_PC1_26-1.pdf",
+                "type": "file",
+                "id": "1dzHEFOC5GLstbg2wkTmM6vWWORUgTLO9",
+                "mimeType": "application/pdf",
+                "size": "270534"
+              },
+              {
+                "name": "SI205_PC1_26-2.pdf",
+                "type": "file",
+                "id": "1foO2oC8vh5vn1eAnqA_onrnVqYOUv0Ag",
+                "mimeType": "application/pdf",
+                "size": "212284"
+              },
+              {
+                "name": "SI205_PC1_25-2.pdf",
+                "type": "file",
+                "id": "1EdZ5wJcZ_g9JKWcC4hbr-0crhLajF8Ey",
+                "mimeType": "application/pdf",
+                "size": "108286"
+              },
+              {
+                "name": "SI205_PC1_25-1.pdf",
+                "type": "file",
+                "id": "1SYrrAaBZHUDGh6h_7nISctW1hAKto-fX",
+                "mimeType": "application/pdf",
+                "size": "184539"
+              },
+              {
+                "name": "SI205_PC1_24-2.pdf",
+                "type": "file",
+                "id": "1ZviFy_yonRcCwtVu4NdMf8FEjlK5m0vr",
+                "mimeType": "application/pdf",
+                "size": "442281"
+              },
+              {
+                "name": "SI205_PC1_24-1.pdf",
+                "type": "file",
+                "id": "1PdcaphoQEsC5tSxSgiCw6sjZ6EQnK2f6",
+                "mimeType": "application/pdf",
+                "size": "79890"
+              },
+              {
+                "name": "SI205_PC1_23-2.pdf",
+                "type": "file",
+                "id": "1FztDILA7c73866Hg6hKC03HQm0ok7Q-_",
+                "mimeType": "application/pdf",
+                "size": "80154"
+              },
+              {
+                "name": "SI205_PC1_23-1.pdf",
+                "type": "file",
+                "id": "1HuK3mXwI080wl0mFbT1Rf4m3O9yilySA",
+                "mimeType": "application/pdf",
+                "size": "79614"
+              },
+              {
+                "name": "SI205_PC1_22-2.pdf",
+                "type": "file",
+                "id": "13geDWnYoHE5uEKmczOyFCDcOw1YrhZpI",
+                "mimeType": "application/pdf",
+                "size": "1446086"
+              },
+              {
+                "name": "SI205_PC1_22-1.pdf",
+                "type": "file",
+                "id": "1gBter2ENA0tdESKnGkNTtls2pSEmORnC",
+                "mimeType": "application/pdf",
+                "size": "1679041"
+              },
+              {
+                "name": "SI205_PC1_21-2.pdf",
+                "type": "file",
+                "id": "14T3--o-gKH0tOGPSckHfMPzCY7H5sg9y",
+                "mimeType": "application/pdf",
+                "size": "78927"
+              },
+              {
+                "name": "SI205_PC1_21-1.pdf",
+                "type": "file",
+                "id": "1poAUTgCvKcwfsECOvIpYexcTAZ3Qvc5A",
+                "mimeType": "application/pdf",
+                "size": "372054"
+              },
+              {
+                "name": "SI205_PC1_20-2.pdf",
+                "type": "file",
+                "id": "1MV1WQyJwCCYvyobewpYsdN8S13M-0TMM",
+                "mimeType": "application/pdf",
+                "size": "415732"
+              },
+              {
+                "name": "SI205_PC1_20-1.pdf",
+                "type": "file",
+                "id": "1c6gH-AO4mHEmcD9nlipMaHHRD3Bs5iLT",
+                "mimeType": "application/pdf",
+                "size": "344285"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "138MEt2F0V7BJXikcJniIfy5vSg5YJF7S",
+                "children": [
+                  {
+                    "name": "ST221_PC1_S.F..pdf",
+                    "type": "file",
+                    "id": "1dZE0NxWIqWULtjwqvS6A5e16h8-nC1Az",
+                    "mimeType": "application/pdf",
+                    "size": "194095"
+                  },
+                  {
+                    "name": "SI205_PC1_19-3.jpg",
+                    "type": "file",
+                    "id": "1r49eYTZ0hdVoG_IklzMb6NcJtaXq918N",
+                    "mimeType": "image/jpeg",
+                    "size": "58676"
+                  },
+                  {
+                    "name": "SI205_PC1_18-2.pdf",
+                    "type": "file",
+                    "id": "1e4bQGulNhgDGBgKOAq6ZpSmH0BlHZsBJ",
+                    "mimeType": "application/pdf",
+                    "size": "202932"
+                  },
+                  {
+                    "name": "ST221_PC1_17-2.pdf",
+                    "type": "file",
+                    "id": "1JQRNmPR11ktG4wzwdNvDlaHCdJNcc5t1",
+                    "mimeType": "application/pdf",
+                    "size": "140718"
+                  },
+                  {
+                    "name": "ST221_PC1_17-1.pdf",
+                    "type": "file",
+                    "id": "1RmcGqfbSSKtlJ7Wqv7GwuM3FrerCRbJi",
+                    "mimeType": "application/pdf",
+                    "size": "613027"
+                  },
+                  {
+                    "name": "ST221_PC1_16-3.pdf",
+                    "type": "file",
+                    "id": "1n13wvMq2CcTBLSjF3sRiKQADMcVVW3a0",
+                    "mimeType": "application/pdf",
+                    "size": "697038"
+                  },
+                  {
+                    "name": "ST221_PC1_16-2.pdf",
+                    "type": "file",
+                    "id": "1m9Xm8h5lwqBLsot_jdtEvGBLAnerKAeK",
+                    "mimeType": "application/pdf",
+                    "size": "949559"
+                  },
+                  {
+                    "name": "ST221_PC1_15-2.pdf",
+                    "type": "file",
+                    "id": "1heh_wKZdqAefT9pAkpyb_ehKCSVaJHwf",
+                    "mimeType": "application/pdf",
+                    "size": "668708"
+                  },
+                  {
+                    "name": "ST221_Compendio_PC1s.pdf",
+                    "type": "file",
+                    "id": "1GDx6K1oYmAGBplJ9cK6hr1EWXIVaRZ4_",
+                    "mimeType": "application/pdf",
+                    "size": "899185"
+                  },
+                  {
+                    "name": "ST221_PC1_14-2.pdf",
+                    "type": "file",
+                    "id": "1H5B2L8dze26gV5KpsSnlf5VunbwUXTd-",
+                    "mimeType": "application/pdf",
+                    "size": "143265"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "Soluciones",
+                "type": "folder",
+                "id": "1U0R5Hxui3O8xy8OK71znLDA3vckk1gV6",
+                "children": [
+                  {
+                    "name": "SI205_PC1_22-2_Sol",
+                    "type": "folder",
+                    "id": "1jRvZTHXkQbOk47nbY8DqX-XRBU57UwY4",
+                    "children": [
+                      {
+                        "name": "SI205_PC1_22-2_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "13k-n2rGdDEQ51X2o3o7vXxUlwXDy7dYB",
+                        "mimeType": "application/octet-stream",
+                        "size": "1980"
+                      },
+                      {
+                        "name": "SI205_PC1_22-2_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1hkOh8ZcduBzBdzp288fYz6hOOqx--oHr",
+                        "mimeType": "application/octet-stream",
+                        "size": "1474"
+                      },
+                      {
+                        "name": "SI205_PC1_22-2_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1O2qpKt0pGH2rWpHgG3yj8dyQc7G29lJ1",
+                        "mimeType": "application/octet-stream",
+                        "size": "1060"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_PC1_21-2_Sol",
+                    "type": "folder",
+                    "id": "1JnOlRyxxlmmJIT3McMje0mPCGmn4IZVx",
+                    "children": [
+                      {
+                        "name": "SI205_PC1_21-2_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "19lENXukZ65xpp6f4i1hcMkDxXcxqL1g8",
+                        "mimeType": "application/octet-stream",
+                        "size": "1071"
+                      },
+                      {
+                        "name": "SI205_PC1_21-2_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1oY0uBdrBfmE59S2eIQduCJWTg_96Mi6Q",
+                        "mimeType": "application/octet-stream",
+                        "size": "1744"
+                      },
+                      {
+                        "name": "SI205_PC1_21-2_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1P7qSaB7X3nk8I3CZ9LVGeBmnVvzq7Vkw",
+                        "mimeType": "application/octet-stream",
+                        "size": "1417"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_PC1_21-1_Sol",
+                    "type": "folder",
+                    "id": "12oFznVVaq5jZyt4eGbdAq1IL_Zy00SuZ",
+                    "children": [
+                      {
+                        "name": "SI205_PC1_21-1_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "1U4OuIVQltp6qQAR6_aXoOyKyDKb7ac-y",
+                        "mimeType": "application/octet-stream",
+                        "size": "945"
+                      },
+                      {
+                        "name": "SI205_PC1_21-1_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "16fo2U5ca7wmCiJPLFD-X6xo_lk_0qiWg",
+                        "mimeType": "application/octet-stream",
+                        "size": "733"
+                      },
+                      {
+                        "name": "SI205_PC1_21-1_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1gesIIJW9WWP9xqOJTpjGY33fjJ30erth",
+                        "mimeType": "application/octet-stream",
+                        "size": "1355"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_PC1_20-2_Sol",
+                    "type": "folder",
+                    "id": "1ZyWz_Sj5yZLhyvnEewOoUdV-37piPUT6",
+                    "children": [
+                      {
+                        "name": "SI205_PC1_20-2_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "1xSA6SWpRaCdfZksyUAfaVPkuijEU2wg2",
+                        "mimeType": "application/octet-stream",
+                        "size": "2387"
+                      },
+                      {
+                        "name": "SI205_PC1_20-2_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1KQMnT8JZZCqu58hD1iTCNuQ3_3Hf0OBE",
+                        "mimeType": "application/octet-stream",
+                        "size": "1347"
+                      },
+                      {
+                        "name": "SI205_PC1_20-2_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1lrxdWb-rnN6tPhvvd57GOyvZBJHsAE-X",
+                        "mimeType": "application/octet-stream",
+                        "size": "868"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SI205_PC1_20-1_Sol",
+                    "type": "folder",
+                    "id": "1XI0nJupflMLfF_poK3Q8mH-jpxT6rmmd",
+                    "children": [
+                      {
+                        "name": "SI205_PC1_20-1_Sol_P3.cpp",
+                        "type": "file",
+                        "id": "13ZN95TuQrW6MB5T0v0NVOIKukCRKlvLq",
+                        "mimeType": "application/octet-stream",
+                        "size": "1576"
+                      },
+                      {
+                        "name": "SI205_PC1_20-1_Sol_P2.cpp",
+                        "type": "file",
+                        "id": "1skJJT9ezQboC28TS6t_sAHbXlopZoa0e",
+                        "mimeType": "application/octet-stream",
+                        "size": "753"
+                      },
+                      {
+                        "name": "SI205_PC1_20-1_Sol_P1.cpp",
+                        "type": "file",
+                        "id": "1ixGzvaOaQTQtpf9qOuwD5mI3Kub6mZIa",
+                        "mimeType": "application/octet-stream",
+                        "size": "844"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 15
+              }
+            ],
+            "total_files": 39
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1AJjau0srdFQPc4eXyjGuPM_bg3GViXWq",
+            "children": [
+              {
+                "name": "SI205_EP_21-2_Sol.pdf",
+                "type": "file",
+                "id": "1DtROMXQbPNHPtv4lAeJldkt2WgwpobOe",
+                "mimeType": "application/pdf",
+                "size": "134118"
+              },
+              {
+                "name": "SI205_EP_25-2.pdf",
+                "type": "file",
+                "id": "1gK5ClV7ZyX8-y9i1h3J1qPkhKMpRg8vA",
+                "mimeType": "application/pdf",
+                "size": "298186"
+              },
+              {
+                "name": "SI205_EP_24-2_Sol.rar",
+                "type": "file",
+                "id": "10GZ0reSF_RjwScsBynVadD5LaRjbKPek",
+                "mimeType": "application/x-rar",
+                "size": "2116"
+              },
+              {
+                "name": "SI205_EP_26-2.pdf",
+                "type": "file",
+                "id": "1F5-YbrcRCzKvN6Q1S3ZYYtsAc3azrCnx",
+                "mimeType": "application/pdf",
+                "size": "194216"
+              },
+              {
+                "name": "SI205_EP_25-1.pdf",
+                "type": "file",
+                "id": "13IbVGU9u0H8qBSBNs_27Ra0vMq_CNuKT",
+                "mimeType": "application/pdf",
+                "size": "361111"
+              },
+              {
+                "name": "SI205_EP_25-1_Sol..pdf",
+                "type": "file",
+                "id": "16G5crMA0lQDEknDLj5OFyHVIryYLqNGt",
+                "mimeType": "application/pdf",
+                "size": "56034"
+              },
+              {
+                "name": "SI205_EP_24-1.pdf",
+                "type": "file",
+                "id": "1T5RwlqmNXcWTkN6p8w9ZM9Nry2B9K0rb",
+                "mimeType": "application/pdf",
+                "size": "1493330"
+              },
+              {
+                "name": "SI205_EP_23-2.pdf",
+                "type": "file",
+                "id": "1KHKPAPrrts4gY1BEI5TYwzpaxE3Dlagt",
+                "mimeType": "application/pdf",
+                "size": "235005"
+              },
+              {
+                "name": "SI205_EP_23-1.pdf",
+                "type": "file",
+                "id": "1zwnUCsKAoCbRsFUeIl__kAOUgld1c1XV",
+                "mimeType": "application/pdf",
+                "size": "382966"
+              },
+              {
+                "name": "SI205_EP_22-2.pdf",
+                "type": "file",
+                "id": "1P4fFmKZJBucSRhfpMTfUADV2C-aHkpdH",
+                "mimeType": "application/pdf",
+                "size": "1425608"
+              },
+              {
+                "name": "SI205_EP_22-1.pdf",
+                "type": "file",
+                "id": "1qSxMWfK10UsTKqmNNdwIeSMotO_tE9ds",
+                "mimeType": "application/pdf",
+                "size": "839952"
+              },
+              {
+                "name": "SI205_EP_21-2.pdf",
+                "type": "file",
+                "id": "1yS2--zxe_ecL2Rvm2KzYp4LJ--oOZBP0",
+                "mimeType": "application/pdf",
+                "size": "400015"
+              },
+              {
+                "name": "SI205_EP_21-1.pdf",
+                "type": "file",
+                "id": "1gTP1IvCaVpeyrZw5ADOh3HVTHJgANU1g",
+                "mimeType": "application/pdf",
+                "size": "165195"
+              },
+              {
+                "name": "SI205_EP_20-2.pdf",
+                "type": "file",
+                "id": "1rhLo-TrLWMrJlfaEa1k9AchqiUWCdLT5",
+                "mimeType": "application/pdf",
+                "size": "316080"
+              },
+              {
+                "name": "SI205_EP_20-1.pdf",
+                "type": "file",
+                "id": "1qOdR6nzJBMG1MoWqPnf-nnFbo8hIi6SM",
+                "mimeType": "application/pdf",
+                "size": "400501"
+              },
+              {
+                "name": "SI205_EP_24-2.pdf",
+                "type": "file",
+                "id": "1KbOQKT58DACrJD5dk3iKp-vYS3u-deyY",
+                "mimeType": "application/pdf",
+                "size": "265280"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "1qPTQjOFIxPnt1rfaBuKXw0H38qbDw697",
+                "children": [
+                  {
+                    "name": "ST221_Compendio_EP.pdf",
+                    "type": "file",
+                    "id": "1ymCGge2MiUwb2sQ1iuYEmoA_qy63sCAI",
+                    "mimeType": "application/pdf",
+                    "size": "4589518"
+                  },
+                  {
+                    "name": "SI205_EP_19-3.jpg",
+                    "type": "file",
+                    "id": "1i_VOCVhFNfckPTNtuL67avhhvchMgywn",
+                    "mimeType": "image/jpeg",
+                    "size": "57899"
+                  },
+                  {
+                    "name": "ST221_EP_18-1.jpg",
+                    "type": "file",
+                    "id": "1-xCX5A1sK3j7k418HRmgov3UXYcnKQgw",
+                    "mimeType": "image/jpeg",
+                    "size": "272371"
+                  },
+                  {
+                    "name": "ST221_EP_17-2.jpg",
+                    "type": "file",
+                    "id": "1nJCe2tucgzrcjovIKFGt0PFTHmqMEtHH",
+                    "mimeType": "image/jpeg",
+                    "size": "3013402"
+                  },
+                  {
+                    "name": "ST221_EP_17-1.pdf",
+                    "type": "file",
+                    "id": "1qYmRneqNL6yGlJGrK0EDtcIWmUzME8Ui",
+                    "mimeType": "application/pdf",
+                    "size": "1529902"
+                  },
+                  {
+                    "name": "ST221_EP_16-3.pdf",
+                    "type": "file",
+                    "id": "1eHGpSf5rGWGo02-BIvOaDGQVUuL4BZuN",
+                    "mimeType": "application/pdf",
+                    "size": "666121"
+                  },
+                  {
+                    "name": "ST221_EP_16-2.pdf",
+                    "type": "file",
+                    "id": "1ClCIM4FMugj261G6EpMZtmwVe0zCAJ3W",
+                    "mimeType": "application/pdf",
+                    "size": "1115070"
+                  },
+                  {
+                    "name": "ST221_EP_15-2.pdf",
+                    "type": "file",
+                    "id": "1UPRjPBSF0Rre2yIjDTmMac-3SMDRIOjw",
+                    "mimeType": "application/pdf",
+                    "size": "690623"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 24
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "134W2ayCqUYA_dybK5eI9kIhcW-EHvcu2",
+            "children": [
+              {
+                "name": "SI205_EF_22-1_Sol.zip",
+                "type": "file",
+                "id": "1SyMojWOtc0cBxc8T2eR6cUDKhOhQxBjc",
+                "mimeType": "application/x-zip-compressed",
+                "size": "2730"
+              },
+              {
+                "name": "SI205_EF_25-2.pdf",
+                "type": "file",
+                "id": "1r6hYRqW_FcY4aB7yyzmfs73hdXqD1l5m",
+                "mimeType": "application/pdf",
+                "size": "218311"
+              },
+              {
+                "name": "SI205_EF_25-1_Sol.pdf",
+                "type": "file",
+                "id": "1WciFZFU9OPOyD6VF8-5pT_gQ-UpIwkJo",
+                "mimeType": "application/pdf",
+                "size": "60509"
+              },
+              {
+                "name": "SI205_EF_25-1.pdf",
+                "type": "file",
+                "id": "1O0IBgnGK0OItNPUz9OBktU4oCSWZ04Tk",
+                "mimeType": "application/pdf",
+                "size": "328322"
+              },
+              {
+                "name": "SI205_EF_24-2_Sol.rar",
+                "type": "file",
+                "id": "1fJ80VN6DCwGoKo-dFn3x-NNYaNjJw6sj",
+                "mimeType": "application/x-rar",
+                "size": "535881"
+              },
+              {
+                "name": "SI205_EF_26-2.pdf",
+                "type": "file",
+                "id": "1T2Q08nzzvcuQ6T8t_NMn6hDmaFWmYptw",
+                "mimeType": "application/pdf",
+                "size": "605018"
+              },
+              {
+                "name": "SI205_EF_26-1.pdf",
+                "type": "file",
+                "id": "1aKrg233R4Gf5Sx9oLqxgR3214iP_k1Gs",
+                "mimeType": "application/pdf",
+                "size": "654027"
+              },
+              {
+                "name": "SI205_EF_24-2.pdf",
+                "type": "file",
+                "id": "19v6ljXSOZ6gynROQZe-RwbyXpchLJBZ8",
+                "mimeType": "application/pdf",
+                "size": "323159"
+              },
+              {
+                "name": "SI205_EF_24-1.pdf",
+                "type": "file",
+                "id": "1kwqWnUvaM-D33_OK9cbIi6kFPSUeUq9W",
+                "mimeType": "application/pdf",
+                "size": "1632401"
+              },
+              {
+                "name": "SI205_EF_23-2.pdf",
+                "type": "file",
+                "id": "1x2UZkqnST3iB8AUgxOIwE8MCPYhTFNhG",
+                "mimeType": "application/pdf",
+                "size": "79421"
+              },
+              {
+                "name": "SI205_EF_23-1.pdf",
+                "type": "file",
+                "id": "1VM4A0EMu8J4Z9BBE4xSTtITZNJtxtk19",
+                "mimeType": "application/pdf",
+                "size": "81985"
+              },
+              {
+                "name": "SI205_EF_22-2.pdf",
+                "type": "file",
+                "id": "1EZkNHWqzftC3sb3PXsqkVzd6i20-WEWo",
+                "mimeType": "application/pdf",
+                "size": "1359781"
+              },
+              {
+                "name": "SI205_EF_22-1.pdf",
+                "type": "file",
+                "id": "1maiyPSkkf6fPabPcEs-Y2YWzCslKmpoG",
+                "mimeType": "application/pdf",
+                "size": "405494"
+              },
+              {
+                "name": "SI205_EF_21-2.pdf",
+                "type": "file",
+                "id": "1VedXEXWXl0wmWw9XuSE--yBQi9hOQ41V",
+                "mimeType": "application/pdf",
+                "size": "318536"
+              },
+              {
+                "name": "SI205_EF_20-2.pdf",
+                "type": "file",
+                "id": "12lLncgOASNcLt6iY0yVCpTexoQP4dYb7",
+                "mimeType": "application/pdf",
+                "size": "414464"
+              },
+              {
+                "name": "SI205_EF_20-1.pdf",
+                "type": "file",
+                "id": "1Z44URfIsRJQ5C3Xe501yBoQv64hjeVxU",
+                "mimeType": "application/pdf",
+                "size": "383239"
+              },
+              {
+                "name": "Planchas_antiguas",
+                "type": "folder",
+                "id": "1Zj3mpuu0B8gecAYncpOgJjMKftiH7ceT",
+                "children": [
+                  {
+                    "name": "SI205_EF_19-3.jpg",
+                    "type": "file",
+                    "id": "17sbqPiV38lrBgtxlyBWDVRsWQQaeftT4",
+                    "mimeType": "image/jpeg",
+                    "size": "67661"
+                  },
+                  {
+                    "name": "ST221_EF_16-3.pdf",
+                    "type": "file",
+                    "id": "1Ue1XQMcKTVl08nmUTU8OgKVPskYFY2Mu",
+                    "mimeType": "application/pdf",
+                    "size": "1134527"
+                  },
+                  {
+                    "name": "ST221_EF_16-2.pdf",
+                    "type": "file",
+                    "id": "15xV6nGA2IF91U5qgAQphCqOY4217y7xv",
+                    "mimeType": "application/pdf",
+                    "size": "1260422"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 19
+          }
+        ],
+        "total_files": 184
       }
     ],
-    "total_files": 466
+    "total_files": 479
   }
 }

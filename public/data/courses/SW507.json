@@ -1,0 +1,366 @@
+{
+  "course_id": "SW507",
+  "course_name": "Redes_y_Comunicaciones",
+  "id": "1f3yqXlNwPmGmfrEDu9mLPuD3XitORN16",
+  "scanned_at": "2027-01-01T03:50:15.916328+00:00",
+  "tree": {
+    "name": "Redes_y_Comunicaciones",
+    "type": "folder",
+    "id": "1f3yqXlNwPmGmfrEDu9mLPuD3XitORN16",
+    "children": [
+      {
+        "name": "SW507_Sílabo.pdf",
+        "type": "file",
+        "id": "11eA6OSF5mcoU-uyNjqm3jSzTj4icbo6J",
+        "mimeType": "application/pdf",
+        "size": "308994"
+      },
+      {
+        "name": "Teoría",
+        "type": "folder",
+        "id": "1FZExzQD-YubN7xKerVt2zHXa_8BOfOnL",
+        "children": [
+          {
+            "name": "SW507_Entregable_Parcial_26-2.pdf",
+            "type": "file",
+            "id": "19ZqedeIua9ZxlEXA_OeQQvxmUh6BztyS",
+            "mimeType": "application/pdf",
+            "size": "34744"
+          },
+          {
+            "name": "SW507_Entregable_Final_26-2.pdf",
+            "type": "file",
+            "id": "1HqA-bxjLdT8Rnw5VUgMElzA0uQnWeB3F",
+            "mimeType": "application/pdf",
+            "size": "17593"
+          },
+          {
+            "name": "SW507_Caso_de_Estudio_(PC2_y_PC4).pdf",
+            "type": "file",
+            "id": "1O-WaI2F1WP6JIyei502pQLMAu-9qd9V2",
+            "mimeType": "application/pdf",
+            "size": "786180"
+          },
+          {
+            "name": "SW507_Topología_del_Trabajo_Final.pdf",
+            "type": "file",
+            "id": "1Kgbnv0iBvQyvUx8cH4y7LhQ8Bt8Bx4mn",
+            "mimeType": "application/pdf",
+            "size": "213510"
+          },
+          {
+            "name": "Repaso_de_Sumarización_y_ACL.pdf",
+            "type": "file",
+            "id": "1GIK6Z9UyzibyRYsQz5gQ9q7rg3aC1z55",
+            "mimeType": "application/pdf",
+            "size": "891882"
+          },
+          {
+            "name": "Repaso_de_Inter-VLANs.pdf",
+            "type": "file",
+            "id": "1_3i5g1I_HAG1F9E1Ae_hccPm5p9w13An",
+            "mimeType": "application/pdf",
+            "size": "557364"
+          },
+          {
+            "name": "PPTs",
+            "type": "folder",
+            "id": "1lWfMeEBQTauSOIdRY4GkRipxPymcFKpo",
+            "children": [
+              {
+                "name": "14._IPv6.pdf",
+                "type": "file",
+                "id": "17wfEjNFESwoZuy2Kvc0TVlVcFQPEJTYx",
+                "mimeType": "application/pdf",
+                "size": "661201"
+              },
+              {
+                "name": "13._Lista_de_Control_de_Acceso_(ACL).pdf",
+                "type": "file",
+                "id": "1TEWjtfF3xbkZFf7gjazbeqnInHOVBCYE",
+                "mimeType": "application/pdf",
+                "size": "4052016"
+              },
+              {
+                "name": "12._Capa_de_Tecnologías_WAN.pdf",
+                "type": "file",
+                "id": "1aaHses9B-V9DoHQz6zsbRCfJ67hKp2bs",
+                "mimeType": "application/pdf",
+                "size": "3526860"
+              },
+              {
+                "name": "11._Capa_de_Transporte-Aplicación.pdf",
+                "type": "file",
+                "id": "1k6l2M8dbp7abb5fQqmzfx_EZZY0UoCja",
+                "mimeType": "application/pdf",
+                "size": "4106380"
+              },
+              {
+                "name": "10._Enrutamiento_Dinámico.pdf",
+                "type": "file",
+                "id": "1gRHmEot1fXAObozYsKavc8VvQwDNVc3L",
+                "mimeType": "application/pdf",
+                "size": "1299700"
+              },
+              {
+                "name": "9._Enrutamiento_Estático.pdf",
+                "type": "file",
+                "id": "1cMC2Ny4XD-rzarJppEqad9UttBQ16X-p",
+                "mimeType": "application/pdf",
+                "size": "2046396"
+              },
+              {
+                "name": "6._Redes_Inalámbricas_Wi-Fi.pdf",
+                "type": "file",
+                "id": "1bKx3JjPnGmsD_d2sAonV5yCpuUHUAmSD",
+                "mimeType": "application/pdf",
+                "size": "1851753"
+              },
+              {
+                "name": "5._Switching,_VLAN,_Inter-VLAN.pdf",
+                "type": "file",
+                "id": "1_90JlcT9G5abzgmV-7jX25hTSQAQ01sZ",
+                "mimeType": "application/pdf",
+                "size": "3526967"
+              },
+              {
+                "name": "4._VLSM.pdf",
+                "type": "file",
+                "id": "1J_i4dh-ts_5J9F6cWjjerLhP9eL-wL12",
+                "mimeType": "application/pdf",
+                "size": "983656"
+              },
+              {
+                "name": "3._Direccionamiento_IPv4.pdf",
+                "type": "file",
+                "id": "1kZybqssvNET9UzCDpq3LE8HvxfdYIkyh",
+                "mimeType": "application/pdf",
+                "size": "3029296"
+              },
+              {
+                "name": "2._Protocolos_de_Red.pdf",
+                "type": "file",
+                "id": "18FJakXUypEARLL-iVsdTtbIC9mRx32Dv",
+                "mimeType": "application/pdf",
+                "size": "4562129"
+              },
+              {
+                "name": "1._Introducción_a_las_Redes.pdf",
+                "type": "file",
+                "id": "1Mn74kAK58EW8JhY1tAap01VnEVjDkFck",
+                "mimeType": "application/pdf",
+                "size": "3022034"
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "Instalación_de_Cisco_Packet_Tracer",
+            "type": "folder",
+            "id": "1_zQL6vAEJ3jd3jfY497yRnyxXB1Auupc",
+            "children": [
+              {
+                "name": "Instalación_de_Cisco_Packet_Tracer_pdf",
+                "type": "file",
+                "id": "1dpH_d7j7oq-MloOOA1E3M2h8VGZkyY5p",
+                "mimeType": "application/pdf",
+                "size": "5312872"
+              },
+              {
+                "name": "CiscoPacketTracer_901_win_64bit.exe",
+                "type": "file",
+                "id": "1FgQHfmxCmy6_gQ0SSK6XL88CNFIp4P9r",
+                "mimeType": "application/x-msdownload",
+                "size": "309404608"
+              },
+              {
+                "name": "Packet_Tracer822_64bit_setup_signed.exe",
+                "type": "file",
+                "id": "1v3m80T7nKb-OfzqoUvGoXlRRWsP3ftyP",
+                "mimeType": "application/x-msdownload",
+                "size": "238928968"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 21
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1JtKopBzf_GCGRnb9n5Qk8m32DwMco3UD",
+        "children": [
+          {
+            "name": "ES",
+            "type": "folder",
+            "id": "16jovVv8hhUizzVJmmB0_vpBay6JvLak3",
+            "children": [
+              {
+                "name": "SW507_ES_26-1.pdf",
+                "type": "file",
+                "id": "1gyNZuhLlsMR24re-Xfn9SZiJP7_q1ZDv",
+                "mimeType": "application/pdf",
+                "size": "82316"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "19aUn8gPiz5qwUPDxNDOo_EPd1MC_AAS5",
+            "children": [
+              {
+                "name": "SW507_EF_26-1_(Fila_B).pdf",
+                "type": "file",
+                "id": "10ebqjoHN0wZwACy7q0IwsCj6ZkaMQglS",
+                "mimeType": "application/pdf",
+                "size": "543864"
+              },
+              {
+                "name": "SW507_EF_25-2_Sol..pdf",
+                "type": "file",
+                "id": "1r2wjk2SpRI3iuuV9NjbWXwTLBscfGgnj",
+                "mimeType": "application/pdf",
+                "size": "92104"
+              },
+              {
+                "name": "SW507_EF_26-1_(Fila_A).pdf",
+                "type": "file",
+                "id": "1stdrAITesBpTMsv3Am7h78KN13ODzXc2",
+                "mimeType": "application/pdf",
+                "size": "499392"
+              },
+              {
+                "name": "SW507_EF_26-1_Sol._(Fila_A_y_B).pdf",
+                "type": "file",
+                "id": "15KVjNQIAdvQVik5S6i88dWzpGapYF1zm",
+                "mimeType": "image/jpeg",
+                "size": "83944"
+              },
+              {
+                "name": "SW507_EF_25-2.pdf",
+                "type": "file",
+                "id": "1c2oRNSkdOGaaefonkWTsYBJfsQI7ep8h",
+                "mimeType": "application/pdf",
+                "size": "1264838"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1Rr5jOrq0xqW-l8K2z-MqntrTJ32ZvllE",
+            "children": [
+              {
+                "name": "SW507_EP_26-1_(Fila_B)_Sol..pdf",
+                "type": "file",
+                "id": "1dtmxNX0MYfjquGDM5BOiO3s9Wx5txPWZ",
+                "mimeType": "application/pdf",
+                "size": "342285"
+              },
+              {
+                "name": "SW507_EP_26-1_(Fila_A)_Sol..pdf",
+                "type": "file",
+                "id": "1SS1_H2CbS79ehHNabWywTbxYCu6qf8xA",
+                "mimeType": "application/pdf",
+                "size": "283002"
+              },
+              {
+                "name": "EP_26-2_EP_FILA_B.pdf",
+                "type": "file",
+                "id": "1Qm_5s70Pq5x7HP-Ot8LG6ET8jsbq_7ND",
+                "mimeType": "application/pdf",
+                "size": "136425"
+              },
+              {
+                "name": "SW507_EP_25-2.pdf",
+                "type": "file",
+                "id": "1AVsuXKSrnh1FXUf8xEW0gm3PvWR-l51M",
+                "mimeType": "application/pdf",
+                "size": "1605904"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1rIODyKZ6jKW5GZi-Bwcbfr5lyEbgWtkX",
+            "children": [
+              {
+                "name": "SW507_PC3_26-1_Sol._(Fila_B)_Parte_1.pdf",
+                "type": "file",
+                "id": "1wvelSsEeyl0BiMbt01VZuc8qjaRWFthG",
+                "mimeType": "application/pdf",
+                "size": "268451"
+              },
+              {
+                "name": "SW507_PC3_26-1_Sol._(Fila_A)_Parte_1.pdf",
+                "type": "file",
+                "id": "1RThZbCYT3-P19R9B2_L5sVCVV0AjFBfF",
+                "mimeType": "application/pdf",
+                "size": "251824"
+              },
+              {
+                "name": "PC3_2025-2_UNI_pollito_v0_-_PARTE_2.pkt",
+                "type": "file",
+                "id": "14XoycPhycdADk01vEWX7SpWOkdk2Sxas",
+                "mimeType": "application/octet-stream",
+                "size": "153155"
+              },
+              {
+                "name": "PC3_26-1_SW_507_Fila_B_v8_-_PARTE_2.pkt",
+                "type": "file",
+                "id": "1YW5XKOjBs0QI6a3zi9_cWd7dSRWAngfH",
+                "mimeType": "application/octet-stream",
+                "size": "198943"
+              },
+              {
+                "name": "PC3_26-1_SW_507_Fila_A_v8_-_PARTE_2.pkt",
+                "type": "file",
+                "id": "18Mv_tNUWPFFsLvoMArCUSePdCAqAByyf",
+                "mimeType": "application/octet-stream",
+                "size": "191021"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1tzI0r0VE6cOf531NDfoEJDkh5IvSy9Yq",
+            "children": [
+              {
+                "name": "SW507_PC1_25-2.pdf",
+                "type": "file",
+                "id": "1dtQFDIK7Rfld4KDCBdFSVMPTjwFvwgiY",
+                "mimeType": "application/pdf",
+                "size": "1656859"
+              },
+              {
+                "name": "SW507_PC1_26-1.pdf",
+                "type": "file",
+                "id": "1IxQPtb6-vnGbm2-iogD8v1epqGbO_Y7c",
+                "mimeType": "application/pdf",
+                "size": "794959"
+              },
+              {
+                "name": "SW507_PC1_26-2.jpg",
+                "type": "file",
+                "id": "1rAQSBGR1mfSMPTEAgYIOlTqNJiQWP6Wz",
+                "mimeType": "image/jpeg",
+                "size": "292093"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 18
+      }
+    ],
+    "total_files": 40
+  }
+}

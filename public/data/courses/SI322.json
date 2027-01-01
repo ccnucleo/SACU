@@ -1,0 +1,533 @@
+{
+  "course_id": "SI322",
+  "course_name": "Ingeniería_de_Requisitos",
+  "id": "1PxlN4QMSdiRhUBxr9Yf5C-seVvfEH5ge",
+  "scanned_at": "2027-01-01T03:50:40.329899+00:00",
+  "tree": {
+    "name": "Ingeniería_de_Requisitos",
+    "type": "folder",
+    "id": "1PxlN4QMSdiRhUBxr9Yf5C-seVvfEH5ge",
+    "children": [
+      {
+        "name": "SI322_Sílabo",
+        "type": "file",
+        "id": "1t3u3_HFdWERVaka80Bcs4cWBnGBew0W_",
+        "mimeType": "application/pdf",
+        "size": "375274"
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1hOvjpGcezX1yvrjH_nUMJBoM19lsX_HO",
+        "children": [
+          {
+            "name": "Prof._Aliaga",
+            "type": "folder",
+            "id": "1fHMkzV7lceO33PYFan3pyKEi-M_HE-Si",
+            "children": [
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1BdgPzR2NdQrOyXvogA3Kdz1K8Z0q60m5",
+                "children": [
+                  {
+                    "name": "EF_26-2_Aliaga.pdf",
+                    "type": "file",
+                    "id": "15JClON1kRLxlLTVlzyBCNM_QriQL_AV-",
+                    "mimeType": "application/pdf",
+                    "size": "808408"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Prof._Zela",
+            "type": "folder",
+            "id": "1kQ_oOsdEx7Ge7IhU_VZpw-h42gd6nh6E",
+            "children": [
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1AnAAXSQ-cBKQmMkA6Ty5V41cAsu6bo0y",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1lpMGRZ9EbL5MWAeMF-RtZqE56Lw5YsV6",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1YIjpfdgWfbKWDpfR-BbQwO7EpGcPU2Rj",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1aC8lVGPcdDtXq719ImAKFrz9ixH_CgFP",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1bbfwY19bY9pQ7vlXAIK-AYLXTYdQmKwJ",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 0
+          },
+          {
+            "name": "Prof._Navarro",
+            "type": "folder",
+            "id": "1p-5bKmhc3bUs9Ttl1wNoA8LJi50akvD-",
+            "children": [
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1XNUfPrMOlmKH4pMf3eDyj-5VO9u1SWwR",
+                "children": [
+                  {
+                    "name": "SI322_PC3_26-2_Navarro.jpeg",
+                    "type": "file",
+                    "id": "1fNsKeNhbNO4e-iEPK_V9i8lQ7tp3v4IW",
+                    "mimeType": "image/jpeg",
+                    "size": "192681"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1enDcsabSMXZhW5BZTyxuhp7h6_zUnUD-",
+                "children": [
+                  {
+                    "name": "SI322_ES_26-2_Navarro.pdf",
+                    "type": "file",
+                    "id": "1VlKxC7BG6uKqitSGja441fW8ekOnRmu6",
+                    "mimeType": "application/pdf",
+                    "size": "108010"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1ij7OTYs_at_Z1dgZRzugMBNLBfewz2qb",
+                "children": [
+                  {
+                    "name": "SI322_EF_26-2_Navarro_SOL.pdf",
+                    "type": "file",
+                    "id": "1nqlPCKCmp3-arvX2lQ69GQvjG7gIZ7R0",
+                    "mimeType": "application/pdf",
+                    "size": "163073"
+                  },
+                  {
+                    "name": "SI322_EF_26-2_Navarro.pdf",
+                    "type": "file",
+                    "id": "1MUV0PJvg-Baj1wJPC5k7b1AjCDmZNbna",
+                    "mimeType": "application/pdf",
+                    "size": "120860"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1A3FcWGbPDIzno8T9tMwI5p4g8eH2YuQP",
+                "children": [
+                  {
+                    "name": "SI322_EP_26-2_Navarro_Sol..pdf",
+                    "type": "file",
+                    "id": "1pO87nWnQsm_6aoNlGAL11j24Jz1xSS-W",
+                    "mimeType": "application/pdf",
+                    "size": "98326"
+                  },
+                  {
+                    "name": "SI322_EP_26-2_Navarro.pdf",
+                    "type": "file",
+                    "id": "1k3WPMO8Rxn5eZndmkKLHdHKQlpLk22a-",
+                    "mimeType": "application/pdf",
+                    "size": "54955"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1W6jRRUdFH21_F-hTSBGcOIrtDC0N8PLv",
+                "children": [
+                  {
+                    "name": "SI322_PC1_26-2_Navarro.jpeg",
+                    "type": "file",
+                    "id": "1iR04CTH-Y3g-29yK4PLrOpA1qFtCBynG",
+                    "mimeType": "image/jpeg",
+                    "size": "288490"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 7
+          }
+        ],
+        "total_files": 8
+      },
+      {
+        "name": "Teoría",
+        "type": "folder",
+        "id": "1WW3tbt6WuzWD85PlpptszSrAKF-Des-o",
+        "children": [
+          {
+            "name": "Prof._Aliaga",
+            "type": "folder",
+            "id": "1Jg-w5-Mr91Le2uLHi_PPH2Aa1ARwK3rL",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Prof._Zela",
+            "type": "folder",
+            "id": "1wEJLn9PymsCMO-gt8adD7u15Mx7cAXV_",
+            "children": [
+              {
+                "name": "SI322_Semana_14_Zela.pdf",
+                "type": "file",
+                "id": "1zjQKGQ9Rxf08KhQ7mdXogRyHXyNpLXav",
+                "mimeType": "application/pdf",
+                "size": "339441"
+              },
+              {
+                "name": "SI322_Semana_11_Zela.pdf",
+                "type": "file",
+                "id": "1M_gIDFrCHlsTnwRD-ExWUDW8J6L1X1sB",
+                "mimeType": "application/pdf",
+                "size": "301177"
+              },
+              {
+                "name": "SI322_Semana_10_Zela.pdf",
+                "type": "file",
+                "id": "1k4Ie7W5qJCcu4kUFJLWNbFKbSk1oacmG",
+                "mimeType": "application/pdf",
+                "size": "897301"
+              },
+              {
+                "name": "SI322_Semana_4_Zela.pdf",
+                "type": "file",
+                "id": "1pjKTXAbbfz2R4plWlOgOx3fm_QJYBmYG",
+                "mimeType": "application/pdf",
+                "size": "523160"
+              },
+              {
+                "name": "SI322_Semana_3_Zela.pdf",
+                "type": "file",
+                "id": "1PNtjLggeTeLPYgz_hUG90ehR-FH1HO1t",
+                "mimeType": "application/pdf",
+                "size": "771430"
+              },
+              {
+                "name": "SI322_Semana_2_Zela.pdf",
+                "type": "file",
+                "id": "1f6BuceOH2y4DaY1Hw0wvP-2ACGlvO4yJ",
+                "mimeType": "application/pdf",
+                "size": "522341"
+              },
+              {
+                "name": "SI322_Semana_1_Zela.pdf",
+                "type": "file",
+                "id": "1ufViI-3kv8N0wvK2L8SmUOQA0dvsoJ4N",
+                "mimeType": "application/pdf",
+                "size": "4867131"
+              },
+              {
+                "name": "SI322_Semana_13_Zela.pdf",
+                "type": "file",
+                "id": "1XIK3mC0skEPrWoU8PAtdPQkJC3FbO1yg",
+                "mimeType": "application/pdf",
+                "size": "410110"
+              },
+              {
+                "name": "SI322_Semana_12_Zela.pdf",
+                "type": "file",
+                "id": "1k32wbHcXHrrPVSOHKadHW46WQ-lBfuhO",
+                "mimeType": "application/pdf",
+                "size": "315191"
+              },
+              {
+                "name": "SI322_Semana_9_Zela.pdf",
+                "type": "file",
+                "id": "1JORnMQDMa4KGFzT3vpaQwv8f_xODM5uX",
+                "mimeType": "application/pdf",
+                "size": "365579"
+              },
+              {
+                "name": "SI322_Semana_7_Zela.pdf",
+                "type": "file",
+                "id": "1QzjltMhwsJ6Y56bwSz3DJNjfufBu4QJ_",
+                "mimeType": "application/pdf",
+                "size": "317920"
+              },
+              {
+                "name": "SI322_Semana_6_Zela.pdf",
+                "type": "file",
+                "id": "13t-Fyz794sb6vhOYEAqSxwSZ8wERShVf",
+                "mimeType": "application/pdf",
+                "size": "322476"
+              },
+              {
+                "name": "SI322_Semana_5_Zela.pdf",
+                "type": "file",
+                "id": "1M9u2jfuZXvanFv7cuyA7_M0NKcTGfChf",
+                "mimeType": "application/pdf",
+                "size": "398429"
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Prof._Navarro",
+            "type": "folder",
+            "id": "1N6aqPoyK_d0J5ttx8XqWSHLuarn6JDdr",
+            "children": [
+              {
+                "name": "Trabajo_final",
+                "type": "folder",
+                "id": "1fq-WsKiDMjlp7eyXkayFpX7bD05jAtLx",
+                "children": [
+                  {
+                    "name": "Trabajo_del_Curso_-_Final_(Estructura).pdf",
+                    "type": "file",
+                    "id": "1p6SMgSphx8bB4RVojCaXtDk927yzTzmx",
+                    "mimeType": "application/pdf",
+                    "size": "238293"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_15_Integracion_en_la_Cadena_de_Suministro.pdf",
+                "type": "file",
+                "id": "1YxcGz_KfBKbnUxSj5T6_zeOCH7D0HrQP",
+                "mimeType": "application/pdf",
+                "size": "278869"
+              },
+              {
+                "name": "Semana_14_Seleccion_de_Soluciones.pdf",
+                "type": "file",
+                "id": "1c8vdLU5Cbfs_BjVkzSMoXrCgKkw4BTxk",
+                "mimeType": "application/pdf",
+                "size": "293539"
+              },
+              {
+                "name": "Semana_13_Gestion_de_Cambios_-_Trazabilidad.pdf",
+                "type": "file",
+                "id": "1uFV8jDDTTTeCILQ96S6rPGygA98sueYf",
+                "mimeType": "application/pdf",
+                "size": "271967"
+              },
+              {
+                "name": "Semana_12_Validacion_y_Verificacion.pdf",
+                "type": "file",
+                "id": "1JN-HYxYEPJbW1m2oyo1_tGhKlwDBjWTi",
+                "mimeType": "application/pdf",
+                "size": "361864"
+              },
+              {
+                "name": "Semana_11_Especificación_de_Requisitos.pdf",
+                "type": "file",
+                "id": "1lPIQnp2Qteo_VCaY9lKZMrglpOAcpcJ8",
+                "mimeType": "application/pdf",
+                "size": "326783"
+              },
+              {
+                "name": "Semana_10_Flujo_de_Informacion_-_DFD.pdf",
+                "type": "file",
+                "id": "1Ed3eLkPtluyzRp4nIIaLPQm5PKlpbbsf",
+                "mimeType": "application/pdf",
+                "size": "317580"
+              },
+              {
+                "name": "Semana_9_Cadena_de_Valor.pdf",
+                "type": "file",
+                "id": "1p7Hht_IszSXZHj3kGB7JrAAngLDOKxbq",
+                "mimeType": "application/pdf",
+                "size": "282691"
+              },
+              {
+                "name": "Semana_7_Historias_de_Usuario.pdf",
+                "type": "file",
+                "id": "1KIXsxYRmUEOIvehmstZv1RIH_eOSQQxF",
+                "mimeType": "application/pdf",
+                "size": "515854"
+              },
+              {
+                "name": "Semana_6_Requisitos_Funcionales_y_No_Funcionales.pdf",
+                "type": "file",
+                "id": "1i_jUGq6Jm2pCW6tUMpeRulnONuYxadWJ",
+                "mimeType": "application/pdf",
+                "size": "462938"
+              },
+              {
+                "name": "Semana_2_Áreas_Funcionales_UNI.pdf",
+                "type": "file",
+                "id": "1qgdevG826ZiaiZiPw3h43uo0q9U0ol6I",
+                "mimeType": "application/pdf",
+                "size": "305310"
+              },
+              {
+                "name": "Semana_1_Sistema_Empresarial_UNI.pdf",
+                "type": "file",
+                "id": "1ZYVItOtRfv5GBu4XHF2bQOYRnpnxGFgB",
+                "mimeType": "application/pdf",
+                "size": "302833"
+              },
+              {
+                "name": "Semana_5_Elicitación_de_Entrevistas.pdf",
+                "type": "file",
+                "id": "1qWF0rzpA9UirPL_x889oRUCVBzImxJ5p",
+                "mimeType": "application/pdf",
+                "size": "458151"
+              },
+              {
+                "name": "Semana_3_Procesos_Comerciales.pdf",
+                "type": "file",
+                "id": "1wttKRnVZcZGa6O-5OcEZqWJXRTFfN22q",
+                "mimeType": "application/pdf",
+                "size": "610177"
+              },
+              {
+                "name": "Semana_4_Procesos_Administrativos.pdf",
+                "type": "file",
+                "id": "1I8zOHWa1McZ3o8tZHt3XgKc6E_ViJfvp",
+                "mimeType": "application/pdf",
+                "size": "429456"
+              },
+              {
+                "name": "Talleres",
+                "type": "folder",
+                "id": "1zu3-QwYxsK0_mr4fFfS0tozBh0iAXXTw",
+                "children": [
+                  {
+                    "name": "Semana_12_Cadena_de_Valor,_Diagrama_DFD_y_ERS.pdf",
+                    "type": "file",
+                    "id": "14e9xyGH59C1oIRuYy1orV2dBwIEiudLP",
+                    "mimeType": "application/pdf",
+                    "size": "281874"
+                  },
+                  {
+                    "name": "Semana_10_Historias_de_Usuario,_Casos_de_Uso_y_Product_Backlog.pdf",
+                    "type": "file",
+                    "id": "1GPZFJXcWJbbXePVOmhYCs3JP2VC__FWf",
+                    "mimeType": "application/pdf",
+                    "size": "265899"
+                  },
+                  {
+                    "name": "Semana_9_Formato_Requisitos_Funcionales_y_No_Funcionales.pdf",
+                    "type": "file",
+                    "id": "1CxfVKLNVc3hwE_YwFPEeUG34KjcWB-i9",
+                    "mimeType": "application/pdf",
+                    "size": "276347"
+                  },
+                  {
+                    "name": "Semana_5_Taller_Temas_de_Investigación_Grupal.pdf",
+                    "type": "file",
+                    "id": "1qgJUwJ5gSSW8F-powcDlDXeEzUapg9oZ",
+                    "mimeType": "application/pdf",
+                    "size": "232034"
+                  },
+                  {
+                    "name": "Semana_9_Formato_Requisitos_Funcionales_y_No_Funcionales.docx",
+                    "type": "file",
+                    "id": "11dNvnV-m9r2bKmumtURzO30gxFH_Lfw3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "40718"
+                  },
+                  {
+                    "name": "Semana_5_Consigna_de_Plan_para_Entrevista.docx",
+                    "type": "file",
+                    "id": "1WDF_186k8zggWL_HFaOy3dh8sDGa5SA5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "39390"
+                  },
+                  {
+                    "name": "Semana_5_Consigna_de_Plan_para_Entrevista.pdf",
+                    "type": "file",
+                    "id": "1N5C5Fo5xtbHDv4DZYZ55IWm58jpXUOpK",
+                    "mimeType": "application/pdf",
+                    "size": "233847"
+                  },
+                  {
+                    "name": "Semana_5_Taller_Entrevistas.pdf",
+                    "type": "file",
+                    "id": "1Z-XHNCbxRSgD76Ujk52p-xhetW1M_Tdq",
+                    "mimeType": "application/pdf",
+                    "size": "363671"
+                  },
+                  {
+                    "name": "Semana_3_Taller_Ventas_Compras_ASIS_UNI.pdf",
+                    "type": "file",
+                    "id": "1s-79_86YCRm75tDERS9jez_eVBSHbrIZ",
+                    "mimeType": "application/pdf",
+                    "size": "416656"
+                  },
+                  {
+                    "name": "Semana_4_Taller_Procesos_Administrativos.pdf",
+                    "type": "file",
+                    "id": "1K3rfqLf_nhFlnGhpdx4Y3fg7MJMImKvh",
+                    "mimeType": "application/pdf",
+                    "size": "433449"
+                  },
+                  {
+                    "name": "Semana_4_Taller_-_Enunciado.pdf",
+                    "type": "file",
+                    "id": "19hNY9oVCmq26HBD8PhQWGutMoCKJzD4s",
+                    "mimeType": "application/pdf",
+                    "size": "290628"
+                  },
+                  {
+                    "name": "Semana_2_Taller_Mapeo_Areas_Funcionales_UNI.pdf",
+                    "type": "file",
+                    "id": "1c_DHPwVZSexVlsiHf-shqqXS-P2-1_yp",
+                    "mimeType": "application/pdf",
+                    "size": "259879"
+                  },
+                  {
+                    "name": "Semana_1_Taller_Por_qué_fallan_los_SI_UNI.pdf",
+                    "type": "file",
+                    "id": "1eeEsJMO9KDJB9hT5wD4iwez0Zsnh9jsV",
+                    "mimeType": "application/pdf",
+                    "size": "258220"
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "PPT-EPGFISSUNI.pptx",
+                "type": "file",
+                "id": "1Sw-mM5IWTmKPKDnTVN50G8AF9MC0w_H3",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "943638"
+              }
+            ],
+            "total_files": 29
+          }
+        ],
+        "total_files": 42
+      }
+    ],
+    "total_files": 51
+  }
+}

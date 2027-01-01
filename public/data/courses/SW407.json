@@ -2,7 +2,7 @@
   "course_id": "SW407",
   "course_name": "Sistemas_Operativos",
   "id": "1AC5dvIarxXmGHDtF0RHsvmaSNDi69thr",
-  "scanned_at": "2026-08-22T08:45:06.204861+00:00",
+  "scanned_at": "2027-01-01T04:00:44.904388+00:00",
   "tree": {
     "name": "Sistemas_Operativos",
     "type": "folder",
@@ -14,35 +14,408 @@
         "id": "1iQ-6OjcV_A83WARbwt4POcmAhIrkimIo",
         "children": [
           {
-            "name": "Sesion_4_-_Gestión_de_Proceso.pdf",
-            "type": "file",
-            "id": "1Uu6MPjt_Nr3LHg86-hUM69WmAUmbQM-v",
-            "mimeType": "application/pdf",
-            "size": "1316012"
+            "name": "Teoría_La_Riva",
+            "type": "folder",
+            "id": "1f_WdQdxtsHBfHdSKVrGuZU9aCZHrFK4R",
+            "children": [
+              {
+                "name": "Semana_15",
+                "type": "folder",
+                "id": "1sqTD8UUavx6nyKiB9fI1Nj3MPgjlXeO1",
+                "children": [
+                  {
+                    "name": "Construyendo_un_Mini_Sistema_Operativo.pdf",
+                    "type": "file",
+                    "id": "160hDtONqQ98T7GNJefTpjDv3VTOQOqiD",
+                    "mimeType": "application/pdf",
+                    "size": "14430675"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_14",
+                "type": "folder",
+                "id": "1iA8-Qbd74xVJpSgG6YdLGQ0G-J7VvoQe",
+                "children": [
+                  {
+                    "name": "SW407_Semana14_Casos_de_Estudio.pdf",
+                    "type": "file",
+                    "id": "1mxaLGIaCg9bsb_n0ufPmXYQBTS8bkByH",
+                    "mimeType": "application/pdf",
+                    "size": "587407"
+                  },
+                  {
+                    "name": "Arquitectura_de_Sistemas_Operativos_Empresariales.pdf",
+                    "type": "file",
+                    "id": "1YkgTeWPDiaKH9v2lmOvgUgIxY7xi8pPa",
+                    "mimeType": "application/pdf",
+                    "size": "17291511"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "1tdErkClwwHEbHbPjR5pDrUYOsG1OAWe6",
+                "children": [
+                  {
+                    "name": "SW407_Semana13_Sistemas_Distribuidos.pdf",
+                    "type": "file",
+                    "id": "1l2nfG-SOM_3GzXCji8qOp24wUc-lazLm",
+                    "mimeType": "application/pdf",
+                    "size": "621612"
+                  },
+                  {
+                    "name": "Arquitectura_de_Sistemas_Distribuidos.pdf",
+                    "type": "file",
+                    "id": "17msjhZ4Yc5-2GcriT7Mqc_78tD183h1Z",
+                    "mimeType": "application/pdf",
+                    "size": "15226418"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1JKJkfhaJxf05wcEMcoG_0acuksmArAFU",
+                "children": [
+                  {
+                    "name": "Arquitectura_de_Virtualización.pdf",
+                    "type": "file",
+                    "id": "19LRKUV_OPiwK_a5_QdTyCXuOTpJib4hO",
+                    "mimeType": "application/pdf",
+                    "size": "22019021"
+                  },
+                  {
+                    "name": "SW407_Semana12_Virtualizacion.pdf",
+                    "type": "file",
+                    "id": "11KIyfWRGarxhyzQUTdIT2l7tTO3Ok911",
+                    "mimeType": "application/pdf",
+                    "size": "593374"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_11",
+                "type": "folder",
+                "id": "1UVnX6NS0E-wIl5fcIF08JPEYyh7Cgh6C",
+                "children": [
+                  {
+                    "name": "SW407_Semana11_Seguridad_y_Proteccion.pdf",
+                    "type": "file",
+                    "id": "1OyvUAeqvNb5LJx28NUbdfcpJ6a41Y4Cp",
+                    "mimeType": "application/pdf",
+                    "size": "526589"
+                  },
+                  {
+                    "name": "OS_Security_Blueprint.pdf",
+                    "type": "file",
+                    "id": "1nD6pplxusrYJeMuS5289P8pJbCSrGb2p",
+                    "mimeType": "application/pdf",
+                    "size": "15603268"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1T0xTnhPgei7ne6a22K1QtHHkmzs7lLkA",
+                "children": [
+                  {
+                    "name": "Semana10_Sistemas_de_Archivos.pdf",
+                    "type": "file",
+                    "id": "16_5t6MbJLCsHcYR8c0MwL03AnDzpSE0l",
+                    "mimeType": "application/pdf",
+                    "size": "703098"
+                  },
+                  {
+                    "name": "Arquitectura_de_Sistemas_de_Archivos.pdf",
+                    "type": "file",
+                    "id": "1qaaKg1dk0kFDzLgThInuqcU50_JaWqY9",
+                    "mimeType": "application/pdf",
+                    "size": "18368258"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_9",
+                "type": "folder",
+                "id": "18tN5eMCTaV_cMwF75y-j35DjVGi9EoXr",
+                "children": [
+                  {
+                    "name": "Gestión_de_Entrada_y_Salida.pdf",
+                    "type": "file",
+                    "id": "11tDa6xMx9XNYajkMC6SUpn-wX8b0xs6p",
+                    "mimeType": "application/pdf",
+                    "size": "12830456"
+                  },
+                  {
+                    "name": "SW407_Semana09_Entrada_Salida.pdf",
+                    "type": "file",
+                    "id": "1qQT0ZLGDuyMmJJnK7AOsz4gJsskRzYge",
+                    "mimeType": "application/pdf",
+                    "size": "688871"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_7",
+                "type": "folder",
+                "id": "1zq515H8wtiJLg1O4WJc84zIfsGUSzT5L",
+                "children": [
+                  {
+                    "name": "Algoritmos_de_Reemplazo_de_Páginas.pdf",
+                    "type": "file",
+                    "id": "1EzN9abo6tU3TF3buQTCnroTy6HSlVTtn",
+                    "mimeType": "application/pdf",
+                    "size": "9592960"
+                  },
+                  {
+                    "name": "SW407_Semana07_Algoritmos_de_Reemplazo_de_Paginas_(1).pdf",
+                    "type": "file",
+                    "id": "1KdgI5yl2JDy5OYAiB6pxZT57wPcCdI4Y",
+                    "mimeType": "application/pdf",
+                    "size": "610127"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_6",
+                "type": "folder",
+                "id": "1kZeG3rBszTAMVZs-XGRvcrJXRwYJNCs1",
+                "children": [
+                  {
+                    "name": "Arquitectura_de_Memoria.pdf",
+                    "type": "file",
+                    "id": "1iatNgEGKedgFUVkqPA_Qd9I391EPnOQX",
+                    "mimeType": "application/pdf",
+                    "size": "18757370"
+                  },
+                  {
+                    "name": "SW407_Semana_06_v2_Gestion_de_Memoria_(1).pdf",
+                    "type": "file",
+                    "id": "1tGmtJgJuA80MCz3NZorIgKc1Fbeab9xG",
+                    "mimeType": "application/pdf",
+                    "size": "627536"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_5",
+                "type": "folder",
+                "id": "1qf_uGvT0mARo1V0WQwFiX9P9aGUrMnSK",
+                "children": [
+                  {
+                    "name": "SW407_Semana05_Sincronizacion_de_Procesos.pdf",
+                    "type": "file",
+                    "id": "1BZ3livNogCd9NaEYvLOR2sMkFPt031Ue",
+                    "mimeType": "application/pdf",
+                    "size": "631913"
+                  },
+                  {
+                    "name": "Sincronización_de_Procesos_en_la_Cocina_Digital.pdf",
+                    "type": "file",
+                    "id": "1LK5wYbt7h5OFU70unqh9tPxe4vQ0xd_X",
+                    "mimeType": "application/pdf",
+                    "size": "15557892"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_4",
+                "type": "folder",
+                "id": "1yzoxj7tQ-5MTh2-fSNUyK_i1hKFs_Ez7",
+                "children": [
+                  {
+                    "name": "Strategic_Process_Scheduling.pdf",
+                    "type": "file",
+                    "id": "1JI5N1zjbej_4iwIaKo8X-mcpess4BKT4",
+                    "mimeType": "application/pdf",
+                    "size": "11361363"
+                  },
+                  {
+                    "name": "SW407_Semana04_Planificacion_de_Procesos_(2).pdf",
+                    "type": "file",
+                    "id": "1lGb2vbCOCIg01NgkTvsd7BYymIpai1mX",
+                    "mimeType": "application/pdf",
+                    "size": "681846"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_3",
+                "type": "folder",
+                "id": "1SH85yFc3laepINirrhae8cqF-LJD0rhY",
+                "children": [
+                  {
+                    "name": "OS_Culinary_Blueprint.pdf",
+                    "type": "file",
+                    "id": "1gkw-ey_W-L6gq6a38YUKOj2_LGVV7lw6",
+                    "mimeType": "application/pdf",
+                    "size": "12059318"
+                  },
+                  {
+                    "name": "SW407_Semana03_Procesos_e_Hilos_-_Reparado.pdf",
+                    "type": "file",
+                    "id": "1D3gOKll5sc0LY4q_MGK1YwYudQi0qEXl",
+                    "mimeType": "application/pdf",
+                    "size": "708856"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_2",
+                "type": "folder",
+                "id": "1QzmI7h4L9z7R7VEm9_xEAqSBhfGkPDP4",
+                "children": [
+                  {
+                    "name": "Virtualization_Blueprint.pdf",
+                    "type": "file",
+                    "id": "1WY90UkxBjJmTDo9LMe9Pp1ONU-olpFhb",
+                    "mimeType": "application/pdf",
+                    "size": "14330677"
+                  },
+                  {
+                    "name": "Taller_VirtualBox_Maquinas_Virtuales.pdf",
+                    "type": "file",
+                    "id": "1NKjn6THw8mTo88-0Oc1Wyd88kQ7C8OcL",
+                    "mimeType": "application/pdf",
+                    "size": "3743288"
+                  },
+                  {
+                    "name": "SW407_Semana_02.pdf",
+                    "type": "file",
+                    "id": "1MH5CVsoHOo9JGT10YY57fQ_LRIpdatgM",
+                    "mimeType": "application/pdf",
+                    "size": "3225874"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_1",
+                "type": "folder",
+                "id": "1UIEItZjy0oT_xVboEfsw30wG_aVi-uKR",
+                "children": [
+                  {
+                    "name": "SW407_Semana_01.pdf",
+                    "type": "file",
+                    "id": "1GXZfIxaGn-lVYiOUkOnaeI42sLIcnvjN",
+                    "mimeType": "application/pdf",
+                    "size": "278940"
+                  },
+                  {
+                    "name": "SO_PC_Moviles.pdf",
+                    "type": "file",
+                    "id": "1J6MJSJW0YEHRy52VSmdv4DnGNbG6kIu-",
+                    "mimeType": "application/pdf",
+                    "size": "349258"
+                  },
+                  {
+                    "name": "SO_Mainframe.pdf",
+                    "type": "file",
+                    "id": "1lD7nBAv9c1tBceZAy58qc-2Zi7ZpXV2Z",
+                    "mimeType": "application/pdf",
+                    "size": "322140"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 29
           },
           {
-            "name": "Sesion_3_-_Estructura_de_los_sistemas_Operativos.pdf",
-            "type": "file",
-            "id": "1u4-hOHma7PjocRmYJoQ8zLNEMpDa3L2s",
-            "mimeType": "application/pdf",
-            "size": "1077053"
-          },
-          {
-            "name": "Sesion_2_-_Estructura_de_los_sistemas_de_computacion_y_los_Sistemas_Operativos.pdf",
-            "type": "file",
-            "id": "15hCvazgUx3pDytH_dp-LOSsguFCYfdpS",
-            "mimeType": "application/pdf",
-            "size": "1571086"
-          },
-          {
-            "name": "Sesion_1_-_Introduccion.pdf",
-            "type": "file",
-            "id": "11vrY5ZRglEnpxaNm0e2Kal5C530XcShf",
-            "mimeType": "application/pdf",
-            "size": "916161"
+            "name": "Teoría_Ramos",
+            "type": "folder",
+            "id": "1KWCDkWlGETsTklTkqAwz9h9auUhef_pa",
+            "children": [
+              {
+                "name": "Sesion_12_-_Seguridad_Basica_en_los_SO.pdf",
+                "type": "file",
+                "id": "1-_Gv9-gNz9JtX4wzIB1MGskxDx6qGj1u",
+                "mimeType": "application/pdf",
+                "size": "1115808"
+              },
+              {
+                "name": "Sesion_11_-_Sistema_de_Archivos.pdf",
+                "type": "file",
+                "id": "10T-9vbbJLdi0EfU07gPkfkFI1Emry24P",
+                "mimeType": "application/pdf",
+                "size": "715622"
+              },
+              {
+                "name": "Sesion_9_-_Administracion_de_E-S.pdf",
+                "type": "file",
+                "id": "1R9uKUiprXxOsM_bPNchwzG-TZW22GJ8c",
+                "mimeType": "application/pdf",
+                "size": "1156995"
+              },
+              {
+                "name": "Sesion_6_-_Planificación_de_Proceso.pdf",
+                "type": "file",
+                "id": "1-0Pxx1aYUgMbd_wRKVs-p1A1D8AoBsWA",
+                "mimeType": "application/pdf",
+                "size": "1109215"
+              },
+              {
+                "name": "Sesion_8_-_Administracion_de_Memoria_Virtual",
+                "type": "file",
+                "id": "1fw73UlQY5r-PkV_-FVjnqe0NzTOBXrul",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "2022205"
+              },
+              {
+                "name": "Sesion_4_-_Gestión_de_Proceso.pdf",
+                "type": "file",
+                "id": "1Uu6MPjt_Nr3LHg86-hUM69WmAUmbQM-v",
+                "mimeType": "application/pdf",
+                "size": "1316012"
+              },
+              {
+                "name": "Sesion_3_-_Estructura_de_los_sistemas_Operativos.pdf",
+                "type": "file",
+                "id": "1u4-hOHma7PjocRmYJoQ8zLNEMpDa3L2s",
+                "mimeType": "application/pdf",
+                "size": "1077053"
+              },
+              {
+                "name": "Sesion_2_-_Estructura_de_los_sistemas_de_computacion_y_los_Sistemas_Operativos.pdf",
+                "type": "file",
+                "id": "15hCvazgUx3pDytH_dp-LOSsguFCYfdpS",
+                "mimeType": "application/pdf",
+                "size": "1571086"
+              },
+              {
+                "name": "Sesion_1_-_Introduccion.pdf",
+                "type": "file",
+                "id": "11vrY5ZRglEnpxaNm0e2Kal5C530XcShf",
+                "mimeType": "application/pdf",
+                "size": "916161"
+              },
+              {
+                "name": "Sesion_10_-_Estructura_Dispositivos_masivos_de_datos.pdf",
+                "type": "file",
+                "id": "182MgmuiiY2uw0Apbv30oZPSVu7QTf7pM",
+                "mimeType": "application/pdf",
+                "size": "1616063"
+              }
+            ],
+            "total_files": 10
           }
         ],
-        "total_files": 4
+        "total_files": 39
       },
       {
         "name": "Observaciones",
@@ -86,206 +459,374 @@
         "id": "1no6qDy_x3kYOZyPPRBZReNTn_BSeRQqC",
         "children": [
           {
-            "name": "Controles_de_Lectura",
+            "name": "Planchas_La_Riva",
             "type": "folder",
-            "id": "1VXmZDsoNYWNWdutTNlvNtnOGLBlG8kUc",
+            "id": "1mX709v7TxPhRQqtkmF_kbQPfMx2sbXW_",
             "children": [
               {
-                "name": "Control_de_Lectura_1_26-I.pdf",
-                "type": "file",
-                "id": "1x0PIJmQ9BkRQFmLmoTwql-HLzpoXyaJb",
-                "mimeType": "application/pdf",
-                "size": "206009"
+                "name": "EF",
+                "type": "folder",
+                "id": "1DUq_Lkvl2tNdlpo2nG1rOGNk4V132oZM",
+                "children": [
+                  {
+                    "name": "SW407_EF_26-2.pdf",
+                    "type": "file",
+                    "id": "1WONE0CWrm8zL3eggGq7Dh4xweI5CzBSP",
+                    "mimeType": "application/pdf",
+                    "size": "452787"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1PFNP8lluuFynACracwfjWwuJYCRQq_tk",
+                "children": [
+                  {
+                    "name": "SW407V_PC4_26-2_VARIANTE_2.pdf",
+                    "type": "file",
+                    "id": "13le98vxRBT9F-hKSWflmHpxfkriGxoSi",
+                    "mimeType": "application/pdf",
+                    "size": "139379"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1MbfZb-zxUdOzlpZQ7aKKn0jkwQ1FboiO",
+                "children": [
+                  {
+                    "name": "SW407_PC3_26-2.pdf",
+                    "type": "file",
+                    "id": "1lrqHgceUZQ-cO_XTndYQZA7PcliYhVRT",
+                    "mimeType": "application/pdf",
+                    "size": "124177"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Practicas_Dirigidas",
+                "type": "folder",
+                "id": "1aQ2K6z1YizHN-KR0IrS2Q_Dk6f1CcMIJ",
+                "children": [
+                  {
+                    "name": "Practica_Dirigida_Semana09_Entrada_Salida.docx",
+                    "type": "file",
+                    "id": "1dSt0YMfOXFfTlQXZx2bgaWj2oibLr-9-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "412242"
+                  },
+                  {
+                    "name": "Practica_Dirigida_Semana07_Algoritmos_de_Reemplazo_de_Paginas.docx",
+                    "type": "file",
+                    "id": "12-pGUD19yddPNS_ivco-XZ5zEpjeyEEV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "394479"
+                  },
+                  {
+                    "name": "Practica_Calificada_Gestion_Memoria.pdf",
+                    "type": "file",
+                    "id": "1NIg8kFdvOjdFwMOjQ2GO3aV59vBcV4pL",
+                    "mimeType": "application/pdf",
+                    "size": "371028"
+                  },
+                  {
+                    "name": "Practica_Dirigida_Semana05_Sincronizacion_de_Procesos.pdf",
+                    "type": "file",
+                    "id": "1sJ-xVF_1_PxOd8BEm6P0zSlFj4cB24D-",
+                    "mimeType": "application/pdf",
+                    "size": "432567"
+                  },
+                  {
+                    "name": "Practica_Dirigida_Semana04_Planificacion_de_Procesos_(1).pdf",
+                    "type": "file",
+                    "id": "13x-0AAQPUMGVTqUWarqS8MUv8BNvgqN_",
+                    "mimeType": "application/pdf",
+                    "size": "331060"
+                  },
+                  {
+                    "name": "Practica_Semana03.pdf",
+                    "type": "file",
+                    "id": "1qNNpi3yszJebB4BSavCF1jt9scG1HAAX",
+                    "mimeType": "application/pdf",
+                    "size": "346236"
+                  },
+                  {
+                    "name": "Practica_Dirigida_Linea_Comandos_Windows_Linux.docx",
+                    "type": "file",
+                    "id": "1BN3nvnt7fTyKhIh7p3B7Uz--Ozc4fpb6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "454907"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1R3ahP4O9renCCuwPiaWY3OrIlegUK9VB",
+                "children": [
+                  {
+                    "name": "SW407_EP_26-2_SOL.docx",
+                    "type": "file",
+                    "id": "1XuEvi7HfXpqILQ8gqhwkVpiBwH6IDD4d",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "391785"
+                  },
+                  {
+                    "name": "SW407_EP_26-2.pdf",
+                    "type": "file",
+                    "id": "1_1AiEYOZw9z6I8m7caxW3VTnIReTVF6p",
+                    "mimeType": "application/pdf",
+                    "size": "467033"
+                  }
+                ],
+                "total_files": 2
               }
             ],
-            "total_files": 1
+            "total_files": 12
           },
           {
-            "name": "PC4",
+            "name": "Planchas_Ramos",
             "type": "folder",
-            "id": "1DpRmyyu2OVFXYAjl-dWxFpE4jNzD28kb",
-            "children": [],
-            "total_files": 0
-          },
-          {
-            "name": "PC2",
-            "type": "folder",
-            "id": "19X81YlELZ-yK9qrPYZMHbqS4eymnek_c",
+            "id": "19lW1t0JLHa0wB0mKIbpdx0F1w3ntFBsI",
             "children": [
               {
-                "name": "SW407_PC2_26-1",
-                "type": "file",
-                "id": "1mJeskyKODW3ORSbj4nkr6rOb-OajMC5r",
-                "mimeType": "application/pdf",
-                "size": "468517"
+                "name": "Controles_de_Lectura",
+                "type": "folder",
+                "id": "1VXmZDsoNYWNWdutTNlvNtnOGLBlG8kUc",
+                "children": [
+                  {
+                    "name": "Control_de_Lectura_1_26-I.pdf",
+                    "type": "file",
+                    "id": "1x0PIJmQ9BkRQFmLmoTwql-HLzpoXyaJb",
+                    "mimeType": "application/pdf",
+                    "size": "206009"
+                  }
+                ],
+                "total_files": 1
               },
               {
-                "name": "SW407_PC2_25-2",
-                "type": "file",
-                "id": "1kUn6i-PBXe2jhrbs3Doig3vGauM47hQO",
-                "mimeType": "application/pdf",
-                "size": "210628"
+                "name": "PC4",
+                "type": "folder",
+                "id": "1DpRmyyu2OVFXYAjl-dWxFpE4jNzD28kb",
+                "children": [],
+                "total_files": 0
               },
               {
-                "name": "SW407_PC2_25-1",
-                "type": "file",
-                "id": "1xA40X_FM98VUiBY_T_zraGNH3bivlWqK",
-                "mimeType": "application/pdf",
-                "size": "2184807"
+                "name": "PC2",
+                "type": "folder",
+                "id": "19X81YlELZ-yK9qrPYZMHbqS4eymnek_c",
+                "children": [
+                  {
+                    "name": "SW407_PC2_26-1",
+                    "type": "file",
+                    "id": "1mJeskyKODW3ORSbj4nkr6rOb-OajMC5r",
+                    "mimeType": "application/pdf",
+                    "size": "468517"
+                  },
+                  {
+                    "name": "SW407_PC2_25-2",
+                    "type": "file",
+                    "id": "1kUn6i-PBXe2jhrbs3Doig3vGauM47hQO",
+                    "mimeType": "application/pdf",
+                    "size": "210628"
+                  },
+                  {
+                    "name": "SW407_PC2_25-1",
+                    "type": "file",
+                    "id": "1xA40X_FM98VUiBY_T_zraGNH3bivlWqK",
+                    "mimeType": "application/pdf",
+                    "size": "2184807"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1YB8bBti18OXcWtJnyihYmw-otI5edArk",
+                "children": [
+                  {
+                    "name": "SW407_PE_25-I.pdf",
+                    "type": "file",
+                    "id": "1HiPCw0DUb6XQFSiV-MIYazSwFFqHNLl8",
+                    "mimeType": "application/pdf",
+                    "size": "209843"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "14hOOwlmluvLa6dYoueKniSQ6BWLvap5t",
+                "children": [
+                  {
+                    "name": "SW407_ES_25-1.pdf",
+                    "type": "file",
+                    "id": "1GdDT89TnmOTNRVr6-AXJ8pPGTzI9O_fK",
+                    "mimeType": "application/pdf",
+                    "size": "291236"
+                  },
+                  {
+                    "name": "SW407_ES_25-2.pdf",
+                    "type": "file",
+                    "id": "1E5Fx4WmYP5lfLneXZrXEF3oOngFYwsdi",
+                    "mimeType": "application/pdf",
+                    "size": "651007"
+                  },
+                  {
+                    "name": "SW407_ES_25-1_Sol.pdf",
+                    "type": "file",
+                    "id": "14u3MMV9G63dem9x1tcZUR8BgP_v8iiN7",
+                    "mimeType": "application/pdf",
+                    "size": "257454"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1P-2MZl5iDjsO4rOynak5cjkyWWJ-k-38",
+                "children": [
+                  {
+                    "name": "SW407_EF_26-2.pdf",
+                    "type": "file",
+                    "id": "1fajdbXWb9bLz_W_WdKiK5QbzhnzOvSSg",
+                    "mimeType": "application/pdf",
+                    "size": "284167"
+                  },
+                  {
+                    "name": "Solucionario_Examen_Final_SO_26-2.pdf",
+                    "type": "file",
+                    "id": "1JcLHlJEMXqzT3fYKH1zhma-4__Tc3JZy",
+                    "mimeType": "application/pdf",
+                    "size": "266065"
+                  },
+                  {
+                    "name": "SW407_EF_25-1.pdf",
+                    "type": "file",
+                    "id": "1SvGbNR5L7Di7sbJHkDCT50hMGO7g_V2y",
+                    "mimeType": "application/pdf",
+                    "size": "481533"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1HPykQ2FFd8dTK1MzDq1TjOGSmjwBbyru",
+                "children": [
+                  {
+                    "name": "SW407_PC3_25-I.pdf",
+                    "type": "file",
+                    "id": "16dOKdeyRQMMFYvjFpLIUN9LsabVB-Eic",
+                    "mimeType": "application/pdf",
+                    "size": "321505"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1l-q2nz_SAFhjBVn--j2xILCPRLQXAMJM",
+                "children": [
+                  {
+                    "name": "SW407_PC1_25-II_Sol.pdf",
+                    "type": "file",
+                    "id": "1VYtg0FWDqTNArSfremvkjobdoz0nwr_q",
+                    "mimeType": "application/pdf",
+                    "size": "489221"
+                  },
+                  {
+                    "name": "SW407_PC1_25-II.pdf",
+                    "type": "file",
+                    "id": "16zrU1WYwHTgQ9YEvs4BHTQQfylzxbQ3W",
+                    "mimeType": "application/pdf",
+                    "size": "380629"
+                  },
+                  {
+                    "name": "SW407_PC1_26-1",
+                    "type": "file",
+                    "id": "1Zl8W2ZHOSQ-4Ar1UYpBBb2G9OLqSFwpc",
+                    "mimeType": "application/pdf",
+                    "size": "407537"
+                  },
+                  {
+                    "name": "SW407_PC1_25-I.pdf",
+                    "type": "file",
+                    "id": "1UgHhZ0O0RJYJmxnj9yEt138mUAHzu4Cw",
+                    "mimeType": "application/pdf",
+                    "size": "151448"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "135YR3Wk4ZNCPEXNsQhUznA29ENyyB8zB",
+                "children": [
+                  {
+                    "name": "SW407_EP_26-2_Solu.pdf",
+                    "type": "file",
+                    "id": "1mXtO1GmvmHY3zTBJEPYX3ciVJuzOlVXj",
+                    "mimeType": "application/pdf",
+                    "size": "360404"
+                  },
+                  {
+                    "name": "SW497_EP_26-2.pdf",
+                    "type": "file",
+                    "id": "1L7ehwfihWsfWu5wjWT_mEU-uhJuk4dWF",
+                    "mimeType": "application/pdf",
+                    "size": "432184"
+                  },
+                  {
+                    "name": "SW407_EP_25-1.pdf",
+                    "type": "file",
+                    "id": "1QRsGYtk5k2P1WU1_qIFqKmhGMUU6o0AT",
+                    "mimeType": "application/pdf",
+                    "size": "263399"
+                  },
+                  {
+                    "name": "SW407_EP_25-2",
+                    "type": "file",
+                    "id": "125Est6O2wotFErEIYAkJE2HJyoHUMLjW",
+                    "mimeType": "application/pdf",
+                    "size": "206664"
+                  },
+                  {
+                    "name": "SW407_EP_26-1",
+                    "type": "file",
+                    "id": "1Vvv2cwFDHqxJ3mHasHtR-H1YUTJtUOnQ",
+                    "mimeType": "application/pdf",
+                    "size": "664611"
+                  },
+                  {
+                    "name": "SW407_EP_25-1_Sol.pdf",
+                    "type": "file",
+                    "id": "1s7kG3leWfDxjRuDSCNxMhwt7ZTN8SPVJ",
+                    "mimeType": "application/pdf",
+                    "size": "283528"
+                  }
+                ],
+                "total_files": 6
               }
             ],
-            "total_files": 3
-          },
-          {
-            "name": "PE",
-            "type": "folder",
-            "id": "1YB8bBti18OXcWtJnyihYmw-otI5edArk",
-            "children": [
-              {
-                "name": "SW407_PE_25-I.pdf",
-                "type": "file",
-                "id": "1HiPCw0DUb6XQFSiV-MIYazSwFFqHNLl8",
-                "mimeType": "application/pdf",
-                "size": "209843"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "ES",
-            "type": "folder",
-            "id": "14hOOwlmluvLa6dYoueKniSQ6BWLvap5t",
-            "children": [
-              {
-                "name": "SW407_ES_25-1.pdf",
-                "type": "file",
-                "id": "1GdDT89TnmOTNRVr6-AXJ8pPGTzI9O_fK",
-                "mimeType": "application/pdf",
-                "size": "291236"
-              },
-              {
-                "name": "SW407_ES_25-2.pdf",
-                "type": "file",
-                "id": "1E5Fx4WmYP5lfLneXZrXEF3oOngFYwsdi",
-                "mimeType": "application/pdf",
-                "size": "651007"
-              },
-              {
-                "name": "SW407_ES_25-1_Sol.pdf",
-                "type": "file",
-                "id": "14u3MMV9G63dem9x1tcZUR8BgP_v8iiN7",
-                "mimeType": "application/pdf",
-                "size": "257454"
-              }
-            ],
-            "total_files": 3
-          },
-          {
-            "name": "EF",
-            "type": "folder",
-            "id": "1P-2MZl5iDjsO4rOynak5cjkyWWJ-k-38",
-            "children": [
-              {
-                "name": "SW407_EF_25-1.pdf",
-                "type": "file",
-                "id": "1SvGbNR5L7Di7sbJHkDCT50hMGO7g_V2y",
-                "mimeType": "application/pdf",
-                "size": "481533"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC3",
-            "type": "folder",
-            "id": "1HPykQ2FFd8dTK1MzDq1TjOGSmjwBbyru",
-            "children": [
-              {
-                "name": "SW407_PC3_25-I.pdf",
-                "type": "file",
-                "id": "16dOKdeyRQMMFYvjFpLIUN9LsabVB-Eic",
-                "mimeType": "application/pdf",
-                "size": "321505"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC1",
-            "type": "folder",
-            "id": "1l-q2nz_SAFhjBVn--j2xILCPRLQXAMJM",
-            "children": [
-              {
-                "name": "SW407_PC1_25-II_Sol.pdf",
-                "type": "file",
-                "id": "1VYtg0FWDqTNArSfremvkjobdoz0nwr_q",
-                "mimeType": "application/pdf",
-                "size": "489221"
-              },
-              {
-                "name": "SW407_PC1_25-II.pdf",
-                "type": "file",
-                "id": "16zrU1WYwHTgQ9YEvs4BHTQQfylzxbQ3W",
-                "mimeType": "application/pdf",
-                "size": "380629"
-              },
-              {
-                "name": "SW407_PC1_26-1",
-                "type": "file",
-                "id": "1Zl8W2ZHOSQ-4Ar1UYpBBb2G9OLqSFwpc",
-                "mimeType": "application/pdf",
-                "size": "407537"
-              },
-              {
-                "name": "SW407_PC1_25-I.pdf",
-                "type": "file",
-                "id": "1UgHhZ0O0RJYJmxnj9yEt138mUAHzu4Cw",
-                "mimeType": "application/pdf",
-                "size": "151448"
-              }
-            ],
-            "total_files": 4
-          },
-          {
-            "name": "EP",
-            "type": "folder",
-            "id": "135YR3Wk4ZNCPEXNsQhUznA29ENyyB8zB",
-            "children": [
-              {
-                "name": "SW407_EP_25-1.pdf",
-                "type": "file",
-                "id": "1QRsGYtk5k2P1WU1_qIFqKmhGMUU6o0AT",
-                "mimeType": "application/pdf",
-                "size": "263399"
-              },
-              {
-                "name": "SW407_EP_25-2",
-                "type": "file",
-                "id": "125Est6O2wotFErEIYAkJE2HJyoHUMLjW",
-                "mimeType": "application/pdf",
-                "size": "206664"
-              },
-              {
-                "name": "SW407_EP_26-1",
-                "type": "file",
-                "id": "1Vvv2cwFDHqxJ3mHasHtR-H1YUTJtUOnQ",
-                "mimeType": "application/pdf",
-                "size": "664611"
-              },
-              {
-                "name": "SW407_EP_25-1_Sol.pdf",
-                "type": "file",
-                "id": "1s7kG3leWfDxjRuDSCNxMhwt7ZTN8SPVJ",
-                "mimeType": "application/pdf",
-                "size": "283528"
-              }
-            ],
-            "total_files": 4
+            "total_files": 22
           }
         ],
-        "total_files": 18
+        "total_files": 34
       }
     ],
-    "total_files": 26
+    "total_files": 77
   }
 }

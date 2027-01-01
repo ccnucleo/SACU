@@ -2,12 +2,1012 @@
   "course_id": "AA001",
   "course_name": "Adicionales",
   "id": "1VjTcAiVKiT5Q8FxYQ8bGAn3YhJBTmqGg",
-  "scanned_at": "2026-08-22T08:57:03.695303+00:00",
+  "scanned_at": "2027-01-01T04:14:38.564939+00:00",
   "tree": {
     "name": "Adicionales",
     "type": "folder",
     "id": "1VjTcAiVKiT5Q8FxYQ8bGAn3YhJBTmqGg",
     "children": [
+      {
+        "name": "Cómo_sobrevivir_a_tu_profesor",
+        "type": "folder",
+        "id": "1puQUkbHGChhwwAnw8_ORB5_H1E4nCDef",
+        "children": [
+          {
+            "name": "CSP_-_1er_Ciclo_26-2.pdf",
+            "type": "file",
+            "id": "1YbZz7ZRqXlMTnWZKstpErNDTPKKe4vYt",
+            "mimeType": "application/pdf",
+            "size": "11673388"
+          },
+          {
+            "name": "CSP_-_4to_Ciclo_26-2.pdf",
+            "type": "file",
+            "id": "1G5t7gDb5iOdFdZoOqsyZgxiQekNfzylj",
+            "mimeType": "application/pdf",
+            "size": "4761706"
+          },
+          {
+            "name": "CSP_-_3er_Ciclo_26-2.pdf",
+            "type": "file",
+            "id": "1Lint6K28DIYQc7chK6wuBvUiS1S0tS4w",
+            "mimeType": "application/pdf",
+            "size": "10464461"
+          },
+          {
+            "name": "CSP_-_2do_Ciclo_26-2.pdf",
+            "type": "file",
+            "id": "1zG_GGrCVs-9tMk1v578FWYGxBiAzyPG7",
+            "mimeType": "application/pdf",
+            "size": "9440568"
+          },
+          {
+            "name": "Edición_26-1",
+            "type": "folder",
+            "id": "1jYNj-BRLaw0nYfglG2gg7RHVq5HuMNiL",
+            "children": [
+              {
+                "name": "csp_primer_ciclo.pdf",
+                "type": "file",
+                "id": "1igtZJIITB-ZkhLghSyp_ZquGEyw82QjX",
+                "mimeType": "application/pdf",
+                "size": "4628460"
+              },
+              {
+                "name": "csp_tercer_ciclo.pdf",
+                "type": "file",
+                "id": "1-L1jFiRbNcr9r6BSeZ4s-K3arLOdaAVD",
+                "mimeType": "application/pdf",
+                "size": "2186568"
+              },
+              {
+                "name": "csp_quinto_ciclo.pdf",
+                "type": "file",
+                "id": "1ntJKIjUTlY88MT7BCVYB1mdgZcM4aWDx",
+                "mimeType": "application/pdf",
+                "size": "1376934"
+              },
+              {
+                "name": "csp_cuarto_ciclo.pdf",
+                "type": "file",
+                "id": "18hCzszwgmxZgNv7lcRZs-Cahvg1wsmJS",
+                "mimeType": "application/pdf",
+                "size": "1723765"
+              },
+              {
+                "name": "csp_segundo_ciclo.pdf",
+                "type": "file",
+                "id": "15ywlXxwMSWeeE5wW01DjghpzuWUinvYM",
+                "mimeType": "application/pdf",
+                "size": "2380696"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Ediciones_anteriores",
+            "type": "folder",
+            "id": "1hNScA51IWdNMsz-O-NH2O8z3wlwJPGLT",
+            "children": [
+              {
+                "name": "6°_ciclo_Sistemas_Como_sobrevivir.pdf",
+                "type": "file",
+                "id": "1kRVJ0OF7dDlgmphSVbxEhrIZwk6SX9pi",
+                "mimeType": "application/pdf",
+                "size": "9327750"
+              },
+              {
+                "name": "6°_ciclo_Industrial_Como_sobrevivir.pdf",
+                "type": "file",
+                "id": "1HGH54GpD5UcbEbxxE4BXjwVraKNI9Z2T",
+                "mimeType": "application/pdf",
+                "size": "7815893"
+              },
+              {
+                "name": "3°_ciclo_Como_Sobrevivir_a_tu_Profe.pdf",
+                "type": "file",
+                "id": "1NFICs628xKGxGUgV-vj0rGyunMHhldg5",
+                "mimeType": "application/pdf",
+                "size": "27109526"
+              },
+              {
+                "name": "4°_ciclo_Como_Sobrevivir_a_tu_Profe.pdf",
+                "type": "file",
+                "id": "1cz7Gz9GYTSqZ2MLMpVBSNIchWWDgN9Xx",
+                "mimeType": "application/pdf",
+                "size": "26175345"
+              },
+              {
+                "name": "5°_ciclo_Como_Sobrevivir_a_tu_Profe.pdf",
+                "type": "file",
+                "id": "1jhSOD0pUVoMAniUtJ-h-rQ_yxg8aJhwz",
+                "mimeType": "application/pdf",
+                "size": "37028210"
+              },
+              {
+                "name": "2°_ciclo_Como_Sobrevivir_a_tu_Profe.pdf",
+                "type": "file",
+                "id": "1I5dNi8ghPqjKDsOIH331EYY8Wi7Li6Js",
+                "mimeType": "application/pdf",
+                "size": "43625729"
+              },
+              {
+                "name": "1°_ciclo_Como_Sobrevivir_a_tu_Profe.pdf",
+                "type": "file",
+                "id": "1e0XAWq-0cf7zGf22SggdLhUkaa-ykR9E",
+                "mimeType": "application/pdf",
+                "size": "22135992"
+              }
+            ],
+            "total_files": 7
+          }
+        ],
+        "total_files": 16
+      },
+      {
+        "name": "Talleres_de_Núcleo",
+        "type": "folder",
+        "id": "1EITOHmoKi18OtYcb1JK3-uRXpebddmDn",
+        "children": [
+          {
+            "name": "Taller_de_programación_26-1_Núcleo",
+            "type": "folder",
+            "id": "114zOQa9gAoLa5yQnrE1VCFcFGPn0H0oP",
+            "children": [
+              {
+                "name": "Sesión_5",
+                "type": "folder",
+                "id": "10qlDoetv99BGcrH414xptlmVJvAqhSAB",
+                "children": [
+                  {
+                    "name": "sesión_5.pdf",
+                    "type": "file",
+                    "id": "1LgRJcF9BQpnVU56LeoYpsXTyEopoGecF",
+                    "mimeType": "application/pdf",
+                    "size": "626877"
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "file",
+                    "id": "1sA7u-nBRV_hja04OmCauJV7Wh7cGiZxL",
+                    "mimeType": "video/mp4",
+                    "size": "593077261"
+                  },
+                  {
+                    "name": "problemas_resueltos",
+                    "type": "folder",
+                    "id": "1Ytljn2wgxSkHj_ssjW6M184gCtLbZW2u",
+                    "children": [
+                      {
+                        "name": "p13.cpp",
+                        "type": "file",
+                        "id": "1YisXpegUMGfLXy5jWvOpnpGiObo5ziXC",
+                        "mimeType": "application/octet-stream",
+                        "size": "1253"
+                      },
+                      {
+                        "name": "p12_otro_método.cpp",
+                        "type": "file",
+                        "id": "1bnc16QKmIs4VuKjfMtTokbbU_H9a96qv",
+                        "mimeType": "application/octet-stream",
+                        "size": "1293"
+                      },
+                      {
+                        "name": "p10.cpp",
+                        "type": "file",
+                        "id": "1Dz4myUuKmwc6qOvrgBSPlZ2jnpMwQiBd",
+                        "mimeType": "application/octet-stream",
+                        "size": "383"
+                      },
+                      {
+                        "name": "p15(1).cpp",
+                        "type": "file",
+                        "id": "1AxMXv1meRTHKL4nVqeSUKBQIrasI4kpU",
+                        "mimeType": "application/octet-stream",
+                        "size": "1813"
+                      },
+                      {
+                        "name": "p11.cpp",
+                        "type": "file",
+                        "id": "1_mYgf7-MF74ZbEYQLDEJR5L_qBN54yyq",
+                        "mimeType": "application/octet-stream",
+                        "size": "2491"
+                      },
+                      {
+                        "name": "p12.cpp",
+                        "type": "file",
+                        "id": "1EL8Odp7VxIC0JZgyRqB_hhyQV3n2qt2r",
+                        "mimeType": "application/octet-stream",
+                        "size": "863"
+                      },
+                      {
+                        "name": "p9.cpp",
+                        "type": "file",
+                        "id": "1M7e3wwqc_BhR97vw_9PYxCjP_Vz6bXYd",
+                        "mimeType": "application/octet-stream",
+                        "size": "509"
+                      },
+                      {
+                        "name": "p8.cpp",
+                        "type": "file",
+                        "id": "1hFAxZbNWPi9mvzcHut_7Cx_VvXFBw81O",
+                        "mimeType": "application/octet-stream",
+                        "size": "685"
+                      },
+                      {
+                        "name": "p7.cpp",
+                        "type": "file",
+                        "id": "1d3w_XXvXc5az6j_zW3jxC4ZFWc87Di-9",
+                        "mimeType": "application/octet-stream",
+                        "size": "404"
+                      },
+                      {
+                        "name": "p6.cpp",
+                        "type": "file",
+                        "id": "11Iy9o9D9Sx3_veNbnUITmXurW8Z5Z-e5",
+                        "mimeType": "application/octet-stream",
+                        "size": "499"
+                      },
+                      {
+                        "name": "p5.cpp",
+                        "type": "file",
+                        "id": "1hNQAyeee7sbkHZLCxBpjbilVF_janDaF",
+                        "mimeType": "application/octet-stream",
+                        "size": "281"
+                      },
+                      {
+                        "name": "p4.cpp",
+                        "type": "file",
+                        "id": "18MHaRRL8Ij-Opgiq3Q_CGwm8Q-XXAohk",
+                        "mimeType": "application/octet-stream",
+                        "size": "391"
+                      },
+                      {
+                        "name": "p3.cpp",
+                        "type": "file",
+                        "id": "1QpjwrwdX-6d6KAs0QOqkKlgFP5HyT5on",
+                        "mimeType": "application/octet-stream",
+                        "size": "423"
+                      },
+                      {
+                        "name": "p2.cpp",
+                        "type": "file",
+                        "id": "1_uWiz3vGu9xCkVeRDRZl1OFbU8t5kb4K",
+                        "mimeType": "application/octet-stream",
+                        "size": "707"
+                      },
+                      {
+                        "name": "p1.cpp",
+                        "type": "file",
+                        "id": "1whoRACYJOho6tqYudQ2FKHSOSlhAOKrA",
+                        "mimeType": "application/octet-stream",
+                        "size": "856"
+                      }
+                    ],
+                    "total_files": 15
+                  },
+                  {
+                    "name": "Ejercicios_Sesión_5.pdf",
+                    "type": "file",
+                    "id": "1OnwMMdJRTqxgAH2_5orxAs96qZZ6T26r",
+                    "mimeType": "application/pdf",
+                    "size": "173209"
+                  }
+                ],
+                "total_files": 18
+              },
+              {
+                "name": "Sesión_4",
+                "type": "folder",
+                "id": "1MtJ0yeacrok7zivywg1V2pAKebrY-nY-",
+                "children": [
+                  {
+                    "name": "Ejercicios_Sesión_4.pdf",
+                    "type": "file",
+                    "id": "1o9O7gELp8KjmvEih0ZHJcKVxiCphawys",
+                    "mimeType": "application/pdf",
+                    "size": "219922"
+                  },
+                  {
+                    "name": "Códigos",
+                    "type": "folder",
+                    "id": "1QZCKO4r3YVmlKaSJWsS4Pv7S3JUHfmJY",
+                    "children": [
+                      {
+                        "name": "p17.cpp",
+                        "type": "file",
+                        "id": "1AyClOs_8AvldNtuhEZoQMCcVktgziNr5",
+                        "mimeType": "application/octet-stream",
+                        "size": "1450"
+                      },
+                      {
+                        "name": "p9conarreglos.cpp",
+                        "type": "file",
+                        "id": "11vIqtd7dW16zJe9pJnxp1vWlrJSlxR1O",
+                        "mimeType": "application/octet-stream",
+                        "size": "663"
+                      },
+                      {
+                        "name": "p16.cpp",
+                        "type": "file",
+                        "id": "1JWZFBRG50YHKVYrp8HJ7movpxTTsAGiS",
+                        "mimeType": "application/octet-stream",
+                        "size": "1124"
+                      },
+                      {
+                        "name": "p14.cpp",
+                        "type": "file",
+                        "id": "1hyoqNNxtACzdMTyrCtO0iu1k5J5cdEkF",
+                        "mimeType": "application/octet-stream",
+                        "size": "1059"
+                      },
+                      {
+                        "name": "p12.cpp",
+                        "type": "file",
+                        "id": "1MA8_fh1O6hyemeR4Ii7gXD-nn87IxmIk",
+                        "mimeType": "application/octet-stream",
+                        "size": "734"
+                      },
+                      {
+                        "name": "p11.cpp",
+                        "type": "file",
+                        "id": "1p9pn2_4bxL1tM2eDam_3YLh7-xhJ7BqJ",
+                        "mimeType": "application/octet-stream",
+                        "size": "766"
+                      },
+                      {
+                        "name": "p9.cpp",
+                        "type": "file",
+                        "id": "1Hrfu4q4tJXh_z6dV2xPhcmvIe_24DvZ-",
+                        "mimeType": "application/octet-stream",
+                        "size": "710"
+                      },
+                      {
+                        "name": "p19.cpp",
+                        "type": "file",
+                        "id": "19BlMHYQ9p8B_tLAC0du77K3hZlez3yfV",
+                        "mimeType": "application/octet-stream",
+                        "size": "667"
+                      },
+                      {
+                        "name": "p18.cpp",
+                        "type": "file",
+                        "id": "1xKhior74ewA2owF3eo7-hvn78AXIO7aW",
+                        "mimeType": "application/octet-stream",
+                        "size": "1219"
+                      },
+                      {
+                        "name": "p15.cpp",
+                        "type": "file",
+                        "id": "1ls7XsztaIdlCid0muqowo3NXdUEUno1X",
+                        "mimeType": "application/octet-stream",
+                        "size": "618"
+                      },
+                      {
+                        "name": "p14_(1).cpp",
+                        "type": "file",
+                        "id": "1HKJGXWHOGHidH7SA8GBgUSWWrouZepnD",
+                        "mimeType": "application/octet-stream",
+                        "size": "1277"
+                      },
+                      {
+                        "name": "p13.cpp",
+                        "type": "file",
+                        "id": "1VqaCOqJwl3meMkQBSipwxcoRpMY2QKfX",
+                        "mimeType": "application/octet-stream",
+                        "size": "805"
+                      },
+                      {
+                        "name": "p11_(1).cpp",
+                        "type": "file",
+                        "id": "1BRO912uLKuL6gAkomOwQ2yl-jcfFLpZH",
+                        "mimeType": "application/octet-stream",
+                        "size": "789"
+                      },
+                      {
+                        "name": "p10.cpp",
+                        "type": "file",
+                        "id": "1P8k1GUsGoHBzI_YdQPLTv3NPbxQODMgT",
+                        "mimeType": "application/octet-stream",
+                        "size": "521"
+                      },
+                      {
+                        "name": "p8.cpp",
+                        "type": "file",
+                        "id": "1tehZzp4TVZpkgh8W4kXwQ2Dzc-aGN9o2",
+                        "mimeType": "application/octet-stream",
+                        "size": "672"
+                      },
+                      {
+                        "name": "p7.cpp",
+                        "type": "file",
+                        "id": "1PptFVmV9Q7jkHTKDm1i28p2uYQ_TvDE-",
+                        "mimeType": "application/octet-stream",
+                        "size": "567"
+                      },
+                      {
+                        "name": "p6.cpp",
+                        "type": "file",
+                        "id": "1obNxZdUhoz0SLSPSIhakugHmugrYpIZO",
+                        "mimeType": "application/octet-stream",
+                        "size": "699"
+                      },
+                      {
+                        "name": "p5.cpp",
+                        "type": "file",
+                        "id": "1yMSapoVssTfuZYgfoEgpH5mFJCDd_8ps",
+                        "mimeType": "application/octet-stream",
+                        "size": "727"
+                      },
+                      {
+                        "name": "p4.cpp",
+                        "type": "file",
+                        "id": "1wH3w55epSIfKlqUGhEL8eeBXgmxoSpxJ",
+                        "mimeType": "application/octet-stream",
+                        "size": "750"
+                      },
+                      {
+                        "name": "p3.cpp",
+                        "type": "file",
+                        "id": "16StrfN5-YQ1RYC_lHQjgH0e0m3JNf_tm",
+                        "mimeType": "application/octet-stream",
+                        "size": "403"
+                      },
+                      {
+                        "name": "p2.cpp",
+                        "type": "file",
+                        "id": "1ML7JAko-KY8bhOQbUEEj7IEDBgze0pGc",
+                        "mimeType": "application/octet-stream",
+                        "size": "1010"
+                      },
+                      {
+                        "name": "p1.cpp",
+                        "type": "file",
+                        "id": "1opFEuHJkU9-0HriaRwMhZT7SFnp4vXvQ",
+                        "mimeType": "application/octet-stream",
+                        "size": "918"
+                      }
+                    ],
+                    "total_files": 22
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "file",
+                    "id": "1ddFHNxdfW24-3xVu7JBxPLhuUteW5s_c",
+                    "mimeType": "video/mp4",
+                    "size": "828116617"
+                  },
+                  {
+                    "name": "sesión_4.pdf",
+                    "type": "file",
+                    "id": "1dXKmf0p17yek3VcnvK-j5Z4jcfb7SaYi",
+                    "mimeType": "application/pdf",
+                    "size": "1449650"
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "Sesión_3",
+                "type": "folder",
+                "id": "146zgv7qWX5fY27E1hheBTa0-FdloGJ9e",
+                "children": [
+                  {
+                    "name": "Sesión_3",
+                    "type": "file",
+                    "id": "1UeDqCEZ2JG1JiCSb59wH7mikb9J9m0Ua",
+                    "mimeType": "video/mp4",
+                    "size": "799219241"
+                  },
+                  {
+                    "name": "códigos",
+                    "type": "folder",
+                    "id": "1WRSBTtTP8WPbaT_Y3mc8Jo2nq0IA8a1q",
+                    "children": [
+                      {
+                        "name": "problemas",
+                        "type": "folder",
+                        "id": "159sNyJNVL3bhiU3agPVwWdLYWjn6xvBE",
+                        "children": [
+                          {
+                            "name": "p13.cpp",
+                            "type": "file",
+                            "id": "1rWnQIGs3aW2s0a_4y92S2tMEsXXUD70X",
+                            "mimeType": "application/octet-stream",
+                            "size": "810"
+                          },
+                          {
+                            "name": "p12.cpp",
+                            "type": "file",
+                            "id": "1Hkl-OWpr1Je5vEh-8pr2vOgrEbC6pzNT",
+                            "mimeType": "application/octet-stream",
+                            "size": "788"
+                          },
+                          {
+                            "name": "p17.cpp",
+                            "type": "file",
+                            "id": "1JK30UiOrWaDhkS8iDXBZdAQUTWkvZ01P",
+                            "mimeType": "application/octet-stream",
+                            "size": "1774"
+                          },
+                          {
+                            "name": "p22.cpp",
+                            "type": "file",
+                            "id": "1BvLjVaMhSlh7KfCwoD0UGYRWO4-UZ5Yy",
+                            "mimeType": "application/octet-stream",
+                            "size": "1648"
+                          },
+                          {
+                            "name": "p16.cpp",
+                            "type": "file",
+                            "id": "1wfRyarFvFgq1anumdHwRGbq47ColPhh2",
+                            "mimeType": "application/octet-stream",
+                            "size": "846"
+                          },
+                          {
+                            "name": "p11.cpp",
+                            "type": "file",
+                            "id": "1amEaUmRI-t-h_oWllKZgPFDlBqVZ_1iU",
+                            "mimeType": "application/octet-stream",
+                            "size": "478"
+                          },
+                          {
+                            "name": "p10.cpp",
+                            "type": "file",
+                            "id": "1zHQxOCaAYqMPZi5A2tEfrFYvIKRvC7hf",
+                            "mimeType": "application/octet-stream",
+                            "size": "762"
+                          },
+                          {
+                            "name": "p9.cpp",
+                            "type": "file",
+                            "id": "1uDXfwnN56QDl-9WYcxNhHTdGjvfkIlGW",
+                            "mimeType": "application/octet-stream",
+                            "size": "837"
+                          },
+                          {
+                            "name": "p8.cpp",
+                            "type": "file",
+                            "id": "19hBFBfWxWgHEz4LPaTcbyyFUF1V0A-OE",
+                            "mimeType": "application/octet-stream",
+                            "size": "531"
+                          },
+                          {
+                            "name": "p20.cpp",
+                            "type": "file",
+                            "id": "1TV9bGvvRptDPzGrExxqRG_VSRiRWaJUf",
+                            "mimeType": "application/octet-stream",
+                            "size": "1333"
+                          },
+                          {
+                            "name": "p19.cpp",
+                            "type": "file",
+                            "id": "1FNRMT1DJAsyAqdWfCz-oJcEWy7j9fwZp",
+                            "mimeType": "application/octet-stream",
+                            "size": "1194"
+                          },
+                          {
+                            "name": "p18.cpp",
+                            "type": "file",
+                            "id": "1Mt4xa8nq3P3TmOXcol9v8NvonIDjBzqk",
+                            "mimeType": "application/octet-stream",
+                            "size": "1154"
+                          },
+                          {
+                            "name": "p15.cpp",
+                            "type": "file",
+                            "id": "1U8WyVmz5f32EuQ_AZ9EUQzKmMNr6VLzb",
+                            "mimeType": "application/octet-stream",
+                            "size": "752"
+                          },
+                          {
+                            "name": "p14.cpp",
+                            "type": "file",
+                            "id": "1nig-Un9M0B6OMbeJumgfPU_kDy0MVnct",
+                            "mimeType": "application/octet-stream",
+                            "size": "841"
+                          },
+                          {
+                            "name": "p6.cpp",
+                            "type": "file",
+                            "id": "1jKfyjmo4FKJH12_8lGb5L5wtoI0QpVO8",
+                            "mimeType": "application/octet-stream",
+                            "size": "975"
+                          },
+                          {
+                            "name": "p5.cpp",
+                            "type": "file",
+                            "id": "1V7ooOsmSDJBi490ib7RjCWYzROtrD9XL",
+                            "mimeType": "application/octet-stream",
+                            "size": "865"
+                          },
+                          {
+                            "name": "p4.cpp",
+                            "type": "file",
+                            "id": "1tHRy0lHwJaLn18L6ewHCIUGHAFxY2jjW",
+                            "mimeType": "application/octet-stream",
+                            "size": "868"
+                          },
+                          {
+                            "name": "p3.cpp",
+                            "type": "file",
+                            "id": "1dqA2vnmQuO9BSRifUbAG1Y35H9M0ZIRZ",
+                            "mimeType": "application/octet-stream",
+                            "size": "910"
+                          },
+                          {
+                            "name": "p2.cpp",
+                            "type": "file",
+                            "id": "1f5_dmEpj-Gxiu31zQVhmMrSJZfait6hS",
+                            "mimeType": "application/octet-stream",
+                            "size": "826"
+                          },
+                          {
+                            "name": "p1.cpp",
+                            "type": "file",
+                            "id": "1jvTnNSkmBU0v9MAHaNzhvDbbdES-E9ll",
+                            "mimeType": "application/octet-stream",
+                            "size": "559"
+                          }
+                        ],
+                        "total_files": 20
+                      },
+                      {
+                        "name": "repaso",
+                        "type": "folder",
+                        "id": "1dyot3Onv9hJyX8MZe0nNphNs412aKQ_L",
+                        "children": [
+                          {
+                            "name": "p4.cpp",
+                            "type": "file",
+                            "id": "1qpHCYEvXSnYZnSWwyxr39C3_NsvEtqi2",
+                            "mimeType": "application/octet-stream",
+                            "size": "409"
+                          },
+                          {
+                            "name": "p3.cpp",
+                            "type": "file",
+                            "id": "1zQkL1u1_dmDXrMHlJb9jv99N9ivhmyMH",
+                            "mimeType": "application/octet-stream",
+                            "size": "355"
+                          },
+                          {
+                            "name": "p2.cpp",
+                            "type": "file",
+                            "id": "1ktD03h4ddtq0Ogqpy1Rt1f8ZQWktyLS8",
+                            "mimeType": "application/octet-stream",
+                            "size": "571"
+                          },
+                          {
+                            "name": "p1.cpp",
+                            "type": "file",
+                            "id": "1LpepYnXJi6yuZ1MyB7MDxForLouRzcfn",
+                            "mimeType": "application/octet-stream",
+                            "size": "254"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 24
+                  },
+                  {
+                    "name": "sesión_3.pdf",
+                    "type": "file",
+                    "id": "1FHcvVz6wPMuVqzWozkgoj1-hxi0uztNt",
+                    "mimeType": "application/pdf",
+                    "size": "861176"
+                  },
+                  {
+                    "name": "Ejercicios_Sesión_3.pdf",
+                    "type": "file",
+                    "id": "1HfZXJ5kWmVlTQ4PJJKEzdZ53fzqfLcC9",
+                    "mimeType": "application/pdf",
+                    "size": "183116"
+                  }
+                ],
+                "total_files": 27
+              },
+              {
+                "name": "Sesión_2",
+                "type": "folder",
+                "id": "1T9bTyLUU_xXKwd2IbPOxu8bBx9e0HA3m",
+                "children": [
+                  {
+                    "name": "códigos",
+                    "type": "folder",
+                    "id": "1QuvtkySL3OCjjf-wikVc0nzQ0baEF-6a",
+                    "children": [
+                      {
+                        "name": "adicionales.txt",
+                        "type": "file",
+                        "id": "15UO7b51i8Qx-BmAS8-sPtIe25IwUwzUk",
+                        "mimeType": "text/plain",
+                        "size": "1102"
+                      },
+                      {
+                        "name": "p9.cpp",
+                        "type": "file",
+                        "id": "169B-MaVIYQ2uW148N6TgNDN0AoWFl78G",
+                        "mimeType": "application/octet-stream",
+                        "size": "713"
+                      },
+                      {
+                        "name": "p8.cpp",
+                        "type": "file",
+                        "id": "1hkipuHqzSnzwd1jSUmeLOb9FzRB4isft",
+                        "mimeType": "application/octet-stream",
+                        "size": "626"
+                      },
+                      {
+                        "name": "p5.cpp",
+                        "type": "file",
+                        "id": "1zjf6VJPe4fkgSq87FzINFuXx93Gl9R5s",
+                        "mimeType": "application/octet-stream",
+                        "size": "295"
+                      },
+                      {
+                        "name": "p4.cpp",
+                        "type": "file",
+                        "id": "1kUqhuWFyOPSRG-bgFD0Va8ENAF782eiI",
+                        "mimeType": "application/octet-stream",
+                        "size": "316"
+                      },
+                      {
+                        "name": "retos",
+                        "type": "folder",
+                        "id": "1nmD9UaeU-m2sSuI3UmIPBISeo5PQWjVA",
+                        "children": [
+                          {
+                            "name": "reto_5.cpp",
+                            "type": "file",
+                            "id": "17CcEBaJOGxmQZiTp4NOIVB5b4hlgyJIb",
+                            "mimeType": "application/octet-stream",
+                            "size": "315"
+                          },
+                          {
+                            "name": "reto_3.cpp",
+                            "type": "file",
+                            "id": "1tvz9s3efZWtoS8bqkQo7sr5y1CDcyqYk",
+                            "mimeType": "application/octet-stream",
+                            "size": "564"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "Sesión_2.mp4",
+                    "type": "file",
+                    "id": "1k-arbJn5-sBpNARcXI4ecUogeeN4PUc9",
+                    "mimeType": "video/mp4",
+                    "size": "783103119"
+                  },
+                  {
+                    "name": "sesión_2.pdf",
+                    "type": "file",
+                    "id": "1zdbPxpt_76DfnZtUGtuK5ZkAu47tqN22",
+                    "mimeType": "application/pdf",
+                    "size": "847378"
+                  },
+                  {
+                    "name": "Ejercicios_Sesión_2.pdf",
+                    "type": "file",
+                    "id": "1eftFUReRRtuWAMLqDMmN8d7YbsXSMFFm",
+                    "mimeType": "application/pdf",
+                    "size": "211423"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "Sesión_1",
+                "type": "folder",
+                "id": "14_UKuQgmXVa72Gof6wr6dBdTQXrfqQh0",
+                "children": [
+                  {
+                    "name": "sesión_1.pdf",
+                    "type": "file",
+                    "id": "10ETjv7MATioGOLgQ4_0jOz1liWTUtHVA",
+                    "mimeType": "application/pdf",
+                    "size": "1859229"
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "file",
+                    "id": "163EUnQy6j6_gS8XCoemZohJ_FR056lQq",
+                    "mimeType": "video/mp4",
+                    "size": "800603521"
+                  },
+                  {
+                    "name": "códigos",
+                    "type": "folder",
+                    "id": "1UPc3GX6CRu7g859Cs2CgK7t4zk_NWepK",
+                    "children": [
+                      {
+                        "name": "p6aux.cpp",
+                        "type": "file",
+                        "id": "1SWQA2tAfLGpnlvqzovnrRea3mVrdDVn1",
+                        "mimeType": "application/octet-stream",
+                        "size": "301"
+                      },
+                      {
+                        "name": "p15aux.cpp",
+                        "type": "file",
+                        "id": "1ra8p-DlgqJvN1mY_b-kLh5BKRxki-0QT",
+                        "mimeType": "application/octet-stream",
+                        "size": "598"
+                      },
+                      {
+                        "name": "p14aux.cpp",
+                        "type": "file",
+                        "id": "1i0CvcwXPrSWGam82uzrcpi4Fmib9o2Fc",
+                        "mimeType": "application/octet-stream",
+                        "size": "373"
+                      },
+                      {
+                        "name": "p11.cpp",
+                        "type": "file",
+                        "id": "1TaDM2dplB4NSAH5uzvnBg7haAYeoqYBh",
+                        "mimeType": "application/octet-stream",
+                        "size": "789"
+                      },
+                      {
+                        "name": "p10.cpp",
+                        "type": "file",
+                        "id": "1N8VP_wkbbCtUeemXMgBUnoI8kjZ7nE0m",
+                        "mimeType": "application/octet-stream",
+                        "size": "888"
+                      },
+                      {
+                        "name": "p8.cpp",
+                        "type": "file",
+                        "id": "1mUtLoMokK5ab7p9as606smde4OReMADs",
+                        "mimeType": "application/octet-stream",
+                        "size": "254"
+                      },
+                      {
+                        "name": "p6.cpp",
+                        "type": "file",
+                        "id": "1r0NYeKJZb2GovdzMk9LIPWXbbwHMzSfq",
+                        "mimeType": "application/octet-stream",
+                        "size": "587"
+                      },
+                      {
+                        "name": "p9aux.cpp",
+                        "type": "file",
+                        "id": "1lNQ8n1Qk6W0VF7Z_BOFSbdH8UNvydZQs",
+                        "mimeType": "application/octet-stream",
+                        "size": "818"
+                      },
+                      {
+                        "name": "p12aux.cpp",
+                        "type": "file",
+                        "id": "1kpkw9_axRznkqZnKdOnaA0HTAXK172pX",
+                        "mimeType": "application/octet-stream",
+                        "size": "1291"
+                      },
+                      {
+                        "name": "p12.cpp",
+                        "type": "file",
+                        "id": "12LBC2F30o5vN2JRtzfPtVrHBQT0-_DkN",
+                        "mimeType": "application/octet-stream",
+                        "size": "1181"
+                      },
+                      {
+                        "name": "p9.cpp",
+                        "type": "file",
+                        "id": "1h1pBdL0NlKM5FWGHAsj71iiA_A0zgz6x",
+                        "mimeType": "application/octet-stream",
+                        "size": "1102"
+                      },
+                      {
+                        "name": "p7.cpp",
+                        "type": "file",
+                        "id": "16dx7wYADoNCA955OdrhUXEMgEFeOpr6m",
+                        "mimeType": "application/octet-stream",
+                        "size": "384"
+                      },
+                      {
+                        "name": "p5.cpp",
+                        "type": "file",
+                        "id": "1fEbJT-tVX3sd0cNzfWVknIAFolx0aHJ-",
+                        "mimeType": "application/octet-stream",
+                        "size": "146"
+                      },
+                      {
+                        "name": "p4.cpp",
+                        "type": "file",
+                        "id": "1JjPf9oiJL8G9MDZ0kZj8GinWy3MHCMYP",
+                        "mimeType": "application/octet-stream",
+                        "size": "500"
+                      },
+                      {
+                        "name": "p3.cpp",
+                        "type": "file",
+                        "id": "1803p2VMchgpgrXBr-q-PNC5FGcratMIh",
+                        "mimeType": "application/octet-stream",
+                        "size": "951"
+                      },
+                      {
+                        "name": "p2.cpp",
+                        "type": "file",
+                        "id": "1UMHAG39TnlsaO1oL0xJmk_2_M9eu5pha",
+                        "mimeType": "application/octet-stream",
+                        "size": "342"
+                      },
+                      {
+                        "name": "p1.cpp",
+                        "type": "file",
+                        "id": "1iZJywOn789WtO-UCLjKyw-8J0KHsIbN3",
+                        "mimeType": "application/octet-stream",
+                        "size": "216"
+                      }
+                    ],
+                    "total_files": 17
+                  },
+                  {
+                    "name": "Ejercicios_Sesión_1.pdf",
+                    "type": "file",
+                    "id": "19mvNSH5W5p_aoxHHoSpz0PiHUNtZET8k",
+                    "mimeType": "application/pdf",
+                    "size": "189724"
+                  }
+                ],
+                "total_files": 20
+              },
+              {
+                "name": "Información_Taller_de_programación_para_cachimbos.pdf",
+                "type": "file",
+                "id": "1J7wUlZnTpqKB5y1Ni8kt8nUwzOBKgVek",
+                "mimeType": "application/pdf",
+                "size": "171956"
+              },
+              {
+                "name": "Guía_de_Instalación_de_C++.pdf",
+                "type": "file",
+                "id": "1H63fFMPlheHgvNlt0bGrUMk3ex-JO2qR",
+                "mimeType": "application/pdf",
+                "size": "908699"
+              }
+            ],
+            "total_files": 102
+          }
+        ],
+        "total_files": 102
+      },
+      {
+        "name": "Cursos_externos",
+        "type": "folder",
+        "id": "1Zp8GicLBpdxmYIXN3eCyBo4c1JZF4E-j",
+        "children": [
+          {
+            "name": "2da_Ed._Gestión_de_Agrupaciones_Estudiantiles_-_ProUNI",
+            "type": "folder",
+            "id": "1amvt4xzWSWfmzfsH9-KwaNIrpgUr5lSp",
+            "children": [
+              {
+                "name": "SESION_1_-_CURSO_GESTION_DE_AGRUPACIONES_ESTUDIANTILES.pdf",
+                "type": "file",
+                "id": "104ypEEl5uHzDCcWlw16uspHGZklcLTk3",
+                "mimeType": "application/pdf",
+                "size": "2618588"
+              },
+              {
+                "name": "SESION_2_-_CURSO_GESTION_DE_AGRUPACIONES_ESTUDIANTILES.pdf",
+                "type": "file",
+                "id": "1Um4Wnek_0nZKhosFTm7c-_zIkbvsMjkU",
+                "mimeType": "application/pdf",
+                "size": "2561154"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 2
+      },
       {
         "name": "Cursos_eliminados",
         "type": "folder",
@@ -4089,6 +5089,130 @@
                 "id": "1bdZxPZt0jBRKE4VDgxmWqP438Ft-q9iF",
                 "children": [
                   {
+                    "name": "Links_del_taller_de_Six_Sigma.txt",
+                    "type": "file",
+                    "id": "1j3_Zk-ZdtuGnTSCmp9R7bef36I8YoXj3",
+                    "mimeType": "text/plain",
+                    "size": "651"
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1j49Ax22hh_Sy9cpzRaG5x4eJAMSSlyWf",
+                    "children": [
+                      {
+                        "name": "SESIÓN_5_CONTROLAR.pdf",
+                        "type": "file",
+                        "id": "1TGzBKE-UFZ9Z3eBqCPVHBH2s-pVmwStG",
+                        "mimeType": "application/pdf",
+                        "size": "592541"
+                      },
+                      {
+                        "name": "3._DATOS_PARA_ANALISIS_DE_CAPACIDAD2.xls",
+                        "type": "file",
+                        "id": "1cuc2Ka02oQZRv_5iX8dpco1NKJf-fvzO",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "77312"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1218LYQw25ccj5LoBHrv3rbiVaxGAHRmJ",
+                    "children": [
+                      {
+                        "name": "SESIÓN_4_MEJORAR.pdf",
+                        "type": "file",
+                        "id": "12iHyrRl1bmGPo5GfyVqntAnNeXfY0IX6",
+                        "mimeType": "application/pdf",
+                        "size": "1753237"
+                      },
+                      {
+                        "name": "ANEXO_EJERCICIOS_DOE_FACTORIAL_VARIOS.xls",
+                        "type": "file",
+                        "id": "1yl3lWMY7emQCf4QTx8jQVUqNWmAd3Zu4",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "68608"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "194XZU--5Uw28niVAiZ7NgiEZNKj7T1Eu",
+                    "children": [
+                      {
+                        "name": "EJERCICIOS_DE_REGLA_DE_PARETO_(COMPILADO).xlsx",
+                        "type": "file",
+                        "id": "1siA_9-pfyVOO37qTzv-OFNMAAaJM26Jj",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "399113"
+                      },
+                      {
+                        "name": "DATOS_REGRESIÓN_LINEAL_SIMPLE_Y_MULTIPLE.xls",
+                        "type": "file",
+                        "id": "1HWCCYU7xGGO9o5rVLBdUxndnJg9dSyVZ",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "60416"
+                      },
+                      {
+                        "name": "SESIÓN_3_ANALIZAR.pdf",
+                        "type": "file",
+                        "id": "1ropYjlVV0_e8ClgaFa2H6M9SegS-xz88",
+                        "mimeType": "application/pdf",
+                        "size": "1035554"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "1svfRISZrd7u8ynzaWa7cm1FEiHbt_WMV",
+                    "children": [
+                      {
+                        "name": "2._DATOS_GRAFICAS_POR_ATRIBUTOS_Y_EJERCICIOS.xls",
+                        "type": "file",
+                        "id": "140VntnO8TmEfMCh_fiuIHvvpxb3davUK",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "95744"
+                      },
+                      {
+                        "name": "1._DATOS_GRAFICAS_POR_VARIABLES_Y_EJERCICIOS.xls",
+                        "type": "file",
+                        "id": "1WpisOl6a1WWjwmPWohAnBJeEIV46Yaot",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "151552"
+                      },
+                      {
+                        "name": "SESIÓN_2_MEDIR.pdf",
+                        "type": "file",
+                        "id": "1Oy6Wtp-82-o3UPiOIhQyp926WLKQJiJq",
+                        "mimeType": "application/pdf",
+                        "size": "1916667"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "folder",
+                    "id": "1Zh-Ghi8gohvOI4QyaTenu26VXgIylvOj",
+                    "children": [
+                      {
+                        "name": "SESIÓN_1_DEFINIR.pdf",
+                        "type": "file",
+                        "id": "1U1iCczsPwW_Tv__nRM7eMQI0Dfoeohdd",
+                        "mimeType": "application/pdf",
+                        "size": "2431030"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
                     "name": "Silabo_PIT707_Six_Sigma.pdf",
                     "type": "file",
                     "id": "1g2592oKk9lmGQbt312gBjPF_WLEzf4HZ",
@@ -4096,13 +5220,131 @@
                     "size": "1288486"
                   }
                 ],
-                "total_files": 1
+                "total_files": 13
               },
               {
                 "name": "PIT700_Power_Automate",
                 "type": "folder",
                 "id": "1NN6U3NsOG_u1S8_iQFPtzAutjIPTppaf",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Power_Automate.txt",
+                    "type": "file",
+                    "id": "1FoWmrJaIh5cVQgPSPJUO0ueMY-IruxTq",
+                    "mimeType": "text/plain",
+                    "size": "656"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1ArfQXLWMuZbqZ-_3E6035vS8BY6IJYPr",
+                    "children": [
+                      {
+                        "name": "FLUJO_ELEGIR_CURSO.zip",
+                        "type": "file",
+                        "id": "1wDz3PqoIAC5ifm8Bb3frbbhdHpVGXLiJ",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "3679"
+                      },
+                      {
+                        "name": "Sesion_6_-_Integraciones_y_buenas_practicas_basicas.pdf",
+                        "type": "file",
+                        "id": "1g5vyOCmt3ac8cxODy075PGAFgVLqJSGu",
+                        "mimeType": "application/pdf",
+                        "size": "1124810"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1zjGy8kuXQIHz7eDaIqSEIco12C-7RXft",
+                    "children": [
+                      {
+                        "name": "Sesion_5_-_Flujos_programados.pdf",
+                        "type": "file",
+                        "id": "1At_mvm7gyTApaWvM0IUu7ZLkgGaLPXcj",
+                        "mimeType": "application/pdf",
+                        "size": "572958"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1EO1grLvN8gTjv0uV6yzlCeGKPHhp_1Yq",
+                    "children": [
+                      {
+                        "name": "Sesion_4_-_Flujos_instantaneos.pdf",
+                        "type": "file",
+                        "id": "1GnR8vmS9E0whMdrH51zg1fKctQXj4gcN",
+                        "mimeType": "application/pdf",
+                        "size": "555314"
+                      },
+                      {
+                        "name": "base.xlsx",
+                        "type": "file",
+                        "id": "10bU5Q9AvWWN1KUPd2oqbrL3y3xSxy6dS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "13918"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1RJ4mIHRH25ytBY-WX1sJlaygZqEf6JeK",
+                    "children": [
+                      {
+                        "name": "Sesion_3_-_Flujos_automatizados.pdf",
+                        "type": "file",
+                        "id": "1TZSkJB4HiHC4oTBibw5EwkYNJ25wVfOW",
+                        "mimeType": "application/pdf",
+                        "size": "498369"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "1nkpGmVXPMF7XrG1Qc3sz81hR5QXW725R",
+                    "children": [
+                      {
+                        "name": "ArchivoAlertas.xlsx",
+                        "type": "file",
+                        "id": "11TqWGaoGHJIuoTTqgk4CYX8qZcGzpF_b",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "10333"
+                      },
+                      {
+                        "name": "Sesión_2_-_Fundamentos_de_Power_Automate.pdf",
+                        "type": "file",
+                        "id": "1RifbtulLzM9SoCim76vyW7Jrz-MFECVd",
+                        "mimeType": "application/pdf",
+                        "size": "10440244"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "folder",
+                    "id": "1Ha4vlOA1SqjulgLZguWSEL4JtbiP5KtV",
+                    "children": [
+                      {
+                        "name": "Sesión_1_-_Introdición_Power_Platform.pdf",
+                        "type": "file",
+                        "id": "11ZUSkD-dKJjZxQIgcMu4Q48FVNgdrFLK",
+                        "mimeType": "application/pdf",
+                        "size": "8995446"
+                      }
+                    ],
+                    "total_files": 1
+                  },
                   {
                     "name": "Silabo_PIT700_Power_Automate.pdf",
                     "type": "file",
@@ -4111,13 +5353,94 @@
                     "size": "2118819"
                   }
                 ],
-                "total_files": 1
+                "total_files": 11
               },
               {
                 "name": "PIT699_Power_Apps",
                 "type": "folder",
                 "id": "1tcwQ6ZQSErvvLmj8pDJ9NSfVFz-jxKII",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Power_Apps.txt",
+                    "type": "file",
+                    "id": "1rvN7OUl-xg0nw8albipQWyoQEMcfTHUj",
+                    "mimeType": "text/plain",
+                    "size": "772"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "17sbRml1tQ-cJjaXnXhw6KXCUZGxgMFGj",
+                    "children": [
+                      {
+                        "name": "Funciones_básicas_y_lógicas.pdf",
+                        "type": "file",
+                        "id": "1hEF_VNI0CnrvUOjtg3XhSrzGy950_kvp",
+                        "mimeType": "application/pdf",
+                        "size": "12886308"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1XAX-a4yNrLIRzhEigJ8UZx6MeD6vKrbu",
+                    "children": [
+                      {
+                        "name": "Concetores_y_origen_de_datos.pdf",
+                        "type": "file",
+                        "id": "1c0dxnWGgnPpicIPDrv87zC5zqNrsZtEn",
+                        "mimeType": "application/pdf",
+                        "size": "12402502"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "117E1FU0jsKSp8nbvN01WjFcfBrFPgk0P",
+                    "children": [
+                      {
+                        "name": "Formularios_y_controles.pdf",
+                        "type": "file",
+                        "id": "11_3jozY9ANsgFhiYwV347n5HR8DHItqL",
+                        "mimeType": "application/pdf",
+                        "size": "12787698"
+                      },
+                      {
+                        "name": "Proveedor.jpg",
+                        "type": "file",
+                        "id": "1qXoMAu8nagXHz34nS2uWnMAbQwKmb5y2",
+                        "mimeType": "image/jpeg",
+                        "size": "26691"
+                      },
+                      {
+                        "name": "Excel_proveedores.xlsx",
+                        "type": "file",
+                        "id": "1sA4VYt1nbgE9NfI7CxWtCtI2e_GAcS62",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "21925"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1hu6UdM_xkLFtWradGcz4O00r4DS8ASu9",
+                    "children": [
+                      {
+                        "name": "Manejo_de_pantallas_y_navegación.pdf",
+                        "type": "file",
+                        "id": "1I_jxlZ_S9NKmQpz7Bq5fqPVhd62MEgHT",
+                        "mimeType": "application/pdf",
+                        "size": "14424500"
+                      }
+                    ],
+                    "total_files": 1
+                  },
                   {
                     "name": "Sesión_2",
                     "type": "folder",
@@ -4156,13 +5479,166 @@
                     "size": "1705585"
                   }
                 ],
-                "total_files": 3
+                "total_files": 10
               },
               {
                 "name": "PIT686_Git_y_GitHub:_Control_de_Versiones_Software",
                 "type": "folder",
                 "id": "1XEfHrpxMUVQHaGoRcutjmO1xoK7MDL3f",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Git_y_GitHub_Control_de_Versiones_Software.txt",
+                    "type": "file",
+                    "id": "1mWkREpmbszkRaNKugCkovPY2FbfTwK_H",
+                    "mimeType": "text/plain",
+                    "size": "779"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1QJ8gOOcvEwsXI-sus2Sfx_TTRmmjloUA",
+                    "children": [
+                      {
+                        "name": "laboratorio-06.md",
+                        "type": "file",
+                        "id": "12OTyKr3PvIhQL4E7neLOgKlU868b8Eky",
+                        "mimeType": "text/markdown",
+                        "size": "8502"
+                      },
+                      {
+                        "name": "Sesion06-Proyecto.pdf",
+                        "type": "file",
+                        "id": "1hQDhK4u24DpQ6Ho3y6PeSH2ECXASaCv-",
+                        "mimeType": "application/pdf",
+                        "size": "138089"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1kxPapbm6AZ8Y1NwDpmbsVaPQ46RMVYsU",
+                    "children": [
+                      {
+                        "name": "laboratorio-05-2.md",
+                        "type": "file",
+                        "id": "1iQsvwr0yUIIaDOeo5c_LwmSuaVkdsBVi",
+                        "mimeType": "text/markdown",
+                        "size": "13115"
+                      },
+                      {
+                        "name": "laboratorio-05.md",
+                        "type": "file",
+                        "id": "1edWU5WKOPI-sTT1fga74HyqaTxm0mWNF",
+                        "mimeType": "text/markdown",
+                        "size": "14191"
+                      },
+                      {
+                        "name": "Sesion05-Colaboración.pdf",
+                        "type": "file",
+                        "id": "1dAZKvih37ZGr9tvIaJQVVeRIkQKfzs7G",
+                        "mimeType": "application/pdf",
+                        "size": "167319"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1UsZcERjjqh1gif79KPQc4jEqMxGg48Bq",
+                    "children": [
+                      {
+                        "name": "Sesion04-GitHub.pdf",
+                        "type": "file",
+                        "id": "1gB1o3iPlTciRzX9yM0lP1NR4qFVCDh4T",
+                        "mimeType": "application/pdf",
+                        "size": "256882"
+                      },
+                      {
+                        "name": "laboratorio-04.md",
+                        "type": "file",
+                        "id": "1Fh06DMJQfJKEweG9T3lmpNMO2hJNdDg4",
+                        "mimeType": "text/markdown",
+                        "size": "27381"
+                      },
+                      {
+                        "name": "index.html",
+                        "type": "file",
+                        "id": "1xMCxVkm6JTmqAPWvepBK1fw5TQ_2827O",
+                        "mimeType": "text/html",
+                        "size": "6586"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1Ub-JBnhSWJpmNXcGG-3fZHDzrplWzmRX",
+                    "children": [
+                      {
+                        "name": "Sesion03-Ramas.pdf",
+                        "type": "file",
+                        "id": "1PogaIwl8Yo6JsX_mPjkAeK0zPswxNRwd",
+                        "mimeType": "application/pdf",
+                        "size": "210600"
+                      },
+                      {
+                        "name": "laboratorio-03.md",
+                        "type": "file",
+                        "id": "1pZOH80ckFJjBUDG086C9xXOSreUjZQ7V",
+                        "mimeType": "text/markdown",
+                        "size": "16847"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "14wc3e7SGPi8ZiBSmaHoFFxSHn9XJQanv",
+                    "children": [
+                      {
+                        "name": "Sesion02-Historial.pdf",
+                        "type": "file",
+                        "id": "1GFCeNeren0KvTGczwZ6ukpAr-cKvyF9x",
+                        "mimeType": "application/pdf",
+                        "size": "371528"
+                      },
+                      {
+                        "name": "laboratorio-02.md",
+                        "type": "file",
+                        "id": "1DAVHVPsu3I1RTS2COIZaeK1uvxLA5EmL",
+                        "mimeType": "text/markdown",
+                        "size": "14212"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "folder",
+                    "id": "13dQS5KYLAjqWIoO_b37-yS6dZMW1ryWE",
+                    "children": [
+                      {
+                        "name": "Sesion01-Fundamentos.pdf",
+                        "type": "file",
+                        "id": "1pcS0EvqhABloJbfTOk4gFVAgRJce6daM",
+                        "mimeType": "application/pdf",
+                        "size": "1559851"
+                      },
+                      {
+                        "name": "Laboratorio-01.md",
+                        "type": "file",
+                        "id": "1Ek1Z4jB5DUJKtULZYNbgFdfT5lkWAeyo",
+                        "mimeType": "text/markdown",
+                        "size": "11539"
+                      }
+                    ],
+                    "total_files": 2
+                  },
                   {
                     "name": "Silabo_PIT686_Git_y_GitHub_Control_de_Versiones_Software.pdf",
                     "type": "file",
@@ -4171,13 +5647,129 @@
                     "size": "2855153"
                   }
                 ],
-                "total_files": 1
+                "total_files": 16
               },
               {
                 "name": "PIT684_Gestión_Financiera_con_Excel",
                 "type": "folder",
                 "id": "1RoSLteurSUBCrsoxu1W_rXfFY36m0EtH",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Gestion_Financiera_con_Excel.txt",
+                    "type": "file",
+                    "id": "1T03BYmoopFltrs_FqOXtfvzC1nUc6z1A",
+                    "mimeType": "text/plain",
+                    "size": "567"
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1hQwbfDOIB0FsySbovH9UqBRSw40aQ8Tm",
+                    "children": [
+                      {
+                        "name": "Prompt.png",
+                        "type": "file",
+                        "id": "1RuclRn25JMqsMznrwoddCuHazCsrW5WH",
+                        "mimeType": "image/png",
+                        "size": "295756"
+                      },
+                      {
+                        "name": "03_Archivo_resuelto_en_clase.zip",
+                        "type": "file",
+                        "id": "1p7ymhdiXAmEdNbRJQmrCCmF8_LJbzH7u",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "1303744"
+                      },
+                      {
+                        "name": "02_Prompt.zip",
+                        "type": "file",
+                        "id": "15K0v6WTgM70i5kjcM3EeRowbCLK7uPg5",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "37437"
+                      },
+                      {
+                        "name": "01_Archivo_de_clase.zip",
+                        "type": "file",
+                        "id": "1L2mBFsr1u1csU-80lQhUVCL32w2motAs",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "123724"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1hB07MMNklR2kSKdcdSZjfhbnTRMGveHz",
+                    "children": [
+                      {
+                        "name": "02_Archivo_resueltos_en_clase.zip",
+                        "type": "file",
+                        "id": "1vi_oq97uvg0Uhg5RX5U_skWN1ya6kfKX",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "1729289"
+                      },
+                      {
+                        "name": "01_Archivo_de_clase.zip",
+                        "type": "file",
+                        "id": "1N4Hc_X9pDIrC5lNtd-mMBAtyRwPmD_6K",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "3135174"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "1qD7SdJnvzxKQ4idHQxsQRguG5lMvykI4",
+                    "children": [
+                      {
+                        "name": "02_Archivo_resuelto_en_clase.zip",
+                        "type": "file",
+                        "id": "1v1f9Q-KAVifU67HnLtb7vxPZbsQlpkH2",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "1155262"
+                      },
+                      {
+                        "name": "01_Archivo_de_clase.zip",
+                        "type": "file",
+                        "id": "1hsUzQza-_-AvTtW5zfImYOeBQWLKL6Kj",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "30292"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "folder",
+                    "id": "13GOHPBw2GGE-O7AFbGxjezf83J6Ft0hF",
+                    "children": [
+                      {
+                        "name": "02_Archivo_resuelto_en_clase.zip",
+                        "type": "file",
+                        "id": "1Wc9h8j0upRRIVwFfPyl-dsemjPNrNZqF",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "4180127"
+                      },
+                      {
+                        "name": "01_Archivo_de_clase.zip",
+                        "type": "file",
+                        "id": "19DVAhz5BUqx71zRcQjg0I5RakCsdJCLq",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "4167962"
+                      },
+                      {
+                        "name": "Factores_financieros.png",
+                        "type": "file",
+                        "id": "1tCuLKru7MjRq4BqYZN27uiLkjlImzkMF",
+                        "mimeType": "image/png",
+                        "size": "1620161"
+                      }
+                    ],
+                    "total_files": 3
+                  },
                   {
                     "name": "Silabo_PIT684_Gestion_Financiera_con_Excel.pdf",
                     "type": "file",
@@ -4186,13 +5778,185 @@
                     "size": "4039245"
                   }
                 ],
-                "total_files": 1
+                "total_files": 13
               },
               {
                 "name": "PIT679_Fundamentos_de_Oracle",
                 "type": "folder",
                 "id": "1LcYAceOqauKhT5DL8PNJM4hx0SNcHEho",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Fundamentos_de_Oracle.txt",
+                    "type": "file",
+                    "id": "1qWBHVIWgRqCCm2vOa88HtGgpZyrMm2t4",
+                    "mimeType": "text/plain",
+                    "size": "624"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1KgLZmu47uTVcQ0Pc5I5CCu8E6F7zQ0m7",
+                    "children": [
+                      {
+                        "name": "Tema_10",
+                        "type": "folder",
+                        "id": "1PCWUh7czifkug6VWQ1RdNmkDPGqYk4EM",
+                        "children": [
+                          {
+                            "name": "10-Vistas_materializadas.pdf",
+                            "type": "file",
+                            "id": "1gN848Tn2fQuMkC_XRjpUklnqPqgNgqra",
+                            "mimeType": "application/pdf",
+                            "size": "360398"
+                          },
+                          {
+                            "name": "FUNDAMENTOS_-_TEMA_10_-_01_Guia_Export_Import.pdf",
+                            "type": "file",
+                            "id": "1HwTJtBRPkYKT8HZl3IBTLxWhTSBBpuZS",
+                            "mimeType": "application/pdf",
+                            "size": "232498"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1PUBAZqLGOsxBCSOQuYLYHkWzgvDNlvRw",
+                    "children": [
+                      {
+                        "name": "Tema_9",
+                        "type": "folder",
+                        "id": "1S3pXkpJY18i4uQhjXjM4GKTx7ErMuXy7",
+                        "children": [
+                          {
+                            "name": "11-_Flashback_Version_Query.pdf",
+                            "type": "file",
+                            "id": "1pvnz5o-W8dHKB-WA0ofmKX4pkDCita1o",
+                            "mimeType": "application/pdf",
+                            "size": "253487"
+                          },
+                          {
+                            "name": "10-Flashback_Drop_table.pdf",
+                            "type": "file",
+                            "id": "1pETLz6FhvfBeHLjjDCYFwewvosz5FX2D",
+                            "mimeType": "application/pdf",
+                            "size": "259447"
+                          },
+                          {
+                            "name": "09_-_Select_PIVOT.pdf",
+                            "type": "file",
+                            "id": "1MAfmN9RJtFFat9k4Q9esxf6eNaWs0DvL",
+                            "mimeType": "application/pdf",
+                            "size": "220760"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "Tema_8",
+                        "type": "folder",
+                        "id": "141Obo7UooVn1JFJ6m4cd6P6geGXf2AyK",
+                        "children": [
+                          {
+                            "name": "08_-_Consultas_en_Oracle.pdf",
+                            "type": "file",
+                            "id": "1CLH4XwmNMGnEFnHP7IASoMCEuRNfGuQc",
+                            "mimeType": "application/pdf",
+                            "size": "245186"
+                          }
+                        ],
+                        "total_files": 1
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1YAPfRxTliWKtOPInEtQ8tJrM_ErM6HQJ",
+                    "children": [
+                      {
+                        "name": "Tema_7",
+                        "type": "folder",
+                        "id": "1G_8oAC4aWSPw_AeuGNO3AAqY-AvqFQek",
+                        "children": [
+                          {
+                            "name": "07_-_Tablas_particionadas.pdf",
+                            "type": "file",
+                            "id": "1R1Bc3AlXqSxeHc2ETamAttIq3TVU-IEA",
+                            "mimeType": "application/pdf",
+                            "size": "336062"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Tema_6",
+                        "type": "folder",
+                        "id": "1_Rs6PI51syBRQ_bfZ3Ji_16YTxSAzyki",
+                        "children": [
+                          {
+                            "name": "06_-_Indices_variantes_02.pdf",
+                            "type": "file",
+                            "id": "1bsYn9ccBURIcm4L_0tKSFtv2GoaPKybY",
+                            "mimeType": "application/pdf",
+                            "size": "195522"
+                          },
+                          {
+                            "name": "06_-_Indices_variantes_01.pdf",
+                            "type": "file",
+                            "id": "1L6yi-tXn2yIdMuP5MefIFq4XZnGPj-S8",
+                            "mimeType": "application/pdf",
+                            "size": "330275"
+                          }
+                        ],
+                        "total_files": 2
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1TCdpqqx5eNGZDfMIVhRF4gj6lkF3hEa9",
+                    "children": [
+                      {
+                        "name": "Tema_5",
+                        "type": "folder",
+                        "id": "1LC2iveCE0RcloLE_ElUIsu2j_TVMzwjK",
+                        "children": [
+                          {
+                            "name": "05_-_Indices.pdf",
+                            "type": "file",
+                            "id": "1QHLUAvQhS6gvzvQj-4ktG5jAD20ifF78",
+                            "mimeType": "application/pdf",
+                            "size": "398638"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Tema_4",
+                        "type": "folder",
+                        "id": "1Lpk8MQvsJ6LShpiEg4K5oFAdK1SwE9AM",
+                        "children": [
+                          {
+                            "name": "04_-_Usuarios_y_privilegios.pdf",
+                            "type": "file",
+                            "id": "1V5_pDvurfY9-pXsIFzFidAQ8apV5_R9d",
+                            "mimeType": "application/pdf",
+                            "size": "368637"
+                          }
+                        ],
+                        "total_files": 1
+                      }
+                    ],
+                    "total_files": 2
+                  },
                   {
                     "name": "Sesión_2",
                     "type": "folder",
@@ -4298,7 +6062,7 @@
                     "size": "2189990"
                   }
                 ],
-                "total_files": 8
+                "total_files": 20
               },
               {
                 "name": "PIT677_Fundamentos_de_Linux",
@@ -4306,17 +6070,127 @@
                 "id": "12-rrHwjNQ-lLi8XykEyD0Snp7HGzkeUf",
                 "children": [
                   {
+                    "name": "Links_del_taller_de_Fundamento_de_Linux.txt",
+                    "type": "file",
+                    "id": "1eKifZar_ZYcbKhsCC4q28UnJpOAisV1v",
+                    "mimeType": "text/plain",
+                    "size": "1115"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1Vivy_AUwy4HFW6fDtldXL-ReX_eELm1h",
+                    "children": [
+                      {
+                        "name": "Sesión_6-Proyecto_Final_Integrador.pptx",
+                        "type": "file",
+                        "id": "1RmohXfVoKSiLpkKlAf1qUyfXjaGpZa8u",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1772104"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1I6juZjAOlwg5adYU1ikUACgtUw3tMusK",
+                    "children": [
+                      {
+                        "name": "Sesión_5-Procesos_y_Monitoreo_del_Sistema.pptx",
+                        "type": "file",
+                        "id": "1b3b257EwW3EzradxlJCGVWfxH4AJ8S7l",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1774149"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1QkhcTBiPW9Y8JTib9OOT0UkzGIDiSspF",
+                    "children": [
+                      {
+                        "name": "Script_Nivel_12.txt",
+                        "type": "file",
+                        "id": "1eLuhDNM92QJREVYn3kOO7fw3Tk3CdLml",
+                        "mimeType": "text/plain",
+                        "size": "1250"
+                      },
+                      {
+                        "name": "Conexión_a_Hack_the_Box.pdf",
+                        "type": "file",
+                        "id": "1HqAWrBDQMT-JYI07FYJekbmR7tMdhjH0",
+                        "mimeType": "application/pdf",
+                        "size": "26771"
+                      },
+                      {
+                        "name": "Comand_find.pdf",
+                        "type": "file",
+                        "id": "1Lq9BbxjgjxdOfDX3OmmfaRZq_B3q9yeD",
+                        "mimeType": "application/pdf",
+                        "size": "1266224"
+                      },
+                      {
+                        "name": "Sesión_4-Empaquetado_y_Conexiones_Remotas_.pptx",
+                        "type": "file",
+                        "id": "1OFtPnlFNGB98Ow0z3jOJ5yWIQER3mvs1",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2340685"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1ZgNr8xFWBkpKoEm4rQ2G6Vwt4xTfkDjq",
+                    "children": [
+                      {
+                        "name": "Sesión_3-Búsquedas_y_el_Poder_del_Filtrado.pptx",
+                        "type": "file",
+                        "id": "1Dag1tuAmOgl_YMvilLQarN9DKeMI67d_",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2304499"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
                     "name": "Sesión_2",
                     "type": "folder",
                     "id": "1EJRaulOqlHHZlh7JSaZHHxNPK7c9k-y5",
-                    "children": [],
-                    "total_files": 0
+                    "children": [
+                      {
+                        "name": "Sesión_2-Permisos_y_Tipos_de_Archivos.pptx",
+                        "type": "file",
+                        "id": "1waDh6h01TbB7--Iyw3PkGeIIyVI-vOGb",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1352776"
+                      }
+                    ],
+                    "total_files": 1
                   },
                   {
                     "name": "Sesión_1",
                     "type": "folder",
                     "id": "19XeE-R_27YG0aSf6zG2qMTmFZAI5SCT3",
                     "children": [
+                      {
+                        "name": "Guia_de_uso_de_terminal_Linux_en_linea.pdf",
+                        "type": "file",
+                        "id": "1jLqkmo70VHXaFgWAjyyF6mMUQJyxcALU",
+                        "mimeType": "application/pdf",
+                        "size": "275808"
+                      },
+                      {
+                        "name": "Instalación_de_Termius_con_ubuntu-server.mp4",
+                        "type": "file",
+                        "id": "1Z96kbObuJhtoxeX8yBcfyZjqjX6H6XM3",
+                        "mimeType": "video/mp4",
+                        "size": "25521306"
+                      },
                       {
                         "name": "Sesión_1-Fundamentos_de_Linux.pptx",
                         "type": "file",
@@ -4325,7 +6199,7 @@
                         "size": "1367023"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 3
                   },
                   {
                     "name": "Silabo_PIT677_Fundamentos_de_Linux.pdf",
@@ -4335,13 +6209,108 @@
                     "size": "3377190"
                   }
                 ],
-                "total_files": 2
+                "total_files": 13
               },
               {
                 "name": "PIT658_Finanzas:_Principios_y_Tendencias_para_la_Toma_de_Decisiones_Tecnológicas",
                 "type": "folder",
                 "id": "12ayc0E4XOv51g1Z02NBUiBVuMYDVTBpe",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Finanzas.txt",
+                    "type": "file",
+                    "id": "1yYPnvl-DaaN9fbsc6lDhc0Gb2Uo3c2wm",
+                    "mimeType": "text/plain",
+                    "size": "1001"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1Qyitrn4Hwla_XIOkUw0f748tJsOpDhG_",
+                    "children": [
+                      {
+                        "name": "Eval_de_proyectos_y_tendencias_tecnologicas_en_finanzas.pdf",
+                        "type": "file",
+                        "id": "1-NL1fXPTiqhfhRxsFgyO5pndVFouBUsB",
+                        "mimeType": "application/pdf",
+                        "size": "5834124"
+                      },
+                      {
+                        "name": "evaluacion_de_proyectos_kpis.xlsx",
+                        "type": "file",
+                        "id": "1cqDKYYhwn78QlJWG6TPZ0hvV2YZ7jQBG",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "60403"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1CBdiZDN8KAMwNcM9dpys611guDt7JD_I",
+                    "children": [
+                      {
+                        "name": "Ratios_financieros_excel_-_microsoft_vs_alphabet.xlsx",
+                        "type": "file",
+                        "id": "1FoqAeXLCM9u2ysSwqv1Hcxu578L9qXNa",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "31822"
+                      },
+                      {
+                        "name": "PPT_Ratios_eficiencia_y_dupont.pdf",
+                        "type": "file",
+                        "id": "1PlOoyBe0StAcZO0kK9EP08EmLUXIfOY-",
+                        "mimeType": "application/pdf",
+                        "size": "1842414"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1y3e0cnlmnzNRo4_JhxV5RrjmES6Tr21O",
+                    "children": [
+                      {
+                        "name": "EXCEL_EEFF_MICROSOFT_Y_ALPHABET_LIQUIDEZ_Y_SOLVENCIA.xlsx",
+                        "type": "file",
+                        "id": "1AqLsMZ1bVrcaoPeeIUHZOpDFU2Zl6rhI",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "28396"
+                      },
+                      {
+                        "name": "PPT_Ratios_financieros_liquidez_y_solvencia.pdf",
+                        "type": "file",
+                        "id": "1AG6JAWnio4DqoZyhkCxPeLBuP8oCyHi5",
+                        "mimeType": "application/pdf",
+                        "size": "4339488"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "1v8Y-SqQ1bssZHEKQ8LmdmECi46QI0GvJ",
+                    "children": [
+                      {
+                        "name": "EERR_CASO.xlsx",
+                        "type": "file",
+                        "id": "1yAhcWfrnVVEUJOMez9CdJK57D9dhXrog",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "11607"
+                      },
+                      {
+                        "name": "EEFF_MICROSOFT.xlsx",
+                        "type": "file",
+                        "id": "16emBfIevDQwOFjxiCMZHvf-ai8zPssM6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "14094"
+                      }
+                    ],
+                    "total_files": 2
+                  },
                   {
                     "name": "Sesión_1",
                     "type": "folder",
@@ -4365,13 +6334,164 @@
                     "size": "1839591"
                   }
                 ],
-                "total_files": 2
+                "total_files": 11
               },
               {
                 "name": "PIT657_Excel_con_Macros",
                 "type": "folder",
                 "id": "1172moDIJVvdJV95Ko7Uott4Jtn1bS7i3",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Excel_con_Macros.txt",
+                    "type": "file",
+                    "id": "1F7aqJU1hio_yjetwehmkBmvAs_z8jXED",
+                    "mimeType": "text/plain",
+                    "size": "656"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1gDPmjHOTuzUyVr93wgQ1OS8h0bQ1hztc",
+                    "children": [
+                      {
+                        "name": "LETRAS.txt",
+                        "type": "file",
+                        "id": "1viIO4MntG6Oyejui0NThRlEErEraudZE",
+                        "mimeType": "text/plain",
+                        "size": "2439"
+                      },
+                      {
+                        "name": "Apuntes06.txt",
+                        "type": "file",
+                        "id": "1CUt6TVGg1KCp4754n9JKzB0wiw4cvt6M",
+                        "mimeType": "text/plain",
+                        "size": "1461"
+                      },
+                      {
+                        "name": "Ejercicio07.xlsm",
+                        "type": "file",
+                        "id": "1nxL6My4QlYzrdeVha4aKyTZ_NAMmKOCj",
+                        "mimeType": "application/vnd.ms-excel.sheet.macroenabled.12",
+                        "size": "78230"
+                      },
+                      {
+                        "name": "Ejercicio08.xlsx",
+                        "type": "file",
+                        "id": "1_R5WHYtwOvuhujTDENemNH9Zv72XnBmY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "34631"
+                      },
+                      {
+                        "name": "Ejercicio07.xlsx",
+                        "type": "file",
+                        "id": "1_3yVDwrNZ7JZ2zl_lk3fd6pDM6po6_wI",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "29947"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "12oI2rDZLtnFPSysFoJs9j92Y8iowE6OH",
+                    "children": [
+                      {
+                        "name": "5ejemplos.pptx",
+                        "type": "file",
+                        "id": "1KZX28lbc64rzXNwllSvuQeazPC8-hNXc",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "8432977"
+                      },
+                      {
+                        "name": "Ejercicio06-m.xlsm",
+                        "type": "file",
+                        "id": "1m4UO1yUKmWvD6P5jb4t02VyIaOA8KYno",
+                        "mimeType": "application/vnd.ms-excel.sheet.macroenabled.12",
+                        "size": "79402"
+                      },
+                      {
+                        "name": "Laboratorio05.docx",
+                        "type": "file",
+                        "id": "1wufw8IovqWwvOp4zoSRIdPkGcesuWhZP",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "248187"
+                      },
+                      {
+                        "name": "Introducción.pptx",
+                        "type": "file",
+                        "id": "1CLvmsGUuQmhljUNH_ZoBK0Lj0FgFv-dg",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1238241"
+                      },
+                      {
+                        "name": "Ejercicio06-m.xlsx",
+                        "type": "file",
+                        "id": "1svPMHsPS3lebAWB1_ZH94EAUsQWZVq5k",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "39379"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1K0Bir5J0TUKJh6WHm-9-BakVkaeWHQMc",
+                    "children": [
+                      {
+                        "name": "Ejercicio05-R.xlsx",
+                        "type": "file",
+                        "id": "16k7v1WMRYABtRykO-lGNMmMg72FLXaoU",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "143756"
+                      },
+                      {
+                        "name": "LABORATORIO04-Controles.xlsx",
+                        "type": "file",
+                        "id": "1sBxr9bo2pTc9ElI6tw_Ha7CCTovdu-a8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "115305"
+                      },
+                      {
+                        "name": "Ejercicio05-.xlsx",
+                        "type": "file",
+                        "id": "1803l0ApGHsIsW27z8F0UDu2BLKphvhav",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "102901"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1-1kCS-xV1uYeyaI8BBSUjJ0TtHRYuR7a",
+                    "children": [
+                      {
+                        "name": "Ejercicio04-Resuelto.xlsx",
+                        "type": "file",
+                        "id": "1bP3zNNIq4QLmBEk4YvgaTbirLAYm7hhy",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "293710"
+                      },
+                      {
+                        "name": "Ejercicio04-FVC.xlsx",
+                        "type": "file",
+                        "id": "1sfYuzPKUkza3c5rAxtyDItIL-yQD-Ou1",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "269769"
+                      },
+                      {
+                        "name": "Laboratorio03-Validación.xlsx",
+                        "type": "file",
+                        "id": "1v2UH5pvXo78U1eiSdYUoDMl-7CIGaRZr",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "130762"
+                      }
+                    ],
+                    "total_files": 3
+                  },
                   {
                     "name": "Sesión_2",
                     "type": "folder",
@@ -4480,7 +6600,7 @@
                     "size": "1511363"
                   }
                 ],
-                "total_files": 13
+                "total_files": 30
               },
               {
                 "name": "PIT651_Copilot_Office_365",
@@ -4488,10 +6608,153 @@
                 "id": "1ocnQteZRCGy7P7JFlRaiGouK7E6ZcR97",
                 "children": [
                   {
+                    "name": "Links_del_taller_de_Copilot_Office_365.txt",
+                    "type": "file",
+                    "id": "1wrJkG_-xysFOPV0bWlAQwm_j22J7eHFt",
+                    "mimeType": "text/plain",
+                    "size": "798"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1boMkgeFVDKhUkI3IvJIHHBvUtkdfTy7e",
+                    "children": [
+                      {
+                        "name": "Sesión_6.pdf",
+                        "type": "file",
+                        "id": "1AbxnrH9xtPFJuCF_lN1pu0SrcjRGV2Z4",
+                        "mimeType": "application/pdf",
+                        "size": "1723830"
+                      },
+                      {
+                        "name": "prompt_powerpoint.txt",
+                        "type": "file",
+                        "id": "1P0Wgm_4jAOk5jQP3BvpPtUOW4QIx_Cwu",
+                        "mimeType": "text/plain",
+                        "size": "1646"
+                      },
+                      {
+                        "name": "prompt_cartas.txt",
+                        "type": "file",
+                        "id": "1wBt09ofxIyDz5eED-hgj2bgC63WafgXg",
+                        "mimeType": "text/plain",
+                        "size": "1545"
+                      },
+                      {
+                        "name": "Carta3.docx",
+                        "type": "file",
+                        "id": "1CLdP_y5pSQY79Sc4lBgxYP1IMfT30C-U",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "34035"
+                      },
+                      {
+                        "name": "Carta2.docx",
+                        "type": "file",
+                        "id": "1jzyWKPjw7rHFNOjh0WlqZlwrKn-nORks",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "33785"
+                      },
+                      {
+                        "name": "Carta1.docx",
+                        "type": "file",
+                        "id": "1EN-xd1CtuaaAaP8yG2UxGDCZDXHtl723",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "32785"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "17V866vTK-j1Ni-HGEJCM2GD9t8tOHZ0B",
+                    "children": [
+                      {
+                        "name": "agregar_nuevas_diapositivas.txt",
+                        "type": "file",
+                        "id": "1sJQihp0WL_sgvsd5POij1ewkg73RUodn",
+                        "mimeType": "text/plain",
+                        "size": "2817"
+                      },
+                      {
+                        "name": "PROMPT_MAESTRO.txt",
+                        "type": "file",
+                        "id": "1DJVexvetS60RXn1Dkjf0l_vrZNxqltQ3",
+                        "mimeType": "text/plain",
+                        "size": "1862"
+                      },
+                      {
+                        "name": "PROMPT_POWER_POINT.txt",
+                        "type": "file",
+                        "id": "10kgJkR5A1-g4mMkRpfor42oZrD81PHVq",
+                        "mimeType": "text/plain",
+                        "size": "3783"
+                      },
+                      {
+                        "name": "sesión_5.pdf",
+                        "type": "file",
+                        "id": "1k3wQm9xZR42gabEVPnjnnWNbxQbBNPpp",
+                        "mimeType": "application/pdf",
+                        "size": "1574693"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1aJ-aB3cyD7wmJt5PfNZUtYDIrNwa8JnH",
+                    "children": [
+                      {
+                        "name": "prompt_ejercicios.txt",
+                        "type": "file",
+                        "id": "17gWHZXZkyBzcw8OPDdf9RYOHKluGgjq0",
+                        "mimeType": "text/plain",
+                        "size": "1387"
+                      },
+                      {
+                        "name": "PDF_WORD.pdf",
+                        "type": "file",
+                        "id": "17mfWBxUOZxS2OTJ-T27HqD5EVXknyHQ1",
+                        "mimeType": "application/pdf",
+                        "size": "1301557"
+                      },
+                      {
+                        "name": "CREAR_TIPO_DE_DOCUMENTOS.rar",
+                        "type": "file",
+                        "id": "18AA253XEmJYhdo4NEBn0qAYGU09zQ8bo",
+                        "mimeType": "application/x-compressed",
+                        "size": "1908801"
+                      },
+                      {
+                        "name": "EJERCICIOS_WORD.rar",
+                        "type": "file",
+                        "id": "1PbeKsP_IY731hXwPy19oR8kT-lJQCHaB",
+                        "mimeType": "application/x-compressed",
+                        "size": "248268"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
                     "name": "Sesión_3",
                     "type": "folder",
                     "id": "1gplyik1oWYg2h3zkQRzf5TFx-MNBFWxN",
                     "children": [
+                      {
+                        "name": "PROMPTS_CLASE_3.txt",
+                        "type": "file",
+                        "id": "1KnR7XzOwbFhb1Jag1fwWiiZpVeTqwwI-",
+                        "mimeType": "text/plain",
+                        "size": "3890"
+                      },
+                      {
+                        "name": "CASOS.xlsx",
+                        "type": "file",
+                        "id": "1Tzg4PpVK2IN5S4O5G3zwsrp1Ykx4q-i4",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "17851"
+                      },
                       {
                         "name": "Copilot_en_Excel_-_Automatización_inicial.pdf",
                         "type": "file",
@@ -4500,7 +6763,7 @@
                         "size": "13504153"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 3
                   },
                   {
                     "name": "Sesión_2",
@@ -4561,13 +6824,131 @@
                     "size": "1707743"
                   }
                 ],
-                "total_files": 7
+                "total_files": 24
               },
               {
                 "name": "PIT648_Ciencia_de_Datos_2:_Big_Data",
                 "type": "folder",
                 "id": "1a_2BJTgK4Rm5NmvIed2wY352rEtdJ3ND",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_Ciencia_de_Datos_2.txt",
+                    "type": "file",
+                    "id": "1liSRNDQM-xG8peQPuYr5zrMqsIlu2Kl9",
+                    "mimeType": "text/plain",
+                    "size": "669"
+                  },
+                  {
+                    "name": "Sesión_6",
+                    "type": "folder",
+                    "id": "1CU85-nE8HpF2QrpMTHIetrYEyI_sZfRa",
+                    "children": [
+                      {
+                        "name": "Laboratorio06.ipynb",
+                        "type": "file",
+                        "id": "1tUUZPO_YMu3KcbQl4SGZQ4Bk503Cm7fr",
+                        "mimeType": "application/octet-stream",
+                        "size": "68522"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1JmNztDk52kcEFo2QN2jrFgiAW8ZHOReL",
+                    "children": [
+                      {
+                        "name": "Laboratorio05.ipynb",
+                        "type": "file",
+                        "id": "1fuqQl5LGEzMq8KQXTfwcEufRNaelO9W-",
+                        "mimeType": "application/octet-stream",
+                        "size": "161037"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_4",
+                    "type": "folder",
+                    "id": "1K1a9Py-I_vkhVfHGATufrDH919N58Pu4",
+                    "children": [
+                      {
+                        "name": "Laboratorio04.ipynb",
+                        "type": "file",
+                        "id": "10C23u49CHoP9uwza_a6JvhRhaFR3YUiv",
+                        "mimeType": "application/octet-stream",
+                        "size": "543811"
+                      },
+                      {
+                        "name": "Separata_3.pdf",
+                        "type": "file",
+                        "id": "1w183xS4ZPeZIpbGqrmneXVP3p4FdEBoF",
+                        "mimeType": "application/pdf",
+                        "size": "2917199"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_3",
+                    "type": "folder",
+                    "id": "1h9Bop5ydTzRTFUg_aLiYQTRVWzyXREC1",
+                    "children": [
+                      {
+                        "name": "Laboratorio03.ipynb",
+                        "type": "file",
+                        "id": "1OVB8K_BSL5rBmFBP0DScDksNed_T4VbV",
+                        "mimeType": "application/octet-stream",
+                        "size": "213666"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Sesión_2",
+                    "type": "folder",
+                    "id": "19Qwd_K3eTOLsby5JXlXrQbMELhhTuVF8",
+                    "children": [
+                      {
+                        "name": "Laboratorio02.ipynb",
+                        "type": "file",
+                        "id": "1lGrGoi_6SnECtBfxxWclYHV6xDrPuYBo",
+                        "mimeType": "application/octet-stream",
+                        "size": "133449"
+                      },
+                      {
+                        "name": "Separata_2.pdf",
+                        "type": "file",
+                        "id": "1RYxEzv5uvtPTYRc7qWLaWyAlt0TXDi7j",
+                        "mimeType": "application/pdf",
+                        "size": "2911408"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Sesión_1",
+                    "type": "folder",
+                    "id": "1hnGDUKUFQZRWD40Jwuk9DracElUZvlKZ",
+                    "children": [
+                      {
+                        "name": "Laboratorio01.ipynb",
+                        "type": "file",
+                        "id": "174QiP245d6tzVCIkw0wqjXg9vCqmGxqa",
+                        "mimeType": "application/octet-stream",
+                        "size": "41079"
+                      },
+                      {
+                        "name": "Separata_1.pdf",
+                        "type": "file",
+                        "id": "1dK1yPz-1jei8hMxIAoGgGkUnTvhF8Ym5",
+                        "mimeType": "application/pdf",
+                        "size": "2907548"
+                      }
+                    ],
+                    "total_files": 2
+                  },
                   {
                     "name": "Silabo_PIT648_Ciencia_de_Datos_2",
                     "type": "file",
@@ -4576,7 +6957,7 @@
                     "size": "1563761"
                   }
                 ],
-                "total_files": 1
+                "total_files": 11
               },
               {
                 "name": "PIT653_Desarrollo_de_Aplicaciones_con_Inteligencia_Artificial_Gemini",
@@ -4584,10 +6965,74 @@
                 "id": "122bUEt_fJ_0TA9XXoCZjN0O70N8Gg-w6",
                 "children": [
                   {
+                    "name": "Links_del_taller_de_Desarrollo_de_Aplicaciones_con_Inteligencia_Artificial_Gemini.txt",
+                    "type": "file",
+                    "id": "1J8OnrjoO3WczMCcrDgtMQF54eLUwezxo",
+                    "mimeType": "text/plain",
+                    "size": "847"
+                  },
+                  {
+                    "name": "Sesión_5",
+                    "type": "folder",
+                    "id": "1IVgeaaYF2g4a0rCzgujrZ5eRYzARYjFU",
+                    "children": [
+                      {
+                        "name": "ejemplo9.zip",
+                        "type": "file",
+                        "id": "1VwSstUBSSqFeV536o2CNpqOdNl5zZuaI",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "7932410"
+                      },
+                      {
+                        "name": "prompt.txt",
+                        "type": "file",
+                        "id": "1sWCmZ8ByM913oB1J9Dt2zf-lEFqNJVqp",
+                        "mimeType": "text/plain",
+                        "size": "1358"
+                      },
+                      {
+                        "name": "bd.txt",
+                        "type": "file",
+                        "id": "1cbLlH7UWIVpGkxGOSaV-zlMWkCKJ5yZn",
+                        "mimeType": "text/plain",
+                        "size": "171"
+                      },
+                      {
+                        "name": "ejemplo11.zip",
+                        "type": "file",
+                        "id": "1tIV84kQknxLtDCzIeMyOvQEyBhER_Qf8",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "19314996"
+                      },
+                      {
+                        "name": "ejemplo10.zip",
+                        "type": "file",
+                        "id": "1vGxtgYWMa1xQNj-iQeh3fUFK5u-T03Kb",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "7945260"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
                     "name": "Sesión_4",
                     "type": "folder",
                     "id": "1vXBd1kqnMUXWeeZXyE2gGwMcJWxoRNYS",
                     "children": [
+                      {
+                        "name": "Manual_Teorico_Gemini_4.pdf",
+                        "type": "file",
+                        "id": "1-mdZ8EJ26ApBpImCt7wsg96-8U-F7cYQ",
+                        "mimeType": "application/pdf",
+                        "size": "160521"
+                      },
+                      {
+                        "name": "ejemplo9.zip",
+                        "type": "file",
+                        "id": "1q3-RB2ZhOKatpBghjcDcmznjklw53xF_",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "7931715"
+                      },
                       {
                         "name": "Manual_Gemini_4.pdf",
                         "type": "file",
@@ -4596,13 +7041,41 @@
                         "size": "216008"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 3
                   },
                   {
                     "name": "Sesión_3",
                     "type": "folder",
                     "id": "1jVfmfKMeHGsTeycOr-A9bD3e8CiGI3wt",
                     "children": [
+                      {
+                        "name": "Archivo_de_clase_3.zip",
+                        "type": "file",
+                        "id": "1dW7CuBzU5ul2wKkVIZDIHRp2ccapfTgo",
+                        "mimeType": "application/x-zip-compressed",
+                        "size": "28379778"
+                      },
+                      {
+                        "name": "Manual_Teorico_Gemini_3.pdf",
+                        "type": "file",
+                        "id": "1D_UJocArdJiNLqArWPO40i-bXIL4fWv4",
+                        "mimeType": "application/pdf",
+                        "size": "159800"
+                      },
+                      {
+                        "name": "datos_CV.txt",
+                        "type": "file",
+                        "id": "1UiFbnWfSI9R14MbP8DM-Fiun6GEaGXoe",
+                        "mimeType": "text/plain",
+                        "size": "1338"
+                      },
+                      {
+                        "name": "preguntas.txt",
+                        "type": "file",
+                        "id": "1816p6FotD6beqsu3JnTeYWPGNP3x0jjS",
+                        "mimeType": "text/plain",
+                        "size": "1117"
+                      },
                       {
                         "name": "Manual_Gemini_3.pdf",
                         "type": "file",
@@ -4611,7 +7084,7 @@
                         "size": "142260"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 5
                   },
                   {
                     "name": "Sesión_2",
@@ -4665,7 +7138,7 @@
                     "size": "1697694"
                   }
                 ],
-                "total_files": 7
+                "total_files": 19
               },
               {
                 "name": "PIT647_Ciencia_de_Datos_1:_Exploratory_Data_Analysis",
@@ -4673,10 +7146,31 @@
                 "id": "1_Qo-oC8R5Fi1MzF_9DAjd8vwkH8vckjS",
                 "children": [
                   {
+                    "name": "Links_del_taller_de_Ciencia_de_Datos_1.txt",
+                    "type": "file",
+                    "id": "107NsX3AtduRgXaR6D7fFnJgfAtBEioGX",
+                    "mimeType": "text/plain",
+                    "size": "684"
+                  },
+                  {
                     "name": "Sesión_6",
                     "type": "folder",
                     "id": "1pHN9lG1Smfv6nPU1b0QqHkShBMUak4Uq",
                     "children": [
+                      {
+                        "name": "Laboratorio02.txt",
+                        "type": "file",
+                        "id": "1hI_fVdzRer75vAxiX3q5fe-wHcoF0oMR",
+                        "mimeType": "text/plain",
+                        "size": "3242348"
+                      },
+                      {
+                        "name": "Laboratorio01.ipynb",
+                        "type": "file",
+                        "id": "1lIC96Rwa_lzyWozm6arD22t4McbWollW",
+                        "mimeType": "application/octet-stream",
+                        "size": "593954"
+                      },
                       {
                         "name": "Separata_6.pdf",
                         "type": "file",
@@ -4685,13 +7179,27 @@
                         "size": "478262"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 3
                   },
                   {
                     "name": "Sesión_5",
                     "type": "folder",
                     "id": "1nKRpMn5Fj5e5-8SR68V8pzoXxd_qeYan",
                     "children": [
+                      {
+                        "name": "DalaLab02.csv",
+                        "type": "file",
+                        "id": "12T_nJV7-os0zPlJy7QlSo--ul64DwyXs",
+                        "mimeType": "text/csv",
+                        "size": "58988"
+                      },
+                      {
+                        "name": "Laboratorio1.ipynb",
+                        "type": "file",
+                        "id": "1LNJ2oitFEWHUOf1m8Tk9d_MIbvrmzDE-",
+                        "mimeType": "application/octet-stream",
+                        "size": "71341"
+                      },
                       {
                         "name": "Separata_5.pdf",
                         "type": "file",
@@ -4700,7 +7208,7 @@
                         "size": "912430"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 3
                   },
                   {
                     "name": "Sesión_4",
@@ -4738,6 +7246,13 @@
                     "id": "1h_JbDbERwFhB4GiQZe-ItLg4_-wStBSq",
                     "children": [
                       {
+                        "name": "Data1.csv",
+                        "type": "file",
+                        "id": "1cGfwmmqkuI8gKHL6AeQOtEM_TiadwTEG",
+                        "mimeType": "text/csv",
+                        "size": "61194"
+                      },
+                      {
                         "name": "Separata_2.pdf",
                         "type": "file",
                         "id": "1oYyKSpa4piWi5o4fP46fwf5DsdtQsamH",
@@ -4752,7 +7267,7 @@
                         "size": "28629"
                       }
                     ],
-                    "total_files": 2
+                    "total_files": 3
                   },
                   {
                     "name": "Sesión_1",
@@ -4777,13 +7292,20 @@
                     "size": "2154274"
                   }
                 ],
-                "total_files": 8
+                "total_files": 14
               },
               {
                 "name": "PIT638_CANVA:_Diseño_Visual_Creativo",
                 "type": "folder",
                 "id": "1bPOE0GPNJzd1ca55IzfBkUOpsF--djWi",
                 "children": [
+                  {
+                    "name": "Links_del_taller_de_CANVA.txt",
+                    "type": "file",
+                    "id": "1v3ADVGnpl1DbjTauufwDyyH9WoHov9L_",
+                    "mimeType": "text/plain",
+                    "size": "684"
+                  },
                   {
                     "name": "Sesión_5",
                     "type": "folder",
@@ -4820,6 +7342,13 @@
                     "id": "1ENRcd3AOpyrJqB6wrQdSoXpgNYEreZ-e",
                     "children": [
                       {
+                        "name": "contenido_diapositivas.txt",
+                        "type": "file",
+                        "id": "1KYAZH-unub94LZvVjkPPUsTdMdISeQz9",
+                        "mimeType": "text/plain",
+                        "size": "480"
+                      },
+                      {
                         "name": "Manual_Canva_Tema_3.pdf",
                         "type": "file",
                         "id": "1UxPBcF1ZA6WfzBFd3hp5mYGUG7ecc_8O",
@@ -4827,7 +7356,7 @@
                         "size": "260144"
                       }
                     ],
-                    "total_files": 1
+                    "total_files": 2
                   },
                   {
                     "name": "Sesión_2",
@@ -4867,10 +7396,10 @@
                     "size": "1667838"
                   }
                 ],
-                "total_files": 6
+                "total_files": 8
               }
             ],
-            "total_files": 61
+            "total_files": 213
           },
           {
             "name": "PIT_2026_9°_Edición",
@@ -6029,13 +8558,13 @@
             "total_files": 14
           }
         ],
-        "total_files": 169
+        "total_files": 321
       },
       {
         "name": "MALLAS_CURRICULARES",
         "type": "file",
-        "id": "120JiodMhdPCdstSKnhzDTaueWu5zXZhj",
-        "mimeType": "application/vnd.google-apps.shortcut",
+        "id": "13421bQ5KH75Q_6_f6EWZ5QpK4cEaQavU",
+        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         "size": null
       },
       {
@@ -6043,6 +8572,13 @@
         "type": "folder",
         "id": "1IN0_sguAoCageK9OoQTAkq--hawR5bL5",
         "children": [
+          {
+            "name": "Diseño_y_Evaluación_de_Proyectos_PC4_26-2.pdf",
+            "type": "file",
+            "id": "1cZ9kd9vdV2rjrJM5-VYVutO3p2FQjQfP",
+            "mimeType": "application/pdf",
+            "size": "469638"
+          },
           {
             "name": "Ingeniería_de_Procesos_PC4_26-1_W.pdf",
             "type": "file",
@@ -6058,7 +8594,7 @@
             "size": "130033"
           }
         ],
-        "total_files": 2
+        "total_files": 3
       },
       {
         "name": "Cuadricula_de_examen.pdf",
@@ -6073,6 +8609,35 @@
         "id": "132VpEu6q3rtyXhy5rSGxPLRRzQTxvvDc",
         "children": [
           {
+            "name": "Libros_francés",
+            "type": "folder",
+            "id": "14OaoTlnjpLiSuFEBlOZdb_ZYyh-NgO4C",
+            "children": [
+              {
+                "name": "Defi_3.pdf",
+                "type": "file",
+                "id": "1XlxJtnUuKVXKFKt4vy3sfzWhfHdNHARt",
+                "mimeType": "application/pdf",
+                "size": "38744851"
+              },
+              {
+                "name": "Defi_2.pdf",
+                "type": "file",
+                "id": "1RYperjkG4uqXXzzhrKkgTQHPncCPCXmq",
+                "mimeType": "application/pdf",
+                "size": "42667778"
+              },
+              {
+                "name": "Defi_1.pdf",
+                "type": "file",
+                "id": "1dhB98nuH2DFaK5Jp-Qt85tjJeqlkFMQv",
+                "mimeType": "application/pdf",
+                "size": "47957236"
+              }
+            ],
+            "total_files": 3
+          },
+          {
             "name": "BIE01_EXAMEN_DE_SUFICIENCIA_QUIZIZZ.pdf",
             "type": "file",
             "id": "1jhq2nlxKCcSGXuMILsRT4wRCRKYDCnsH",
@@ -6080,7 +8645,7 @@
             "size": "12757800"
           }
         ],
-        "total_files": 1
+        "total_files": 4
       },
       {
         "name": "MIT_Integration_Bee_-_Integrales_+_Respuestas",
@@ -6938,11 +9503,242 @@
             "id": "1TRKrcZKfUAPhs3M7aEDYRkIrUyZDStkn",
             "mimeType": "application/pdf",
             "size": "16078761"
+          },
+          {
+            "name": "Teoremas_de_Configuración_-_B._I._Argunov_-_L._A._Skorniakov_-_MIR.pdf",
+            "type": "file",
+            "id": "1QirJvaGKHWG86pQtq4g-KUZZqYml1Ml1",
+            "mimeType": "application/pdf",
+            "size": "8477304"
+          },
+          {
+            "name": "División_de_un_Segmento_en_la_Razón_Dada_-_N._M._Beskin_-_MIR.pdf",
+            "type": "file",
+            "id": "1oskM-I2na3rhHnrA0xba1RVJFleFjZeS",
+            "mimeType": "application/pdf",
+            "size": "14402591"
+          },
+          {
+            "name": "Acerca_de_la_Demostración_en_Geometría_-_A._I._Fetísov_-_MIR.pdf",
+            "type": "file",
+            "id": "1ApowMmr8AZPMvEGCtlOedPicPenAvE3u",
+            "mimeType": "application/pdf",
+            "size": "13492336"
+          },
+          {
+            "name": "Inducción_en_la_Geometría_-_L._I._Goloviná_-_I._M._Yaglóm_-_MIR.pdf",
+            "type": "file",
+            "id": "1ac0onfJfsosmGW-d7ksYKd_zEotlrPKh",
+            "mimeType": "application/pdf",
+            "size": "24830882"
+          },
+          {
+            "name": "El_Método_de_Coordenadas_-_I._Gelfand_-_E._Glagolieva_-_A._Kirillov_-_MIR.pdf",
+            "type": "file",
+            "id": "1ocZe4mv1rSxWF5Do-B4-adaF0rgLAQ4-",
+            "mimeType": "application/pdf",
+            "size": "15543745"
+          },
+          {
+            "name": "Los_Algoritmos_y_la_Resolución_Automática_de_Problemas_-_B._A._Trajtenbrot_-_MIR.pdf",
+            "type": "file",
+            "id": "1MmCbY71yt1N2BfZVsWFLaALxN5oT3449",
+            "mimeType": "application/pdf",
+            "size": "28154494"
+          },
+          {
+            "name": "Máquina_de_Post_-_V._A._Uspenski_-_MIR.pdf",
+            "type": "file",
+            "id": "1C-eR2HT26GkdkUbZ7-yzIblXQl2mMBzx",
+            "mimeType": "application/pdf",
+            "size": "23196600"
+          },
+          {
+            "name": "Método_de_Montecarlo_-_I._M._Sóbol_-_MIR.pdf",
+            "type": "file",
+            "id": "1lqkUCoqwZGPSwwnLEN7PxUJq1DtQCOOh",
+            "mimeType": "application/pdf",
+            "size": "13964634"
+          },
+          {
+            "name": "Problemas_Elementales_de_Máximo_y_Mínimo_-_Suma_de_Cantidades_Infinitamente_Pequeñas_-_I._P._Natansón_-_MIR.pdf",
+            "type": "file",
+            "id": "1_igOMohJwrai7r1lQWxEnDKSV10uKb8L",
+            "mimeType": "application/pdf",
+            "size": "17029998"
+          },
+          {
+            "name": "Funciones_Hiperbólicas_-_V.G._Shervátov_-_MIR.pdf",
+            "type": "file",
+            "id": "1_OFb206x2RpLAF9yMXbZxcz4CuvSceX1",
+            "mimeType": "application/pdf",
+            "size": "10756269"
+          },
+          {
+            "name": "Curvas_Maravillosas_Números_Complejos_y_Representaciones_Conformes_Funciones_Maravillosas_-_A._I._Markushévich_-_MIR.pdf",
+            "type": "file",
+            "id": "1UD9il5IcTUz8uDqlDLsFnRMt4n2QLeuT",
+            "mimeType": "application/pdf",
+            "size": "32582013"
+          },
+          {
+            "name": "Triangulo_de_Pascal_-_Uspensky_-_V._A._Uspenski_-_MIR.pdf",
+            "type": "file",
+            "id": "1V-RfESzhubgpvKxh1SPBNDE97wjCPzyj",
+            "mimeType": "application/pdf",
+            "size": "7168185"
+          },
+          {
+            "name": "Método_de_Aproximaciones_Sucesivas_-_N._Ya._Vilenkin_-_MIR.pdf",
+            "type": "file",
+            "id": "1UetfXL4YUJ0VKK8ARYtnIkzg5qtniPes",
+            "mimeType": "application/pdf",
+            "size": "19888908"
+          },
+          {
+            "name": "Ecuaciones_Algebraicas_de_Grados_Arbitrarios_-_A._G._Kúrosch_-_MIR.pdf",
+            "type": "file",
+            "id": "1m6Z26RXXDBVpKXRSL4BIczZanxAsD1QE",
+            "mimeType": "application/pdf",
+            "size": "7819280"
+          },
+          {
+            "name": "Resolución_de_Ecuaciones_en_Números_Enteros_-_A._O._Guelfond_-_MIR.pdf",
+            "type": "file",
+            "id": "1IHRyP7VFA4qLvzBjDngQI-2fNUicCK0A",
+            "mimeType": "application/pdf",
+            "size": "11487277"
+          },
+          {
+            "name": "Division_Inexacta_-_A._A._Belski_-_L._A._Kaluzhnin_-_MIR.pdf",
+            "type": "file",
+            "id": "1qL7H7T-BNk3c0ZY2VPcy8gcPGkH6--0d",
+            "mimeType": "application/pdf",
+            "size": "10507458"
+          },
+          {
+            "name": "Criterios_de_Divisibilidad_-_N._N._Vorobiov_-_MIR.pdf",
+            "type": "file",
+            "id": "1K884a2wwElrJIuz48v0CCfeF9cWbEkUx",
+            "mimeType": "application/pdf",
+            "size": "13277085"
+          },
+          {
+            "name": "Sistemas_de_Desigualdades_Lineales_-_A._S._Solodóvnikov_-_MIR.pdf",
+            "type": "file",
+            "id": "1ElK3oTNNj0tw60Iv9LjhgFVluahwJxJk",
+            "mimeType": "application/pdf",
+            "size": "16599658"
+          },
+          {
+            "name": "Álgebra_Extraordinaria_-_I._M._Yaglom_-_MIR.pdf",
+            "type": "file",
+            "id": "1RPX_MfrvBPuKIdg6yOCtlzxmdsUtB-QE",
+            "mimeType": "application/pdf",
+            "size": "11123866"
+          },
+          {
+            "name": "Método_de_Inducción_Matemática_-_I._S._Sominskim_-_MIR.pdf",
+            "type": "file",
+            "id": "13gU03HpdLD2Retg19MYRDDebTfDmgdko",
+            "mimeType": "application/pdf",
+            "size": "6848597"
+          },
+          {
+            "name": "Sucesiones_en_el_cuerpo_R_-_Mario_R._Azocar.pdf",
+            "type": "file",
+            "id": "1DmLVQo4xfKAWsejDEt5T7XRawFbpeGlC",
+            "mimeType": "application/pdf",
+            "size": "1910628"
+          },
+          {
+            "name": "Fracciones_Maravillosas_-_N._Beskin_-_MIR.pdf",
+            "type": "file",
+            "id": "1cq35lBjfym99XtVHRAQLbAWvZjKhJXbh",
+            "mimeType": "application/pdf",
+            "size": "11968149"
+          },
+          {
+            "name": "Qué_es_el_Cálculo_Diferencial_-_V._G._Boltianski_-_MIR.pdf",
+            "type": "file",
+            "id": "1XYrZ46DB4L4p2tEKPxYc1lbRMNNsKDdr",
+            "mimeType": "application/pdf",
+            "size": "13653052"
+          },
+          {
+            "name": "Sucesiones_Recurrentes_-_A._I._Kostrikin_-_MIR.pdf",
+            "type": "file",
+            "id": "1yLh63B9pTLjSHgqPmzbrc_DUmY1heK26",
+            "mimeType": "application/pdf",
+            "size": "5768963"
+          },
+          {
+            "name": "Sistemas_de_Ecuaciones_Lineales_-_L._A._Skorniakov_-_MIR.pdf",
+            "type": "file",
+            "id": "1b74AS1b44Sm_XjEmg7thPSRTF643eOrM",
+            "mimeType": "application/pdf",
+            "size": "9423592"
+          },
+          {
+            "name": "Teoría_Axiomática_de_Conjuntos_-_Patrick_Suppes_-_Ed._Norma.pdf",
+            "type": "file",
+            "id": "14K56AoSONcz99xcqfKTEpzRopeSWnw3A",
+            "mimeType": "application/pdf",
+            "size": "6908532"
+          },
+          {
+            "name": "Introducción_Moderna_al_Álgebra_-_John_L._Kelley_-_Ed._Norma.pdf",
+            "type": "file",
+            "id": "1hyb6iL8-_C7hcf04tHmyt6VTOgQuV0Q7",
+            "mimeType": "application/pdf",
+            "size": "6941390"
+          },
+          {
+            "name": "Problemas_de_Geometría_-_Prof._Omer_Cano.pdf",
+            "type": "file",
+            "id": "1ICewnEDODn0hAFebGFu8I0d-6hz0K99R",
+            "mimeType": "application/pdf",
+            "size": "55963147"
+          },
+          {
+            "name": "Cálculo_Infinitesimal_-_Mario_Azócar.pdf",
+            "type": "file",
+            "id": "1vr5YYb2AlBSeX0m8GuIRGtreVKQz0Rue",
+            "mimeType": "application/pdf",
+            "size": "11785414"
+          },
+          {
+            "name": "El_Cuerpo_de_los_Complejos_-_Mario_Azócar.pdf",
+            "type": "file",
+            "id": "1-_1OOqfJ0srnteYjacFpkNBNYpGImErm",
+            "mimeType": "application/pdf",
+            "size": "2850664"
+          },
+          {
+            "name": "Álgebra_de_Matrices_-_Prof._Mario_Azócar_Azócar.pdf",
+            "type": "file",
+            "id": "1ru18DGJZmAAj33ZQCFDt-0YnQtJJAngt",
+            "mimeType": "application/pdf",
+            "size": "9322387"
+          },
+          {
+            "name": "Teoria_de_Probabilidade_y_Estadística_Matemática_-_V._E._Gmurman_-_MIR.pdf",
+            "type": "file",
+            "id": "1gpINeD-iT0xdbpWC_r6rMY_V9Lkt-lWc",
+            "mimeType": "application/pdf",
+            "size": "8859928"
+          },
+          {
+            "name": "Álgebra_Lineal_e_Geometría_Euclidiana_-_Alexandre_A._Martins_Rodrigues_-_MIR.pdf",
+            "type": "file",
+            "id": "1nUw39PcCDEdvva-rEuCMc1_z080Avm2u",
+            "mimeType": "application/pdf",
+            "size": "2168301"
           }
         ],
-        "total_files": 100
+        "total_files": 133
       }
     ],
-    "total_files": 761
+    "total_files": 1070
   }
 }

@@ -1,0 +1,701 @@
+{
+  "course_id": "SI421",
+  "course_name": "Arquitectura_de_Computador_y_Sistemas_Operativos",
+  "id": "1ZiBiLeIowXV1urShluayDtj5mYXv_3iY",
+  "scanned_at": "2027-01-01T03:50:28.012948+00:00",
+  "tree": {
+    "name": "Arquitectura_de_Computador_y_Sistemas_Operativos",
+    "type": "folder",
+    "id": "1ZiBiLeIowXV1urShluayDtj5mYXv_3iY",
+    "children": [
+      {
+        "name": "SI421_Sílabo",
+        "type": "file",
+        "id": "1bW-PoFZdUXbZoHnvwdx1Pxvgm5oHbCl8",
+        "mimeType": "application/pdf",
+        "size": "398606"
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1hPtLhXWQfnqxyVcu9hMv7FNanrTHaFNc",
+        "children": [
+          {
+            "name": "Prof._Ramos",
+            "type": "folder",
+            "id": "10yLJNOHmvo_Hc5OYpASd412hVcJe-gK-",
+            "children": [
+              {
+                "name": "Simulacros_(generados_por_IA)",
+                "type": "folder",
+                "id": "1ZYmvhFld_y8e636Hwl7mn5G84Q-OVMnQ",
+                "children": [
+                  {
+                    "name": "Nota_de_simulacros",
+                    "type": "file",
+                    "id": "1gwOcqxORJbyM-VHllF1TEDhSzepg78VPAZGJnrW-IEU",
+                    "mimeType": "application/vnd.google-apps.document",
+                    "size": "1024"
+                  },
+                  {
+                    "name": "ES",
+                    "type": "folder",
+                    "id": "1shIhivct4Obu0RzVCyWZqMkfT1Zt7Zia",
+                    "children": [
+                      {
+                        "name": "SI421_ES_26-2_Solucionario.pdf",
+                        "type": "file",
+                        "id": "173gahV1Jd3Ox8ScGqNJ1wQBD2A6aqCg2",
+                        "mimeType": "application/pdf",
+                        "size": "410527"
+                      },
+                      {
+                        "name": "SI421_ES_26-2_Versión_E.pdf",
+                        "type": "file",
+                        "id": "1mN4IlJc95eTJUQlUrKPyKv7eAjZnZMFs",
+                        "mimeType": "application/pdf",
+                        "size": "97901"
+                      },
+                      {
+                        "name": "SI421_ES_26-2_Versión_D.pdf",
+                        "type": "file",
+                        "id": "1YW8UPe_7juN9aiU5zdVxcNfFtSJfI5Wj",
+                        "mimeType": "application/pdf",
+                        "size": "100529"
+                      },
+                      {
+                        "name": "SI421_ES_26-2_Versión_C.pdf",
+                        "type": "file",
+                        "id": "1x5DaL5PU96ZnaleOwOiMNsupEhNzx5XR",
+                        "mimeType": "application/pdf",
+                        "size": "98630"
+                      },
+                      {
+                        "name": "SI421_ES_26-2_Versión_B.pdf",
+                        "type": "file",
+                        "id": "17K60VXuFsGKWFNVsXPb2V048QoCJinMR",
+                        "mimeType": "application/pdf",
+                        "size": "82013"
+                      },
+                      {
+                        "name": "SI421_ES_26-2_Versión_A.pdf",
+                        "type": "file",
+                        "id": "12WaY3ajoiD5Py-q2C1eUkc4nUPMzkf8v",
+                        "mimeType": "application/pdf",
+                        "size": "99069"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "EF",
+                    "type": "folder",
+                    "id": "1vo7lbzEt0Wcj4IYIg-hggnRAfeQJ1G2f",
+                    "children": [
+                      {
+                        "name": "SI421_EF_26-2_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1kc78aENvxciAbkwrAbxhyUG4sH0SMQkK",
+                        "mimeType": "application/pdf",
+                        "size": "147954"
+                      },
+                      {
+                        "name": "SI421_EF_26-2_Versión_E.pdf",
+                        "type": "file",
+                        "id": "1NWr1EknbHnEcGu04qXQCcBtOFGBUz6Fs",
+                        "mimeType": "application/pdf",
+                        "size": "207035"
+                      },
+                      {
+                        "name": "SI421_EF_26-2_Versión_D.pdf",
+                        "type": "file",
+                        "id": "1r4jkBV-91a8ec1Lfg-nmk8DAn45xtyLC",
+                        "mimeType": "application/pdf",
+                        "size": "206464"
+                      },
+                      {
+                        "name": "SI421_EF_26-2_Versión_C.pdf",
+                        "type": "file",
+                        "id": "1TZSbp0W0lTCewm-ihCsl1oUfwa7D3LT8",
+                        "mimeType": "application/pdf",
+                        "size": "208618"
+                      },
+                      {
+                        "name": "SI421_EF_26-2_Versión_B.pdf",
+                        "type": "file",
+                        "id": "1QbNTgmuZdOwf6dWouSRdV81886hclJuY",
+                        "mimeType": "application/pdf",
+                        "size": "210492"
+                      },
+                      {
+                        "name": "SI421_EF_26-2_Versión_A.pdf",
+                        "type": "file",
+                        "id": "1xDrPItuOKDV8pdFeCUchleDRMT3EK8R9",
+                        "mimeType": "application/pdf",
+                        "size": "207969"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "PC3",
+                    "type": "folder",
+                    "id": "10JadYwLM-ANxZKhpSXsi9zruKoF1PGow",
+                    "children": [
+                      {
+                        "name": "SI421_PC3_26-2_Versión_F.pdf",
+                        "type": "file",
+                        "id": "1tiR84Xwdp-d7zdEmCwnyVMhrr2PgxjwT",
+                        "mimeType": "application/pdf",
+                        "size": "160520"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Versión_E.pdf",
+                        "type": "file",
+                        "id": "1hCCSYk2-FvclJLh3QljQZtK7TcYVNvPz",
+                        "mimeType": "application/pdf",
+                        "size": "160471"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Versión_D.pdf",
+                        "type": "file",
+                        "id": "11ul-dY_DmEve0skzRSrwxqoHQpNkY1Xk",
+                        "mimeType": "application/pdf",
+                        "size": "158250"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Versión_C.pdf",
+                        "type": "file",
+                        "id": "1F69pF3Kxya0Sx-8Wdt_1xoXLFkx2Ut3l",
+                        "mimeType": "application/pdf",
+                        "size": "163099"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Versión_B.pdf",
+                        "type": "file",
+                        "id": "1-7Bt0BEtTNPMMhR5PcxfJ48K97AMp-Qm",
+                        "mimeType": "application/pdf",
+                        "size": "159432"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Versión_A.pdf",
+                        "type": "file",
+                        "id": "10IliVeWf40Qtoi1d7Bpo-OBQFxwBdD45",
+                        "mimeType": "application/pdf",
+                        "size": "158085"
+                      },
+                      {
+                        "name": "SI421_PC3_26-2_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1cMmH7A_xd6Si8DD5WZXOteGEnspRqtvC",
+                        "mimeType": "application/pdf",
+                        "size": "347741"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "PC2",
+                    "type": "folder",
+                    "id": "1KkKhvPx0gkKF_5AVffO2Fq5x5q5W1szs",
+                    "children": [
+                      {
+                        "name": "SI421_PC2_26-2_Solucionario.pdf",
+                        "type": "file",
+                        "id": "1Rdh2tIuDvFCW03yEH9Z9Bq2oENXTLW-r",
+                        "mimeType": "application/pdf",
+                        "size": "66036"
+                      },
+                      {
+                        "name": "SI421_PC2_26-2_Versión_E.pdf",
+                        "type": "file",
+                        "id": "1FjHxCRSSIRCb2GhAHR5s90WVdnu7tRLF",
+                        "mimeType": "application/pdf",
+                        "size": "43775"
+                      },
+                      {
+                        "name": "SI421_PC2_26-2_Versión_D.pdf",
+                        "type": "file",
+                        "id": "1MH8PQCJDLdy4EapSejZxGnEoYtv09FhR",
+                        "mimeType": "application/pdf",
+                        "size": "43347"
+                      },
+                      {
+                        "name": "SI421_PC2_26-2_Versión_C.pdf",
+                        "type": "file",
+                        "id": "1Ek8m2l2iKQ41ZWsvaaoxE5MsIav1sSgh",
+                        "mimeType": "application/pdf",
+                        "size": "44723"
+                      },
+                      {
+                        "name": "SI421_PC2_26-2_Versión_B.pdf",
+                        "type": "file",
+                        "id": "1wmB8dW2ILsB9zmFiyzsY2KEtu0oeD-2E",
+                        "mimeType": "application/pdf",
+                        "size": "44637"
+                      },
+                      {
+                        "name": "SI421_PC2_26-2_Versión_A.pdf",
+                        "type": "file",
+                        "id": "14IGs15CasxXltBoTAjiruiwfBfOkSuUC",
+                        "mimeType": "application/pdf",
+                        "size": "44989"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "PC1",
+                    "type": "folder",
+                    "id": "1IL7xy_GP3dzgjoTExcSA1KJygMlcNBsE",
+                    "children": [
+                      {
+                        "name": "SI421_PC1_26-2_Banco_Preguntas_Marcar.pdf",
+                        "type": "file",
+                        "id": "1eRalL8acUYCch8N_6kjyiwmOOfaLdfO0",
+                        "mimeType": "application/pdf",
+                        "size": "176122"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Solucionario.pdf",
+                        "type": "file",
+                        "id": "18gFsO2rcZR689peZrj9Oc-y7g28zIVEK",
+                        "mimeType": "application/pdf",
+                        "size": "250805"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Versión_E.pdf",
+                        "type": "file",
+                        "id": "19vMOzzJJYQXPoJoh54qOvUpB4hYIi86U",
+                        "mimeType": "application/pdf",
+                        "size": "86258"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Versión_D.pdf",
+                        "type": "file",
+                        "id": "1gfF3451GAqqibjd-pf7DPYyFJlm5Zqxx",
+                        "mimeType": "application/pdf",
+                        "size": "86734"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Versión_C.pdf",
+                        "type": "file",
+                        "id": "1tLQvFTl2xZ5tuzVYhzkP3EjojNTrUDvv",
+                        "mimeType": "application/pdf",
+                        "size": "88824"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Versión_B.pdf",
+                        "type": "file",
+                        "id": "1qJA1v4lk_tGqL5gnBBHzXJtEPyolpRWy",
+                        "mimeType": "application/pdf",
+                        "size": "86000"
+                      },
+                      {
+                        "name": "SI421_PC1_26-2_Versión_A.pdf",
+                        "type": "file",
+                        "id": "1Ng6527-k_QbAHaquRL4qOHrFEs2M5uAo",
+                        "mimeType": "application/pdf",
+                        "size": "84860"
+                      }
+                    ],
+                    "total_files": 7
+                  }
+                ],
+                "total_files": 33
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1psr3H_thcz9UVhDemos2pCbFIG9NunkR",
+                "children": [
+                  {
+                    "name": "ES_ACSO_26-2_SOL.pdf",
+                    "type": "file",
+                    "id": "1sHeG6fYdKX34aDNj295rFsYj7YiEU5Zn",
+                    "mimeType": "application/pdf",
+                    "size": "247002"
+                  },
+                  {
+                    "name": "ES_ACSO_26-2.pdf",
+                    "type": "file",
+                    "id": "1mirtSZ2o4DiysxR_EjNkGLt-AloAvqc-",
+                    "mimeType": "application/pdf",
+                    "size": "177716"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1pE_7gQ_3jRaEWwXSBydEcwIQuaA5ZCJf",
+                "children": [
+                  {
+                    "name": "SI421_EF_26-2_Ramos_Sol.pdf",
+                    "type": "file",
+                    "id": "1K6vDZqij4dhAxFliNxmq4o8jBg3GUmdA",
+                    "mimeType": "application/pdf",
+                    "size": "246520"
+                  },
+                  {
+                    "name": "SI421_EF_26-2_Ramos.pdf",
+                    "type": "file",
+                    "id": "14elNxejBltIfcGKcFQAxOlWfWbSrFfy4",
+                    "mimeType": "application/pdf",
+                    "size": "3052589"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1Y9t_eSBA0rn8BA45j2Jq5VLAJg5rGoiz",
+                "children": [
+                  {
+                    "name": "SI421_EP_26-2_Práctica_Dirigida.pdf",
+                    "type": "file",
+                    "id": "1mHp5DfsG07ftnuGqFdA2ZB4J9v6EbqBl",
+                    "mimeType": "application/pdf",
+                    "size": "386412"
+                  },
+                  {
+                    "name": "SI421_EP_26-2_Ramos_Sol.pdf",
+                    "type": "file",
+                    "id": "1uda57S4f--nDSahSNQsjo0SHm65PuKix",
+                    "mimeType": "application/pdf",
+                    "size": "323367"
+                  },
+                  {
+                    "name": "SI421_EP_26-2_Ramos",
+                    "type": "file",
+                    "id": "16zvxy5uLD2KD97qewTJAQmRYoJJVKvkC",
+                    "mimeType": "application/pdf",
+                    "size": "1148270"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1mvD1-0RFaaf_JnuR7xekfGFOBykaa5x-",
+                "children": [
+                  {
+                    "name": "SI421_PC3_26-2_Ramos.pdf",
+                    "type": "file",
+                    "id": "1FAlb0Rlqb-UtDWbIkvfwfJmwan7a9LQ2",
+                    "mimeType": "application/pdf",
+                    "size": "8232506"
+                  },
+                  {
+                    "name": "SI421_PC3_26-2_Ramos_Sol..pdf",
+                    "type": "file",
+                    "id": "1ETebRoi3rQxprJXzp0zlbOafVEczqlo5",
+                    "mimeType": "application/pdf",
+                    "size": "133620"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "13xe2js5dFnz7umk60rgpTARaxT2DFIkg",
+                "children": [
+                  {
+                    "name": "SI421_PC2_26-2_Ramos.pdf",
+                    "type": "file",
+                    "id": "1yF8GCyYzGRWU6GZT97DvIrRcmZ7XmmNc",
+                    "mimeType": "application/pdf",
+                    "size": "2264048"
+                  },
+                  {
+                    "name": "SI421_PC2_26-2_Ramos_Sol..pdf",
+                    "type": "file",
+                    "id": "1MlBAMJEWdY7USf75LvD9FUibk-8REwOF",
+                    "mimeType": "application/pdf",
+                    "size": "242279"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1OHtOP8LDE8bHiGWYeGcqEgASwAQOaYZh",
+                "children": [
+                  {
+                    "name": "SI421_PE_26-2_Sol..pdf",
+                    "type": "file",
+                    "id": "1IQwh2yTVkNJnleWwV5xLDTqiHKQTVwqK",
+                    "mimeType": "application/pdf",
+                    "size": "33642"
+                  },
+                  {
+                    "name": "SI421_PE_26-2",
+                    "type": "file",
+                    "id": "1hOOq2re1eT8iC_3sxCZiZR-Q4BvdS6f7",
+                    "mimeType": "application/pdf",
+                    "size": "319067"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1LJ4iGW6pnPuVLXl2eznsPPp3gR-7JUlY",
+                "children": [
+                  {
+                    "name": "SI421_PC1_26-2_Ramos.pdf",
+                    "type": "file",
+                    "id": "1V0EOGYzxm7j54QhUCXKbHGJ-e6YYIFi7",
+                    "mimeType": "application/pdf",
+                    "size": "1789277"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 47
+          },
+          {
+            "name": "Prof._La_Riva",
+            "type": "folder",
+            "id": "1RrL-PKUHq1jiQ-IhjzxjzrqVlca7RPcT",
+            "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1BC_yLTJAVHjCH2ZHQXyECzHHiQAXVIa7",
+                "children": [
+                  {
+                    "name": "SI421_EF_26-2_La_Riva_Sol.pdf",
+                    "type": "file",
+                    "id": "16Z8xpf6fAm71HldCPxob7v0Q5_kcYdMz",
+                    "mimeType": "application/pdf",
+                    "size": "108020"
+                  },
+                  {
+                    "name": "SI421_EF_26-2_La_Riva.pdf",
+                    "type": "file",
+                    "id": "1aYWvORdTe6szvAnYlFRvTEU136nPiUAv",
+                    "mimeType": "application/pdf",
+                    "size": "348977"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1dui9jKle7t6LUNOuGv8sRRiRmsG65zyD",
+                "children": [
+                  {
+                    "name": "SI421_EF_26-2_La_Riva.pdf",
+                    "type": "file",
+                    "id": "1NC-rrLPvGL4x1F2u-qa_HHceL2uwBqc3",
+                    "mimeType": "application/pdf",
+                    "size": "115254"
+                  },
+                  {
+                    "name": "SI421_EF_26-2_La_Riva_Sol.pdf",
+                    "type": "file",
+                    "id": "14Mm0_Tn5cL8D0MZ4Sd5IBiGSAX-Veii8",
+                    "mimeType": "application/pdf",
+                    "size": "111176"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1vNDR7GiuygxuI7O5mMW_ksPm6OUyAt_E",
+                "children": [
+                  {
+                    "name": "SI421_EP_26-2_La_Riva_Sol..pdf",
+                    "type": "file",
+                    "id": "1PFVDFjk6-jKlHZtpqMJ0dKSACCeu66ly",
+                    "mimeType": "application/pdf",
+                    "size": "591837"
+                  },
+                  {
+                    "name": "SI421_EP_26-2_La_Riva.pdf",
+                    "type": "file",
+                    "id": "1DWZBUqA9URuZnO24Cqd5iomgjjCIBAtv",
+                    "mimeType": "application/pdf",
+                    "size": "2029104"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 53
+      },
+      {
+        "name": "Teoría",
+        "type": "folder",
+        "id": "1izrBIssTM3wqRMbgfAxn0tvkq3mkvPRP",
+        "children": [
+          {
+            "name": "Prof._Ramos",
+            "type": "folder",
+            "id": "1z7IURGI_20Zd2l3vUxavtenURmRWm8b3",
+            "children": [
+              {
+                "name": "9.1_Gestión_de_E/S_y_Estructuras_de_Almacenamiento_Masivo.pdf",
+                "type": "file",
+                "id": "1IADlyI2vEHkrugSEFSBfrxVT_UrXZnEt",
+                "mimeType": "application/pdf",
+                "size": "2506922"
+              },
+              {
+                "name": "8.1_Gestión_de_Memoria_y_Memoria_Virtual.pdf",
+                "type": "file",
+                "id": "1nacmSB_eod6Blru7BuoRzOWCvp4xYYBu",
+                "mimeType": "application/pdf",
+                "size": "699827"
+              },
+              {
+                "name": "7.1_Planificación_de_Procesos.pdf",
+                "type": "file",
+                "id": "1fj-nTTaKAbpRy0QX7JhzGzI9ENIb6-nA",
+                "mimeType": "application/pdf",
+                "size": "1351782"
+              },
+              {
+                "name": "6.2_Gestión_de_Procesos.pdf",
+                "type": "file",
+                "id": "1kTE4B2gpPfhjJU4RiqE3-w8kHkML0ULw",
+                "mimeType": "application/pdf",
+                "size": "1842779"
+              },
+              {
+                "name": "6.1_Apuntes_Gestión_de_Procesos.pdf",
+                "type": "file",
+                "id": "1MEptgfmgvpTuFuaZsiwx-L8_YJcBQNXS",
+                "mimeType": "application/pdf",
+                "size": "476724"
+              },
+              {
+                "name": "5.1_Rendimiento_y_paralelismo_en_el_procesador.pdf",
+                "type": "file",
+                "id": "1IJ2uYVyKlTU08M67-FzWtjhlwZT3diUV",
+                "mimeType": "application/pdf",
+                "size": "523935"
+              },
+              {
+                "name": "5.2_Apuntes_Rendimiento_del_CPU.pdf",
+                "type": "file",
+                "id": "1-7UTCLv0yVMVZcBtqX6jhwKQAiT6u9Se",
+                "mimeType": "application/pdf",
+                "size": "585812"
+              },
+              {
+                "name": "4.2_Ejercicios_de_Lenguaje_Ensamblador.pdf",
+                "type": "file",
+                "id": "1bs7ujua_NEur-dD34YCxLNaNOWnO6PUk",
+                "mimeType": "application/pdf",
+                "size": "386412"
+              },
+              {
+                "name": "4.1_Lenguaje_Máquina_Ensamblador",
+                "type": "file",
+                "id": "1BmXUPNMy86SLPGSdvQWJ2VEFkUzuVyZG",
+                "mimeType": "application/pdf",
+                "size": "687577"
+              },
+              {
+                "name": "3.1_Organización_del_procesador_y_ciclo_de_instrucción.pdf",
+                "type": "file",
+                "id": "1P7ij3qv-cPy6akKkpMeO0PFfWB8IsD6O",
+                "mimeType": "application/pdf",
+                "size": "807050"
+              },
+              {
+                "name": "2.2._Representación_de_datos_en_el_ordenador.pdf",
+                "type": "file",
+                "id": "10jxehDqtwh1ZG_Wf4smZfAzp0pPcaDdi",
+                "mimeType": "application/pdf",
+                "size": "151548"
+              },
+              {
+                "name": "2.1_Representación_de_datos_en_computadores.pdf",
+                "type": "file",
+                "id": "1lSxlLQWXsJ6NLt5PxvJAC35RIM2j-KTh",
+                "mimeType": "application/pdf",
+                "size": "854573"
+              },
+              {
+                "name": "1.4_Identificación_e_inspección_del_hardware_en_Linux.pdf",
+                "type": "file",
+                "id": "1h85Q7SRSlYvr9vMP5ZtBlx0olzNTkS9U",
+                "mimeType": "application/pdf",
+                "size": "153735"
+              },
+              {
+                "name": "1.3_Evolución_del_procesamiento_de_datos.pdf",
+                "type": "file",
+                "id": "1jYwSB494IsMqxUyVxJZ1j9W1wjBMrJOj",
+                "mimeType": "application/pdf",
+                "size": "813252"
+              },
+              {
+                "name": "1.2_Evolucion_Historica.pdf",
+                "type": "file",
+                "id": "1eLM9WtkSbM3iFBB9cpgW84nG8QVMTtGD",
+                "mimeType": "application/pdf",
+                "size": "2381962"
+              },
+              {
+                "name": "1.1_Cómo_el_hardware_se_convierte_en_una_plataforma_útil.pdf",
+                "type": "file",
+                "id": "17_Ak9TwWEBdfbN03mYof7WfiSGC_yTzQ",
+                "mimeType": "application/pdf",
+                "size": "7049260"
+              }
+            ],
+            "total_files": 16
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1tjJsqF0HxaT-ilnuNiyge9742xgcjIqz",
+            "children": [
+              {
+                "name": "Arquitectura_de_Computadoras_con_RISC_V_(Jaramillo)",
+                "type": "file",
+                "id": "1O79GKgNbWmUIMt26gTAYdWm_46ZWbl-p",
+                "mimeType": "application/pdf",
+                "size": "25333203"
+              },
+              {
+                "name": "Arquitectura_de_Computadoras_(Quiroga)",
+                "type": "file",
+                "id": "11mcUjyprSy7ihyStrhjgKHwxEpFrBDCj",
+                "mimeType": "application/pdf",
+                "size": "10016360"
+              },
+              {
+                "name": "Arquitectura_de_Computadoras_I_(Vasquez)",
+                "type": "file",
+                "id": "1AGF_SifwpJaC2mjhcM3-WIDDuNBR0fM6",
+                "mimeType": "application/pdf",
+                "size": "1444037"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 19
+      }
+    ],
+    "total_files": 73
+  }
+}

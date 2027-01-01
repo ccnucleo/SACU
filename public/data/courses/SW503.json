@@ -1,0 +1,52 @@
+{
+  "course_id": "SW503",
+  "course_name": "Analisis_y_Modelamiento_del_Comportamiento",
+  "id": "1xT6uy6d-D8treirfv5K0yoaKR45ZKLqE",
+  "scanned_at": "2027-01-01T03:48:44.366333+00:00",
+  "tree": {
+    "name": "Analisis_y_Modelamiento_del_Comportamiento",
+    "type": "folder",
+    "id": "1xT6uy6d-D8treirfv5K0yoaKR45ZKLqE",
+    "children": [
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1zBGyCtjEXXTkPbxIqxmZlIXvuYuFikTV",
+        "children": [
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "1Vo-BG5Xd6KUoD-fHJOEUQkvW8k9gC9i9",
+            "children": [
+              {
+                "name": "SW503_2026-1_Examen_Final_(Solucion).docx",
+                "type": "file",
+                "id": "15OsbpWZjf_G82fAez3QuIUR5jCCFkaPN",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "203267"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1pg1_LJKnm2X-mHxQct9-j5n1KY1kBm9Z",
+            "children": [
+              {
+                "name": "SW503_2026-1_Ex._Parcial_(Solucion).docx",
+                "type": "file",
+                "id": "1yCFx3Mr0ntjlKTHq7_XYXCCwdI6EK0dM",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1602876"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

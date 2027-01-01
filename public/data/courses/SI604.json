@@ -1,13 +1,153 @@
 {
   "course_id": "SI604",
-  "course_name": "Análisis_de_Diseño_de_Sistemas",
+  "course_name": "Análisis_y_Diseño_de_Sistemas",
   "id": "1g2fL3uDdB8hoKjKqdrZiYaEjGi0ovgBj",
-  "scanned_at": "2026-08-22T08:44:11.295302+00:00",
+  "scanned_at": "2027-01-01T03:49:54.005985+00:00",
   "tree": {
-    "name": "Análisis_de_Diseño_de_Sistemas",
+    "name": "Análisis_y_Diseño_de_Sistemas",
     "type": "folder",
     "id": "1g2fL3uDdB8hoKjKqdrZiYaEjGi0ovgBj",
     "children": [
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1VZ1-aEDmL_czXOxb-JLxwJVUZjEa_eg2",
+        "children": [
+          {
+            "name": "Prof._Navarro",
+            "type": "folder",
+            "id": "15LMJjUpra4ur2GEQjH4JMk_phoSxpmpw",
+            "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1zD_tXn2FlDj82iE__aQLFSShapFDkaEe",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1j_mDAvaZHue6pTveMrsCDiG5dbytDkoO",
+                "children": [
+                  {
+                    "name": "SI604_EF_22-2_Navarro",
+                    "type": "file",
+                    "id": "1kl8z7rZLp8IT6zWaYKTpXbI3-7h9lZRD",
+                    "mimeType": "application/pdf",
+                    "size": "137119"
+                  },
+                  {
+                    "name": "SI604_EF_25-2_Navarro_Sol.",
+                    "type": "file",
+                    "id": "17S2yBo0S8hMBHHOwiUqOzdCQmW7MQvOd",
+                    "mimeType": "application/pdf",
+                    "size": "348836"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "17SZhSY0kDG00u7xqHxAO0MVLtBLA-FB4",
+                "children": [
+                  {
+                    "name": "SI604_PC2_25-2_Navarro.jpg",
+                    "type": "file",
+                    "id": "1gPwUQyERQekNHGRZ-JwBmftDYbiGAh8w",
+                    "mimeType": "image/jpeg",
+                    "size": "138807"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "168B1Wg4i5O5KMvUTmlUq1a_1UawhQYV3",
+                "children": [
+                  {
+                    "name": "SI604_EP_22-1_Navarro.jpg",
+                    "type": "file",
+                    "id": "1Vn0vkDGk9WzGsUbYM9WfZE-xhskaQV-2",
+                    "mimeType": "image/jpeg",
+                    "size": "232049"
+                  },
+                  {
+                    "name": "SI604_EP_25-2_Navarro_Sol.",
+                    "type": "file",
+                    "id": "1Tc3FdEBw5buVx1kqtKGC419z3itKtsET",
+                    "mimeType": "application/pdf",
+                    "size": "246611"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1ZWUB3PyCQL7mqieyo8eNX3uQ64xOSjfa",
+                "children": [
+                  {
+                    "name": "SI604_PC4_24-2_Navarro.jpg",
+                    "type": "file",
+                    "id": "1g6-KjrbS_h8RTz7PXSOT1amBOChHIXZA",
+                    "mimeType": "image/jpeg",
+                    "size": "175486"
+                  },
+                  {
+                    "name": "SI604_PC4_25-2_Navarro.jpg",
+                    "type": "file",
+                    "id": "1YAAqtw4WOphcXoTpD7JMsu4ZqSL1puCs",
+                    "mimeType": "image/jpeg",
+                    "size": "113112"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1-GJL5oKmlrr2_A0vJ6tMqwJmq6mVQKep",
+                "children": [
+                  {
+                    "name": "SI604_PC3_25-1_Navarro.png",
+                    "type": "file",
+                    "id": "1zuUCavark7JdxlvR0ukkovoUZpUwevDs",
+                    "mimeType": "image/png",
+                    "size": "422507"
+                  },
+                  {
+                    "name": "SI604_PC3_25-2_Navarro",
+                    "type": "file",
+                    "id": "1ZbsYc7zkkajFP0gc2yGQVrkE-OXhTrWE",
+                    "mimeType": "application/pdf",
+                    "size": "268021"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1JRrY-WjEdz5IFGKP_JqQCweepoXxMuzb",
+                "children": [],
+                "total_files": 0
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "Prof._Antaurco",
+            "type": "folder",
+            "id": "1gBZvIR7hmFmnTwfTf7V8_ZJcmFiPMnsG",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 9
+      },
       {
         "name": "Libros",
         "type": "folder",
@@ -24,6 +164,6 @@
         "total_files": 1
       }
     ],
-    "total_files": 1
+    "total_files": 10
   }
 }

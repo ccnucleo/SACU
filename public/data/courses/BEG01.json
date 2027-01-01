@@ -2,390 +2,90 @@
   "course_id": "BEG01",
   "course_name": "Economía_general",
   "id": "1ChbvBElvSEyuYtmbVixwgpageShY8pID",
-  "scanned_at": "2026-08-22T08:55:08.551466+00:00",
+  "scanned_at": "2027-01-01T03:49:26.895527+00:00",
   "tree": {
     "name": "Economía_general",
     "type": "folder",
     "id": "1ChbvBElvSEyuYtmbVixwgpageShY8pID",
     "children": [
       {
-        "name": "TEORÍA",
+        "name": "BEG01_Sílabo_26-1.pdf",
+        "type": "file",
+        "id": "12ZppqRrMMrtPAhDPAQEP_Pt4cDDsQ2KZ",
+        "mimeType": "application/pdf",
+        "size": "545185"
+      },
+      {
+        "name": "Teoría",
         "type": "folder",
         "id": "1_z9908f_Yp9G2ZA0IQcQNIpBS-LvdNBR",
         "children": [
           {
-            "name": "PALACIOS",
+            "name": "Prof._Miranda",
             "type": "folder",
-            "id": "1IzmxMjUIVp9uq3vmbplpRIi5S0i0LABF",
+            "id": "1YhNuYZ5vzmugQJzfMbToHwwjNas61gMX",
             "children": [
               {
-                "name": "SEMANA_16",
-                "type": "folder",
-                "id": "1ZPxw-tx-msdN76gaxcMvazTL8OBGy6oR",
-                "children": [],
-                "total_files": 0
+                "name": "8._Política_Fiscal.pdf",
+                "type": "file",
+                "id": "1c4y7FvIv6SZOcdF0yY201qjM-EN7JLbd",
+                "mimeType": "application/pdf",
+                "size": "969894"
               },
               {
-                "name": "SEMANA_15",
-                "type": "folder",
-                "id": "1srGKfQD1wjGPkKVjyrSzDQiybcGT_ilz",
-                "children": [
-                  {
-                    "name": "PD_5_y_solucionario_Balanza_de_Pagos_2002-2013_2da_parte_.pdf",
-                    "type": "file",
-                    "id": "1YJAgUvnTHNVsxwbBIi5NUSc5Rx1TNDnX",
-                    "mimeType": "application/pdf",
-                    "size": "71620"
-                  },
-                  {
-                    "name": "Práctica_Dir_Balanza_de_pagos_1a_parte_.pdf",
-                    "type": "file",
-                    "id": "1ugsDbpmFcEyhoPDQ7FgeIW0Zxkl15fYE",
-                    "mimeType": "application/pdf",
-                    "size": "318858"
-                  },
-                  {
-                    "name": "7._Arancel_2025_2_.pdf",
-                    "type": "file",
-                    "id": "1aWfn1uDX2RXysBVdpvLruPJd1v5k7DjE",
-                    "mimeType": "application/pdf",
-                    "size": "1140955"
-                  },
-                  {
-                    "name": "7._Arancel_contexto_internacional_2025_2.pdf",
-                    "type": "file",
-                    "id": "1IvGXQkCaT95uEOycJiCEXvrHf1DR9W91",
-                    "mimeType": "application/pdf",
-                    "size": "202548"
-                  },
-                  {
-                    "name": "Pract_Dirig_EG_11_Aranceles_con_solucionario.pdf",
-                    "type": "file",
-                    "id": "1QWlWfzh34BhtIF0S7HojG6NL8UDbj5VD",
-                    "mimeType": "application/pdf",
-                    "size": "324872"
-                  }
-                ],
-                "total_files": 5
+                "name": "7._Crecimiento_Económico.pdf",
+                "type": "file",
+                "id": "1sX2cSp4NeztkuzzCU6q8_clm02taRuCj",
+                "mimeType": "application/pdf",
+                "size": "1110661"
               },
               {
-                "name": "SEMANA_14",
-                "type": "folder",
-                "id": "13mMrjq2G27r4p9oRulzbTDgoVlumLCOW",
-                "children": [],
-                "total_files": 0
+                "name": "6._Seguimiento_del_Nivel_de_Empleo_e_Inflación.pdf",
+                "type": "file",
+                "id": "1GUaofSfREHSt4FmKkd2ll-NPPxIVuiIC",
+                "mimeType": "application/pdf",
+                "size": "797312"
               },
               {
-                "name": "SEMANA_13",
-                "type": "folder",
-                "id": "19gKZgd1MCysTnqJnm1rPhoMY5-BymPvy",
-                "children": [
-                  {
-                    "name": "Práctica_Dirigida_Crec_a_lgo_pzo_con_solucionario_2025_2.pdf",
-                    "type": "file",
-                    "id": "1CvfSY5gRvon-hqA9ymYQ-GpZbapASK5b",
-                    "mimeType": "application/pdf",
-                    "size": "411117"
-                  }
-                ],
-                "total_files": 1
+                "name": "5._Medición_del_PIB_y_Crecimiento_Económico.pdf",
+                "type": "file",
+                "id": "16QEWuRyMaUNyZThdGmvfqyx8shDWrczO",
+                "mimeType": "application/pdf",
+                "size": "1085647"
               },
               {
-                "name": "SEMANA_12",
-                "type": "folder",
-                "id": "14_LBNaNo6HJCqjd75ixyFTWPiuJ6qbNV",
-                "children": [
-                  {
-                    "name": "Balanza_de_Pagos_2025_2.pdf",
-                    "type": "file",
-                    "id": "1WaQlYZ72huK_iuftfh69KiHpgIZ8_Q-g",
-                    "mimeType": "application/pdf",
-                    "size": "829793"
-                  }
-                ],
-                "total_files": 1
+                "name": "4._Elasticidad.pdf",
+                "type": "file",
+                "id": "1kgpcEHiek5DcP8ZQxmbi9sGdyx2wOTlx",
+                "mimeType": "application/pdf",
+                "size": "961986"
               },
               {
-                "name": "SEMANA_11",
-                "type": "folder",
-                "id": "1Vrm4d0YxFmJ07507y1l_ejIX2cYerfcH",
-                "children": [
-                  {
-                    "name": "Práctica_Dirigida_7_y_solucionario_monopolio_2025_2.pdf",
-                    "type": "file",
-                    "id": "1txI5ekLFamgZvr_r39zk8RIupcT4PUOG",
-                    "mimeType": "application/pdf",
-                    "size": "445805"
-                  },
-                  {
-                    "name": "Diap_crec_y_prog_tecn_2025_2.pptx",
-                    "type": "file",
-                    "id": "12uNMOdJr7fkTvJM8qdCsueHsci6j8hH6",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "3188497"
-                  }
-                ],
-                "total_files": 2
+                "name": "3._Oferta_y_Demanda,_Equilibrio_del_Mercado.pdf",
+                "type": "file",
+                "id": "1n_3cQrQs38ueZ61OBGL1pAgXRnH67kBM",
+                "mimeType": "application/pdf",
+                "size": "1049446"
               },
               {
-                "name": "SEMANA_10",
-                "type": "folder",
-                "id": "110DphQ0h-HxI2tGu2SOZAjNd9-wVLzFX",
-                "children": [
-                  {
-                    "name": "PRÁCTICA_DIRIGIDA_PBI_2025_2_.pdf",
-                    "type": "file",
-                    "id": "1zC8W5akB3Ya_QaOiyZp6mRbReDMIK6Sy",
-                    "mimeType": "application/pdf",
-                    "size": "227750"
-                  },
-                  {
-                    "name": "8.2_PBI,_Tabla_de_IP_2025_2.pptx",
-                    "type": "file",
-                    "id": "1gZ9QLEdF4-LZPjdzaipO6fl-BRyPoAW2",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "2357272"
-                  }
-                ],
-                "total_files": 2
+                "name": "2._Problema_Económico,_Posibilidad_de_Producción_y_Costo_de_Oportunidad,_Uso_Eficiente_de_los_Recursos.pdf",
+                "type": "file",
+                "id": "1w48mtAuBpDngoTPIHPFEmJuZwkJcJ_b5",
+                "mimeType": "application/pdf",
+                "size": "1077367"
               },
               {
-                "name": "SEMANA_9",
-                "type": "folder",
-                "id": "14ng7d5hzaCiAPqIEZiTq4Jpb11fxDOK6",
-                "children": [
-                  {
-                    "name": "6.2_monopolio_2025_2.pdf",
-                    "type": "file",
-                    "id": "1fKIh6-Xs9kAZBNOwJ3SuH1lVRgc7VJlU",
-                    "mimeType": "application/pdf",
-                    "size": "1590798"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "SEMANA_7",
-                "type": "folder",
-                "id": "1ASu-E8TBpgM5i5UuQ0fqnfZFiyZaHb5j",
-                "children": [
-                  {
-                    "name": "Práctica_Dirigida_y_solucionario_Competencia_perfecta_2025_2.pdf",
-                    "type": "file",
-                    "id": "1IW8k41wn4pCsucfrjbnhpfqngcAPgzjU",
-                    "mimeType": "application/pdf",
-                    "size": "268673"
-                  },
-                  {
-                    "name": "6.1_competencia_perfecta.pptx",
-                    "type": "file",
-                    "id": "1xhK8EgpC65grXdYqe_ijuOGPN3c9kAfN",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "1095577"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SEMANA_6",
-                "type": "folder",
-                "id": "1BbxAqGhngd7mc0_NV5mqcHDywToCVW-j",
-                "children": [
-                  {
-                    "name": "PD_y_solucionario_exc_del_prod_y_consum_2025_2.pdf",
-                    "type": "file",
-                    "id": "1N9EVw4CGIA22CiNzEgjtwLb9gY-0A8z_",
-                    "mimeType": "application/pdf",
-                    "size": "272763"
-                  },
-                  {
-                    "name": "3_Excedente_consumidor_productor_2025_2.pptx",
-                    "type": "file",
-                    "id": "1tDUhyuOKONsxFBvgd3GgYgIjZ3Wlx-jp",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "601606"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SEMANA_5",
-                "type": "folder",
-                "id": "1-YeYIxxH246pSI1HmM30rs30UEfQj0Ik",
-                "children": [
-                  {
-                    "name": "Práctica_dirigida_3_y_solucionario_Elasticidad_2025_1.pdf",
-                    "type": "file",
-                    "id": "1hKd_kkp07IkJcgmqr5ZXN1M2u107chAw",
-                    "mimeType": "application/pdf",
-                    "size": "430131"
-                  },
-                  {
-                    "name": "Práctica_dirigida_3_Elasticidad_2025_2.pdf",
-                    "type": "file",
-                    "id": "1MMsyxJoEz0wMloPEz2PuAl1kQHPPFK_S",
-                    "mimeType": "application/pdf",
-                    "size": "147795"
-                  },
-                  {
-                    "name": "4_ELASTICIDAD_2025_2.pdf",
-                    "type": "file",
-                    "id": "1a3UNQBqUhVVZ5L8u31XmgvMvUfYauWNf",
-                    "mimeType": "application/pdf",
-                    "size": "737366"
-                  }
-                ],
-                "total_files": 3
-              },
-              {
-                "name": "SEMANA_4",
-                "type": "folder",
-                "id": "1aMLxpcENOrtXj2R2LGwPxS_fwnLeHy-E",
-                "children": [
-                  {
-                    "name": "Práctica_dirigida_2_of_y_dem_con_solucionario.pdf",
-                    "type": "file",
-                    "id": "1jxtSzlpOdsBeXqtk35JpcprMGoFUbojg",
-                    "mimeType": "application/pdf",
-                    "size": "618883"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "SEMANA_3",
-                "type": "folder",
-                "id": "1cFQCnGLGe2hW3cC62vjveF0aEB73uvOq",
-                "children": [
-                  {
-                    "name": "PRÁCTICA_DIRIGIDA_1_ECONOMÍA_GENERAL_FIIS_ok.pdf",
-                    "type": "file",
-                    "id": "1iHK0mivxzyoaCc69w1D9Kat3DCBxE3xK",
-                    "mimeType": "application/pdf",
-                    "size": "256216"
-                  },
-                  {
-                    "name": "Diap_of_y_dem_2025_2_.pdf",
-                    "type": "file",
-                    "id": "1vL01ooITB_j0fWKSbYjz7XxziGLWtgZP",
-                    "mimeType": "application/pdf",
-                    "size": "1111992"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SEMANA_2",
-                "type": "folder",
-                "id": "1DriQ_icX0aLoFZ6F6D0_e3ILtl4Tx_ey",
-                "children": [
-                  {
-                    "name": "Problemas_BEG01_FPP_2025_2.pdf",
-                    "type": "file",
-                    "id": "1j1_Aq3klH0mCGUJsinEPVEonDWBTiyGB",
-                    "mimeType": "application/pdf",
-                    "size": "473049"
-                  },
-                  {
-                    "name": "2_modelos_económicos._Frontera_dd_PP_y_VC_okok.pdf",
-                    "type": "file",
-                    "id": "1O8xb9Z7Y-Yj6vdPE6-lg9NpjHQ7Pp25y",
-                    "mimeType": "application/pdf",
-                    "size": "555807"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SEMANA_1",
-                "type": "folder",
-                "id": "1sR3ynrB7ircs1_Ff-wTNE8FFBEcWqP6L",
-                "children": [
-                  {
-                    "name": "7._Crisis_(ilustraciones).pdf",
-                    "type": "file",
-                    "id": "1jAiUDYnonsbKX5bqCnJ8z9SOp8WVKrL0",
-                    "mimeType": "application/pdf",
-                    "size": "468452"
-                  },
-                  {
-                    "name": "6._Inflación_(ilustraciones_y_actualización).pdf",
-                    "type": "file",
-                    "id": "1-HGw_S03JCEMDUTzsCY5pGxan81LG7cA",
-                    "mimeType": "application/pdf",
-                    "size": "164121"
-                  },
-                  {
-                    "name": "5._Aranceles_(ilustraciones_y_actualización).pdf",
-                    "type": "file",
-                    "id": "15Tt-c_-FBq-RfTWzV9kvcGtMR3vr7_GQ",
-                    "mimeType": "application/pdf",
-                    "size": "542588"
-                  },
-                  {
-                    "name": "4._Notas_sobre_el_capital_monopolista._Quinto.pdf",
-                    "type": "file",
-                    "id": "18W3bzNtNBtAtzdDFcTakCLRLrZS4r0qB",
-                    "mimeType": "application/pdf",
-                    "size": "1062386"
-                  },
-                  {
-                    "name": "3._Competencia_perfecta_(ilustraciones,_actualización)_pp_5-9.pdf",
-                    "type": "file",
-                    "id": "1v5wx2QHZRrynP_L7FZhT_iikGq9RYL9y",
-                    "mimeType": "application/pdf",
-                    "size": "3927276"
-                  },
-                  {
-                    "name": "2._Lecturas_hasta_elasticidad_pp_13-24idad.pdf",
-                    "type": "file",
-                    "id": "1Qm0J7H74_8qN4SZqZnLqm7fQj3ZKkIaa",
-                    "mimeType": "application/pdf",
-                    "size": "6446791"
-                  },
-                  {
-                    "name": "1._Mercancía_El_Capital._Marx_hasta_la_página_76.pdf",
-                    "type": "file",
-                    "id": "1viq5Op-DOjXi1fijZO90mg5fLKxvGk3T",
-                    "mimeType": "application/pdf",
-                    "size": "568038"
-                  },
-                  {
-                    "name": "1_b_Economía-concepto.pdf",
-                    "type": "file",
-                    "id": "1YhrqnkNjXvr0bOl9jygvY75JcUghU7OS",
-                    "mimeType": "application/pdf",
-                    "size": "156125"
-                  },
-                  {
-                    "name": "2_a_Inicio._Bien_o_mercancía_Expos.pdf",
-                    "type": "file",
-                    "id": "1fy7hq0D3g_oM_kijwsykI2o1fYk4PCsw",
-                    "mimeType": "application/pdf",
-                    "size": "127005"
-                  },
-                  {
-                    "name": "2_b_Marx._La_mercancía.pdf",
-                    "type": "file",
-                    "id": "1UMWPSPk2efmNeCL3ViCGvqu4Lxbay2qY",
-                    "mimeType": "application/pdf",
-                    "size": "85934"
-                  },
-                  {
-                    "name": "1_a_Ambito_científico.pdf",
-                    "type": "file",
-                    "id": "1bwlndkSm_vgkDhSnZkn7zHOZ3wT1TPwZ",
-                    "mimeType": "application/pdf",
-                    "size": "170477"
-                  }
-                ],
-                "total_files": 11
+                "name": "1._Economía,_Pensamiento_Económico.pdf",
+                "type": "file",
+                "id": "1g9TH1wcqyCLzxHFlPvXu7wFST0zgoDNa",
+                "mimeType": "application/pdf",
+                "size": "449287"
               }
             ],
-            "total_files": 35
+            "total_files": 8
           },
           {
-            "name": "SEMANA_1",
+            "name": "Lecturas_Adicionales",
             "type": "folder",
             "id": "1vV19CDFyOGoHSF-0fVPYKN5qVOPUp_uZ",
             "children": [
@@ -566,31 +266,958 @@
               }
             ],
             "total_files": 25
+          },
+          {
+            "name": "Prof._Quinteros",
+            "type": "folder",
+            "id": "1Gmgw686HbjWKULTeIpxqWYmj_0y17Zee",
+            "children": [
+              {
+                "name": "14._Demanda_Agregada,_Curva_de_Bienes_(LM)_y_Curva_Ahorro-Inversión_(IS).pdf",
+                "type": "file",
+                "id": "1k2UWiVEj6PzT2buyY6VDMIMSdNjmPHab",
+                "mimeType": "application/pdf",
+                "size": "776627"
+              },
+              {
+                "name": "13._El_Paro.pdf",
+                "type": "file",
+                "id": "1H6hK6Ged9piyqPVOmV2R5VnvOFz-vjLb",
+                "mimeType": "application/pdf",
+                "size": "700792"
+              },
+              {
+                "name": "12._Introducción_a_las_Fluctuaciones_Económicas.pdf",
+                "type": "file",
+                "id": "1ODvUgFgAgixzAB-83zfE3OEaFUe4zMR1",
+                "mimeType": "application/pdf",
+                "size": "409931"
+              },
+              {
+                "name": "11._El_Sistema_Monetario_y_la_Inflación,_Economía_Abierta.pdf",
+                "type": "file",
+                "id": "137r4utCyG0w8jX6vMCjVmac8td1xxJPp",
+                "mimeType": "application/pdf",
+                "size": "673102"
+              },
+              {
+                "name": "10._La_Ciencia_y_los_Datos_Macroeconómicos.pdf",
+                "type": "file",
+                "id": "1TgZ9v4aVWlFcE_UZ-HIc3hg4YIkO58sV",
+                "mimeType": "application/pdf",
+                "size": "849755"
+              },
+              {
+                "name": "9._Los_Mercados_Globales_en_Acción.pdf",
+                "type": "file",
+                "id": "1wZLa6hQ3I_v0r9Sh9V01UtI3FP-67X97",
+                "mimeType": "application/pdf",
+                "size": "831426"
+              },
+              {
+                "name": "7._y_8._Eficiencia_y_Equidad,_Acciones_Gubernamentales_en_los_Mercados.pdf",
+                "type": "file",
+                "id": "19SP4cI_VwsXdlAPRgm4N6aCYzrVIB2G0",
+                "mimeType": "application/pdf",
+                "size": "1140885"
+              },
+              {
+                "name": "6._Elasticidad.pdf",
+                "type": "file",
+                "id": "1KS2adKNOVz_dD9IOlTNUOYSeV8uzD0s4",
+                "mimeType": "application/pdf",
+                "size": "702240"
+              },
+              {
+                "name": "4._y_5._Oferta_y_Demanda.pdf",
+                "type": "file",
+                "id": "1diAfi4Jni3xb7oGFcUn30IyKKk_ALjqB",
+                "mimeType": "application/pdf",
+                "size": "726429"
+              },
+              {
+                "name": "3._Crecimiento_Económico,_Ventajas_Comparativas_y_Coordinación_Económica.pdf",
+                "type": "file",
+                "id": "1llGXIlpRPOOmEiA3jgcTCMzTg_WnC2s3",
+                "mimeType": "application/pdf",
+                "size": "280435"
+              },
+              {
+                "name": "2._El_Problema_Económico.pdf",
+                "type": "file",
+                "id": "1FztFGDBxiMyBDtylB4tubKOMBF12IFZT",
+                "mimeType": "application/pdf",
+                "size": "475209"
+              },
+              {
+                "name": "1.2_Pensamiento_Económico.pdf",
+                "type": "file",
+                "id": "1sJmcFsul_LzHObomiskBtL_b8f3QgOli",
+                "mimeType": "application/pdf",
+                "size": "503225"
+              },
+              {
+                "name": "1.1_Introducción_a_la_Economía_General.pdf",
+                "type": "file",
+                "id": "19rfsDysZ4kgHyVzn7qhddw8xNQpZCQMH",
+                "mimeType": "application/pdf",
+                "size": "201278"
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Prof._Mondragón",
+            "type": "folder",
+            "id": "1L3QAxVS2QcCp7lvFrXIVKGIEtuhPaesp",
+            "children": [
+              {
+                "name": "13.2_Ciclos_Económicos,_Demanda_y_Oferta_Agregadas.pdf",
+                "type": "file",
+                "id": "1G0qWgCzz00jzrADw-s9pA-zspO2Vw996",
+                "mimeType": "application/pdf",
+                "size": "1475390"
+              },
+              {
+                "name": "14.1_Modelo_IS-LM.pdf",
+                "type": "file",
+                "id": "1AshilHZN74yOIKBtHGvrj88feVyn7U03",
+                "mimeType": "application/pdf",
+                "size": "966352"
+              },
+              {
+                "name": "13.1_Salario,_Mercado_de_Trabajo.pdf",
+                "type": "file",
+                "id": "1mKrqy8XyxvgAef5P6PSCqf7nazyUXHpu",
+                "mimeType": "application/pdf",
+                "size": "497212"
+              },
+              {
+                "name": "12.2_Paro,_Tasa_de_Paro.pdf",
+                "type": "file",
+                "id": "1w237eHdp2jrL6IPgpYh_R2FXT2BKVePa",
+                "mimeType": "application/pdf",
+                "size": "290857"
+              },
+              {
+                "name": "12.1_Economía_Abierta.pdf",
+                "type": "file",
+                "id": "1W7JtoKf70aY8RAQFSlOKlXRjSg96Zen9",
+                "mimeType": "application/pdf",
+                "size": "472091"
+              },
+              {
+                "name": "11.1_Teoría_Cuantitativa_del_Dinero,_Desempleo,_Inflación.pdf",
+                "type": "file",
+                "id": "1jnG6aJqvHCT-6W9_0VI472HTgU32mWwa",
+                "mimeType": "application/pdf",
+                "size": "1268736"
+              },
+              {
+                "name": "10.1_Mercado_de_Factores_de_Producción,_Teoría_del_Consumidor.pdf",
+                "type": "file",
+                "id": "1FUMqaiqPQcehrTq7IhDS42a0QLH-l-J-",
+                "mimeType": "application/pdf",
+                "size": "2387271"
+              },
+              {
+                "name": "9.1_Macroeconomía.pdf",
+                "type": "file",
+                "id": "1KXrB06lZ_n-tVmpH2GlunzcleJUQ1sZm",
+                "mimeType": "application/pdf",
+                "size": "1760942"
+              },
+              {
+                "name": "7.1_Mercados_Globales_y_Aranceles",
+                "type": "file",
+                "id": "13YKUHxlIXXTvLJMtml8C0YNR882G5aVv",
+                "mimeType": "application/pdf",
+                "size": "837124"
+              },
+              {
+                "name": "6.1_Mercado_de_vivienda,_Mercados_Ilegales,_Impuestos_y_Subsidios.pdf",
+                "type": "file",
+                "id": "1bYVnk5P6yekjJ9M_xrPhIoVk9JIR2U4m",
+                "mimeType": "application/pdf",
+                "size": "1412156"
+              },
+              {
+                "name": "5.1._Eficiencia_y_Equidad,_Asignación_de_recursos_en_libre_mercado,_Costo-Beneficio.pdf",
+                "type": "file",
+                "id": "1fRoDiycVS8Y1SSKrabpkBnp_sAT2UcxG",
+                "mimeType": "application/pdf",
+                "size": "3500626"
+              },
+              {
+                "name": "2.1_Globalización.pdf",
+                "type": "file",
+                "id": "17c4sS9pvcQFiRocZBdxrP-g6rDHBoh5o",
+                "mimeType": "application/pdf",
+                "size": "2137309"
+              },
+              {
+                "name": "1.2_Pensamiento_Económico.pdf",
+                "type": "file",
+                "id": "1wgzbZPRCc8YCs7u4WTEcCUXby5kXo9xW",
+                "mimeType": "application/pdf",
+                "size": "1541605"
+              },
+              {
+                "name": "1.1_Introducción_a_la_Economía_General.pdf",
+                "type": "file",
+                "id": "1HmWVuPKbuJhJv6w6xMsome6eOdmh0WL4",
+                "mimeType": "application/pdf",
+                "size": "1080698"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Prof._Palacios",
+            "type": "folder",
+            "id": "1IzmxMjUIVp9uq3vmbplpRIi5S0i0LABF",
+            "children": [
+              {
+                "name": "Por_Semana",
+                "type": "folder",
+                "id": "1x80HkGL2jLpF5O4Px6igMsdBI6SpxRdk",
+                "children": [
+                  {
+                    "name": "SEMANA_16",
+                    "type": "folder",
+                    "id": "1ZPxw-tx-msdN76gaxcMvazTL8OBGy6oR",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "SEMANA_15",
+                    "type": "folder",
+                    "id": "1srGKfQD1wjGPkKVjyrSzDQiybcGT_ilz",
+                    "children": [
+                      {
+                        "name": "PD_5_y_solucionario_Balanza_de_Pagos_2002-2013_2da_parte_.pdf",
+                        "type": "file",
+                        "id": "1YJAgUvnTHNVsxwbBIi5NUSc5Rx1TNDnX",
+                        "mimeType": "application/pdf",
+                        "size": "71620"
+                      },
+                      {
+                        "name": "Práctica_Dir_Balanza_de_pagos_1a_parte_.pdf",
+                        "type": "file",
+                        "id": "1ugsDbpmFcEyhoPDQ7FgeIW0Zxkl15fYE",
+                        "mimeType": "application/pdf",
+                        "size": "318858"
+                      },
+                      {
+                        "name": "7._Arancel_2025_2_.pdf",
+                        "type": "file",
+                        "id": "1aWfn1uDX2RXysBVdpvLruPJd1v5k7DjE",
+                        "mimeType": "application/pdf",
+                        "size": "1140955"
+                      },
+                      {
+                        "name": "7._Arancel_contexto_internacional_2025_2.pdf",
+                        "type": "file",
+                        "id": "1IvGXQkCaT95uEOycJiCEXvrHf1DR9W91",
+                        "mimeType": "application/pdf",
+                        "size": "202548"
+                      },
+                      {
+                        "name": "Pract_Dirig_EG_11_Aranceles_con_solucionario.pdf",
+                        "type": "file",
+                        "id": "1QWlWfzh34BhtIF0S7HojG6NL8UDbj5VD",
+                        "mimeType": "application/pdf",
+                        "size": "324872"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "SEMANA_14",
+                    "type": "folder",
+                    "id": "13mMrjq2G27r4p9oRulzbTDgoVlumLCOW",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "SEMANA_13",
+                    "type": "folder",
+                    "id": "19gKZgd1MCysTnqJnm1rPhoMY5-BymPvy",
+                    "children": [
+                      {
+                        "name": "Práctica_Dirigida_Crec_a_lgo_pzo_con_solucionario_2025_2.pdf",
+                        "type": "file",
+                        "id": "1CvfSY5gRvon-hqA9ymYQ-GpZbapASK5b",
+                        "mimeType": "application/pdf",
+                        "size": "411117"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "SEMANA_12",
+                    "type": "folder",
+                    "id": "14_LBNaNo6HJCqjd75ixyFTWPiuJ6qbNV",
+                    "children": [
+                      {
+                        "name": "Balanza_de_Pagos_2025_2.pdf",
+                        "type": "file",
+                        "id": "1WaQlYZ72huK_iuftfh69KiHpgIZ8_Q-g",
+                        "mimeType": "application/pdf",
+                        "size": "829793"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "SEMANA_11",
+                    "type": "folder",
+                    "id": "1Vrm4d0YxFmJ07507y1l_ejIX2cYerfcH",
+                    "children": [
+                      {
+                        "name": "Práctica_Dirigida_7_y_solucionario_monopolio_2025_2.pdf",
+                        "type": "file",
+                        "id": "1txI5ekLFamgZvr_r39zk8RIupcT4PUOG",
+                        "mimeType": "application/pdf",
+                        "size": "445805"
+                      },
+                      {
+                        "name": "Diap_crec_y_prog_tecn_2025_2.pptx",
+                        "type": "file",
+                        "id": "12uNMOdJr7fkTvJM8qdCsueHsci6j8hH6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "3188497"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_10",
+                    "type": "folder",
+                    "id": "110DphQ0h-HxI2tGu2SOZAjNd9-wVLzFX",
+                    "children": [
+                      {
+                        "name": "PRÁCTICA_DIRIGIDA_PBI_2025_2_.pdf",
+                        "type": "file",
+                        "id": "1zC8W5akB3Ya_QaOiyZp6mRbReDMIK6Sy",
+                        "mimeType": "application/pdf",
+                        "size": "227750"
+                      },
+                      {
+                        "name": "8.2_PBI,_Tabla_de_IP_2025_2.pptx",
+                        "type": "file",
+                        "id": "1gZ9QLEdF4-LZPjdzaipO6fl-BRyPoAW2",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2357272"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_9",
+                    "type": "folder",
+                    "id": "14ng7d5hzaCiAPqIEZiTq4Jpb11fxDOK6",
+                    "children": [
+                      {
+                        "name": "6.2_monopolio_2025_2.pdf",
+                        "type": "file",
+                        "id": "1fKIh6-Xs9kAZBNOwJ3SuH1lVRgc7VJlU",
+                        "mimeType": "application/pdf",
+                        "size": "1590798"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "SEMANA_7",
+                    "type": "folder",
+                    "id": "1ASu-E8TBpgM5i5UuQ0fqnfZFiyZaHb5j",
+                    "children": [
+                      {
+                        "name": "Práctica_Dirigida_y_solucionario_Competencia_perfecta_2025_2.pdf",
+                        "type": "file",
+                        "id": "1IW8k41wn4pCsucfrjbnhpfqngcAPgzjU",
+                        "mimeType": "application/pdf",
+                        "size": "268673"
+                      },
+                      {
+                        "name": "6.1_competencia_perfecta.pptx",
+                        "type": "file",
+                        "id": "1xhK8EgpC65grXdYqe_ijuOGPN3c9kAfN",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1095577"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_6",
+                    "type": "folder",
+                    "id": "1BbxAqGhngd7mc0_NV5mqcHDywToCVW-j",
+                    "children": [
+                      {
+                        "name": "PD_y_solucionario_exc_del_prod_y_consum_2025_2.pdf",
+                        "type": "file",
+                        "id": "1N9EVw4CGIA22CiNzEgjtwLb9gY-0A8z_",
+                        "mimeType": "application/pdf",
+                        "size": "272763"
+                      },
+                      {
+                        "name": "3_Excedente_consumidor_productor_2025_2.pptx",
+                        "type": "file",
+                        "id": "1tDUhyuOKONsxFBvgd3GgYgIjZ3Wlx-jp",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "601606"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_5",
+                    "type": "folder",
+                    "id": "1-YeYIxxH246pSI1HmM30rs30UEfQj0Ik",
+                    "children": [
+                      {
+                        "name": "Práctica_dirigida_3_y_solucionario_Elasticidad_2025_1.pdf",
+                        "type": "file",
+                        "id": "1hKd_kkp07IkJcgmqr5ZXN1M2u107chAw",
+                        "mimeType": "application/pdf",
+                        "size": "430131"
+                      },
+                      {
+                        "name": "Práctica_dirigida_3_Elasticidad_2025_2.pdf",
+                        "type": "file",
+                        "id": "1MMsyxJoEz0wMloPEz2PuAl1kQHPPFK_S",
+                        "mimeType": "application/pdf",
+                        "size": "147795"
+                      },
+                      {
+                        "name": "4_ELASTICIDAD_2025_2.pdf",
+                        "type": "file",
+                        "id": "1a3UNQBqUhVVZ5L8u31XmgvMvUfYauWNf",
+                        "mimeType": "application/pdf",
+                        "size": "737366"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SEMANA_4",
+                    "type": "folder",
+                    "id": "1aMLxpcENOrtXj2R2LGwPxS_fwnLeHy-E",
+                    "children": [
+                      {
+                        "name": "Práctica_dirigida_2_of_y_dem_con_solucionario.pdf",
+                        "type": "file",
+                        "id": "1jxtSzlpOdsBeXqtk35JpcprMGoFUbojg",
+                        "mimeType": "application/pdf",
+                        "size": "618883"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "SEMANA_3",
+                    "type": "folder",
+                    "id": "1cFQCnGLGe2hW3cC62vjveF0aEB73uvOq",
+                    "children": [
+                      {
+                        "name": "PRÁCTICA_DIRIGIDA_1_ECONOMÍA_GENERAL_FIIS_ok.pdf",
+                        "type": "file",
+                        "id": "1iHK0mivxzyoaCc69w1D9Kat3DCBxE3xK",
+                        "mimeType": "application/pdf",
+                        "size": "256216"
+                      },
+                      {
+                        "name": "Diap_of_y_dem_2025_2_.pdf",
+                        "type": "file",
+                        "id": "1vL01ooITB_j0fWKSbYjz7XxziGLWtgZP",
+                        "mimeType": "application/pdf",
+                        "size": "1111992"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_2",
+                    "type": "folder",
+                    "id": "1DriQ_icX0aLoFZ6F6D0_e3ILtl4Tx_ey",
+                    "children": [
+                      {
+                        "name": "Problemas_BEG01_FPP_2025_2.pdf",
+                        "type": "file",
+                        "id": "1j1_Aq3klH0mCGUJsinEPVEonDWBTiyGB",
+                        "mimeType": "application/pdf",
+                        "size": "473049"
+                      },
+                      {
+                        "name": "2_modelos_económicos._Frontera_dd_PP_y_VC_okok.pdf",
+                        "type": "file",
+                        "id": "1O8xb9Z7Y-Yj6vdPE6-lg9NpjHQ7Pp25y",
+                        "mimeType": "application/pdf",
+                        "size": "555807"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SEMANA_1",
+                    "type": "folder",
+                    "id": "1sR3ynrB7ircs1_Ff-wTNE8FFBEcWqP6L",
+                    "children": [
+                      {
+                        "name": "7._Crisis_(ilustraciones).pdf",
+                        "type": "file",
+                        "id": "1jAiUDYnonsbKX5bqCnJ8z9SOp8WVKrL0",
+                        "mimeType": "application/pdf",
+                        "size": "468452"
+                      },
+                      {
+                        "name": "6._Inflación_(ilustraciones_y_actualización).pdf",
+                        "type": "file",
+                        "id": "1-HGw_S03JCEMDUTzsCY5pGxan81LG7cA",
+                        "mimeType": "application/pdf",
+                        "size": "164121"
+                      },
+                      {
+                        "name": "5._Aranceles_(ilustraciones_y_actualización).pdf",
+                        "type": "file",
+                        "id": "15Tt-c_-FBq-RfTWzV9kvcGtMR3vr7_GQ",
+                        "mimeType": "application/pdf",
+                        "size": "542588"
+                      },
+                      {
+                        "name": "4._Notas_sobre_el_capital_monopolista._Quinto.pdf",
+                        "type": "file",
+                        "id": "18W3bzNtNBtAtzdDFcTakCLRLrZS4r0qB",
+                        "mimeType": "application/pdf",
+                        "size": "1062386"
+                      },
+                      {
+                        "name": "3._Competencia_perfecta_(ilustraciones,_actualización)_pp_5-9.pdf",
+                        "type": "file",
+                        "id": "1v5wx2QHZRrynP_L7FZhT_iikGq9RYL9y",
+                        "mimeType": "application/pdf",
+                        "size": "3927276"
+                      },
+                      {
+                        "name": "2._Lecturas_hasta_elasticidad_pp_13-24idad.pdf",
+                        "type": "file",
+                        "id": "1Qm0J7H74_8qN4SZqZnLqm7fQj3ZKkIaa",
+                        "mimeType": "application/pdf",
+                        "size": "6446791"
+                      },
+                      {
+                        "name": "1._Mercancía_El_Capital._Marx_hasta_la_página_76.pdf",
+                        "type": "file",
+                        "id": "1viq5Op-DOjXi1fijZO90mg5fLKxvGk3T",
+                        "mimeType": "application/pdf",
+                        "size": "568038"
+                      },
+                      {
+                        "name": "1_b_Economía-concepto.pdf",
+                        "type": "file",
+                        "id": "1YhrqnkNjXvr0bOl9jygvY75JcUghU7OS",
+                        "mimeType": "application/pdf",
+                        "size": "156125"
+                      },
+                      {
+                        "name": "2_a_Inicio._Bien_o_mercancía_Expos.pdf",
+                        "type": "file",
+                        "id": "1fy7hq0D3g_oM_kijwsykI2o1fYk4PCsw",
+                        "mimeType": "application/pdf",
+                        "size": "127005"
+                      },
+                      {
+                        "name": "2_b_Marx._La_mercancía.pdf",
+                        "type": "file",
+                        "id": "1UMWPSPk2efmNeCL3ViCGvqu4Lxbay2qY",
+                        "mimeType": "application/pdf",
+                        "size": "85934"
+                      },
+                      {
+                        "name": "1_a_Ambito_científico.pdf",
+                        "type": "file",
+                        "id": "1bwlndkSm_vgkDhSnZkn7zHOZ3wT1TPwZ",
+                        "mimeType": "application/pdf",
+                        "size": "170477"
+                      }
+                    ],
+                    "total_files": 11
+                  }
+                ],
+                "total_files": 35
+              },
+              {
+                "name": "Temas",
+                "type": "folder",
+                "id": "19w8YTaRMq20ZkTpsNa6vkYAsQvH9ivyK",
+                "children": [
+                  {
+                    "name": "5.1_Eficiencia_y_fallas_de_mercado.pdf",
+                    "type": "file",
+                    "id": "1n-56lJId-JGISPZhBpLZSDqHG_dngYF6",
+                    "mimeType": "application/pdf",
+                    "size": "280459"
+                  },
+                  {
+                    "name": "5.2_Precios_mínimo_y_máximo.pdf",
+                    "type": "file",
+                    "id": "1W0nSXgWXxCMXW_vPGGmbUcl41Vh0QxXi",
+                    "mimeType": "application/pdf",
+                    "size": "1417334"
+                  },
+                  {
+                    "name": "4.2_Excedente_Consumidor_Productor.pdf",
+                    "type": "file",
+                    "id": "1ZuZoeLKOYpXxnw9dcy9S87nQmZjwc_Vd",
+                    "mimeType": "application/pdf",
+                    "size": "645913"
+                  },
+                  {
+                    "name": "4.1_Métodos_de_Asignación_de_Recursos.pdf",
+                    "type": "file",
+                    "id": "1TQlbC8_y_8V9L2sjo0Z7DLxx11pGLN5q",
+                    "mimeType": "application/pdf",
+                    "size": "162675"
+                  },
+                  {
+                    "name": "3.2_Elasticidad.pdf",
+                    "type": "file",
+                    "id": "1woHmEaKYSJTdUbimZI0B9k_ybOZ0g5G1",
+                    "mimeType": "application/pdf",
+                    "size": "1103461"
+                  },
+                  {
+                    "name": "3.1_Oferta_y_Demanda.pdf",
+                    "type": "file",
+                    "id": "1-ngSQ5MWTHelqpdew_piMcxrWwRxCz5b",
+                    "mimeType": "application/pdf",
+                    "size": "1069917"
+                  },
+                  {
+                    "name": "1.3_La_economía_como_ciencia_social.pdf",
+                    "type": "file",
+                    "id": "1dOVFQOhY7QPYe7G-sRp9GvPOc1cqRWJk",
+                    "mimeType": "application/pdf",
+                    "size": "275365"
+                  },
+                  {
+                    "name": "1.2_El_pensamiento_de_los_economistas.pdf",
+                    "type": "file",
+                    "id": "13Tv6gNbfX8QqtVZNL7_ock3KHTP6ZOpu",
+                    "mimeType": "application/pdf",
+                    "size": "291385"
+                  },
+                  {
+                    "name": "2.2_Uso_eficiente_de_los_recursos.pdf",
+                    "type": "file",
+                    "id": "1YtMKX6rB7k4PDjSysuN9m3u6LmpWls64",
+                    "mimeType": "application/pdf",
+                    "size": "222835"
+                  },
+                  {
+                    "name": "2.1_Modelos_económicos,_Frontera_de_PP_y_VC.pdf",
+                    "type": "file",
+                    "id": "1E0rzH19R_u1JQFLa2cMrl6LSPg_YD6JC",
+                    "mimeType": "application/pdf",
+                    "size": "689900"
+                  },
+                  {
+                    "name": "1.1_Qué_es_la_economía.pdf",
+                    "type": "file",
+                    "id": "1KTgRM2tEvtQlTgDk7K_EqrTesXlfSY8P",
+                    "mimeType": "application/pdf",
+                    "size": "508778"
+                  },
+                  {
+                    "name": "1.2_Crecimiento_económico.pdf",
+                    "type": "file",
+                    "id": "1hqPklzF7tTa3RHesnbadekfmajk0qtX_",
+                    "mimeType": "application/pdf",
+                    "size": "111037"
+                  }
+                ],
+                "total_files": 12
+              }
+            ],
+            "total_files": 47
           }
         ],
-        "total_files": 60
+        "total_files": 107
       },
       {
-        "name": "PLANCHITAS",
+        "name": "Planchas",
         "type": "folder",
         "id": "1tP2nZ7CIC9rg6XKLZAYkUhY8n9_1mdeq",
         "children": [
           {
-            "name": "PALACIOS_SAMANIEGO,_LEONCIO_GABRIEL",
+            "name": "EF_(Compartido)",
             "type": "folder",
-            "id": "1Il9mhv7JzyKacGNB6yzZSQQ-F5ZCimVm",
+            "id": "1Mc2R87b18_uYn_7MStP-H88jwX8b14K7",
             "children": [
               {
-                "name": "EF",
+                "name": "BEG01_EF_26-2.pdf",
+                "type": "file",
+                "id": "1zNC5THqtVg_g8mai5uKeiVaVMWBEuKTV",
+                "mimeType": "application/pdf",
+                "size": "254575"
+              },
+              {
+                "name": "BEG01_EF_26-2_Sol..pdf",
+                "type": "file",
+                "id": "1gpsn0zHq5tIBB7Woa7MZcbTmyodgJNzD",
+                "mimeType": "application/pdf",
+                "size": "679857"
+              },
+              {
+                "name": "BEG01_EF_26-2.jpeg",
+                "type": "file",
+                "id": "1R9nBaE8jNbH-c4IFV3lKj-22n42HYEQh",
+                "mimeType": "image/jpeg",
+                "size": "6137538"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "EP_(Compartido)",
+            "type": "folder",
+            "id": "1SY8jEwvyrxdGMuvpMv487W3rU-M9u0rM",
+            "children": [
+              {
+                "name": "BEG01_EP_26-2_Sol..pdf",
+                "type": "file",
+                "id": "1WdlPb6DpRcnhlwaXCKgozoMxmtMdfAzO",
+                "mimeType": "application/pdf",
+                "size": "301750"
+              },
+              {
+                "name": "BEG01_EP_26-2.pdf",
+                "type": "file",
+                "id": "1PA3jYP3nCAsP_xSF28kKKyqd0FiZraPJ",
+                "mimeType": "application/pdf",
+                "size": "188893"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Prof._Miranda",
+            "type": "folder",
+            "id": "1vIqXa_92qSIdD7yYt2rglLXteiFFfmGT",
+            "children": [
+              {
+                "name": "PC4",
                 "type": "folder",
-                "id": "1pBCyjHnunU88Eyvhsvr_0U6n95tN2nz0",
+                "id": "1hPY1oP_I7ogtCMOR3bRulS1XhGW3IYQu",
                 "children": [
                   {
-                    "name": "BEG01_EF_25-II_y_solución_fiis_2025_2.pdf",
+                    "name": "BEG01_PC4_20-1_Miranda_(Monografía).pdf",
                     "type": "file",
-                    "id": "1umMonu-iHcbKXS4PwQ2Lk6L5Jnnn4YqX",
+                    "id": "1ZI_IDOA2UKwi_i9sbV_HxHh0tZwaolHJ",
                     "mimeType": "application/pdf",
-                    "size": "267677"
+                    "size": "661746"
+                  },
+                  {
+                    "name": "BEG01_PC4_18-1_Miranda.jpg",
+                    "type": "file",
+                    "id": "12jKXNL7zbGHCJjhCatFk0Sx0cC2w5k1X",
+                    "mimeType": "image/jpeg",
+                    "size": "33184"
+                  },
+                  {
+                    "name": "BEG01_PC4_19-1_Miranda.jpg",
+                    "type": "file",
+                    "id": "1YIMIV0zSpXNHhpZISzPhrjtkAWg4yFl0",
+                    "mimeType": "image/jpeg",
+                    "size": "158131"
+                  },
+                  {
+                    "name": "BEG01_PC4_19-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1xegyHXu9eM7HcDXONeV1JhP-UaC_IzoO",
+                    "mimeType": "application/pdf",
+                    "size": "369206"
+                  },
+                  {
+                    "name": "BEG01_PC4_20-1_Miranda.pdf",
+                    "type": "file",
+                    "id": "15GB0cKwB6AhFtynH6kc81pbPPW4qz1gF",
+                    "mimeType": "application/pdf",
+                    "size": "108801"
+                  },
+                  {
+                    "name": "BEG01_PC4_26-2_Miranda_V.jpg",
+                    "type": "file",
+                    "id": "1RiV2R9uQOZyCs1CmhI7ssNyVTCYcVLks",
+                    "mimeType": "image/jpeg",
+                    "size": "94874"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1h-EZiS6kCwtCkM5mAYOBHYkIKXx3Wk0U",
+                "children": [
+                  {
+                    "name": "BEG01_PC3_26-2_Miranda_V.jpeg",
+                    "type": "file",
+                    "id": "1iIii9aAeMEQF7YK130AqkH4hG2YlSKF3",
+                    "mimeType": "image/jpeg",
+                    "size": "232498"
+                  },
+                  {
+                    "name": "BEG01_PC3_26-2_Miranda_X.jpeg",
+                    "type": "file",
+                    "id": "1TgipcoAWFrJs1YMhSfhmu1zqQO0CZyA_",
+                    "mimeType": "image/jpeg",
+                    "size": "112727"
+                  },
+                  {
+                    "name": "BEG01_PC3_23-1_MIranda_U.jpg",
+                    "type": "file",
+                    "id": "1dvTLipFpx-27iuC-uKmu7njb_w1AAZtf",
+                    "mimeType": "image/jpeg",
+                    "size": "94047"
+                  },
+                  {
+                    "name": "BEG01_PC3_23-1_MIranda_X.jpg",
+                    "type": "file",
+                    "id": "1NEvfT3H49p0048S5Q36pF703kqRHcJU0",
+                    "mimeType": "image/jpeg",
+                    "size": "46054"
+                  },
+                  {
+                    "name": "BEG01_PC3_19-2_Miranda.jpg",
+                    "type": "file",
+                    "id": "1pHwXJiA1kBrxnfPno7dkk4LNW5ikim7y",
+                    "mimeType": "image/jpeg",
+                    "size": "72356"
+                  },
+                  {
+                    "name": "BEG01_PC3_19-1_Miranda.jpg",
+                    "type": "file",
+                    "id": "1ZPkzQf3R68y41nfdap80mZk64GgHDzyR",
+                    "mimeType": "image/jpeg",
+                    "size": "263179"
+                  },
+                  {
+                    "name": "BEG01_PC3_20-1_Miranda_X.pdf",
+                    "type": "file",
+                    "id": "16udSjiImUOy5I7EDyIiexPLTFrxQUIpW",
+                    "mimeType": "application/pdf",
+                    "size": "142681"
+                  },
+                  {
+                    "name": "BEG01_PC3_20-1_Miranda_V.pdf",
+                    "type": "file",
+                    "id": "1z8IoFkz7g7pQAIi7zjpy35-78pYj1OLi",
+                    "mimeType": "application/pdf",
+                    "size": "111284"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1uVcNW1y2TsenCRlv4mCB-dVHB7OWAbI8",
+                "children": [
+                  {
+                    "name": "BEG01_PC2_21-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1PqIEnO4mT11A2ie3nfEpLxOrMitdLL1O",
+                    "mimeType": "application/pdf",
+                    "size": "119577"
+                  },
+                  {
+                    "name": "BEG01_PC2_23-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1ZpMjtr183rONMwM72UONferCL5jsFg0W",
+                    "mimeType": "application/pdf",
+                    "size": "155061"
+                  },
+                  {
+                    "name": "BEG01_PC2_24-1_Miranda.pdf",
+                    "type": "file",
+                    "id": "1puUbvA3s6Kpt12Jdhm1c5j935CpzqoxN",
+                    "mimeType": "application/pdf",
+                    "size": "341072"
+                  },
+                  {
+                    "name": "BEG01_PC2_20-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1akgMV-VZkPAIJ2iFXzjoAMlr0mQ7Erj-",
+                    "mimeType": "application/pdf",
+                    "size": "111091"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1dbgE26SQWfTUOlLhjBjsx678JvpjmKea",
+                "children": [
+                  {
+                    "name": "BEG01_PC1_26-2_Miranda_X.jpg",
+                    "type": "file",
+                    "id": "1XI-uCIOH6G5Dt_hSWy0yV2rTAM5Kcp2j",
+                    "mimeType": "image/jpeg",
+                    "size": "77790"
+                  },
+                  {
+                    "name": "BEG01_PC1_26-2_Miranda_V.jpg",
+                    "type": "file",
+                    "id": "1BF4ZzATB_vymJhR7E4sffRn5PxMTydyk",
+                    "mimeType": "image/jpeg",
+                    "size": "128318"
+                  },
+                  {
+                    "name": "BEG01_PC1_24-1_Miranda_Sol..pdf",
+                    "type": "file",
+                    "id": "1MJPysmTtY3r2btwKbjK3YT462H_KXu7F",
+                    "mimeType": "application/pdf",
+                    "size": "314241"
+                  },
+                  {
+                    "name": "BEG01_PC1_23-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1zrma-H7ZDzWYYvUcXHY3_4vU0HzzNYY8",
+                    "mimeType": "application/pdf",
+                    "size": "187862"
+                  },
+                  {
+                    "name": "BEG01_PC1_20-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "18m77qN7Tl4tAf_Vdie2mCliCBtxx3kjU",
+                    "mimeType": "application/pdf",
+                    "size": "110860"
+                  },
+                  {
+                    "name": "BEG01_PC1_20-1_Miranda.pdf",
+                    "type": "file",
+                    "id": "1G-JFoSGZEFfgZrRQLcVBtzhAKeCoW9tK",
+                    "mimeType": "application/pdf",
+                    "size": "125424"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1_cpEmxo_rOakaHFamdAbVj8sIYxc4cmy",
+                "children": [
+                  {
+                    "name": "NN_PE_MIRANDA.pdf",
+                    "type": "file",
+                    "id": "1DjFkxt44x6_m58K_lxDPDfayYQlCnJWm",
+                    "mimeType": "application/pdf",
+                    "size": "96529"
                   }
                 ],
                 "total_files": 1
@@ -598,14 +1225,351 @@
               {
                 "name": "ES",
                 "type": "folder",
-                "id": "1_SHpYxwpL6IsPAO_JFUARpZ0AeJnUf-R",
+                "id": "15sit7bdghjFyZ8VPnhzBokLpUNqApQXR",
                 "children": [
                   {
-                    "name": "BEG01_ES_25-II_y_solucionario_FIIS_BEG01_Y_17_12_2025.pdf",
+                    "name": "BEG01_ES_21-1_Miranda.pdf",
                     "type": "file",
-                    "id": "14JeZgh6vCBtJZrtOR6rPyusBeHQMuADY",
+                    "id": "1S9peU0iovVyZBQpsz8IS01DhszZwH5nm",
                     "mimeType": "application/pdf",
-                    "size": "499896"
+                    "size": "119800"
+                  },
+                  {
+                    "name": "BEG01_ES_24-1_MIranda.jpg",
+                    "type": "file",
+                    "id": "1dnPpFPAQYYdrjy0jmxLdQJeZKA9rELOu",
+                    "mimeType": "image/jpeg",
+                    "size": "44142"
+                  },
+                  {
+                    "name": "BEG01_ES_23-1_MIranda.jpg",
+                    "type": "file",
+                    "id": "1avlUIpzkYsdg79T2P03324s3PP6arppx",
+                    "mimeType": "image/jpeg",
+                    "size": "31456"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1aqLSJGNuFe3vQSjEqIQcov-BoMp4nz-C",
+                "children": [
+                  {
+                    "name": "BEG01_EP_22-1_Miranda_Sol..pdf",
+                    "type": "file",
+                    "id": "1XNvigljRm_ohVjCH0r6WBYP6bzivymm0",
+                    "mimeType": "application/pdf",
+                    "size": "187679"
+                  },
+                  {
+                    "name": "BEG01_EP_21-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1YLMnDCIs3WU-cHIM3v7FmPHjYH-dqrJX",
+                    "mimeType": "application/pdf",
+                    "size": "126235"
+                  },
+                  {
+                    "name": "BEG01_EP_23-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1Odzq6Wp4jj5WmSdvy76fPApYuIpthwDh",
+                    "mimeType": "application/pdf",
+                    "size": "255003"
+                  },
+                  {
+                    "name": "BEG01_EP_21-1_Miranda.pdf",
+                    "type": "file",
+                    "id": "1qu8BWajkdWn8adA62HuDpViUP4eypmfo",
+                    "mimeType": "application/pdf",
+                    "size": "117634"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Miranda_X.pdf",
+                    "type": "file",
+                    "id": "1bd1Cm0WvJYzeUIVpj1192rSDBwwBfQEU",
+                    "mimeType": "application/pdf",
+                    "size": "526048"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Miranda_V.pdf",
+                    "type": "file",
+                    "id": "1YBOj-Y8OKE6mFZBOUL9FEJXhX0i-5qxO",
+                    "mimeType": "application/pdf",
+                    "size": "542781"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "138Q1HQ8KoBIcPaDSNmez6D6ADIcYfm9u",
+                "children": [
+                  {
+                    "name": "BEG01_EF_21-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1LMOdAUVRPGwP4PYLe-TXXpUnz1_HoeqE",
+                    "mimeType": "application/pdf",
+                    "size": "112385"
+                  },
+                  {
+                    "name": "BEG01_EF_20-2_Miranda_Sol..pdf",
+                    "type": "file",
+                    "id": "1BCMqGCBahOfqZXnhPNjCD0JSREXxmSjQ",
+                    "mimeType": "application/pdf",
+                    "size": "1006764"
+                  },
+                  {
+                    "name": "BEG01_EF_20-2_Miranda.pdf",
+                    "type": "file",
+                    "id": "1Pum_4xwBJ5pDdwMyOGGrPjaZ5QJVNHcV",
+                    "mimeType": "application/pdf",
+                    "size": "142415"
+                  },
+                  {
+                    "name": "BEG01_EF_20-1_Miranda_V.pdf",
+                    "type": "file",
+                    "id": "18lLGR4YOkuo4N51aWTACXWdjtiEgiRWZ",
+                    "mimeType": "application/pdf",
+                    "size": "111539"
+                  },
+                  {
+                    "name": "BEG01_EF_20-1_Miranda_X.pdf",
+                    "type": "file",
+                    "id": "13y4l36SItBb4jRmrzKq7fBVQyjkrqVJD",
+                    "mimeType": "application/pdf",
+                    "size": "113516"
+                  },
+                  {
+                    "name": "BEG01_EF_23-1_Miranda.pdf",
+                    "type": "file",
+                    "id": "1tF_v-aqSmbnr-PVYtR5UGhIxJhRp2eAe",
+                    "mimeType": "application/pdf",
+                    "size": "182479"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 40
+          },
+          {
+            "name": "Prof._Mondragón",
+            "type": "folder",
+            "id": "1QJ4HI1SvWTMQOif-T7Vhac1hM3ovtuPn",
+            "children": [
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1bfSyShrzZ6ckFbUFKGdwp4bNaet64XnX",
+                "children": [
+                  {
+                    "name": "BEG01_PC4_26-2_Mondragón_Y.pdf",
+                    "type": "file",
+                    "id": "1vU_4v6auMPhvgY-2bu8OAEX_wQ7Rozpr",
+                    "mimeType": "application/pdf",
+                    "size": "176520"
+                  },
+                  {
+                    "name": "BEG01_PC4_26-2_Mondragón_Z.pdf",
+                    "type": "file",
+                    "id": "1TczZtiiJd9obnogeDlnjARgCCiAMX0yr",
+                    "mimeType": "application/pdf",
+                    "size": "98691"
+                  },
+                  {
+                    "name": "BEG01_PC4_26-2_Mondragón_W.pdf",
+                    "type": "file",
+                    "id": "1Qxuj7k0QqiDNJALkSUU61WWVUak1OmIp",
+                    "mimeType": "application/pdf",
+                    "size": "207382"
+                  },
+                  {
+                    "name": "sección_w_pc4_beg01_mondragón.docx",
+                    "type": "file",
+                    "id": "19PQtctFCoHI4oySXKi0R6OY01YHPEQ0d",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "212120"
+                  },
+                  {
+                    "name": "sección_Z_pc4_beg01_mondragón.docx",
+                    "type": "file",
+                    "id": "182Ys_QfnI4DM965CFeiB3GJ3JpmD5odv",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25003"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "BEG01_Sílabo_26-2.pdf",
+                "type": "file",
+                "id": "1VeYfSx4ckjGcd4KX2S_NNxs3NA0fz919",
+                "mimeType": "application/pdf",
+                "size": "900121"
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1DeB5NCZqcMh5b_-2Sh8x7PSF6aH9JyX0",
+                "children": [
+                  {
+                    "name": "BEG01_PC3_26-2_Z.pdf",
+                    "type": "file",
+                    "id": "16B5a9rC7SvidR6F-PZUH1xTpLXEijOf4",
+                    "mimeType": "application/pdf",
+                    "size": "14381"
+                  },
+                  {
+                    "name": "BEG01_PC3_26-2_Y.pdf",
+                    "type": "file",
+                    "id": "1sGR9U_n7x9KS4U8G0bsVC2c7jbWUrRXR",
+                    "mimeType": "application/pdf",
+                    "size": "128739"
+                  },
+                  {
+                    "name": "BEG01_PC3_26-2_W.pdf",
+                    "type": "file",
+                    "id": "1kh-LM92CFChYGeckbBQUh_gqnplGOTBn",
+                    "mimeType": "application/pdf",
+                    "size": "244142"
+                  },
+                  {
+                    "name": "BEG01_PC3_24-1_Mondragón_Sol..pdf",
+                    "type": "file",
+                    "id": "1uPHQs7xeN0OGDJRPz-EG4heUTwSMPsJe",
+                    "mimeType": "application/pdf",
+                    "size": "886850"
+                  },
+                  {
+                    "name": "BEG01_PC3_21-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1BlH3rMXfWwcdwHo1HpJwyKP9rjNCNYLW",
+                    "mimeType": "application/pdf",
+                    "size": "70109"
+                  },
+                  {
+                    "name": "BEG01_PC3_22-2_Mondragón.pdf",
+                    "type": "file",
+                    "id": "19HnC0JVWw7ED36P4IA4ezE7q1kU8YcTg",
+                    "mimeType": "application/pdf",
+                    "size": "158815"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "16Fe88haWTopi8ryPwVHox1zLYLu2Tiqp",
+                "children": [
+                  {
+                    "name": "BEG01_PC2_26-2_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1AHNeHoNKB8cln4hl3akjNQTIaYH59H-u",
+                    "mimeType": "image/jpeg",
+                    "size": "93041"
+                  },
+                  {
+                    "name": "BEG01_PC2_26-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1HNUHLNjDtn_19O2dvSiq0m9z5wwfUhmt",
+                    "mimeType": "application/pdf",
+                    "size": "118754"
+                  },
+                  {
+                    "name": "BEG01_PC2_24-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1L8vT2T35IO9IdPjH5vmCnxT1zYf6JOm0",
+                    "mimeType": "application/pdf",
+                    "size": "354073"
+                  },
+                  {
+                    "name": "BEG01_PC2_21-1_Mondragón_Sol..pdf",
+                    "type": "file",
+                    "id": "1iiuNN-wZItSANFn23_NBsKVCO_hmOvEY",
+                    "mimeType": "application/pdf",
+                    "size": "253054"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "BEG01_PD1_20-1_Mondragón.pdf",
+                "type": "file",
+                "id": "1aTW-4UXCZmoImR-P-rIG1gvTsMbuTnsX",
+                "mimeType": "application/pdf",
+                "size": "929872"
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1bc8VrLPbTyeR3Y-T7QfnSwHwIxoO-fap",
+                "children": [
+                  {
+                    "name": "BEG01_PC1_20-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1eP-dMGLnJy8w_-09Qri76vRiM_rbiGt1",
+                    "mimeType": "application/pdf",
+                    "size": "207519"
+                  },
+                  {
+                    "name": "BEG01_PC1_26-2_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1hqKTWkHbOm8dK5kJECmSp68F386mALsA",
+                    "mimeType": "application/pdf",
+                    "size": "191707"
+                  },
+                  {
+                    "name": "BEG01_PC1_21-2_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1n_DXwKf8HbqvYvSoCYHzl41ipEKKuubz",
+                    "mimeType": "application/pdf",
+                    "size": "323785"
+                  },
+                  {
+                    "name": "BEG01_PC1_21-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1Zi-WUPptGV6md2lxi0PNV__fAfGS8wtq",
+                    "mimeType": "application/pdf",
+                    "size": "105797"
+                  },
+                  {
+                    "name": "BEG01_PC1_24-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "12BpkHUNNeNN1KZTSpHQUZVPEyAhbTt59",
+                    "mimeType": "application/pdf",
+                    "size": "147898"
+                  },
+                  {
+                    "name": "BEG01_PC1_23-2_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1jturUKuraAN9FdTqflOWsrwsfaZwgwSr",
+                    "mimeType": "image/jpeg",
+                    "size": "79299"
+                  },
+                  {
+                    "name": "BEG01_PC1_26-1_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1xKxu-iPoZNEi-PMYG8l5ecjBfoXiohHB",
+                    "mimeType": "image/jpeg",
+                    "size": "121982"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "12YViXIlNqnQOJStx4hDxdBq8paXNYd6q",
+                "children": [
+                  {
+                    "name": "BEG01_ES_20-1_Mondragón",
+                    "type": "file",
+                    "id": "1cR-0Riufg9k7921-KGZUjF80CUIPblKT",
+                    "mimeType": "application/pdf",
+                    "size": "563263"
                   }
                 ],
                 "total_files": 1
@@ -613,117 +1577,135 @@
               {
                 "name": "EP",
                 "type": "folder",
-                "id": "1EMDuYrpryH5jzxh4v5gIxT_gEuuQqrCM",
+                "id": "1lqSxpzv5bpfNg8ENA_udTNc3vWgzYOxL",
                 "children": [
                   {
-                    "name": "BEG01_EP_25-II_y_solucionario.pdf",
+                    "name": "BEG01_EP_21-2_Mondragón.pdf",
                     "type": "file",
-                    "id": "1zBzpKg1K41PlHAwOZiLmkC2anSQZ_nSF",
+                    "id": "1MVOw1Qfg6-XyvJCbs6cECu8zEwNhtT8z",
                     "mimeType": "application/pdf",
-                    "size": "530680"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC4",
-                "type": "folder",
-                "id": "1j8I-FUh7XjARcz40iTAIgLb-xgH1k8xB",
-                "children": [
-                  {
-                    "name": "BEG01_PC4_25-II.pdf",
-                    "type": "file",
-                    "id": "1I0KU3nchwMmdHVueIi_Ii6lbVueXwZPN",
-                    "mimeType": "application/pdf",
-                    "size": "289231"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PE",
-                "type": "folder",
-                "id": "1viL1-vnKrxvfQMve2NDAMGtADnuV-4jr",
-                "children": [
-                  {
-                    "name": "BEG01_PE_25-II.docx",
-                    "type": "file",
-                    "id": "1n8IIqWooQ4fsJNGewk5ru5uilhYUysUa",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "14327"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC3",
-                "type": "folder",
-                "id": "1dXbP7jNmTz5O67FsdElUBUV-MR-MGIMm",
-                "children": [
-                  {
-                    "name": "BEG01_PC3_25-II_y_solucionario_PBI_2025_2.pdf",
-                    "type": "file",
-                    "id": "1YUctTIm0JNxumi0F09IlO3vNylBa_NOJ",
-                    "mimeType": "application/pdf",
-                    "size": "287606"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC2",
-                "type": "folder",
-                "id": "1bDawECiuiXtgRWkCth__3P1nCY16q0FW",
-                "children": [
-                  {
-                    "name": "BEG01_PC2_25-II_y_solucionario_oferta_y_demanda_FIIS_2025_2-.pdf",
-                    "type": "file",
-                    "id": "1BZaqGRfJykWSsfu-fAKVIggnCH259Qms",
-                    "mimeType": "application/pdf",
-                    "size": "321032"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC1",
-                "type": "folder",
-                "id": "1SHHG37IxO36sBxgEJZxMLEDP2NCLbYev",
-                "children": [
-                  {
-                    "name": "BEG01_PC1_25-II_y_solucionario_modelos_económicos_2025_2_FISS_OK.pdf",
-                    "type": "file",
-                    "id": "1gTySjq2AdpZUnMk5IescbLPRkIoaOVfb",
-                    "mimeType": "application/pdf",
-                    "size": "301621"
+                    "size": "379762"
                   },
                   {
-                    "name": "PRÁCTICA_DIRIGIDA_1_ECONOMÍA_GENERAL_FIIS_25-II.pdf",
+                    "name": "BEG01_EP_24-2_Mondragón.pdf",
                     "type": "file",
-                    "id": "1vUI5o-2pGJu6BGaloFk2-07kkXkimgd2",
+                    "id": "1xTLZER1Upsi3X5ldo71pTt0Dnq4Tu67G",
                     "mimeType": "application/pdf",
-                    "size": "256216"
+                    "size": "1600287"
                   },
                   {
-                    "name": "Problemas_BEG01_FPP_2025_2.pdf",
+                    "name": "BEG01_EP_20-2_Mondragón.pdf",
                     "type": "file",
-                    "id": "1QT2OUgxAtHlMKTsR44hvVbHPJZzJ56Gt",
+                    "id": "1j5-sYkO0XrQhm9ExbFY6mR4VRLMca7Hi",
                     "mimeType": "application/pdf",
-                    "size": "473049"
+                    "size": "223422"
+                  },
+                  {
+                    "name": "BEG01_EP_23-2_Mondragón",
+                    "type": "file",
+                    "id": "102DhJVe6IFC8BTP_KW0u5ZTudFxUw5f4",
+                    "mimeType": "application/pdf",
+                    "size": "316618"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Mondragón",
+                    "type": "file",
+                    "id": "1O3qiiVElFkDEmH0DNc9urW0NK4lB3OH8",
+                    "mimeType": "application/pdf",
+                    "size": "383126"
+                  },
+                  {
+                    "name": "BEG01_EP_24-1_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1Pog1f3pv1L65Jv7zI6wZh7zLYb3jZAMr",
+                    "mimeType": "image/jpeg",
+                    "size": "200717"
+                  },
+                  {
+                    "name": "BEG01_EP_22-2_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1ERdMexixTk7o4YM_cp-IX617_Vg1zhwi",
+                    "mimeType": "image/jpeg",
+                    "size": "94732"
                   }
                 ],
-                "total_files": 3
+                "total_files": 7
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1iIAIpvPsj2x_uWNkCd4WTkSP38zUDdAM",
+                "children": [
+                  {
+                    "name": "BEG01_EF_24-1_Mondragón.pdf",
+                    "type": "file",
+                    "id": "1OFRDaCHiyVODy9zUv7rN2fHPsZaKANfY",
+                    "mimeType": "application/pdf",
+                    "size": "108981"
+                  },
+                  {
+                    "name": "BEG01_EF_20-1_Mondragón_Sol.",
+                    "type": "file",
+                    "id": "1VpPqjto4-Lax38rtZi4Lz7oW8rXjunOv",
+                    "mimeType": "application/pdf",
+                    "size": "702114"
+                  },
+                  {
+                    "name": "BEG01_EF_20-2_Mondragón_Sol.",
+                    "type": "file",
+                    "id": "1egztSruYaZI6GX-6EWRW-goyYjbxaUZo",
+                    "mimeType": "application/pdf",
+                    "size": "535415"
+                  },
+                  {
+                    "name": "BEG01_EF_21-2_Mondragón_Sol..pdf",
+                    "type": "file",
+                    "id": "1pzxy1cSdkV7MR2AqWS4SjsfVn8qxhI0S",
+                    "mimeType": "application/pdf",
+                    "size": "208079"
+                  },
+                  {
+                    "name": "BEG01_EF_23-1_Mondragón.jpg",
+                    "type": "file",
+                    "id": "1Avqrh8zskSlowjVVtzlpei1ykPGBfEWX",
+                    "mimeType": "image/jpeg",
+                    "size": "65446"
+                  }
+                ],
+                "total_files": 5
               }
             ],
-            "total_files": 10
+            "total_files": 37
           },
           {
-            "name": "QUINTEROS_CHAVEZ,_SILVIO",
+            "name": "Prof._Quinteros",
             "type": "folder",
             "id": "1Du6WVv65Lu_JUzd8fUkOH7NqRTATowz1",
             "children": [
               {
-                "name": "PC_4",
+                "name": "PE",
+                "type": "folder",
+                "id": "11x4fFTG1S5QqQ3rBfLaaN76WgVJrBmBQ",
+                "children": [
+                  {
+                    "name": "BEG01_PE_21-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1GVVeyb7EiLrKbqr9LhgXGLu2gUXmDh5U",
+                    "mimeType": "application/pdf",
+                    "size": "374773"
+                  },
+                  {
+                    "name": "BEG01_PE_22-2_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1NIEw23iM9zzZ6twEztf118YjyrFQFEKQ",
+                    "mimeType": "application/pdf",
+                    "size": "555332"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC4",
                 "type": "folder",
                 "id": "1CAh5saZFKmKcpxnPSyjXjVIoVrJSkLXk",
                 "children": [
@@ -738,108 +1720,7 @@
                 "total_files": 1
               },
               {
-                "name": "E._S",
-                "type": "folder",
-                "id": "1sGhhdtHjV4NgwQH28FEVXdAFa_o99xcm",
-                "children": [
-                  {
-                    "name": "20-2_SOL_ES_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "1ZDDg3fnLJMoXgBXIkyWqkkLP7YQTh1Xf",
-                    "mimeType": "application/pdf",
-                    "size": "140726"
-                  },
-                  {
-                    "name": "19-1_ES_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "1JJzGwYwrifEGfOfoEHROlz6SdflH3KwH",
-                    "mimeType": "application/pdf",
-                    "size": "71801"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "PC_2",
-                "type": "folder",
-                "id": "1WQxu--1sB3RsA8pVnTu7-Fzzt4tPw6PD",
-                "children": [
-                  {
-                    "name": "19-2_PC2_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "1ZvxocmQADZhT3Qnwf1FW3Py2JqshSQ9j",
-                    "mimeType": "application/pdf",
-                    "size": "117843"
-                  },
-                  {
-                    "name": "20-1_PC2_QUINTEROS.xlsx",
-                    "type": "file",
-                    "id": "1SzycUHmBceFgEjHJ2l_ALVML6slJK2qi",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                    "size": "11500"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "E._P",
-                "type": "folder",
-                "id": "110SH_pH6J_DevaNi4nugr7BEppdfXnqF",
-                "children": [
-                  {
-                    "name": "19-1_EP_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "15_dW2V50k9j6JwDb1ef3EjhE4lDoKJP0",
-                    "mimeType": "application/pdf",
-                    "size": "6518"
-                  },
-                  {
-                    "name": "20-1_EP_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "1HmnaWqI4rYvMpv44Wh0lW18sE2mdYl1W",
-                    "mimeType": "application/pdf",
-                    "size": "252069"
-                  },
-                  {
-                    "name": "19-2_EP_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "1Itwac_5qqNa57-lCHG_8mGnt4sqzXgxM",
-                    "mimeType": "application/pdf",
-                    "size": "7391"
-                  },
-                  {
-                    "name": "Comparto_'1._SOLUCION_-_EX_-PARCIAL_22-2_-_ECOGRAL'_contigo",
-                    "type": "file",
-                    "id": "17dWa9Cli1VyHyzul_S0sY5eedunlhXWf",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                    "size": "27043"
-                  },
-                  {
-                    "name": "20-1_SOL_EP_QUINTEROS_EXCEL.xlsx",
-                    "type": "file",
-                    "id": "1SSTwUpy8Xfoyn2jDAcp-_QUcPeDPBNFv",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                    "size": "18877"
-                  },
-                  {
-                    "name": "20-1_EP_QUINTEROS_EXCEL.xlsx",
-                    "type": "file",
-                    "id": "1DK3v_YG8fWV2zlyqaZGT3E7IALYFl22F",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                    "size": "11124"
-                  },
-                  {
-                    "name": "20-1_SOL_EP_QUINTEROS.pdf",
-                    "type": "file",
-                    "id": "16RmAxLAB9qH7VwNk0dUZotMlzLg-cvUy",
-                    "mimeType": "application/pdf",
-                    "size": "656278"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "PC_3",
+                "name": "PC3",
                 "type": "folder",
                 "id": "1CUgGyEXrLITIayvC21d1eJGPsbuaQzjX",
                 "children": [
@@ -861,44 +1742,80 @@
                 "total_files": 2
               },
               {
-                "name": "PC_1",
+                "name": "PC2",
+                "type": "folder",
+                "id": "1WQxu--1sB3RsA8pVnTu7-Fzzt4tPw6PD",
+                "children": [
+                  {
+                    "name": "BEG01_PC2_20-1_Quinteros.xlsx",
+                    "type": "file",
+                    "id": "1SzycUHmBceFgEjHJ2l_ALVML6slJK2qi",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "11500"
+                  },
+                  {
+                    "name": "BEG01_PC2_19-2_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1ZvxocmQADZhT3Qnwf1FW3Py2JqshSQ9j",
+                    "mimeType": "application/pdf",
+                    "size": "117843"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
                 "type": "folder",
                 "id": "1m_1yb6dtYKRdpK3UbLi_ygZ0zdsm1SGM",
                 "children": [
                   {
-                    "name": "17-1_PC1_QUINTEROS.pdf",
+                    "name": "BEG01_PC1_22-1_Quinteros.xlsx",
                     "type": "file",
-                    "id": "1Sgcxgfe5Chb5-v4_EoXsbC_YvR3Tyn51",
-                    "mimeType": "application/pdf",
-                    "size": "355803"
+                    "id": "1P55093StDvUsHPbDeSi5XtnMLw-oF9sQ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "134557"
                   },
                   {
-                    "name": "18-1_PC1_QUINTEROS.pdf",
+                    "name": "BEG01_PC1_22-2_Quinteros.pdf",
                     "type": "file",
-                    "id": "14323SdtOhSkLs8FpMO91APlmi7KleORr",
+                    "id": "1evDWubsGDO46pFXykkqzRhW3YEd58y8P",
                     "mimeType": "application/pdf",
-                    "size": "221861"
+                    "size": "105779"
                   },
                   {
-                    "name": "20-1_PC1_QUINTEROS.pdf",
+                    "name": "BEG01_PC1_20-2_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1DHvMNsZqaALBmEerZO_kvF81dfBJLz96",
+                    "mimeType": "application/pdf",
+                    "size": "163423"
+                  },
+                  {
+                    "name": "BEG01_PC1_20-1_Quinteros.pdf",
                     "type": "file",
                     "id": "18kk46BpGwO5lc-XMdKg0SNXGtg-sDaOT",
                     "mimeType": "application/pdf",
                     "size": "576523"
                   },
                   {
-                    "name": "18-2_PC1_QUINTEROS.pdf",
+                    "name": "BEG01_PC1_18-2_Quinteros.pdf",
                     "type": "file",
                     "id": "1gnIKodupwcIHKqMoD2aCM6ZX475qPfxm",
                     "mimeType": "application/pdf",
                     "size": "328487"
                   },
                   {
-                    "name": "PC1_-_20-2.docx",
+                    "name": "BEG01_PC1_18-1_Quinteros.pdf",
                     "type": "file",
-                    "id": "1RWhPtSot1jokvrwepQkNYfOtptO-SaqH",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "13796"
+                    "id": "14323SdtOhSkLs8FpMO91APlmi7KleORr",
+                    "mimeType": "application/pdf",
+                    "size": "221861"
+                  },
+                  {
+                    "name": "BEG01_PC1_17-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1Sgcxgfe5Chb5-v4_EoXsbC_YvR3Tyn51",
+                    "mimeType": "application/pdf",
+                    "size": "355803"
                   },
                   {
                     "name": "NN_PC1_QUINTEROS.pdf",
@@ -908,342 +1825,409 @@
                     "size": "1743243"
                   }
                 ],
-                "total_files": 6
+                "total_files": 8
               },
               {
-                "name": "MICRO_MACRO",
+                "name": "ES",
                 "type": "folder",
-                "id": "18zY4uK_aA3FYC33zObI0X9omFwYK3x7_",
+                "id": "1sGhhdtHjV4NgwQH28FEVXdAFa_o99xcm",
                 "children": [
                   {
-                    "name": "19-1_MA_QUINTEROS.pdf",
+                    "name": "BEG01_ES_20-1_Quinteros.pdf",
                     "type": "file",
-                    "id": "1RBOqG_2DT_5PU56X4Ii2scL7N4jT4u_V",
+                    "id": "10d_gRnOhwe3TghelVdc1pazpOj9aP9-u",
                     "mimeType": "application/pdf",
-                    "size": "406683"
+                    "size": "50866"
+                  },
+                  {
+                    "name": "BEG01_ES_20-2_Quinteros_Sol..pdf",
+                    "type": "file",
+                    "id": "1ZDDg3fnLJMoXgBXIkyWqkkLP7YQTh1Xf",
+                    "mimeType": "application/pdf",
+                    "size": "140726"
+                  },
+                  {
+                    "name": "BEG01_ES_19-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1JJzGwYwrifEGfOfoEHROlz6SdflH3KwH",
+                    "mimeType": "application/pdf",
+                    "size": "71801"
                   }
                 ],
-                "total_files": 1
+                "total_files": 3
               },
               {
-                "name": "E._F",
+                "name": "EP",
+                "type": "folder",
+                "id": "110SH_pH6J_DevaNi4nugr7BEppdfXnqF",
+                "children": [
+                  {
+                    "name": "BEG01_EP_22-1_Quinteros_Sol..xlsx",
+                    "type": "file",
+                    "id": "17dWa9Cli1VyHyzul_S0sY5eedunlhXWf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "27043"
+                  },
+                  {
+                    "name": "BEG01_EP_22-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1w5SrC6WB0mikApGGVwpIW7La8iNj7Qz6",
+                    "mimeType": "application/pdf",
+                    "size": "283744"
+                  },
+                  {
+                    "name": "BEG01_EP_21-1_Quinteros.xlsx",
+                    "type": "file",
+                    "id": "1UX0uiG2efpswo7q7ltsmJgjpNL_eUr8R",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "18884"
+                  },
+                  {
+                    "name": "BEG01_EP_23-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1XGE0AiQH385YoTIrqnFIME8U7xBhizjg",
+                    "mimeType": "application/pdf",
+                    "size": "263005"
+                  },
+                  {
+                    "name": "BEG01_EP_24-1_Quinteros_Sol..pdf",
+                    "type": "file",
+                    "id": "1aajS0hbfwuxDjB_Dd0jBRmnVqmMRpWtD",
+                    "mimeType": "application/pdf",
+                    "size": "677599"
+                  },
+                  {
+                    "name": "BEG01_EP_24-2_Quinteros_Y.pdf",
+                    "type": "file",
+                    "id": "1ItdL8vucNO4NUCVA-i7BCyHv3ydf3ELN",
+                    "mimeType": "application/pdf",
+                    "size": "297356"
+                  },
+                  {
+                    "name": "BEG01_EP_24-2_Quinteros_U.pdf",
+                    "type": "file",
+                    "id": "1L0Ssjzs235ZW685ZK8g32Wr_jPARfejt",
+                    "mimeType": "application/pdf",
+                    "size": "224342"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Quinteros_Sol..xlsx",
+                    "type": "file",
+                    "id": "1SSTwUpy8Xfoyn2jDAcp-_QUcPeDPBNFv",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "18877"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Quinteros.xlsx",
+                    "type": "file",
+                    "id": "1DK3v_YG8fWV2zlyqaZGT3E7IALYFl22F",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "11124"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Quinteros_Sol..pdf",
+                    "type": "file",
+                    "id": "16RmAxLAB9qH7VwNk0dUZotMlzLg-cvUy",
+                    "mimeType": "application/pdf",
+                    "size": "656278"
+                  },
+                  {
+                    "name": "BEG01_EP_20-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1HmnaWqI4rYvMpv44Wh0lW18sE2mdYl1W",
+                    "mimeType": "application/pdf",
+                    "size": "252069"
+                  },
+                  {
+                    "name": "BEG01_EP_19-2_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1Itwac_5qqNa57-lCHG_8mGnt4sqzXgxM",
+                    "mimeType": "application/pdf",
+                    "size": "7391"
+                  },
+                  {
+                    "name": "BEG01_EP_19-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "15_dW2V50k9j6JwDb1ef3EjhE4lDoKJP0",
+                    "mimeType": "application/pdf",
+                    "size": "6518"
+                  }
+                ],
+                "total_files": 13
+              },
+              {
+                "name": "EF",
                 "type": "folder",
                 "id": "1FYhgkhaqS_L55ctQhK5acIAt8ymUvu18",
                 "children": [
                   {
-                    "name": "20-2_EF_QUINTEROS.pdf",
+                    "name": "BEG01_EF_20-1_Quinteros.pdf",
                     "type": "file",
                     "id": "1imn8cbhCtflpBvG4YEL8ja5d2KzVRcK2",
                     "mimeType": "application/pdf",
                     "size": "417350"
                   },
                   {
-                    "name": "20-2_SOL_EF_QUINTEROS.pdf",
+                    "name": "BEG01_EF_21-2_Quinteros_Sol..xlsx",
+                    "type": "file",
+                    "id": "1UwkpB5X_gcRtL2V5NVKOwwBzV0GXt1zl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "36393"
+                  },
+                  {
+                    "name": "BEG01_EF_21-1_Quinteros.xlsx",
+                    "type": "file",
+                    "id": "1nyDC2sZU6UDJWF_TgxbDL-bYFX_haFXK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "24648"
+                  },
+                  {
+                    "name": "BEG01_EF_22-1_Quinteros.xlsx",
+                    "type": "file",
+                    "id": "1MVssVK_NWl53vE6KgLbkRcFrUKQTK3S1",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "19507"
+                  },
+                  {
+                    "name": "BEG01_EF_24-2_Quinteros.jpg",
+                    "type": "file",
+                    "id": "1UddVUC7E9oV9_35nWBEWPVQ8PYdK8RlZ",
+                    "mimeType": "image/jpeg",
+                    "size": "314601"
+                  },
+                  {
+                    "name": "BEG01_EF_25-1_Quinteros.pdf",
+                    "type": "file",
+                    "id": "1yCIVvgixiFk6HttLsLgIrtymUnI8gKp9",
+                    "mimeType": "application/pdf",
+                    "size": "57390"
+                  },
+                  {
+                    "name": "BEG01_EF_20-2_Quinteros_Sol..pdf",
                     "type": "file",
                     "id": "1BuN9tz7B7obUykJWc6SCWQ5TBYxEeSFD",
                     "mimeType": "application/pdf",
                     "size": "226648"
                   }
                 ],
-                "total_files": 2
+                "total_files": 7
               }
             ],
-            "total_files": 23
+            "total_files": 38
           },
           {
-            "name": "MIRANDA_TORRES,_CESAR_AURELIO",
+            "name": "Prof._Palacios",
             "type": "folder",
-            "id": "1vIqXa_92qSIdD7yYt2rglLXteiFFfmGT",
+            "id": "1Il9mhv7JzyKacGNB6yzZSQQ-F5ZCimVm",
             "children": [
               {
-                "name": "PC_4",
+                "name": "BEG01_PC1_PD1_25-2_Palacios_Sol..pdf",
+                "type": "file",
+                "id": "1QT2OUgxAtHlMKTsR44hvVbHPJZzJ56Gt",
+                "mimeType": "application/pdf",
+                "size": "473049"
+              },
+              {
+                "name": "BEG01_PC1_PD2_25-2_Palacios.pdf",
+                "type": "file",
+                "id": "1vUI5o-2pGJu6BGaloFk2-07kkXkimgd2",
+                "mimeType": "application/pdf",
+                "size": "256216"
+              },
+              {
+                "name": "EF",
                 "type": "folder",
-                "id": "1hPY1oP_I7ogtCMOR3bRulS1XhGW3IYQu",
+                "id": "1pBCyjHnunU88Eyvhsvr_0U6n95tN2nz0",
                 "children": [
                   {
-                    "name": "19-1_PC4_MIRANDA.jpg",
+                    "name": "BEG01_EF_24-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "1YIMIV0zSpXNHhpZISzPhrjtkAWg4yFl0",
-                    "mimeType": "image/jpeg",
-                    "size": "158131"
-                  },
-                  {
-                    "name": "20-1_PC4_TRABAJOMONOGRÁFICO_MIRANDA.pdf",
-                    "type": "file",
-                    "id": "1ZI_IDOA2UKwi_i9sbV_HxHh0tZwaolHJ",
+                    "id": "18FcKY4UKrrzoWJSWi82ZKS4OtmGRyWXO",
                     "mimeType": "application/pdf",
-                    "size": "661746"
+                    "size": "305484"
                   },
                   {
-                    "name": "20-1_PC4_MIRANDA.pdf",
+                    "name": "BEG01_EF_25-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "15GB0cKwB6AhFtynH6kc81pbPPW4qz1gF",
+                    "id": "1umMonu-iHcbKXS4PwQ2Lk6L5Jnnn4YqX",
                     "mimeType": "application/pdf",
-                    "size": "108801"
-                  },
-                  {
-                    "name": "18-1_PC4_MIRANDA.jpg",
-                    "type": "file",
-                    "id": "12jKXNL7zbGHCJjhCatFk0Sx0cC2w5k1X",
-                    "mimeType": "image/jpeg",
-                    "size": "33184"
-                  },
-                  {
-                    "name": "19-2_PC4_MIRANDA.pdf",
-                    "type": "file",
-                    "id": "1xegyHXu9eM7HcDXONeV1JhP-UaC_IzoO",
-                    "mimeType": "application/pdf",
-                    "size": "369206"
+                    "size": "267677"
                   }
                 ],
-                "total_files": 5
+                "total_files": 2
+              },
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1_SHpYxwpL6IsPAO_JFUARpZ0AeJnUf-R",
+                "children": [
+                  {
+                    "name": "BEG01_ES_24-2_Palacios_Sol..pdf",
+                    "type": "file",
+                    "id": "1Xl5yhMKVXjeSGKQGXII_UyvKzpbPz_yP",
+                    "mimeType": "application/pdf",
+                    "size": "359541"
+                  },
+                  {
+                    "name": "BEG01_ES_25-2_Palacios_Sol..pdf",
+                    "type": "file",
+                    "id": "14JeZgh6vCBtJZrtOR6rPyusBeHQMuADY",
+                    "mimeType": "application/pdf",
+                    "size": "499896"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1EMDuYrpryH5jzxh4v5gIxT_gEuuQqrCM",
+                "children": [
+                  {
+                    "name": "BEG01_EP_24-2_Palacios_Sol..pdf",
+                    "type": "file",
+                    "id": "1NrQlDWUvHbEZM6SDnqpy5QT8t7takORR",
+                    "mimeType": "application/pdf",
+                    "size": "568470"
+                  },
+                  {
+                    "name": "BEG01_EP_25-2_Palacios_Sol..pdf",
+                    "type": "file",
+                    "id": "1zBzpKg1K41PlHAwOZiLmkC2anSQZ_nSF",
+                    "mimeType": "application/pdf",
+                    "size": "530680"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1j8I-FUh7XjARcz40iTAIgLb-xgH1k8xB",
+                "children": [
+                  {
+                    "name": "BEG01_PC4_26-2_Palacios_Sol..pdf",
+                    "type": "file",
+                    "id": "12QTAUKv7a20uUPy3NXJVkIByYUT2MhOP",
+                    "mimeType": "application/pdf",
+                    "size": "299282"
+                  },
+                  {
+                    "name": "BEG01_PC4_25-2_Palacios.pdf",
+                    "type": "file",
+                    "id": "1I0KU3nchwMmdHVueIi_Ii6lbVueXwZPN",
+                    "mimeType": "application/pdf",
+                    "size": "289231"
+                  }
+                ],
+                "total_files": 2
               },
               {
                 "name": "PE",
                 "type": "folder",
-                "id": "1_cpEmxo_rOakaHFamdAbVj8sIYxc4cmy",
+                "id": "1viL1-vnKrxvfQMve2NDAMGtADnuV-4jr",
                 "children": [
                   {
-                    "name": "NN_PE_MIRANDA.pdf",
+                    "name": "BEG01_PE_25-2_Palacios.pdf",
                     "type": "file",
-                    "id": "1DjFkxt44x6_m58K_lxDPDfayYQlCnJWm",
+                    "id": "12yNvmMiG2RNjQsZ9RmhWcTyezHroZ4bA",
                     "mimeType": "application/pdf",
-                    "size": "96529"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "PC_2",
-                "type": "folder",
-                "id": "1uVcNW1y2TsenCRlv4mCB-dVHB7OWAbI8",
-                "children": [
-                  {
-                    "name": "20-2_PC2_MIRANDA.pdf",
-                    "type": "file",
-                    "id": "1akgMV-VZkPAIJ2iFXzjoAMlr0mQ7Erj-",
-                    "mimeType": "application/pdf",
-                    "size": "111091"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "ES",
-                "type": "folder",
-                "id": "15sit7bdghjFyZ8VPnhzBokLpUNqApQXR",
-                "children": [],
-                "total_files": 0
-              },
-              {
-                "name": "EP",
-                "type": "folder",
-                "id": "1aqLSJGNuFe3vQSjEqIQcov-BoMp4nz-C",
-                "children": [
-                  {
-                    "name": "20-1_EP_MIRANDA_X.pdf",
-                    "type": "file",
-                    "id": "1bd1Cm0WvJYzeUIVpj1192rSDBwwBfQEU",
-                    "mimeType": "application/pdf",
-                    "size": "526048"
+                    "size": "35873"
                   },
                   {
-                    "name": "20-1_EP_MIRANDA_V.pdf",
+                    "name": "BEG01_PE_25-II.docx",
                     "type": "file",
-                    "id": "1YBOj-Y8OKE6mFZBOUL9FEJXhX0i-5qxO",
-                    "mimeType": "application/pdf",
-                    "size": "542781"
+                    "id": "1n8IIqWooQ4fsJNGewk5ru5uilhYUysUa",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14327"
                   }
                 ],
                 "total_files": 2
               },
               {
-                "name": "EF",
+                "name": "PC3",
                 "type": "folder",
-                "id": "138Q1HQ8KoBIcPaDSNmez6D6ADIcYfm9u",
+                "id": "1dXbP7jNmTz5O67FsdElUBUV-MR-MGIMm",
                 "children": [
                   {
-                    "name": "20-2_EF_MIRANDA.pdf",
+                    "name": "BEG01_PC3_26-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "1Pum_4xwBJ5pDdwMyOGGrPjaZ5QJVNHcV",
+                    "id": "1FpnKImRT-_fns2qXUs4mOtOrAj_z-oE4",
                     "mimeType": "application/pdf",
-                    "size": "142415"
+                    "size": "378318"
                   },
                   {
-                    "name": "20-2_SOL_EF_MIRANDA.pdf",
+                    "name": "BEG01_PC3_25-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "1BCMqGCBahOfqZXnhPNjCD0JSREXxmSjQ",
+                    "id": "1YUctTIm0JNxumi0F09IlO3vNylBa_NOJ",
                     "mimeType": "application/pdf",
-                    "size": "1006764"
-                  },
-                  {
-                    "name": "BFI01_MIRANDA_EF_20-1_V.pdf",
-                    "type": "file",
-                    "id": "18lLGR4YOkuo4N51aWTACXWdjtiEgiRWZ",
-                    "mimeType": "application/pdf",
-                    "size": "111539"
-                  },
-                  {
-                    "name": "20-1_EF_MIRANDA_X.pdf",
-                    "type": "file",
-                    "id": "13y4l36SItBb4jRmrzKq7fBVQyjkrqVJD",
-                    "mimeType": "application/pdf",
-                    "size": "113516"
+                    "size": "287606"
                   }
                 ],
-                "total_files": 4
+                "total_files": 2
               },
               {
-                "name": "PC_3",
+                "name": "PC2",
                 "type": "folder",
-                "id": "1h-EZiS6kCwtCkM5mAYOBHYkIKXx3Wk0U",
+                "id": "1bDawECiuiXtgRWkCth__3P1nCY16q0FW",
                 "children": [
                   {
-                    "name": "20-1_PC3_MIRANDA_V.pdf",
+                    "name": "BEG01_PC2_25-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "1z8IoFkz7g7pQAIi7zjpy35-78pYj1OLi",
+                    "id": "1BZaqGRfJykWSsfu-fAKVIggnCH259Qms",
                     "mimeType": "application/pdf",
-                    "size": "111284"
-                  },
-                  {
-                    "name": "20-1_PC3_MIRANDA_X.pdf",
-                    "type": "file",
-                    "id": "16udSjiImUOy5I7EDyIiexPLTFrxQUIpW",
-                    "mimeType": "application/pdf",
-                    "size": "142681"
-                  },
-                  {
-                    "name": "19-1_PC3_MIRANDA.jpg",
-                    "type": "file",
-                    "id": "1ZPkzQf3R68y41nfdap80mZk64GgHDzyR",
-                    "mimeType": "image/jpeg",
-                    "size": "263179"
+                    "size": "321032"
                   }
                 ],
-                "total_files": 3
+                "total_files": 1
               },
               {
-                "name": "PC_1",
+                "name": "PC1",
                 "type": "folder",
-                "id": "1dbgE26SQWfTUOlLhjBjsx678JvpjmKea",
+                "id": "1SHHG37IxO36sBxgEJZxMLEDP2NCLbYev",
                 "children": [
                   {
-                    "name": "20-2_PC1_MIRANDA.pdf",
+                    "name": "BEG01_PC1_24-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "18m77qN7Tl4tAf_Vdie2mCliCBtxx3kjU",
+                    "id": "10FK2TxuuMr9HhkeTDIiY75bPT9jRR4Jf",
                     "mimeType": "application/pdf",
-                    "size": "110860"
+                    "size": "725210"
                   },
                   {
-                    "name": "20-1_PC1_MIRANDA.pdf",
+                    "name": "BEG01_PC1_25-2_Palacios_Sol..pdf",
                     "type": "file",
-                    "id": "1G-JFoSGZEFfgZrRQLcVBtzhAKeCoW9tK",
+                    "id": "1gTySjq2AdpZUnMk5IescbLPRkIoaOVfb",
                     "mimeType": "application/pdf",
-                    "size": "125424"
+                    "size": "301621"
                   }
                 ],
                 "total_files": 2
               }
             ],
-            "total_files": 18
-          },
-          {
-            "name": "MONDRAGÓN_HERNÁNDEZ,_MARGARITA_DELICIA",
-            "type": "folder",
-            "id": "1QJ4HI1SvWTMQOif-T7Vhac1hM3ovtuPn",
-            "children": [
-              {
-                "name": "PC_1",
-                "type": "folder",
-                "id": "1bc8VrLPbTyeR3Y-T7QfnSwHwIxoO-fap",
-                "children": [
-                  {
-                    "name": "20-1_MA_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1aTW-4UXCZmoImR-P-rIG1gvTsMbuTnsX",
-                    "mimeType": "application/pdf",
-                    "size": "929872"
-                  },
-                  {
-                    "name": "20-1_PC1_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1eP-dMGLnJy8w_-09Qri76vRiM_rbiGt1",
-                    "mimeType": "application/pdf",
-                    "size": "207519"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "ES",
-                "type": "folder",
-                "id": "12YViXIlNqnQOJStx4hDxdBq8paXNYd6q",
-                "children": [
-                  {
-                    "name": "20-1_ES_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1cR-0Riufg9k7921-KGZUjF80CUIPblKT",
-                    "mimeType": "application/pdf",
-                    "size": "563263"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "EP",
-                "type": "folder",
-                "id": "1lqSxpzv5bpfNg8ENA_udTNc3vWgzYOxL",
-                "children": [
-                  {
-                    "name": "20-1_EF_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1O3qiiVElFkDEmH0DNc9urW0NK4lB3OH8",
-                    "mimeType": "application/pdf",
-                    "size": "383126"
-                  }
-                ],
-                "total_files": 1
-              },
-              {
-                "name": "EF",
-                "type": "folder",
-                "id": "1iIAIpvPsj2x_uWNkCd4WTkSP38zUDdAM",
-                "children": [
-                  {
-                    "name": "20-2_SOL_EF_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1egztSruYaZI6GX-6EWRW-goyYjbxaUZo",
-                    "mimeType": "application/pdf",
-                    "size": "535415"
-                  },
-                  {
-                    "name": "20-1_EF_MONDRAGON.pdf",
-                    "type": "file",
-                    "id": "1VpPqjto4-Lax38rtZi4Lz7oW8rXjunOv",
-                    "mimeType": "application/pdf",
-                    "size": "702114"
-                  }
-                ],
-                "total_files": 2
-              }
-            ],
-            "total_files": 6
+            "total_files": 17
           }
         ],
-        "total_files": 57
-      },
-      {
-        "name": "S_Sílabo_2025_2_BEG01_Y_FIIS_-.pdf",
-        "type": "file",
-        "id": "1EevUIXGLk038GkxkrD2Q9jgOXxxsp4Va",
-        "mimeType": "application/pdf",
-        "size": "328733"
+        "total_files": 137
       },
       {
         "name": "Bibliografía_recomendada",
         "type": "folder",
         "id": "10ORLrw5SWReHYiTDpcU_adJfYjv_QMPq",
         "children": [
+          {
+            "name": "Principios_de_Economía_(7ma_edición)_-_Gregory_Mankiw.pdf",
+            "type": "file",
+            "id": "1MZO-MJ_hhw2CAMI4FLsx6kNV9hziqGl0",
+            "mimeType": "application/pdf",
+            "size": "9425003"
+          },
+          {
+            "name": "Principios_de_Economía_(6ta_edición)_-_Gregory_Mankiw.pdf",
+            "type": "file",
+            "id": "13PZ7w8nemiZcGBnhB6yxQ8TxI--aggTy",
+            "mimeType": "application/pdf",
+            "size": "15541702"
+          },
           {
             "name": "Economía_-_Michael_Loria_Parkin.pdf",
             "type": "file",
@@ -1259,20 +2243,6 @@
             "size": "2538185"
           },
           {
-            "name": "Texto_del_curso_Mankiew_7ma_edición.pdf",
-            "type": "file",
-            "id": "1MZO-MJ_hhw2CAMI4FLsx6kNV9hziqGl0",
-            "mimeType": "application/pdf",
-            "size": "9425003"
-          },
-          {
-            "name": "Economia_Principios_de_6taedicion_Gregory_M_(1).pdf",
-            "type": "file",
-            "id": "13PZ7w8nemiZcGBnhB6yxQ8TxI--aggTy",
-            "mimeType": "application/pdf",
-            "size": "15541702"
-          },
-          {
             "name": "Macroeconomía_-_Gregory_Mankiw.pdf",
             "type": "file",
             "id": "1ugtjdW3s_D8pILGlqLB24blPxp9lI1fM",
@@ -1283,6 +2253,6 @@
         "total_files": 5
       }
     ],
-    "total_files": 123
+    "total_files": 250
   }
 }

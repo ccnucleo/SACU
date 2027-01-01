@@ -2,7 +2,7 @@
   "course_id": "SW405",
   "course_name": "Ingeniería_de_Requerimientos_I",
   "id": "1XwcAMpZR6O5s7yvG1pKmQYU6tIsiHMzN",
-  "scanned_at": "2026-08-22T08:37:14.427805+00:00",
+  "scanned_at": "2027-01-01T03:51:13.116959+00:00",
   "tree": {
     "name": "Ingeniería_de_Requerimientos_I",
     "type": "folder",
@@ -13,6 +13,94 @@
         "type": "folder",
         "id": "1LXjju6oJdsPczuCJB7SISKnTsJier-uw",
         "children": [
+          {
+            "name": "MONOGRAFIA_4",
+            "type": "folder",
+            "id": "1kQPMg0mXrVs9KKqnxuenSYsRufEUBYRd",
+            "children": [
+              {
+                "name": "SW405_CASO_4_y_CASO_4.2_25-1.pdf",
+                "type": "file",
+                "id": "1bA78qPbftMvDKtkMCJvaMf7D-qsoAg4B",
+                "mimeType": "application/pdf",
+                "size": "175771"
+              },
+              {
+                "name": "SW405_CASO_4_26-2.pdf",
+                "type": "file",
+                "id": "1j7wJQx7j156OUyRjQthcmgD__ha3_W_h",
+                "mimeType": "application/pdf",
+                "size": "25993"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MONOGRAFIA_3",
+            "type": "folder",
+            "id": "1t4KiXdsPDY3XCOvEeW9HGLG52y45k3d4",
+            "children": [
+              {
+                "name": "SW405_CASO_3_25-1.pdf",
+                "type": "file",
+                "id": "1_V1KQrWMLhgpD8iKuwfnSUXU0AeUs0wv",
+                "mimeType": "application/pdf",
+                "size": "29449"
+              },
+              {
+                "name": "SW405_CASO_3_26-2.pdf",
+                "type": "file",
+                "id": "1rH5X5u2RedGDgMg8kBuLTYuvZdmFPrl0",
+                "mimeType": "application/pdf",
+                "size": "29404"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MONOGRAFIA_2",
+            "type": "folder",
+            "id": "1rEzGjCyJRohB3qWX5EPrOjRj6skhoeQ9",
+            "children": [
+              {
+                "name": "SW405_CASO_2_26-2.pdf",
+                "type": "file",
+                "id": "1qOohymZPgFsZWQ3vHzsAZC_bo-u5dSPK",
+                "mimeType": "application/pdf",
+                "size": "29998"
+              },
+              {
+                "name": "SW405_CASO_2_25-1.pdf",
+                "type": "file",
+                "id": "1CfjjUmT6wQmloS90pPMEKXuQY8_fvUUL",
+                "mimeType": "application/pdf",
+                "size": "27880"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MONOGRAFIA_1",
+            "type": "folder",
+            "id": "1rXYLSchg8phNZphmei0kP2OM-EFgdvXx",
+            "children": [
+              {
+                "name": "SW405_CASO_1_26-2.pdf",
+                "type": "file",
+                "id": "1K8OkmPcRLmU64nenmN9byRzBSgCccby6",
+                "mimeType": "application/pdf",
+                "size": "28050"
+              },
+              {
+                "name": "SW405_CASO_1_25-1",
+                "type": "file",
+                "id": "1dTnHO7IlUfhqfh5jyKxh68iVtdZxK4PP",
+                "mimeType": "image/png",
+                "size": "358919"
+              }
+            ],
+            "total_files": 2
+          },
           {
             "name": "ES",
             "type": "folder",
@@ -33,6 +121,20 @@
             "type": "folder",
             "id": "1ujNi-F15u_LtBpfq39F99qKArUlG5Blg",
             "children": [
+              {
+                "name": "SW405_EF_26-2_SOL.pdf",
+                "type": "file",
+                "id": "1kSP_7cYuvIRAXhKGV0qS-BzpwMGFygwK",
+                "mimeType": "application/pdf",
+                "size": "45390"
+              },
+              {
+                "name": "SW405_EF_26-1_SOL.pdf",
+                "type": "file",
+                "id": "1Csmf0oe813iqFTV8E6py8YEhDofTUyoT",
+                "mimeType": "application/pdf",
+                "size": "91194"
+              },
               {
                 "name": "SW405_EF_25-2_ENUNCIADO_Y_SOL",
                 "type": "file",
@@ -55,13 +157,20 @@
                 "size": "213684"
               }
             ],
-            "total_files": 3
+            "total_files": 5
           },
           {
             "name": "EP",
             "type": "folder",
             "id": "1hEKJEXDrMeoiLG3LG4aypSgBZ8GSOe7n",
             "children": [
+              {
+                "name": "SW405_EP_26-2.pdf",
+                "type": "file",
+                "id": "1rHvnusCkBnyMqZuWe2_6hcq9mYpE0W2K",
+                "mimeType": "application/pdf",
+                "size": "134814"
+              },
               {
                 "name": "SW405_EP_25-2",
                 "type": "file",
@@ -84,70 +193,10 @@
                 "size": "70079"
               }
             ],
-            "total_files": 3
-          },
-          {
-            "name": "PC4",
-            "type": "folder",
-            "id": "1kQPMg0mXrVs9KKqnxuenSYsRufEUBYRd",
-            "children": [
-              {
-                "name": "SW405_PC4_25-1_caso_4_y_caso_4.2.pdf",
-                "type": "file",
-                "id": "1bA78qPbftMvDKtkMCJvaMf7D-qsoAg4B",
-                "mimeType": "application/pdf",
-                "size": "175771"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC3",
-            "type": "folder",
-            "id": "1t4KiXdsPDY3XCOvEeW9HGLG52y45k3d4",
-            "children": [
-              {
-                "name": "SW405_PC3_25-1.pdf",
-                "type": "file",
-                "id": "1_V1KQrWMLhgpD8iKuwfnSUXU0AeUs0wv",
-                "mimeType": "application/pdf",
-                "size": "29449"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC2",
-            "type": "folder",
-            "id": "1rEzGjCyJRohB3qWX5EPrOjRj6skhoeQ9",
-            "children": [
-              {
-                "name": "SW405_PC2_25-1.pdf",
-                "type": "file",
-                "id": "1CfjjUmT6wQmloS90pPMEKXuQY8_fvUUL",
-                "mimeType": "application/pdf",
-                "size": "27880"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC1",
-            "type": "folder",
-            "id": "1rXYLSchg8phNZphmei0kP2OM-EFgdvXx",
-            "children": [
-              {
-                "name": "SW405_PC1_25-1",
-                "type": "file",
-                "id": "1dTnHO7IlUfhqfh5jyKxh68iVtdZxK4PP",
-                "mimeType": "image/png",
-                "size": "358919"
-              }
-            ],
-            "total_files": 1
+            "total_files": 4
           }
         ],
-        "total_files": 11
+        "total_files": 18
       },
       {
         "name": "SILABO-SW405_Ingenieria_de_Requerimientos_I.pdf",
@@ -379,6 +428,6 @@
         "total_files": 18
       }
     ],
-    "total_files": 30
+    "total_files": 37
   }
 }

@@ -2,12 +2,34 @@
   "course_id": "BMA01",
   "course_name": "Cálculo_diferencial",
   "id": "1CTy2N2wPCscglbg4gaM8O0zNv6DS948t",
-  "scanned_at": "2026-08-22T08:53:55.451028+00:00",
+  "scanned_at": "2027-01-01T04:10:34.976587+00:00",
   "tree": {
     "name": "Cálculo_diferencial",
     "type": "folder",
     "id": "1CTy2N2wPCscglbg4gaM8O0zNv6DS948t",
     "children": [
+      {
+        "name": "Tabla_de_Derivadas_Nuclear.pdf",
+        "type": "file",
+        "id": "1It3h0XbvsOSfuAlv8qpn49-SjSo4V2F-",
+        "mimeType": "application/pdf",
+        "size": "217682"
+      },
+      {
+        "name": "Asesorías",
+        "type": "folder",
+        "id": "1mVIc20mHvuV1xYIWjDn0HaonGHy0B-A7",
+        "children": [
+          {
+            "name": "asesoría_pc2_diferencial_26-1.pdf",
+            "type": "file",
+            "id": "1k9HIjbIDTK5j_bItOmJYYpRRUJc-93yM",
+            "mimeType": "application/pdf",
+            "size": "6823913"
+          }
+        ],
+        "total_files": 1
+      },
       {
         "name": "BMA01_Silabus.pdf",
         "type": "file",
@@ -26,179 +48,187 @@
             "id": "13XIVXD6BOPH6rDmsjIQDCeuOomHYz-cK",
             "children": [
               {
-                "name": "DERIVADA_COMO_RAZON_DE_CAMBIO.pdf",
-                "type": "file",
-                "id": "1EtTr5qMCCwz1FHdBhG-OidVWCGYvA4LK",
-                "mimeType": "application/pdf",
-                "size": "1766208"
-              },
-              {
-                "name": "DERIVADA_LATERALES_Y_REGLAS_DE_DERIVACION.pptx",
-                "type": "file",
-                "id": "1Nby4abR4l2URO48iZQ_YDKI5AYAhdV_Y",
-                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                "size": "366325"
-              },
-              {
-                "name": "LIMITE_INFINITOS_Y_ASINTOTAS.pdf",
-                "type": "file",
-                "id": "19IL8-_JZsn0E_Usb3Dy9GKJTuzzIF68Q",
-                "mimeType": "application/pdf",
-                "size": "3099718"
-              },
-              {
-                "name": "LIMITE_DE_FUNCIONES_REALES_1.pdf",
-                "type": "file",
-                "id": "1zM2XU4vDBCmJdx7VcGMLU6-NRrfn1JUm",
-                "mimeType": "application/pdf",
-                "size": "3295793"
-              },
-              {
-                "name": "NÚMEROS_REALES_2.pptx",
-                "type": "file",
-                "id": "1PHPWkrJYjGKgU12RXo7-4hc0X2TAejsi",
-                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                "size": "1449866"
-              },
-              {
-                "name": "NÚMEROS_REALES_1.pptx",
-                "type": "file",
-                "id": "17yf7WMAUp-n8gNe0mqmqAAK-T3_bfwoV",
-                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                "size": "532166"
-              },
-              {
-                "name": "LEYES_DEL_ALGEBRA_PROPOSICIONAL.pdf",
-                "type": "file",
-                "id": "1de1QCiWtJa-aWtq4TuG0BOh0f2eF6e4f",
-                "mimeType": "application/pdf",
-                "size": "1079117"
-              },
-              {
-                "name": "GRUPO_5_PROBLEMAS.docx",
-                "type": "file",
-                "id": "1pZfQdwjzV1ZmOyDiH0cmOqgrxTFR6QPs",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "895312"
-              },
-              {
-                "name": "REGLA_DE_LA_CADENA,_CONTINUIDAD_Y_DERIVADA.pdf",
-                "type": "file",
-                "id": "13FaFzv6H0QIdggjoP_o-4a25rkKcJ35-",
-                "mimeType": "application/pdf",
-                "size": "1737663"
-              },
-              {
-                "name": "CONTIUIDAD_DE_FUNCIONES_REALES.pdf",
-                "type": "file",
-                "id": "1RgayRk98tOnMFtT5x0Jj5O_TagrDJNYZ",
-                "mimeType": "application/pdf",
-                "size": "1958117"
-              },
-              {
-                "name": "CONTINUIDAD_DE_FUNCIONES_EN_INTERVALOS_CERRADOS.pdf",
-                "type": "file",
-                "id": "1sYdN3FkaxfIBNXHxOa2LpKWOrkRhyX1a",
-                "mimeType": "application/pdf",
-                "size": "1941942"
-              },
-              {
-                "name": "NÚMEROS_REALES.pdf",
-                "type": "file",
-                "id": "1NoB_wFD406eKh5-VKisPOuFHQZ1Vb0_i",
-                "mimeType": "application/pdf",
-                "size": "401807"
-              },
-              {
-                "name": "LIMITE_DE_FUNCIONES_REALES_PARTE_2.pdf",
-                "type": "file",
-                "id": "1-51tF-qWT5X34XZewIfJkuH9HaCdWF_9",
-                "mimeType": "application/pdf",
-                "size": "1121824"
-              },
-              {
-                "name": "TEOREMA_DE_L_HOSPITAL.pdf",
-                "type": "file",
-                "id": "1NJrNC23yIBhtaohlVHo3h2s78fiLJ9QY",
-                "mimeType": "application/pdf",
-                "size": "816266"
-              },
-              {
-                "name": "EXTREMOS_RELATIVOS_Y_ABSOLUTOS.pdf",
-                "type": "file",
-                "id": "17qcFFbE6UElzRAR_7ZZL5NRVAkP7z-fX",
-                "mimeType": "application/pdf",
-                "size": "2095969"
-              },
-              {
-                "name": "FUNCIONES_REALES_1.pdf",
-                "type": "file",
-                "id": "1y3IR2IE5wbHfWcYV1MAqQlQxFf9ExHew",
-                "mimeType": "application/pdf",
-                "size": "2082338"
-              },
-              {
-                "name": "CONJUNTOS_Y_OPERACIONES_1.pdf",
-                "type": "file",
-                "id": "1dzDOHc8M7T-Y2eFspP0mJ-63NbkWpXhv",
-                "mimeType": "application/pdf",
-                "size": "1015868"
-              },
-              {
-                "name": "FUNCIONES_INYECTIVA_,_SOBREYECTIVA,_BIYECTIVA_Y_INVERSA.pdf",
-                "type": "file",
-                "id": "1148Ir2qCzSx4HeaoMfkuk6I4dfwCL8WV",
-                "mimeType": "application/pdf",
-                "size": "1723589"
-              },
-              {
-                "name": "CONJUNTOS_Y_OPERACIONES_2.pdf",
-                "type": "file",
-                "id": "1rCrEVFXtdbz5AtP1weU3_ZW2SCSPTnLr",
-                "mimeType": "application/pdf",
-                "size": "560296"
-              },
-              {
-                "name": "DERIVADA_DE_UNA_FUNCION_REAL.pdf",
-                "type": "file",
-                "id": "1NSyvrvF0W7KmaDDZeeldVCOxBdLw-wIK",
-                "mimeType": "application/pdf",
-                "size": "916200"
-              },
-              {
-                "name": "CONCAVIDAD,_PUNTOS_DE_INFLEXION_GRAFICAS_Y_APLICACIONES.pdf",
-                "type": "file",
-                "id": "1Qi1fIy-E-peJOmaDXwM6YEZxWGo3kt4N",
-                "mimeType": "application/pdf",
-                "size": "2351206"
-              },
-              {
-                "name": "DERIVACION_IMPLICITA,_DERIVADA_DE_ORDEN_SUPERIOR_Y_TEOREMAS.pdf",
-                "type": "file",
-                "id": "1e9o-Zg8tnzZ_A2xATN7OAqzH7ug7qxyt",
-                "mimeType": "application/pdf",
-                "size": "1806963"
-              },
-              {
-                "name": "2020-08-05_12-16-42.mp4",
-                "type": "file",
-                "id": "1rqXn15cfcUKTw_vPM3J-mlEedl0yuM8Q",
-                "mimeType": "video/mp4",
-                "size": "226028343"
-              },
-              {
-                "name": "LÓGICA_PROPOSICIONAL_1.pdf",
-                "type": "file",
-                "id": "1zGKGmZ5lGrUgkwDI64Bs8bODC1LI0dwy",
-                "mimeType": "application/pdf",
-                "size": "334224"
-              },
-              {
-                "name": "LOGICA_PROPOSICIONAL_2.pdf",
-                "type": "file",
-                "id": "1jXMnGei1NzKVxv2oe9WlwzZfhW5heiw2",
-                "mimeType": "application/pdf",
-                "size": "554981"
+                "name": "Ika",
+                "type": "folder",
+                "id": "1Bc9mLOTrZcTE9SOcuYqWvrHNA3rslxOY",
+                "children": [
+                  {
+                    "name": "DERIVADA_COMO_RAZON_DE_CAMBIO.pdf",
+                    "type": "file",
+                    "id": "1EtTr5qMCCwz1FHdBhG-OidVWCGYvA4LK",
+                    "mimeType": "application/pdf",
+                    "size": "1766208"
+                  },
+                  {
+                    "name": "DERIVADA_LATERALES_Y_REGLAS_DE_DERIVACION.pptx",
+                    "type": "file",
+                    "id": "1Nby4abR4l2URO48iZQ_YDKI5AYAhdV_Y",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "366325"
+                  },
+                  {
+                    "name": "LIMITE_INFINITOS_Y_ASINTOTAS.pdf",
+                    "type": "file",
+                    "id": "19IL8-_JZsn0E_Usb3Dy9GKJTuzzIF68Q",
+                    "mimeType": "application/pdf",
+                    "size": "3099718"
+                  },
+                  {
+                    "name": "LIMITE_DE_FUNCIONES_REALES_1.pdf",
+                    "type": "file",
+                    "id": "1zM2XU4vDBCmJdx7VcGMLU6-NRrfn1JUm",
+                    "mimeType": "application/pdf",
+                    "size": "3295793"
+                  },
+                  {
+                    "name": "NÚMEROS_REALES_2.pptx",
+                    "type": "file",
+                    "id": "1PHPWkrJYjGKgU12RXo7-4hc0X2TAejsi",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1449866"
+                  },
+                  {
+                    "name": "NÚMEROS_REALES_1.pptx",
+                    "type": "file",
+                    "id": "17yf7WMAUp-n8gNe0mqmqAAK-T3_bfwoV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "532166"
+                  },
+                  {
+                    "name": "LEYES_DEL_ALGEBRA_PROPOSICIONAL.pdf",
+                    "type": "file",
+                    "id": "1de1QCiWtJa-aWtq4TuG0BOh0f2eF6e4f",
+                    "mimeType": "application/pdf",
+                    "size": "1079117"
+                  },
+                  {
+                    "name": "GRUPO_5_PROBLEMAS.docx",
+                    "type": "file",
+                    "id": "1pZfQdwjzV1ZmOyDiH0cmOqgrxTFR6QPs",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "895312"
+                  },
+                  {
+                    "name": "REGLA_DE_LA_CADENA,_CONTINUIDAD_Y_DERIVADA.pdf",
+                    "type": "file",
+                    "id": "13FaFzv6H0QIdggjoP_o-4a25rkKcJ35-",
+                    "mimeType": "application/pdf",
+                    "size": "1737663"
+                  },
+                  {
+                    "name": "CONTIUIDAD_DE_FUNCIONES_REALES.pdf",
+                    "type": "file",
+                    "id": "1RgayRk98tOnMFtT5x0Jj5O_TagrDJNYZ",
+                    "mimeType": "application/pdf",
+                    "size": "1958117"
+                  },
+                  {
+                    "name": "CONTINUIDAD_DE_FUNCIONES_EN_INTERVALOS_CERRADOS.pdf",
+                    "type": "file",
+                    "id": "1sYdN3FkaxfIBNXHxOa2LpKWOrkRhyX1a",
+                    "mimeType": "application/pdf",
+                    "size": "1941942"
+                  },
+                  {
+                    "name": "NÚMEROS_REALES.pdf",
+                    "type": "file",
+                    "id": "1NoB_wFD406eKh5-VKisPOuFHQZ1Vb0_i",
+                    "mimeType": "application/pdf",
+                    "size": "401807"
+                  },
+                  {
+                    "name": "LIMITE_DE_FUNCIONES_REALES_PARTE_2.pdf",
+                    "type": "file",
+                    "id": "1-51tF-qWT5X34XZewIfJkuH9HaCdWF_9",
+                    "mimeType": "application/pdf",
+                    "size": "1121824"
+                  },
+                  {
+                    "name": "TEOREMA_DE_L_HOSPITAL.pdf",
+                    "type": "file",
+                    "id": "1NJrNC23yIBhtaohlVHo3h2s78fiLJ9QY",
+                    "mimeType": "application/pdf",
+                    "size": "816266"
+                  },
+                  {
+                    "name": "EXTREMOS_RELATIVOS_Y_ABSOLUTOS.pdf",
+                    "type": "file",
+                    "id": "17qcFFbE6UElzRAR_7ZZL5NRVAkP7z-fX",
+                    "mimeType": "application/pdf",
+                    "size": "2095969"
+                  },
+                  {
+                    "name": "FUNCIONES_REALES_1.pdf",
+                    "type": "file",
+                    "id": "1y3IR2IE5wbHfWcYV1MAqQlQxFf9ExHew",
+                    "mimeType": "application/pdf",
+                    "size": "2082338"
+                  },
+                  {
+                    "name": "CONJUNTOS_Y_OPERACIONES_1.pdf",
+                    "type": "file",
+                    "id": "1dzDOHc8M7T-Y2eFspP0mJ-63NbkWpXhv",
+                    "mimeType": "application/pdf",
+                    "size": "1015868"
+                  },
+                  {
+                    "name": "FUNCIONES_INYECTIVA_,_SOBREYECTIVA,_BIYECTIVA_Y_INVERSA.pdf",
+                    "type": "file",
+                    "id": "1148Ir2qCzSx4HeaoMfkuk6I4dfwCL8WV",
+                    "mimeType": "application/pdf",
+                    "size": "1723589"
+                  },
+                  {
+                    "name": "CONJUNTOS_Y_OPERACIONES_2.pdf",
+                    "type": "file",
+                    "id": "1rCrEVFXtdbz5AtP1weU3_ZW2SCSPTnLr",
+                    "mimeType": "application/pdf",
+                    "size": "560296"
+                  },
+                  {
+                    "name": "DERIVADA_DE_UNA_FUNCION_REAL.pdf",
+                    "type": "file",
+                    "id": "1NSyvrvF0W7KmaDDZeeldVCOxBdLw-wIK",
+                    "mimeType": "application/pdf",
+                    "size": "916200"
+                  },
+                  {
+                    "name": "CONCAVIDAD,_PUNTOS_DE_INFLEXION_GRAFICAS_Y_APLICACIONES.pdf",
+                    "type": "file",
+                    "id": "1Qi1fIy-E-peJOmaDXwM6YEZxWGo3kt4N",
+                    "mimeType": "application/pdf",
+                    "size": "2351206"
+                  },
+                  {
+                    "name": "DERIVACION_IMPLICITA,_DERIVADA_DE_ORDEN_SUPERIOR_Y_TEOREMAS.pdf",
+                    "type": "file",
+                    "id": "1e9o-Zg8tnzZ_A2xATN7OAqzH7ug7qxyt",
+                    "mimeType": "application/pdf",
+                    "size": "1806963"
+                  },
+                  {
+                    "name": "2020-08-05_12-16-42.mp4",
+                    "type": "file",
+                    "id": "1rqXn15cfcUKTw_vPM3J-mlEedl0yuM8Q",
+                    "mimeType": "video/mp4",
+                    "size": "226028343"
+                  },
+                  {
+                    "name": "LÓGICA_PROPOSICIONAL_1.pdf",
+                    "type": "file",
+                    "id": "1zGKGmZ5lGrUgkwDI64Bs8bODC1LI0dwy",
+                    "mimeType": "application/pdf",
+                    "size": "334224"
+                  },
+                  {
+                    "name": "LOGICA_PROPOSICIONAL_2.pdf",
+                    "type": "file",
+                    "id": "1jXMnGei1NzKVxv2oe9WlwzZfhW5heiw2",
+                    "mimeType": "application/pdf",
+                    "size": "554981"
+                  }
+                ],
+                "total_files": 25
               }
             ],
             "total_files": 25
@@ -335,87 +365,177 @@
                 "id": "1QODTxvU-sKDzeIJf-Uqo_3unOv-Fe8TW",
                 "children": [
                   {
-                    "name": "LA_DERIVADA_17_DE_FEBRERO.docx",
-                    "type": "file",
-                    "id": "1E7GAHje2GGBQlAyjPYwbXmvv45W9DY2I",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "364695"
+                    "name": "6._LA_DERIVADA",
+                    "type": "folder",
+                    "id": "1hudOCuqXpoYNyBo46VAjbhXeHrcVyfUo",
+                    "children": [
+                      {
+                        "name": "(26-I)_LA_DERIVADA.pdf",
+                        "type": "file",
+                        "id": "1OAOsWjA5GspXKdyThPzJouQx5cqbMLkL",
+                        "mimeType": "application/pdf",
+                        "size": "577584"
+                      },
+                      {
+                        "name": "LA_DERIVADA_17_DE_FEBRERO.docx",
+                        "type": "file",
+                        "id": "1E7GAHje2GGBQlAyjPYwbXmvv45W9DY2I",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "364695"
+                      }
+                    ],
+                    "total_files": 2
                   },
                   {
-                    "name": "CONTINUIDAD_24_DE_NOVIEMBRE_2021.docx",
-                    "type": "file",
-                    "id": "1vSphfwPmOE2BxvwJ7Py2WKuzXzYWcAFw",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "155971"
+                    "name": "5._CONTINUIDAD",
+                    "type": "folder",
+                    "id": "1no_OYfJykyIn8PG2IeHoedCrfSPgE0iY",
+                    "children": [
+                      {
+                        "name": "(26-I)_CONTINUIDAD.pdf",
+                        "type": "file",
+                        "id": "12JZHhIblcyx4L9uThZwS06c9P6Yoz48Y",
+                        "mimeType": "application/pdf",
+                        "size": "365719"
+                      },
+                      {
+                        "name": "CONTINUIDAD_24_DE_NOVIEMBRE_2021.docx",
+                        "type": "file",
+                        "id": "1vSphfwPmOE2BxvwJ7Py2WKuzXzYWcAFw",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "155971"
+                      }
+                    ],
+                    "total_files": 2
                   },
                   {
-                    "name": "LIMITES_INFINITOS_17_DE_NOVIEMBRE_2021.docx",
-                    "type": "file",
-                    "id": "1Q0o6UxT6HL0osMnOy7Y3eydgstNfT0x_",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "84581"
+                    "name": "4._LÍMITES",
+                    "type": "folder",
+                    "id": "1tmtHmqP9IXRL8nr5TkcDjaPp81tUtcNT",
+                    "children": [
+                      {
+                        "name": "(26-I)_LIMITES.pdf",
+                        "type": "file",
+                        "id": "1hWzoKgCTjuUIjBEtvAYjhzgkp7tfuYJF",
+                        "mimeType": "application/pdf",
+                        "size": "384818"
+                      },
+                      {
+                        "name": "LIMITES_INFINITOS_17_DE_NOVIEMBRE_2021.docx",
+                        "type": "file",
+                        "id": "1Q0o6UxT6HL0osMnOy7Y3eydgstNfT0x_",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "84581"
+                      },
+                      {
+                        "name": "LIMITES_(14_DE_ENERO).docx",
+                        "type": "file",
+                        "id": "1eXIXs6dWQu4kyzLp-OzWTloaKzx4q_xs",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "68823"
+                      },
+                      {
+                        "name": "LIMITES_TRIGONOMETRICOS_EJEMPLOS_(1).docx",
+                        "type": "file",
+                        "id": "1Dxup3lUoFjy_-HkyROBv8KY0wST72erq",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "27117"
+                      }
+                    ],
+                    "total_files": 4
                   },
                   {
-                    "name": "LIMITES_(14_DE_ENERO).docx",
-                    "type": "file",
-                    "id": "1eXIXs6dWQu4kyzLp-OzWTloaKzx4q_xs",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "68823"
+                    "name": "3._FUNCIONES",
+                    "type": "folder",
+                    "id": "19wQcnqxeJK9OPwaDwBupI2jsK_rSU3eJ",
+                    "children": [
+                      {
+                        "name": "(26-I)_FUNCIONES.pdf",
+                        "type": "file",
+                        "id": "1hvSRWbm6WJyGtAryLsyFGrLMIQ69HOnt",
+                        "mimeType": "application/pdf",
+                        "size": "443272"
+                      },
+                      {
+                        "name": "FUNCIONES_UNIVALENTE_(_20_DE_OCTUBRE_2021_).docx",
+                        "type": "file",
+                        "id": "1seXh5DjWYgV6TPrvZ10Jwn6vkECMyOxH",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "101641"
+                      },
+                      {
+                        "name": "FUNCIONES_20_DE_MAYO_2021.docx",
+                        "type": "file",
+                        "id": "1FLGm8zTPCh4tRzVtgOejEGFCghaeUkCB",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "103159"
+                      },
+                      {
+                        "name": "CALCULO_DIFERENCIAL_(EJERCICIOS_DE_FUNCIONES_)_9_DE_JULIO.docx",
+                        "type": "file",
+                        "id": "1twzDXoveBJ1agTYBOYHc_17N3G0qRAI9",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "24959"
+                      }
+                    ],
+                    "total_files": 4
                   },
                   {
-                    "name": "FUNCIONES_UNIVALENTE_(_20_DE_OCTUBRE_2021_).docx",
-                    "type": "file",
-                    "id": "1seXh5DjWYgV6TPrvZ10Jwn6vkECMyOxH",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "101641"
+                    "name": "2._NÚMEROS_REALES_Y_MÁXIMO_ENTERO",
+                    "type": "folder",
+                    "id": "1djJc1aM-e3oAHzv3lw8eN4Az4XTK-4nL",
+                    "children": [
+                      {
+                        "name": "(26-I)_NÚMEROS_REALES_Y_MÁXIMO_ENTERO.pdf",
+                        "type": "file",
+                        "id": "1vqqc4kZOklwX_njFU62cGv9EUroMqM9G",
+                        "mimeType": "application/pdf",
+                        "size": "535441"
+                      },
+                      {
+                        "name": "NUMEROS_REALES_22_DE_ABRIL.docx",
+                        "type": "file",
+                        "id": "1ka8nduH5JubQ0d2ofez9p6f9FvuhnXMX",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "109470"
+                      },
+                      {
+                        "name": "MAXIMO_ENTERO_29_DE_SETIEMBRE_DEL_2021.docx",
+                        "type": "file",
+                        "id": "1LWhfZVP1LVhNhkE-47JxS0_Ad8vH61D8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "22889"
+                      }
+                    ],
+                    "total_files": 3
                   },
                   {
-                    "name": "LIMITES_TRIGONOMETRICOS_EJEMPLOS_(1).docx",
-                    "type": "file",
-                    "id": "1Dxup3lUoFjy_-HkyROBv8KY0wST72erq",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "27117"
-                  },
-                  {
-                    "name": "FUNCIONES_20_DE_MAYO_2021.docx",
-                    "type": "file",
-                    "id": "1FLGm8zTPCh4tRzVtgOejEGFCghaeUkCB",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "103159"
-                  },
-                  {
-                    "name": "CALCULO_DIFERENCIAL_(EJERCICIOS_DE_FUNCIONES_)_9_DE_JULIO.docx",
-                    "type": "file",
-                    "id": "1twzDXoveBJ1agTYBOYHc_17N3G0qRAI9",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "24959"
-                  },
-                  {
-                    "name": "INTRODUCCION_A_LAS_PROPOSICIONES_Y_CONJUNTOS_(_14_DE_SETIEMBRE_2021).docx",
-                    "type": "file",
-                    "id": "1Og3TaxYkK5xItgvzGeQD1ofAUb-S_gye",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "51480"
-                  },
-                  {
-                    "name": "NUMEROS_REALES_22_DE_ABRIL.docx",
-                    "type": "file",
-                    "id": "1ka8nduH5JubQ0d2ofez9p6f9FvuhnXMX",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "109470"
-                  },
-                  {
-                    "name": "MAXIMO_ENTERO_29_DE_SETIEMBRE_DEL_2021.docx",
-                    "type": "file",
-                    "id": "1LWhfZVP1LVhNhkE-47JxS0_Ad8vH61D8",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "22889"
+                    "name": "1._INTRODUCCIÓN_A_LAS_PROPOSICIONES_Y_CONJUNTOS",
+                    "type": "folder",
+                    "id": "1y4_sKEHs4-njhHzFeFb1eh04WLsB6-_o",
+                    "children": [
+                      {
+                        "name": "(26-I)_INTRODUCCION_A_LAS_PROPOSICIONES_Y_CONJUNTOS.pdf",
+                        "type": "file",
+                        "id": "1MdLkTchBY7sspzSfOZ8Ose-iNs90M17o",
+                        "mimeType": "application/pdf",
+                        "size": "417798"
+                      },
+                      {
+                        "name": "INTRODUCCION_A_LAS_PROPOSICIONES_Y_CONJUNTOS_(_14_DE_SETIEMBRE_2021).docx",
+                        "type": "file",
+                        "id": "1Og3TaxYkK5xItgvzGeQD1ofAUb-S_gye",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "51480"
+                      }
+                    ],
+                    "total_files": 2
                   }
                 ],
-                "total_files": 11
+                "total_files": 17
               }
             ],
-            "total_files": 11
+            "total_files": 17
           },
           {
             "name": "Ricardo_Chung_Ching",
@@ -812,7 +932,7 @@
             "total_files": 46
           }
         ],
-        "total_files": 97
+        "total_files": 103
       },
       {
         "name": "Prácticas_dirigidas",
@@ -900,17 +1020,17 @@
         "total_files": 11
       },
       {
-        "name": "Tabla_de_derivadas.pdf",
-        "type": "file",
-        "id": "1q4Le1uK2IWZVSbZZ9-ud9FQ8JT7g-j-I",
-        "mimeType": "application/pdf",
-        "size": "182808"
-      },
-      {
         "name": "Bibliografía_Recomendada",
         "type": "folder",
         "id": "11V1J5iYYiwkxGYv2tOWy3rKLlztMcBi5",
         "children": [
+          {
+            "name": "Introducción_al_Analisis_Matematico-Armando_Venero.pdf",
+            "type": "file",
+            "id": "16dQLhhBhdTGQbZpkwpYZwUF0ZoEOTInD",
+            "mimeType": "application/pdf",
+            "size": "14559933"
+          },
           {
             "name": "Cálculo_una_variable-Thomas.pdf",
             "type": "file",
@@ -961,7 +1081,7 @@
             "size": "23927122"
           }
         ],
-        "total_files": 7
+        "total_files": 8
       },
       {
         "name": "Planchas",
@@ -981,11 +1101,25 @@
             "id": "1ci1tIYa4Hoy9BlzhYO8iCP4QZDSm2Okt",
             "children": [
               {
-                "name": "BMA01_ES_26-1.jpeg",
+                "name": "BMA01_ES_26-2",
+                "type": "file",
+                "id": "1KULHEmxK4g3BPfixfrzmhLdzqwHS_TGI",
+                "mimeType": "application/pdf",
+                "size": "909263"
+              },
+              {
+                "name": "BMA01_ES_26-1",
                 "type": "file",
                 "id": "1jVHL7GxWMuj7Aa3nDaJjGbgIGD_uiCya",
                 "mimeType": "image/jpeg",
                 "size": "146469"
+              },
+              {
+                "name": "BMA01_ES_26-1_SOL.pdf",
+                "type": "file",
+                "id": "1bvYrv8hHnsi8JB2CI_5zGy7sth1ol8Tn",
+                "mimeType": "application/pdf",
+                "size": "732517"
               },
               {
                 "name": "Planchas_antiguas",
@@ -1108,13 +1242,20 @@
                 "size": "626369"
               }
             ],
-            "total_files": 17
+            "total_files": 19
           },
           {
             "name": "EP",
             "type": "folder",
             "id": "1TbGIsrIe-NI2iA8AQ5FfbFzQkUKw2tOl",
             "children": [
+              {
+                "name": "BMA01_EP_26-2.jpg",
+                "type": "file",
+                "id": "1ZtRWNwuVeJycZu-x4VDrQAaqPxutpZOy",
+                "mimeType": "image/jpeg",
+                "size": "188797"
+              },
               {
                 "name": "Planchas_antiguas",
                 "type": "folder",
@@ -1292,13 +1433,20 @@
                 "size": "128259"
               }
             ],
-            "total_files": 24
+            "total_files": 25
           },
           {
             "name": "PC3",
             "type": "folder",
             "id": "1PnQ1ClmYuMSAvjcmAyLnDymSBA9Elx-d",
             "children": [
+              {
+                "name": "BMA01_PC3_26-2.jpeg",
+                "type": "file",
+                "id": "1vx3ZmoePtrOkjlP5qi7P37AqC9_I1qbd",
+                "mimeType": "image/jpeg",
+                "size": "111936"
+              },
               {
                 "name": "Planchas_antiguas",
                 "type": "folder",
@@ -1455,13 +1603,20 @@
                 "size": "83968"
               }
             ],
-            "total_files": 21
+            "total_files": 22
           },
           {
             "name": "PC4",
             "type": "folder",
             "id": "178ZwXIk1Fg3FKqx9zr_7CEBIvGxQ-3Yk",
             "children": [
+              {
+                "name": "BMA01_PC4_26-2.jpg",
+                "type": "file",
+                "id": "1X1W4YOo-ADRgp8HMScoXObyrQFNZCWpV",
+                "mimeType": "image/jpeg",
+                "size": "62413"
+              },
               {
                 "name": "Planchas_antiguas",
                 "type": "folder",
@@ -1625,13 +1780,20 @@
                 "size": "3514167"
               }
             ],
-            "total_files": 22
+            "total_files": 23
           },
           {
             "name": "PC1",
             "type": "folder",
             "id": "1iVsdU_wuL2Jy0fEFIIs4dPBj8vz8gaE2",
             "children": [
+              {
+                "name": "BMA01_PC1_26-2",
+                "type": "file",
+                "id": "1Xa3wfbZEkzFhNuz6RoC1dJK3Pmqv1HnF",
+                "mimeType": "image/jpeg",
+                "size": "92908"
+              },
               {
                 "name": "Planchas_antiguas",
                 "type": "folder",
@@ -1788,13 +1950,20 @@
                 "size": "81806"
               }
             ],
-            "total_files": 21
+            "total_files": 22
           },
           {
             "name": "PE",
             "type": "folder",
             "id": "1wY8FKgFstptxynxJ-fusR_gjgsIKK3IL",
             "children": [
+              {
+                "name": "BMA01_PE_26-2.jpg",
+                "type": "file",
+                "id": "1IAKXJKfM4gjFV_GDwi516MwTN_jXqbo7",
+                "mimeType": "image/jpeg",
+                "size": "714912"
+              },
               {
                 "name": "BMA01_PE_26-1.jpg",
                 "type": "file",
@@ -1845,13 +2014,20 @@
                 "size": "35998"
               }
             ],
-            "total_files": 7
+            "total_files": 8
           },
           {
             "name": "PC2",
             "type": "folder",
             "id": "1QttVtLTxdoH1pAsg23jK9fjsJ5nnWU9M",
             "children": [
+              {
+                "name": "BMA01_PC2_26-2.pdf",
+                "type": "file",
+                "id": "1u4cwsoLpmi3voaCxd03wSdZLx6g6Wmt2",
+                "mimeType": "application/pdf",
+                "size": "73056"
+              },
               {
                 "name": "Planchas_antiguas",
                 "type": "folder",
@@ -2057,13 +2233,20 @@
                 "size": "117841"
               }
             ],
-            "total_files": 28
+            "total_files": 29
           },
           {
             "name": "EF",
             "type": "folder",
             "id": "1YQQkXFdYWotf9sw_RTbxCArcTyBhCCoR",
             "children": [
+              {
+                "name": "BMA01_EF_26-2.jpeg",
+                "type": "file",
+                "id": "1z7w5WRE1lQqZDWoBhK7acDUiZH0DD8LC",
+                "mimeType": "image/jpeg",
+                "size": "162671"
+              },
               {
                 "name": "BMA01_EF_23-1.pdf",
                 "type": "file",
@@ -2304,10 +2487,10 @@
                 "size": "102157"
               }
             ],
-            "total_files": 33
+            "total_files": 34
           }
         ],
-        "total_files": 174
+        "total_files": 183
       },
       {
         "name": "Riquelmer_Diferencial_24-2.pdf",
@@ -2317,6 +2500,6 @@
         "size": "15457510"
       }
     ],
-    "total_files": 292
+    "total_files": 309
   }
 }

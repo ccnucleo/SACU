@@ -1,203 +1,224 @@
 {
-  "total_courses": 62,
-  "total_files": 11939,
-  "scanned_at": "2026-08-22T08:57:04.515034+00:00",
+  "total_courses": 77,
+  "total_files": 14535,
+  "scanned_at": "2027-01-01T04:14:40.385754+00:00",
   "courses": [
     {
       "course_id": "AA001",
       "course_name": "Adicionales",
       "id": "1VjTcAiVKiT5Q8FxYQ8bGAn3YhJBTmqGg",
-      "scanned_at": "2026-08-22T08:57:03.695303+00:00",
-      "total_files": 761
+      "scanned_at": "2027-01-01T04:14:38.564939+00:00",
+      "total_files": 1070
     },
     {
       "course_id": "BEF01",
       "course_name": "Ética_y_Filosofía_política",
       "id": "1QvVkZjbb_T-9oRXHwOqyINgXmc-typtY",
-      "scanned_at": "2026-08-22T08:55:20.292980+00:00",
-      "total_files": 78
+      "scanned_at": "2027-01-01T04:12:12.266759+00:00",
+      "total_files": 104
     },
     {
       "course_id": "BEG01",
       "course_name": "Economía_general",
       "id": "1ChbvBElvSEyuYtmbVixwgpageShY8pID",
-      "scanned_at": "2026-08-22T08:55:08.551466+00:00",
-      "total_files": 123
+      "scanned_at": "2027-01-01T03:49:26.895527+00:00",
+      "total_files": 250
     },
     {
       "course_id": "BFI01",
       "course_name": "Física_1",
       "id": "1Iit498I9f36ubsriUaMnSQjUIDm9j3_B",
-      "scanned_at": "2026-08-22T08:54:42.589042+00:00",
-      "total_files": 566
+      "scanned_at": "2027-01-01T04:11:53.939020+00:00",
+      "total_files": 715
     },
     {
       "course_id": "BIC01",
       "course_name": "Intr._a_la_computación",
       "id": "1CYkqrGFyzuI2M6-BwUk-N2vei89pTkyj",
-      "scanned_at": "2026-08-22T08:38:02.965363+00:00",
-      "total_files": 219
+      "scanned_at": "2027-01-01T03:51:54.436926+00:00",
+      "total_files": 237
     },
     {
       "course_id": "BMA01",
       "course_name": "Cálculo_diferencial",
       "id": "1CTy2N2wPCscglbg4gaM8O0zNv6DS948t",
-      "scanned_at": "2026-08-22T08:53:55.451028+00:00",
-      "total_files": 292
+      "scanned_at": "2027-01-01T04:10:34.976587+00:00",
+      "total_files": 309
     },
     {
       "course_id": "BMA02",
       "course_name": "Cálculo_integral",
       "id": "1vkilNaHxEiHxMWsXblkWiI6g-fkfsur6",
-      "scanned_at": "2026-08-22T08:53:36.681083+00:00",
-      "total_files": 266
+      "scanned_at": "2027-01-01T04:10:10.776436+00:00",
+      "total_files": 378
     },
     {
       "course_id": "BMA03",
       "course_name": "Álgebra_lineal",
       "id": "15FWsZRX-edQyrjWkAjoul9t1dR00e11g",
-      "scanned_at": "2026-08-22T08:53:14.779848+00:00",
-      "total_files": 459
+      "scanned_at": "2027-01-01T04:09:53.589524+00:00",
+      "total_files": 328
     },
     {
       "course_id": "BQU01",
       "course_name": "Química_I",
       "id": "11zwqJfH6X5lLKE8YZFs0pOG4TEV5mSaw",
-      "scanned_at": "2026-08-22T08:52:34.219746+00:00",
-      "total_files": 391
+      "scanned_at": "2027-01-01T04:09:32.804619+00:00",
+      "total_files": 406
     },
     {
       "course_id": "BRC01",
       "course_name": "Redacción_y_comunicación",
       "id": "1tugS8kQiKAQCAAwWGgm87WRxbWttcb-9",
-      "scanned_at": "2026-08-22T08:51:54.412270+00:00",
+      "scanned_at": "2027-01-01T04:08:51.090071+00:00",
       "total_files": 184
     },
     {
       "course_id": "BRN01",
       "course_name": "Realidad_Nacional",
       "id": "1cSH-V8LGIB1dvYvqt_lG41VPUXHloPUU",
-      "scanned_at": "2026-08-22T08:51:33.621710+00:00",
-      "total_files": 76
+      "scanned_at": "2027-01-01T04:08:27.096029+00:00",
+      "total_files": 119
     },
     {
       "course_id": "FB101",
       "course_name": "Geometría_analítica",
       "id": "1QV3Xb3QcDwD2j16zBgAi-eW7Pyc1bsZZ",
-      "scanned_at": "2026-08-22T08:51:17.110665+00:00",
-      "total_files": 131
+      "scanned_at": "2027-01-01T04:07:57.676496+00:00",
+      "total_files": 153
     },
     {
       "course_id": "FB202",
       "course_name": "Química_II",
       "id": "1UGzmLpXHFlBij8LUOT5UBFdsznMM5MSc",
-      "scanned_at": "2026-08-22T08:51:06.753683+00:00",
-      "total_files": 192
+      "scanned_at": "2027-01-01T04:07:45.027299+00:00",
+      "total_files": 199
     },
     {
       "course_id": "FB301",
       "course_name": "Matemática_Discreta",
       "id": "1QyG9ZCaIMqBWo_zjIVsXNvP1A9nCG_5B",
-      "scanned_at": "2026-08-22T08:50:41.349959+00:00",
-      "total_files": 385
+      "scanned_at": "2027-01-01T04:07:16.196100+00:00",
+      "total_files": 490
     },
     {
       "course_id": "FB303",
       "course_name": "Cálculo_multivariable",
       "id": "15ut1IDTmUK_ux5U8g5aN2JbEDnKswadB",
-      "scanned_at": "2026-08-22T08:50:24.681025+00:00",
-      "total_files": 284
+      "scanned_at": "2027-01-01T04:06:24.631284+00:00",
+      "total_files": 292
     },
     {
       "course_id": "FB305",
       "course_name": "Estadística_y_probabilidades",
       "id": "16WESFV3l90UVc21MnSjbRZzD7Dh6GPT6",
-      "scanned_at": "2026-08-22T08:50:05.575167+00:00",
-      "total_files": 254
+      "scanned_at": "2027-01-01T04:06:06.040254+00:00",
+      "total_files": 315
     },
     {
       "course_id": "FB401",
       "course_name": "Física_2",
       "id": "1xIZyFar03zmySTQCGeR1RaYWcpoC9hxd",
-      "scanned_at": "2026-08-22T08:49:52.379943+00:00",
-      "total_files": 761
+      "scanned_at": "2027-01-01T04:05:40.568139+00:00",
+      "total_files": 906
     },
     {
       "course_id": "FB402",
       "course_name": "Cálculo_Numérico",
       "id": "1z-Dey9Yhli1wJaUTIbd-TCYnRHChtx1D",
-      "scanned_at": "2026-08-22T08:48:48.248752+00:00",
-      "total_files": 72
+      "scanned_at": "2027-01-01T03:50:10.559154+00:00",
+      "total_files": 188
     },
     {
       "course_id": "FB403",
       "course_name": "Ecuaciones_diferenciales",
       "id": "1CuQ_ETvnMiVuNSXwKQ1GYmhr1Gf8SBha",
-      "scanned_at": "2026-08-22T08:48:39.373399+00:00",
-      "total_files": 260
+      "scanned_at": "2027-01-01T04:04:16.878416+00:00",
+      "total_files": 312
     },
     {
       "course_id": "FB405",
       "course_name": "Estadística_Aplicada",
       "id": "1Qbqb5ZyH4C6y-3SY-ApL5ofhY3HsTOwY",
-      "scanned_at": "2026-08-22T08:48:15.229065+00:00",
-      "total_files": 101
+      "scanned_at": "2027-01-01T04:03:48.483551+00:00",
+      "total_files": 236
     },
     {
       "course_id": "FB501",
       "course_name": "Matemática_aplicada",
       "id": "1Y1A-VGz1tqhKqTyXmw90t5YPHkqY7Yig",
-      "scanned_at": "2026-08-22T08:48:05.511405+00:00",
+      "scanned_at": "2027-01-01T04:03:32.579915+00:00",
       "total_files": 61
     },
     {
       "course_id": "GE101",
-      "course_name": "Intr._a_la_ingeniería_industrial",
+      "course_name": "Intr._a_la_Ingeniería_Industrial",
       "id": "1B9ssm0ICZvYD6EHlnvGGYNvxNAkQr-Uf",
-      "scanned_at": "2026-08-22T08:37:31.688752+00:00",
+      "scanned_at": "2027-01-01T03:48:21.960561+00:00",
       "total_files": 52
     },
     {
       "course_id": "GE501",
       "course_name": "Teoría_Organizacional",
       "id": "1MMexLzlh1dpq3v3xarLECGDTyQZ8iqU3",
-      "scanned_at": "2026-08-22T08:36:48.356424+00:00",
+      "scanned_at": "2027-01-01T03:50:54.617876+00:00",
       "total_files": 66
     },
     {
       "course_id": "GE502",
       "course_name": "Ingeniería_del_Trabajo_I",
       "id": "1ieXrRf--rTpjU1xshzYZZBfLouqK6J7d",
-      "scanned_at": "2026-08-22T08:39:36.469395+00:00",
-      "total_files": 183
+      "scanned_at": "2027-01-01T03:53:35.528004+00:00",
+      "total_files": 237
     },
     {
       "course_id": "GE602",
       "course_name": "Contabilidad_financiera",
       "id": "1kW2nXRu15y10G_ZnHCs2xhqOLZeQcuN-",
-      "scanned_at": "2026-08-22T08:39:12.264127+00:00",
+      "scanned_at": "2027-01-01T03:53:01.952353+00:00",
       "total_files": 215
     },
     {
       "course_id": "GE604",
       "course_name": "Administración_y_Organización",
       "id": "1ShPDiH6npYSy7XI1sN45XGSeOd0YG7_-",
-      "scanned_at": "2026-08-22T08:40:10.760626+00:00",
+      "scanned_at": "2027-01-01T03:54:11.618304+00:00",
       "total_files": 51
     },
     {
       "course_id": "GE605",
       "course_name": "Sistema_y_Gestión_Financiera",
       "id": "1AeLT-aVCDA-LtgETDFJKTi2cT1bAIybo",
-      "scanned_at": "2026-08-22T08:47:54.498213+00:00",
+      "scanned_at": "2027-01-01T04:03:18.815421+00:00",
       "total_files": 75
+    },
+    {
+      "course_id": "GE702",
+      "course_name": "Ingeniería_Económica",
+      "id": "16A4jH2sR0EyzYv2EBBPKbJVsAnwNSusI",
+      "scanned_at": "2027-01-01T03:49:40.883011+00:00",
+      "total_files": 127
     },
     {
       "course_id": "GE703",
       "course_name": "Sistemas_Integrados_Empresariales",
       "id": "16aqx5R_vEPSOSXkcCahE0AwLu2txhxop",
-      "scanned_at": "2026-08-22T08:47:49.547110+00:00",
+      "scanned_at": "2027-01-01T04:03:12.495977+00:00",
       "total_files": 1
+    },
+    {
+      "course_id": "GE704",
+      "course_name": "Contabilidad_de_Costos_y_Presupuestos",
+      "id": "1ZSYeDIb60BcKoDEDD8wpzCfEsGk48nCU",
+      "scanned_at": "2027-01-01T03:47:16.057258+00:00",
+      "total_files": 2
+    },
+    {
+      "course_id": "GE906",
+      "course_name": "Gestión_Financiera",
+      "id": "1vhEq_ABfyNXBarpqwc2XTRCFmXo7AK3g",
+      "scanned_at": "2027-01-01T03:47:50.778577+00:00",
+      "total_files": 40
     },
     {
       "course_id": "GP235",
@@ -217,29 +238,36 @@
       "course_id": "HU102",
       "course_name": "Desarrollo_Personal",
       "id": "1IOg7XRmwKL5cUgK15MDzSDqGdtgLpZg6",
-      "scanned_at": "2026-08-22T08:47:48.701388+00:00",
-      "total_files": 153
+      "scanned_at": "2027-01-01T04:03:11.445437+00:00",
+      "total_files": 158
     },
     {
       "course_id": "HU201",
       "course_name": "Sociología",
       "id": "1_OV8z1PVG1P5VOpV_0YfAvcP9mtBL5o_",
-      "scanned_at": "2026-08-22T08:39:58.797768+00:00",
+      "scanned_at": "2027-01-01T03:53:57.982022+00:00",
       "total_files": 125
     },
     {
       "course_id": "HU301",
       "course_name": "Metodología_de_la_Investigación",
       "id": "1kN5UAjA7lcQRwHkUEhlvi76t74FC4OII",
-      "scanned_at": "2026-08-22T08:47:01.806922+00:00",
+      "scanned_at": "2027-01-01T04:02:24.117357+00:00",
       "total_files": 14
     },
     {
+      "course_id": "HU501",
+      "course_name": "Taller_de_Efectividad_Personal",
+      "id": "1vrK9aRIDcBiMfd6nGnoYvJAOtEkhW4rO",
+      "scanned_at": "2027-01-01T03:49:47.636245+00:00",
+      "total_files": 24
+    },
+    {
       "course_id": "IA001",
-      "course_name": "Int._a_la_Inteligencia_Artificial",
+      "course_name": "Intr._a_la_Inteligencia_Artificial",
       "id": "1N5IamtdydjnX_sSDXozu4M1TS16L9HJs",
-      "scanned_at": "2026-08-22T08:37:18.242316+00:00",
-      "total_files": 19
+      "scanned_at": "2027-01-01T03:48:42.035705+00:00",
+      "total_files": 21
     },
     {
       "course_id": "SI101",
@@ -249,46 +277,81 @@
       "total_files": 98
     },
     {
+      "course_id": "SI121",
+      "course_name": "Intr._a_la_Ingeniería_de_Sistemas",
+      "id": "1_aJ2ETD-CdF4Znp6DsNoMWe110VNBXL7",
+      "scanned_at": "2027-01-01T03:47:32.538549+00:00",
+      "total_files": 107
+    },
+    {
       "course_id": "SI205",
       "course_name": "Algoritmia_y_estructura_de_datos",
       "id": "1v7kfRxH4GU-T70VZY8b9aKRA6YAlWnYB",
-      "scanned_at": "2026-08-22T08:46:59.167906+00:00",
-      "total_files": 466
+      "scanned_at": "2027-01-01T04:02:20.799769+00:00",
+      "total_files": 479
     },
     {
       "course_id": "SI302",
       "course_name": "Programación_orientada_a_objetos",
       "id": "1n00wvOr0EFH-1aBF8EP9WzhM0XFdpI1c",
-      "scanned_at": "2026-08-22T08:44:10.395262+00:00",
-      "total_files": 2241
+      "scanned_at": "2027-01-01T03:59:27.672079+00:00",
+      "total_files": 2536
+    },
+    {
+      "course_id": "SI322",
+      "course_name": "Ingeniería_de_Requisitos",
+      "id": "1PxlN4QMSdiRhUBxr9Yf5C-seVvfEH5ge",
+      "scanned_at": "2027-01-01T03:50:40.329899+00:00",
+      "total_files": 51
     },
     {
       "course_id": "SI401",
       "course_name": "Lenguaje_de_programación",
       "id": "1YRZZBo1pzttBxXe8JHUMXgNY3BZDd6xt",
-      "scanned_at": "2026-08-22T08:45:00.053765+00:00",
+      "scanned_at": "2027-01-01T04:00:24.273942+00:00",
       "total_files": 3
     },
     {
       "course_id": "SI403",
       "course_name": "Metodología_de_Sistemas_Blandos",
       "id": "1MDnERzW5NlLgwRRsqW00h_7d4kv7JgRE",
-      "scanned_at": "2026-08-22T08:44:57.443327+00:00",
+      "scanned_at": "2027-01-01T04:00:21.840734+00:00",
       "total_files": 103
     },
     {
       "course_id": "SI405",
-      "course_name": "Modelado_conceptual_de_datos",
+      "course_name": "Modelado_Conceptual_de_Datos",
       "id": "1yoUJNHPm3l7rLNJM471YcaanK80zG9hi",
-      "scanned_at": "2026-08-22T08:44:53.917555+00:00",
-      "total_files": 9
+      "scanned_at": "2027-01-01T03:47:12.696948+00:00",
+      "total_files": 90
+    },
+    {
+      "course_id": "SI421",
+      "course_name": "Arquitectura_de_Computador_y_Sistemas_Operativos",
+      "id": "1ZiBiLeIowXV1urShluayDtj5mYXv_3iY",
+      "scanned_at": "2027-01-01T03:50:28.012948+00:00",
+      "total_files": 73
+    },
+    {
+      "course_id": "SI422",
+      "course_name": "Ciencia_Integrativa_de_Sistemas",
+      "id": "1v1r5nnVpK1ZvCnudYu3FQXi58cOtDVWu",
+      "scanned_at": "2027-01-01T03:48:49.443496+00:00",
+      "total_files": 14
+    },
+    {
+      "course_id": "SI425",
+      "course_name": "Transformación_Organizacional",
+      "id": "1bNYzW5W9sctEkP7ZfsOziM7_bkUNjf_b",
+      "scanned_at": "2027-01-01T03:47:15.039996+00:00",
+      "total_files": 0
     },
     {
       "course_id": "SI501",
       "course_name": "Investigación_de_Operaciones_I",
       "id": "1Wq39RYAw1pY2eT97MHUxu48WtvcFZzX_",
-      "scanned_at": "2026-08-22T08:40:37.011861+00:00",
-      "total_files": 385
+      "scanned_at": "2027-01-01T03:54:54.684224+00:00",
+      "total_files": 453
     },
     {
       "course_id": "SI502",
@@ -305,137 +368,179 @@
       "total_files": 35
     },
     {
+      "course_id": "SI505",
+      "course_name": "Diseño_de_Base_de_Datos",
+      "id": "1BKgOJT4QTQL5Q2aGxFwS_7lXnvAorVo6",
+      "scanned_at": "2027-01-01T03:48:06.462097+00:00",
+      "total_files": 58
+    },
+    {
+      "course_id": "SI523",
+      "course_name": "Métodos_Estadísticos_para_Aprendizaje_Automático",
+      "id": "1_9PhZFr4kVIj15FpfIFjwTZzzWJIk9v0",
+      "scanned_at": "2027-01-01T03:47:13.927543+00:00",
+      "total_files": 0
+    },
+    {
+      "course_id": "SI524",
+      "course_name": "Ingeniería_de_Sistemas_Complejos",
+      "id": "1KR7VBl2BSpI3uIjX_0c3Wgogcqsysw-K",
+      "scanned_at": "2027-01-01T03:47:14.502707+00:00",
+      "total_files": 0
+    },
+    {
       "course_id": "SI601",
       "course_name": "Investigación_de_Operaciones_II",
       "id": "13EMo8qILFsWoGCgov3AARMdfNaBTs0Yo",
-      "scanned_at": "2026-08-22T08:44:22.834839+00:00",
-      "total_files": 194
+      "scanned_at": "2027-01-01T03:59:49.730099+00:00",
+      "total_files": 265
     },
     {
       "course_id": "SI603",
       "course_name": "Modelado_de_Ciclo_de_Vida",
       "id": "1uLpmf_y9Yns6i530IgLwFwON7DcaiPsi",
-      "scanned_at": "2026-08-22T08:44:13.462130+00:00",
+      "scanned_at": "2027-01-01T03:59:32.493347+00:00",
       "total_files": 17
     },
     {
       "course_id": "SI604",
-      "course_name": "Análisis_de_Diseño_de_Sistemas",
+      "course_name": "Análisis_y_Diseño_de_Sistemas",
       "id": "1g2fL3uDdB8hoKjKqdrZiYaEjGi0ovgBj",
-      "scanned_at": "2026-08-22T08:44:11.295302+00:00",
-      "total_files": 1
+      "scanned_at": "2027-01-01T03:49:54.005985+00:00",
+      "total_files": 10
     },
     {
       "course_id": "SI605",
       "course_name": "Arquitectura_Empresarial",
       "id": "1X-0ihW3tIYahQCXU65tzMXENZvv1Beq4",
-      "scanned_at": "2026-08-22T08:44:46.388983+00:00",
+      "scanned_at": "2027-01-01T04:00:17.304846+00:00",
       "total_files": 24
     },
     {
       "course_id": "SW101",
-      "course_name": "Intr._a_la_ingeniería_de_software",
+      "course_name": "Intr._a_la_Ingeniería_de_Software",
       "id": "1aicpZFkeh4JPJY8N5ZOFBo4b91AN69HG",
-      "scanned_at": "2026-08-22T08:38:12.405208+00:00",
-      "total_files": 74
+      "scanned_at": "2027-01-01T03:48:35.248209+00:00",
+      "total_files": 82
     },
     {
       "course_id": "SW301",
       "course_name": "Arquitectura_de_Computadoras_I",
       "id": "1fZUP3f6cCjo6EKJgkeW5MMK4aD51dE9t",
-      "scanned_at": "2026-08-22T08:44:44.554038+00:00",
-      "total_files": 43
+      "scanned_at": "2027-01-01T04:00:15.059046+00:00",
+      "total_files": 46
     },
     {
       "course_id": "SW303",
       "course_name": "Lenguajes_de_Programación_I_(Imperativo)",
       "id": "1LleuD-Ic62mv1t7sexW2ju2i0BgH2hpP",
-      "scanned_at": "2026-08-22T08:44:37.631581+00:00",
+      "scanned_at": "2027-01-01T04:00:06.593393+00:00",
       "total_files": 63
     },
     {
       "course_id": "SW305",
       "course_name": "Algoritmia_y_estructura_de_datos_Avanzada",
       "id": "1x8KEB_7JQU82N-mXV5qkswEJ2U_bf2c3",
-      "scanned_at": "2026-08-22T08:38:22.933115+00:00",
-      "total_files": 73
+      "scanned_at": "2027-01-01T03:52:09.803904+00:00",
+      "total_files": 80
     },
     {
       "course_id": "SW403",
       "course_name": "Lenguajes_de_Programación_II_(Orientado_a_Objetos)",
       "id": "1zVGZI6tXyQX9LolxMxBBfTlqwXp7ZKtK",
-      "scanned_at": "2026-08-22T08:44:11.720615+00:00",
-      "total_files": 0
+      "scanned_at": "2027-01-01T03:59:30.675527+00:00",
+      "total_files": 19
     },
     {
       "course_id": "SW405",
       "course_name": "Ingeniería_de_Requerimientos_I",
       "id": "1XwcAMpZR6O5s7yvG1pKmQYU6tIsiHMzN",
-      "scanned_at": "2026-08-22T08:37:14.427805+00:00",
-      "total_files": 30
+      "scanned_at": "2027-01-01T03:51:13.116959+00:00",
+      "total_files": 37
     },
     {
       "course_id": "SW407",
       "course_name": "Sistemas_Operativos",
       "id": "1AC5dvIarxXmGHDtF0RHsvmaSNDi69thr",
-      "scanned_at": "2026-08-22T08:45:06.204861+00:00",
-      "total_files": 26
+      "scanned_at": "2027-01-01T04:00:44.904388+00:00",
+      "total_files": 77
     },
     {
       "course_id": "SW501",
       "course_name": "Arquitectura_de_Computadoras_II",
       "id": "1MjhvvmAJmfo2SyZwCh85pGudg_ofLjo-",
-      "scanned_at": "2026-08-22T08:37:14.886796+00:00",
-      "total_files": 0
+      "scanned_at": "2027-01-01T03:51:16.386483+00:00",
+      "total_files": 1
+    },
+    {
+      "course_id": "SW503",
+      "course_name": "Analisis_y_Modelamiento_del_Comportamiento",
+      "id": "1xT6uy6d-D8treirfv5K0yoaKR45ZKLqE",
+      "scanned_at": "2027-01-01T03:48:44.366333+00:00",
+      "total_files": 2
+    },
+    {
+      "course_id": "SW507",
+      "course_name": "Redes_y_Comunicaciones",
+      "id": "1f3yqXlNwPmGmfrEDu9mLPuD3XitORN16",
+      "scanned_at": "2027-01-01T03:50:15.916328+00:00",
+      "total_files": 40
     },
     {
       "course_id": "TE205",
       "course_name": "Dibujo_Técnico_y_Geometría_Descriptiva",
       "id": "1oL0s4f3q-j2f7n4IYfzs1UVw0MdXM9ph",
-      "scanned_at": "2026-08-22T08:37:04.768616+00:00",
-      "total_files": 177
+      "scanned_at": "2027-01-01T03:51:03.407943+00:00",
+      "total_files": 181
     },
     {
       "course_id": "TE301",
       "course_name": "Físico_Química_y_Operaciones_Unitarias",
       "id": "1fL_EaoJkCksaX3R9C0A_wuwty_wFQTY5",
-      "scanned_at": "2026-08-22T08:45:15.602482+00:00",
+      "scanned_at": "2027-01-01T04:00:55.163822+00:00",
       "total_files": 26
     },
     {
       "course_id": "TE302",
       "course_name": "Diseño_Asistido_por_Computador",
       "id": "1uHqZ-_d0e9hrlTw04GhAnBbXyQL25f5W",
-      "scanned_at": "2026-08-22T08:45:31.256721+00:00",
-      "total_files": 160
+      "scanned_at": "2027-01-01T04:01:07.742803+00:00",
+      "total_files": 161
     },
     {
       "course_id": "TE401",
       "course_name": "Termodinámica",
       "id": "1IWnyhsuuhCyQw_1Mf4HMW5jmyD12st9Q",
-      "scanned_at": "2026-08-22T08:45:58.730435+00:00",
-      "total_files": 323
+      "scanned_at": "2027-01-01T04:01:36.895286+00:00",
+      "total_files": 331
     },
     {
       "course_id": "TE501",
       "course_name": "Electricidad_y_electrónica_industrial",
       "id": "16xqCq-YTGIUgXKAOCrZaXkYfhzM_C0c3",
-      "scanned_at": "2026-08-22T08:38:47.332696+00:00",
-      "total_files": 216
+      "scanned_at": "2027-01-01T03:52:31.052850+00:00",
+      "total_files": 196
     },
     {
       "course_id": "TE503",
       "course_name": "Procesos_Industriales_I",
       "id": "1MHUQ0rRIv6PrUaltl-nfNWmrdkDVPLQP",
-      "scanned_at": "2026-08-22T08:40:05.168315+00:00",
+      "scanned_at": "2027-01-01T03:54:05.467436+00:00",
       "total_files": 87
     },
     {
       "course_id": "TE601",
       "course_name": "Ingeniería_de_materiales",
       "id": "1B-tXb_pxnrPC7sZlWFcBADc6a7J8XysP",
-      "scanned_at": "2026-08-22T08:40:53.287579+00:00",
+      "scanned_at": "2027-01-01T03:55:15.260441+00:00",
       "total_files": 121
+    },
+    {
+      "course_id": "TE703",
+      "course_name": "Ingeniería_de_procesos",
+      "id": "1W91TqxLCMGai1M2h4Tq0Xs-KgmfvIRad",
+      "scanned_at": "2027-01-01T03:47:45.835131+00:00",
+      "total_files": 35
     }
   ]
 }

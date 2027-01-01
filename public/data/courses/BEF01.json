@@ -2,12 +2,104 @@
   "course_id": "BEF01",
   "course_name": "Ética_y_Filosofía_política",
   "id": "1QvVkZjbb_T-9oRXHwOqyINgXmc-typtY",
-  "scanned_at": "2026-08-22T08:55:20.292980+00:00",
+  "scanned_at": "2027-01-01T04:12:12.266759+00:00",
   "tree": {
     "name": "Ética_y_Filosofía_política",
     "type": "folder",
     "id": "1QvVkZjbb_T-9oRXHwOqyINgXmc-typtY",
     "children": [
+      {
+        "name": "Bibliografía_recomendada",
+        "type": "folder",
+        "id": "17OS62aitIeyHBlzzO3NERZPb3KPlFW3g",
+        "children": [
+          {
+            "name": "Vicente_Fantone_Lógica_e_Introducción_a_la_Filosofía.pdf",
+            "type": "file",
+            "id": "1-Y2e485sTAgXnK7sC5uxwnv0wbzVP4PR",
+            "mimeType": "application/pdf",
+            "size": "24803961"
+          },
+          {
+            "name": "Etica_posmoderna_Zygmunt.pdf",
+            "type": "file",
+            "id": "1z6kQfOzz7D9rJYXbiNv2Dsen1e4eMqgX",
+            "mimeType": "application/pdf",
+            "size": "5200337"
+          },
+          {
+            "name": "Filosofía_política_una_breve_introducción_-_D_Miller.pdf",
+            "type": "file",
+            "id": "1sOxd8P6q0vpp4OVG4-hLbN4ko0qITMsX",
+            "mimeType": "application/pdf",
+            "size": "8218513"
+          },
+          {
+            "name": "El-Utilitarismo-John-Stuart-Mills.pdf",
+            "type": "file",
+            "id": "1sJ-mz8UAZ5ip6VrRlqkjj_yeDHRiBaZl",
+            "mimeType": "application/pdf",
+            "size": "217212"
+          },
+          {
+            "name": "Maquiavelo,_Nicolas._-_El_Principe_[1513].pdf",
+            "type": "file",
+            "id": "1QnLeKt6yVKJIBBZ_ArUSWhZhmvK0OY7f",
+            "mimeType": "application/pdf",
+            "size": "2086032"
+          },
+          {
+            "name": "Locke,_segundo_tratado_sobre_el_gobierno_civil.pdf",
+            "type": "file",
+            "id": "1fwrHBBabaH1-8iSeY9Q9hBgMjUJiTGww",
+            "mimeType": "application/pdf",
+            "size": "9674699"
+          },
+          {
+            "name": "Qué_es_la_Ilustración,_y_otros_escritos_de_ética,_política_y_filosofía_de_la_historia_-_Immanuel_Kant.pdf",
+            "type": "file",
+            "id": "1BkA716RbFYiDafaXiNXmeF4Ie6x_y6Kw",
+            "mimeType": "application/pdf",
+            "size": "6907684"
+          },
+          {
+            "name": "Lecciones_de_Etica_-_Immanuel_Kant.pdf",
+            "type": "file",
+            "id": "1WBdzj7WgPL3Rvt3R8bHyjQF6Mo-upDSV",
+            "mimeType": "application/pdf",
+            "size": "66011352"
+          },
+          {
+            "name": "La_República.pdf",
+            "type": "file",
+            "id": "1wR5rLhOyizw2JHMr-QGNshBjHOht0GIv",
+            "mimeType": "application/pdf",
+            "size": "848371"
+          },
+          {
+            "name": "Ética_a_Nicómano.pdf",
+            "type": "file",
+            "id": "1_49Av6WRfzLHFaWKxSLnIjwd5mwveDOZ",
+            "mimeType": "application/pdf",
+            "size": "993874"
+          },
+          {
+            "name": "Cortina_A._Ética_Mínima.pdf",
+            "type": "file",
+            "id": "1KgSz5YC0HjEIIfKGoet4Edjne5lCJjT5",
+            "mimeType": "application/pdf",
+            "size": "1123971"
+          }
+        ],
+        "total_files": 11
+      },
+      {
+        "name": "BEF01_Silabo.pdf",
+        "type": "file",
+        "id": "1N5pMZpS0wOrD_iGdzFxB7A7SwLHROcIE",
+        "mimeType": "application/pdf",
+        "size": "454008"
+      },
       {
         "name": "Rildo",
         "type": "folder",
@@ -437,24 +529,361 @@
         "id": "1t1aGw6Uwe3E6is2EVc73_GdTRAsyV11O",
         "children": [
           {
-            "name": "PLANCHAS",
+            "name": "Teoría",
+            "type": "folder",
+            "id": "12CpF8dwwKQ4dBS-DbPsAf2ASJPoS8txX",
+            "children": [
+              {
+                "name": "Semana_15_-_Monografía",
+                "type": "folder",
+                "id": "1UDe-hbMN5cP53660eJPGiKwNlu9v-pRl",
+                "children": [
+                  {
+                    "name": "PROCEDIMIENTO._REDACCIÓN_Y_EXPOSIÓN_DE_UNA_MONOGRAFÍA.docx",
+                    "type": "file",
+                    "id": "1ZMPQyfuYbXjoGZA-idW3btZId0PuMj09",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16117"
+                  },
+                  {
+                    "name": "ESQUEMA_DE_UNA_MONOGRADÍA.docx",
+                    "type": "file",
+                    "id": "1pM31LtDHWvFcofcW8N_iHCroBeltIoOI",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "33749"
+                  },
+                  {
+                    "name": "SUMILLAS_DE_PENSAMIENTOS_ÉTICOS_Y_POLÍTICOS.docx",
+                    "type": "file",
+                    "id": "1EdNrDaZSqFXZpfOHZFf0rrdd6ZLiTKKb",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "95973"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_14",
+                "type": "folder",
+                "id": "14FEIdhZrHg20YP88OVZu6qAT50Q8Wql3",
+                "children": [
+                  {
+                    "name": "PPT_-_EL_TRANSHUMANISMO_DE_Fereidoun_M._Esfandiary.ppt",
+                    "type": "file",
+                    "id": "1kZGPBN0t2ggMQQ2bwJpAvgaZZPfJnfTO",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "954368"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "15f3vd_gs2b7X7Z9Qkhz9l2kTS0KeT0LR",
+                "children": [
+                  {
+                    "name": "PPT_-_LIBERALISMO_Y_NEOLIBERALISMO.pptx",
+                    "type": "file",
+                    "id": "1u35pZSky-Nesx6iwKLLVx2XwmVcNkYeR",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "2056295"
+                  },
+                  {
+                    "name": "Lectura_-_EL_MITO_DEL_NEOLIBERALISMO_Enrique_Ghersi.docx",
+                    "type": "file",
+                    "id": "12h3c4Dzwtm3YksLOLzgXJurbtrqq_GSn",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "24345"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1RKKI6ofiTl-D-RbH0C61nkPxSfowxoWg",
+                "children": [
+                  {
+                    "name": "PPT_-_ÉTICA_DE_ZYGMUNT_BRAUM.ppt",
+                    "type": "file",
+                    "id": "1P1JKD0DtThi72473zc5o3v_zLNYoVMmn",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1618944"
+                  },
+                  {
+                    "name": "PPT_-_AXIOLOGÍA_-_JERAQUIZACIÓN_DE_VALORES.ppt",
+                    "type": "file",
+                    "id": "1zw5F1kMWGJ2n_UTvG3VNomBGogUCmP8b",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3415552"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_11",
+                "type": "folder",
+                "id": "1L-jWXICjMvfw7627wDyNKlm1Zs6V3IAD",
+                "children": [
+                  {
+                    "name": "PPT_-_LA_DEMOCRACIA.pptx",
+                    "type": "file",
+                    "id": "15RnzO1p-Nd25Z-Js85nXIGs3WbUeW55_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "398779"
+                  },
+                  {
+                    "name": "Lectura_-_ÉTICA_Y_POLÍTICA_EN_LA_SOCIEDAD_MODERNA.docx",
+                    "type": "file",
+                    "id": "15g4_eeWy8NJdy_hpyJOajOe2KpYu4EpM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "56804"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1-1VJ6b2-MRHPlhu53TfI13jR-pVSTp_G",
+                "children": [
+                  {
+                    "name": "Lectura_-_DEFINICIONES_DE_POLÍTICA.pdf",
+                    "type": "file",
+                    "id": "1BZ5avb2qwZqURjFpz6CrJEBe4wpUuNF3",
+                    "mimeType": "application/pdf",
+                    "size": "103810"
+                  },
+                  {
+                    "name": "PPT_-_IDEOLOGÍAS_POLÍTICAS..pptx",
+                    "type": "file",
+                    "id": "1JGmkf0QYxDGvnujPeKJRlA2MJJ5aO5kb",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "5248787"
+                  },
+                  {
+                    "name": "PPT_-_ÉTICA_y_POLÍTICA.ppt",
+                    "type": "file",
+                    "id": "1-PcIkKcDd3mzwnF7g3dXMDdMwvjVF5pq",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "8254976"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_09",
+                "type": "folder",
+                "id": "1vuKpybUP1X3JzH9XOhhFElaqXYR75F9q",
+                "children": [
+                  {
+                    "name": "PPT_-_ÉTICA_DE_KANT.pptx",
+                    "type": "file",
+                    "id": "1CwlQbczlLY0y8R92EHiB9gTx-tCajYQf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1585766"
+                  },
+                  {
+                    "name": "PPT_-_AXIOLOGÍA_-_JERAQUIZACIÓN_DE_VALORES.ppt",
+                    "type": "file",
+                    "id": "17UBD475wP3NK1DN_PSAFunHYZ-1oCnqb",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3418112"
+                  },
+                  {
+                    "name": "Lectura_-_AXIOLOGÍA_-_JERARQUIZACIÓN_DE_VALORES.docx",
+                    "type": "file",
+                    "id": "1xSZ61jl-IQuHtHjFUHz4aqWXxBvghqI0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "17415"
+                  },
+                  {
+                    "name": "PPT_-_AXIOLOGÍA.ppt",
+                    "type": "file",
+                    "id": "1RuOuW3Gwip3YaeWfh9ymEb0lmPyMrQ_o",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3008000"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Semana_07",
+                "type": "folder",
+                "id": "1sbvs019CJs_AEumESPopGccooZlL6TRS",
+                "children": [
+                  {
+                    "name": "Lectura_-_TEORÍAS_ÉTICAS_DEL_HUMANISMO_CLÁSICO_GRIEGO_.doc",
+                    "type": "file",
+                    "id": "1hJkfz2thiyezXuGmQ7jAesnGRUF7WUM2",
+                    "mimeType": "application/msword",
+                    "size": "161280"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_06",
+                "type": "folder",
+                "id": "1Oidp6488W_Jv70rDwukoG05wbVoexFJu",
+                "children": [
+                  {
+                    "name": "PPT_-_ÉTICA_MINIMA..ppt",
+                    "type": "file",
+                    "id": "10fkuC1EH7er2T2GA7tXgYLqhOheur0f7",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1786368"
+                  },
+                  {
+                    "name": "PPT_-_ÉTICA_DE_ARISTÓTELES.pptx",
+                    "type": "file",
+                    "id": "1BdgfCl9DfnzS15IOCSv9CX0trSM-A19o",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "656145"
+                  },
+                  {
+                    "name": "PPT-_ÉTICA_DE_PLATÓN.pptx",
+                    "type": "file",
+                    "id": "1WWP_NNnt__ywLzZdjPhUF2NOrmezVvbw",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "22138283"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_05",
+                "type": "folder",
+                "id": "1QDKvbc_vopb9hWvX5JLjUVmE974uwcLF",
+                "children": [
+                  {
+                    "name": "Lectura_-_EL_MUNDO_DE_SOFÍA_-_¿QUIEN_ES_SÓCRATES.docx",
+                    "type": "file",
+                    "id": "1nIiX1HcPL4aJ3fRO7rEYPuu9-_adGFHw",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "33013"
+                  },
+                  {
+                    "name": "PPT_-_ÉTICA_SOCRÁTICA.pptx",
+                    "type": "file",
+                    "id": "1rdJMyBx3LOXGOTdIgBLY-55MQLUmw35C",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "13995020"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_04",
+                "type": "folder",
+                "id": "1MBziGl24qGBvWHeeiORioKeP4SA73kgS",
+                "children": [
+                  {
+                    "name": "PPT_-_LA_LIBERTAD.ppt",
+                    "type": "file",
+                    "id": "1n7MKOUPMqIBlU2c3jNetZC84T2LEGbhH",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3273216"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_03",
+                "type": "folder",
+                "id": "1yCHwIseSXK2qaXlsFi02gYOMIXv44qoU",
+                "children": [
+                  {
+                    "name": "PPT_-_LA_ÉTICA_Y_LA_MORAL.pptx",
+                    "type": "file",
+                    "id": "1b1SJS899M5cOCJ296t1IYJsaMRvHQXPD",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1805312"
+                  },
+                  {
+                    "name": "PPT_-_HISTORIA_DE_LA_ÉTICA_Y_DE_LA_MORAL.pptx",
+                    "type": "file",
+                    "id": "17mAxG1y37VVgpDMr0-Ow4HwZktRZzD8O",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "9119026"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Semana_02",
+                "type": "folder",
+                "id": "1kXMY-x8KBqJH9Ak64QpCPIF6BMP09FRD",
+                "children": [
+                  {
+                    "name": "Lectura_-_DESARROLLO_DEL_PENSAMIENTO_FILOSÓFICO_EN_EL_DEVENIR_HISTÓRICO.pdf",
+                    "type": "file",
+                    "id": "1rkgP2ocQiQwTC4Pxzd_560-fp-e4s-nZ",
+                    "mimeType": "application/pdf",
+                    "size": "1088842"
+                  },
+                  {
+                    "name": "PPT_-_EL_CONOCIMIENTO_-_Enfoque_Neuropsicológico-Natural.pptx",
+                    "type": "file",
+                    "id": "14XLz2-Ah5m3PqlQNCEfFPUqnRdWdqHHv",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "5366272"
+                  },
+                  {
+                    "name": "PPT_-_EL_CONOCIMIENTO_FILOSÓFICO.pptx",
+                    "type": "file",
+                    "id": "1Ku7d82PlFr2f7QlutJg78fPjnrOeWVgB",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1425012"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_01",
+                "type": "folder",
+                "id": "1TOIewniPqXOdevZ9QXakbioFEw8QRmTP",
+                "children": [
+                  {
+                    "name": "PPT_-_INTRODUCCIÓN.pptx",
+                    "type": "file",
+                    "id": "1po7xqg9XwkkVTLBxRQ0MH8DD2-QsXLmU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "650086"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 30
+          },
+          {
+            "name": "Planchas",
             "type": "folder",
             "id": "1R8UDSAfMO-Y_v7jQllBZYLsH2TqYkeCa",
             "children": [
               {
-                "name": "PE_(sin_valor)",
+                "name": "PE_(Sin_puntaje)",
                 "type": "folder",
                 "id": "1i_I0cGIRABeY_Z90rBW8ohp3gm124VDW",
                 "children": [
                   {
-                    "name": "PE_22-2_W,X.pdf",
+                    "name": "BEF01_PE_26-2_Eloy_X.pdf",
+                    "type": "file",
+                    "id": "18Q9hMsKY49K5Mpl1J88hGsyPzX61SBx7",
+                    "mimeType": "application/pdf",
+                    "size": "289846"
+                  },
+                  {
+                    "name": "BEF01_PE_22-2_Eloy_W,X.pdf",
                     "type": "file",
                     "id": "1cjj6rOeDkj3wscV4gfQ8m7QCDrPUL2on",
                     "mimeType": "application/pdf",
                     "size": "286234"
                   }
                 ],
-                "total_files": 1
+                "total_files": 2
               },
               {
                 "name": "PC4",
@@ -462,43 +891,14 @@
                 "id": "11lxXaQgnLEpdgk9RhyQ0b1hdZhnE8pPy",
                 "children": [
                   {
-                    "name": "23-1",
-                    "type": "folder",
-                    "id": "1LwIrKOVCP-0-mfwI1kGQML_dDUhqeZpW",
-                    "children": [
-                      {
-                        "name": "PC4_2.jpg",
-                        "type": "file",
-                        "id": "1pN_1yagX9Jor9kp02jPQ70HlxLvFTg80",
-                        "mimeType": "image/jpeg",
-                        "size": "217747"
-                      },
-                      {
-                        "name": "PC4_1.jpg",
-                        "type": "file",
-                        "id": "1iP0ryvPLZVWtrHu3esntgb49SG9JLwT0",
-                        "mimeType": "image/jpeg",
-                        "size": "189178"
-                      },
-                      {
-                        "name": "PC4_3.jpg",
-                        "type": "file",
-                        "id": "1RLHH81SzUZre88OOB8rBgA-_pM5Gtll4",
-                        "mimeType": "image/jpeg",
-                        "size": "161943"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "PC4_Eloy_23-1.pdf",
+                    "name": "BEF01_PC4_23-1_Eloy.pdf",
                     "type": "file",
                     "id": "1Re83ykxA08dslhbJUsobQGMPJHBwX7-s",
                     "mimeType": "application/pdf",
                     "size": "692264"
                   }
                 ],
-                "total_files": 4
+                "total_files": 1
               },
               {
                 "name": "PC3",
@@ -506,57 +906,21 @@
                 "id": "1t4j1FkmkZXi35OAjptQyEId4Arf_AoUo",
                 "children": [
                   {
-                    "name": "23-1",
-                    "type": "folder",
-                    "id": "1ic1rBNV9cX1WA58jRPKlageiKJ_uII8S",
-                    "children": [
-                      {
-                        "name": "PC3_3.jpg",
-                        "type": "file",
-                        "id": "1RWfANRpHTQaaUE2X9ReX17ej3f_PO8Z4",
-                        "mimeType": "image/jpeg",
-                        "size": "196489"
-                      },
-                      {
-                        "name": "PC3_2.jpg",
-                        "type": "file",
-                        "id": "1Wjp8mI3v7Mt97jVuyN9aU5i2Oprve5gw",
-                        "mimeType": "image/jpeg",
-                        "size": "154098"
-                      },
-                      {
-                        "name": "PC3_4.jpg",
-                        "type": "file",
-                        "id": "1tZLsztNSz5ynv1DyzFFkvB7SssXM5EgJ",
-                        "mimeType": "image/jpeg",
-                        "size": "118249"
-                      },
-                      {
-                        "name": "PC3_1.jpg",
-                        "type": "file",
-                        "id": "1FJDx9KXhnHp_3UxlDCmMnpWC0ZDKQFWQ",
-                        "mimeType": "image/jpeg",
-                        "size": "136101"
-                      }
-                    ],
-                    "total_files": 4
-                  },
-                  {
-                    "name": "PC3_Eloy_23-1.pdf",
-                    "type": "file",
-                    "id": "1dK45pXjJupEZC3_CcBtEnLGzPFQom8zn",
-                    "mimeType": "application/pdf",
-                    "size": "779648"
-                  },
-                  {
-                    "name": "PC3_22-2.pdf",
+                    "name": "BEF01_PC3_22-2_Eloy.pdf",
                     "type": "file",
                     "id": "1IEUwaPQqgP3Dd292pbWGy79U4LU8fokS",
                     "mimeType": "application/pdf",
                     "size": "98968"
+                  },
+                  {
+                    "name": "BEF01_PC3_23-1_Eloy.pdf",
+                    "type": "file",
+                    "id": "1dK45pXjJupEZC3_CcBtEnLGzPFQom8zn",
+                    "mimeType": "application/pdf",
+                    "size": "779648"
                   }
                 ],
-                "total_files": 6
+                "total_files": 2
               },
               {
                 "name": "PC2",
@@ -564,71 +928,35 @@
                 "id": "14ysbkqdlcQmnaGkRnE0g88awZ3P4DrrQ",
                 "children": [
                   {
-                    "name": "23-1",
-                    "type": "folder",
-                    "id": "1EvZ77aDCPzrXDwV7oIDEKMjdY6f8FmWl",
-                    "children": [
-                      {
-                        "name": "pc2_etica_23-1_p3.jpeg",
-                        "type": "file",
-                        "id": "1EU1sSNJ3qchDuOLLR-QUH-2_ibbbT2iO",
-                        "mimeType": "image/jpeg",
-                        "size": "37696"
-                      },
-                      {
-                        "name": "pc2_etica_23-1_p5.jpeg",
-                        "type": "file",
-                        "id": "1i7Z6dABcS4XiyDuyVyjHXtv_K8wZ9_5w",
-                        "mimeType": "image/jpeg",
-                        "size": "59613"
-                      },
-                      {
-                        "name": "pc2_etica_23-1_p1.jpeg",
-                        "type": "file",
-                        "id": "17E1QW7ueWlS89teg3mhZaH1-6AEib_Va",
-                        "mimeType": "image/jpeg",
-                        "size": "63957"
-                      },
-                      {
-                        "name": "pc2_etica_23-1_p2.jpeg",
-                        "type": "file",
-                        "id": "1TEOVibZk4Xsa8j_KXUP55Yl--nx5WO5g",
-                        "mimeType": "image/jpeg",
-                        "size": "44440"
-                      },
-                      {
-                        "name": "pc2_etica_23-1_p4.jpeg",
-                        "type": "file",
-                        "id": "1n61DkBCsH0plh_2XFzFk5oNlkHvuSkRc",
-                        "mimeType": "image/jpeg",
-                        "size": "19760"
-                      }
-                    ],
-                    "total_files": 5
-                  },
-                  {
-                    "name": "PC2_Eloy_23-1.pdf",
+                    "name": "BEF01_PC2_23-1_Eloy.pdf",
                     "type": "file",
                     "id": "1myqyIDVf217YSVstjnUoJY6g6UawTWXo",
                     "mimeType": "application/pdf",
                     "size": "423811"
                   },
                   {
-                    "name": "PC2_22-1.pdf",
+                    "name": "BEF01_PC2_22-1_Eloy.pdf",
                     "type": "file",
                     "id": "1814YtPZ5byDSnmUNIK1Q65Gl1DeDBgdr",
                     "mimeType": "application/pdf",
                     "size": "471187"
                   },
                   {
-                    "name": "PC2_21-2_W,X.pdf",
+                    "name": "BEF01_PC2_21-2_Eloy.pdf",
                     "type": "file",
                     "id": "1jFYBGyY9ozM64V6YHREuJ3AN4T8I7KUW",
                     "mimeType": "application/pdf",
                     "size": "314586"
+                  },
+                  {
+                    "name": "BEF01_PC2_26-2_Lectura_-_TEORÍAS_ÉTICAS_DEL_HUMANISMO_CLÁSICO_GRIEGO_.doc",
+                    "type": "file",
+                    "id": "1F52x9GWQSJnYE84uPhkSlYinLyL23YWh",
+                    "mimeType": "application/msword",
+                    "size": "161280"
                   }
                 ],
-                "total_files": 8
+                "total_files": 4
               },
               {
                 "name": "PC1",
@@ -636,123 +964,50 @@
                 "id": "1DEmpaLUK0Gw1DLeDgs5fETroC0E4jWHM",
                 "children": [
                   {
-                    "name": "23-1",
-                    "type": "folder",
-                    "id": "1xIu4UmXQvReSDBVw6pyvpzq4dMXyu3z3",
-                    "children": [
-                      {
-                        "name": "PC1_2.jpg",
-                        "type": "file",
-                        "id": "1XaII9XMrT4RGCFD5m1ilS8aY-jPFkb16",
-                        "mimeType": "image/jpeg",
-                        "size": "257060"
-                      },
-                      {
-                        "name": "PC1_1.jpg",
-                        "type": "file",
-                        "id": "1bJFMt8abru5Tnn1UGkxBkb-r2Fk44ZN6",
-                        "mimeType": "image/jpeg",
-                        "size": "223393"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "PC1_22-1.pdf",
+                    "name": "BEF01_PC1_26_-2_Lectura_-_Fundamento_de_la_ética_y_la_moral.docx",
                     "type": "file",
-                    "id": "1LVqruJ2t8hoThEE24Q6d_KHkKA4ug_57",
-                    "mimeType": "application/pdf",
-                    "size": "530023"
+                    "id": "1k_5Dq83EOwuH0n-dukKsEWhkdNLJYZbO",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25547"
                   },
                   {
-                    "name": "I_PC_-_SEM_II_Respuestas.pdf",
+                    "name": "BEF01_PC1_24-2_Eloy_W,X_Sol.pdf",
                     "type": "file",
                     "id": "1kDIn0Ng5XjH2wNdUJEMXubT97xJRg1Cp",
                     "mimeType": "application/pdf",
                     "size": "490911"
                   },
                   {
-                    "name": "I_PC_-_SEM_II_Respuestas.docx",
-                    "type": "file",
-                    "id": "1UBYxH_D0GAy_F2Lu5Af7GpWlpAVc4Q9Y",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "78284"
-                  },
-                  {
-                    "name": "PC1_22-2_W,X.pdf",
+                    "name": "BEF01_PC1_22-2_Eloy_W,X_Sol.pdf",
                     "type": "file",
                     "id": "1SZOhTL41WV6cyKihR_qY8tP7F4pVyQx4",
                     "mimeType": "application/pdf",
                     "size": "346359"
                   },
                   {
-                    "name": "1ra_PC_-Cuestionario_-_Respuestas.pdf",
+                    "name": "BEF01_PC1_22-1_Eloy_W,X.pdf",
                     "type": "file",
-                    "id": "1cGfRyFHuxtKbBAefrsIra6t6OufJVLD4",
+                    "id": "1LVqruJ2t8hoThEE24Q6d_KHkKA4ug_57",
                     "mimeType": "application/pdf",
-                    "size": "175097"
+                    "size": "530023"
+                  },
+                  {
+                    "name": "BEF01_PC1_23-1_Eloy_W,X.pdf",
+                    "type": "file",
+                    "id": "1EhdmRM4OBSfD3kDcv4fdjztcByIiXBFG",
+                    "mimeType": "application/pdf",
+                    "size": "387499"
                   }
                 ],
-                "total_files": 7
+                "total_files": 5
               }
             ],
-            "total_files": 26
-          },
-          {
-            "name": "LECTURAS_ANALÍTICAS",
-            "type": "folder",
-            "id": "1vnYHVM4uRoAZ4dZ9IQ-Q2Rk2sz71slXd",
-            "children": [
-              {
-                "name": "DESARROLLO_DEL_PENSAMIENTO_FILOSÓFICO_EN_EL_DEVENIR_HISTÓRICO",
-                "type": "folder",
-                "id": "1q5hb8iQU8GseebOUu97atSDmgrEeLYU1",
-                "children": [
-                  {
-                    "name": "LA-24-2-PARTE2.jpg",
-                    "type": "file",
-                    "id": "1bPkrgClqqxJMjZNuK8qMVrgdyRq2RwNx",
-                    "mimeType": "image/jpeg",
-                    "size": "1001103"
-                  },
-                  {
-                    "name": "LA-24-2-PARTE3.jpg",
-                    "type": "file",
-                    "id": "1QOnB00baaQINVjsO12oegToaibp3K0vt",
-                    "mimeType": "image/jpeg",
-                    "size": "1005109"
-                  },
-                  {
-                    "name": "LA-24-2-PARTE4.jpg",
-                    "type": "file",
-                    "id": "1EbA9jetVbPWFRUfhYq15_413fxM_4dA-",
-                    "mimeType": "image/jpeg",
-                    "size": "1091700"
-                  },
-                  {
-                    "name": "LA-24-2-PARTE1.jpg",
-                    "type": "file",
-                    "id": "1B3V1h6t_c1FSGwmqEpSYXqccRDKDxWat",
-                    "mimeType": "image/jpeg",
-                    "size": "1087208"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "LA_VINCULACIÓN_ENTRE_ÉTICA_Y_POLÍTICA_EN_ARISTÓTELES",
-                "type": "folder",
-                "id": "1INqE1q2C31bXgKAlpPhAMhuQZh9EqkYQ",
-                "children": [],
-                "total_files": 0
-              }
-            ],
-            "total_files": 4
+            "total_files": 14
           }
         ],
-        "total_files": 30
+        "total_files": 44
       }
     ],
-    "total_files": 78
+    "total_files": 104
   }
 }

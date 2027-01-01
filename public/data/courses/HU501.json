@@ -1,0 +1,277 @@
+{
+  "course_id": "HU501",
+  "course_name": "Taller_de_Efectividad_Personal",
+  "id": "1vrK9aRIDcBiMfd6nGnoYvJAOtEkhW4rO",
+  "scanned_at": "2027-01-01T03:49:47.636245+00:00",
+  "tree": {
+    "name": "Taller_de_Efectividad_Personal",
+    "type": "folder",
+    "id": "1vrK9aRIDcBiMfd6nGnoYvJAOtEkhW4rO",
+    "children": [
+      {
+        "name": "Prof._Hiromoto",
+        "type": "folder",
+        "id": "1Jv1PIPAuECiPox07_G-ZCMu6kmzvepHN",
+        "children": [
+          {
+            "name": "Monografía",
+            "type": "folder",
+            "id": "1btM89LSm0I9oRmCZ-gp-_QH0aKGacvB8",
+            "children": [
+              {
+                "name": "Monografía_2",
+                "type": "folder",
+                "id": "1zUAELmyomvgNvBy7iZG9kLwS7bdjlKph",
+                "children": [
+                  {
+                    "name": "Instructivo_para_la_Monografia_02.docx",
+                    "type": "file",
+                    "id": "1WEBg3h9H7ne4J3UrsS0YLzuaZnpMqN81",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "19252"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Monografía_1",
+                "type": "folder",
+                "id": "1rxn2QIIub0gkxg4jmktuOJVxOFO0cRFM",
+                "children": [
+                  {
+                    "name": "Instructivo_para_la_Elaboración_del_Trabajo_Monográfico_01.pdf",
+                    "type": "file",
+                    "id": "1nESX8Wld4Z5GZ9VrtKyqkz5fJlNXFKvZ",
+                    "mimeType": "application/pdf",
+                    "size": "100897"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Guia_del_PMBOK_sexta_edicion_espanol.pdf",
+                "type": "file",
+                "id": "16ljgog6vdZIqXCKjSCx2Re1NkILeyDi2",
+                "mimeType": "application/pdf",
+                "size": "3389162"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "PC",
+            "type": "folder",
+            "id": "1a-MCtYfqxYj_jgyHOBnLmEJC9ml6j500",
+            "children": [
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1ksV9v46FidqUJkj0JehztycP1KPzOeUH",
+                "children": [
+                  {
+                    "name": "PE_2026-2_HU501",
+                    "type": "file",
+                    "id": "13nP4noWg_CK70nRfIPNYA6bNRBSX8h_2",
+                    "mimeType": "application/pdf",
+                    "size": "723417"
+                  },
+                  {
+                    "name": "PE_2026-1_HU501",
+                    "type": "file",
+                    "id": "1qKo_K0yfKEzvpnLTU2Zo5xUTzg7vmsjC",
+                    "mimeType": "image/jpeg",
+                    "size": "201423"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "13FCjiFMThMPPOKVFxjEsbglLNQCJ_SPk",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1O4OwjI-Dzc5WaglWwAqdurUD1wRAySOI",
+                "children": [
+                  {
+                    "name": "Pc3_Taller_Efectividad_Hiromoto.pdf",
+                    "type": "file",
+                    "id": "1xJKPbi5BKcJjjVhD-z8CgvopYfTDkRTZ",
+                    "mimeType": "application/pdf",
+                    "size": "695599"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1fRTGIpvB1_FS7XTT3aBse0VK3S1T3_HW",
+                "children": [
+                  {
+                    "name": "HU501_PC2_2026-2.pdf",
+                    "type": "file",
+                    "id": "1FAR7LtTlbb_gF6uDj2l6U_QjhF9IZj7b",
+                    "mimeType": "application/pdf",
+                    "size": "556081"
+                  },
+                  {
+                    "name": "HU501_PC2_2025-2",
+                    "type": "file",
+                    "id": "1dimjewF5GLEUj47LL72azTwamLFUWCnW",
+                    "mimeType": "image/jpeg",
+                    "size": "874026"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1DaXkjhRpff0Xbi8NoiCNsD7j9kb717oP",
+                "children": [
+                  {
+                    "name": "HU501_PC1_26-1.jpeg",
+                    "type": "file",
+                    "id": "1h5reQ2anTlcqGp7ZJf-Lmv07V8sTWjzF",
+                    "mimeType": "image/jpeg",
+                    "size": "172373"
+                  },
+                  {
+                    "name": "HU501_PC1_26-2.jpeg",
+                    "type": "file",
+                    "id": "1bgbL7td8SfI1h_rp6266zzcFxEp_xU_7",
+                    "mimeType": "image/jpeg",
+                    "size": "128526"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Libros_para_Controles_de_Lectura",
+            "type": "folder",
+            "id": "1l45L8n_DjMVGHoVd9qvDz70aJqGYyIPx",
+            "children": [
+              {
+                "name": "07_Submodalidades_PNL.pdf",
+                "type": "file",
+                "id": "1ZLcjEa8UErtuuakkbPLsYXTlKet-K829",
+                "mimeType": "application/pdf",
+                "size": "1578237"
+              },
+              {
+                "name": "06_Lectura_MINDFULNESS_PARTE_3.pdf",
+                "type": "file",
+                "id": "11vJ8Wo4zc6hrz3sP4r0lYrW44Fu3VFKI",
+                "mimeType": "application/pdf",
+                "size": "2673424"
+              },
+              {
+                "name": "03.1_Motivación_-_PNL.pdf",
+                "type": "file",
+                "id": "13sts8VKc8ZQTtBdrqyCXRZIvsSUsBElm",
+                "mimeType": "application/pdf",
+                "size": "8772901"
+              },
+              {
+                "name": "02_Presuposiciones_PNL.pdf",
+                "type": "file",
+                "id": "13Uor45n1R6k-vMIiKvtZL_4kW6P0d-Nu",
+                "mimeType": "application/pdf",
+                "size": "2019886"
+              },
+              {
+                "name": "01_Analisis_de_la_Confianza.pdf",
+                "type": "file",
+                "id": "1IhPjenqxl7ljPce-a9O9rBybpXQq9kxi",
+                "mimeType": "application/pdf",
+                "size": "3345398"
+              },
+              {
+                "name": "05_Lectura_MINDFULNESS_PARTE_1.pdf",
+                "type": "file",
+                "id": "1IYTHbvKsQrkKYX8R346jNTvRT8DyPkNL",
+                "mimeType": "application/pdf",
+                "size": "2169092"
+              },
+              {
+                "name": "03_Modelo_Comunicacion_PNL.pdf",
+                "type": "file",
+                "id": "1EtRQzhGLaCEL0NStfjAQ4IHuMgK9kdF3",
+                "mimeType": "application/pdf",
+                "size": "1169323"
+              },
+              {
+                "name": "04_Sistema_de_representacion_-_modalidades.pdf",
+                "type": "file",
+                "id": "1lZmm-7rjilTDM9PUmXoPEr5ODUAijc_1",
+                "mimeType": "application/pdf",
+                "size": "1430221"
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "16DX2pDBxYuDvyyAIXGpFyBjQsF4nmXAz",
+            "children": [
+              {
+                "name": "06_Habilidades_de_Gestion.pptx",
+                "type": "file",
+                "id": "1p8YsEoYCjbxB6BdAYGg_wi1YdZAaspNU",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "894780"
+              },
+              {
+                "name": "04_Comunicación_Asertiva.pptx",
+                "type": "file",
+                "id": "1NGrh6EgIAGYvKY2s8CMydM862mCmD8F6",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "10029572"
+              },
+              {
+                "name": "02_CONOCIENDO_LA_PNL-1.pptx",
+                "type": "file",
+                "id": "1A3jGoM4aZtf26JCGSuEtiHH9BHiE3L2z",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "26661968"
+              },
+              {
+                "name": "03_MINDFULLNESS.pptx",
+                "type": "file",
+                "id": "19YmIsOvNNq7SjQfYD1Kg-001xMTDcheI",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "6056764"
+              },
+              {
+                "name": "00_Sesion_01.pptx",
+                "type": "file",
+                "id": "1wal-TDVBgZpYPAQtE2w6MhdMrkjkQQQP",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "7671279"
+              },
+              {
+                "name": "01_Fortalecimiento_de_la_Confianza.pptx",
+                "type": "file",
+                "id": "1tsZ7GjbMqBss0q5ZY9MoU7r4SqQud-Am",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "11615673"
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 24
+      }
+    ],
+    "total_files": 24
+  }
+}

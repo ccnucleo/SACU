@@ -1,0 +1,643 @@
+{
+  "course_id": "SI505",
+  "course_name": "Diseño_de_Base_de_Datos",
+  "id": "1BKgOJT4QTQL5Q2aGxFwS_7lXnvAorVo6",
+  "scanned_at": "2027-01-01T03:48:06.462097+00:00",
+  "tree": {
+    "name": "Diseño_de_Base_de_Datos",
+    "type": "folder",
+    "id": "1BKgOJT4QTQL5Q2aGxFwS_7lXnvAorVo6",
+    "children": [
+      {
+        "name": "SI505_Sílabo.pdf",
+        "type": "file",
+        "id": "1oVXUvkToM4pn9gxb4zjfeazP-5hsnfnf",
+        "mimeType": "application/pdf",
+        "size": "167550"
+      },
+      {
+        "name": "Caballero_25-II",
+        "type": "folder",
+        "id": "1ansLkWujhuUnLOGUi6JgURfihkHIf_rA",
+        "children": [
+          {
+            "name": "Evaluaciones",
+            "type": "folder",
+            "id": "1svcyT0cVlURowyb9bu-7TRuoaRYbUeOB",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "Material_de_clase",
+            "type": "folder",
+            "id": "1UpQxIR51qxdUHR1VRFwo6wwq5mWtDJm5",
+            "children": [
+              {
+                "name": "Semana_13",
+                "type": "folder",
+                "id": "1aPQXlVKMA_QB7zBg-bg-3soy2uhzPfu3",
+                "children": [
+                  {
+                    "name": "S13-1_NoSQL_-_MongoDB.pdf",
+                    "type": "file",
+                    "id": "1Uqsci5tUXuCn_UUjgOKjIEq8yCU5FnHZ",
+                    "mimeType": "application/pdf",
+                    "size": "3222962"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_12",
+                "type": "folder",
+                "id": "1uy8nBsISwscm5xOgtnhS2oStoHRjMWX_",
+                "children": [
+                  {
+                    "name": "S12-1_Programación_Procedural_BD.pdf",
+                    "type": "file",
+                    "id": "1Q99obSSWJP6K-TShp1yxQ5vVYpfghtmx",
+                    "mimeType": "application/pdf",
+                    "size": "491097"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_10",
+                "type": "folder",
+                "id": "1s0Ee_BZUFD9S1djZyC1c4h_XjqGLuoqA",
+                "children": [
+                  {
+                    "name": "S10-1_Implementación.pdf",
+                    "type": "file",
+                    "id": "1dsVV3V5q4YH_ZrLc97dckQebl8Sc3SdL",
+                    "mimeType": "application/pdf",
+                    "size": "1153794"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_9",
+                "type": "folder",
+                "id": "1lgNFZROKTN2hhIiEHXsQd1IOUk9kKBJ0",
+                "children": [
+                  {
+                    "name": "S09-1_SQL_(Parte_2).pdf",
+                    "type": "file",
+                    "id": "1IBqzzrSUdyz2boLQzcAlq5bNhP5L5Ccb",
+                    "mimeType": "application/pdf",
+                    "size": "640185"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Semana_6",
+                "type": "folder",
+                "id": "1hpoKNfKbaNwV0Z__ajJ2ibZCkRtAbEiM",
+                "children": [
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "1YzN9IhOYWuTxBpqh36kpFmTH8R7Q83Bn",
+                    "children": [
+                      {
+                        "name": "S06.1_Almacenamiento_Físico_(Silberschatz_-_Cap_12_y_13).pdf",
+                        "type": "file",
+                        "id": "1rXgurWC8HxsHSTqghzOtmvE503HaB0ui",
+                        "mimeType": "application/pdf",
+                        "size": "1496215"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "S06-2_Desafíos_Técnicos.pdf",
+                    "type": "file",
+                    "id": "1yQKSIt76MwLcedV1J25yc-Yvx-amp59x",
+                    "mimeType": "application/pdf",
+                    "size": "1697970"
+                  },
+                  {
+                    "name": "S06-1_Diseño_Físico.pdf",
+                    "type": "file",
+                    "id": "1cVxQS3U-7sT5MH4RczWMTo5o424dZR52",
+                    "mimeType": "application/pdf",
+                    "size": "1771339"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Semana_4",
+                "type": "folder",
+                "id": "1o-nEdUmjtbMKsGt_KFDenSOJIwqpmzBI",
+                "children": [
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "1Im4Jt96VmFH6sPzede-IPz_7zLhdLZSe",
+                    "children": [
+                      {
+                        "name": "S04.3_[Extra]_Algebra_Relacional_y_Cálculo_Relacional_(Elmasri_2015_-_Cap_8).pdf",
+                        "type": "file",
+                        "id": "1mi9Sx7FS8VYgeoU1AnhPTtJAuh7VrSSH",
+                        "mimeType": "application/pdf",
+                        "size": "479492"
+                      },
+                      {
+                        "name": "S04.2_Normalización_(Elmasri_2015_-_Cap_14).pdf",
+                        "type": "file",
+                        "id": "12dDNPN6nQjeoL5-37cG9QD21ArFfooG8",
+                        "mimeType": "application/pdf",
+                        "size": "438933"
+                      },
+                      {
+                        "name": "S04.1_Conversión_de_MER_a_MR_(Elmasri_2015_-_Cap_9).pdf",
+                        "type": "file",
+                        "id": "1Yp-qUfPp_0CfK1q5sknBbvUZlAHKL3vr",
+                        "mimeType": "application/pdf",
+                        "size": "247003"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "S04-2_SQL_(Parte_1).pdf",
+                    "type": "file",
+                    "id": "1UngZ8Y689h52KUjskY_saMbs9_0VFm9-",
+                    "mimeType": "application/pdf",
+                    "size": "1066529"
+                  },
+                  {
+                    "name": "S04-1_Diseño_Lógico.pdf",
+                    "type": "file",
+                    "id": "1gqBu1d762PzaOrMb_Nx1BQ4IEexHt1lo",
+                    "mimeType": "application/pdf",
+                    "size": "2213875"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_3",
+                "type": "folder",
+                "id": "1srEZoRrU2hmac2bi7FLa5T-SXbWb-SEk",
+                "children": [
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "1ucgC0vQ20X_LZvxPP42Kdkh03bMbTjSQ",
+                    "children": [
+                      {
+                        "name": "S03.3_Modelo_Universal_de_Datos_(Silverston_2001_-_Cap_2_y_3)_.pdf",
+                        "type": "file",
+                        "id": "1f_cHZHQidOP0r8eoD0QuSvhmYorIF9XG",
+                        "mimeType": "application/pdf",
+                        "size": "792422"
+                      },
+                      {
+                        "name": "S03.2_Modelado_Conceptual_(Elmasri_2015_-_Cap_3_y_4).pdf",
+                        "type": "file",
+                        "id": "1CW94bk_QPNpzOYh9l7Hb5q6vTy23_lov",
+                        "mimeType": "application/pdf",
+                        "size": "776063"
+                      },
+                      {
+                        "name": "S03.1_Diseno_Interfaces_-_UI_(Tidwell_2020_-_Cap_10).pdf",
+                        "type": "file",
+                        "id": "1ryp2rBMACTYWmaAJhaeJHwp8Ov5bq95F",
+                        "mimeType": "application/pdf",
+                        "size": "6933520"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "S03-2_Diseño_Conceptual.pdf",
+                    "type": "file",
+                    "id": "1jNvicRwbj2-Q0Pz40ZB8EgLE6YuXHLHB",
+                    "mimeType": "application/pdf",
+                    "size": "1795364"
+                  },
+                  {
+                    "name": "S03-1_Diseño_Externo.pdf",
+                    "type": "file",
+                    "id": "1FbzbDbKzbDqdiCVP8S3wgU385lkboi-C",
+                    "mimeType": "application/pdf",
+                    "size": "2702486"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Semana_2",
+                "type": "folder",
+                "id": "1DcBzfFXHI49FRFLwHA20neBDdsPZy5eh",
+                "children": [
+                  {
+                    "name": "Lectura",
+                    "type": "folder",
+                    "id": "1iTCEKsayamYMa2CNkO0LAF_T7M0hbAam",
+                    "children": [
+                      {
+                        "name": "S02.3_Requisitos_(Pressman_2019_-_Cap_7_y_8).pdf",
+                        "type": "file",
+                        "id": "1uIL0aPenBfvLHH_BDWOd39UmWeu7cHu6",
+                        "mimeType": "application/pdf",
+                        "size": "13393960"
+                      },
+                      {
+                        "name": "S02.2_Modulos_y_Componentes_(Richards_2020-_Cap_3_y_8).pdf",
+                        "type": "file",
+                        "id": "1bQGBx-98Nf3cB85FYa7vTeqv3Hn1jS4i",
+                        "mimeType": "application/pdf",
+                        "size": "3180711"
+                      },
+                      {
+                        "name": "S02.1_Arquitectura_(Bass_2021_-_Cap_1).pdf",
+                        "type": "file",
+                        "id": "1iZkS70fXc7LFl1ZpqeMQiRqt3V-KRN_C",
+                        "mimeType": "application/pdf",
+                        "size": "700203"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "S02-1_Arquitectura.pdf",
+                    "type": "file",
+                    "id": "1LIQ57UEugz3-q30MzW6wxfjDNleXdV92",
+                    "mimeType": "application/pdf",
+                    "size": "1587084"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Semana_1",
+                "type": "folder",
+                "id": "1IyJAhun-mIt1nV6u6AWy2RqpKIlLydex",
+                "children": [
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "1u1WvVwgT7ApP9Wudn5c4WHo5cjxdAw1g",
+                    "children": [
+                      {
+                        "name": "S01.3_Modelos_de_Proceso_SWE_(Pressman_2019_-_Cap_2_y_3).pdf",
+                        "type": "file",
+                        "id": "1iKZEt2Hmjdnf4gIrWO2Fsh-fB-zwh86A",
+                        "mimeType": "application/pdf",
+                        "size": "8929028"
+                      },
+                      {
+                        "name": "S01.2_Proceso_de_Diseño_de_BD_(Coronel_2018_-_Cap_9).pdf",
+                        "type": "file",
+                        "id": "13Fl3P4X2RQtQXigMAxzwyWZOb8uHaPIk",
+                        "mimeType": "application/pdf",
+                        "size": "6702670"
+                      },
+                      {
+                        "name": "S01.1_Sistemas_de_BD_(Coronel_2018-_Cap_1).pdf",
+                        "type": "file",
+                        "id": "10sM8eH4wZxhc8tJjqvUc_r4vPMj5I-S5",
+                        "mimeType": "application/pdf",
+                        "size": "3460615"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "S01-2_Conceptos_Iniciales.pdf",
+                    "type": "file",
+                    "id": "1qpnJzgFu8T9QGAT5kDwsOEXdUPyo-Ihm",
+                    "mimeType": "application/pdf",
+                    "size": "1442189"
+                  },
+                  {
+                    "name": "S01-1_Presentación_del_Curso.pdf",
+                    "type": "file",
+                    "id": "1hoDzNm5Tr1ze0BZhHopwowostatPCz5z",
+                    "mimeType": "application/pdf",
+                    "size": "244987"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 26
+          }
+        ],
+        "total_files": 26
+      },
+      {
+        "name": "CATALOGO_DE_PRODUCTOS_(TIPO_SERVICIO).png",
+        "type": "file",
+        "id": "1Ycos7NUsjVYK4DxUc0mjOjsVNz6mCyhr",
+        "mimeType": "image/png",
+        "size": "80127"
+      },
+      {
+        "name": "METODOLOGIA-SI-505.pdf",
+        "type": "file",
+        "id": "1UKvNl3V9v-lz4L330ShmUAFtd2scWUCK",
+        "mimeType": "application/pdf",
+        "size": "25873"
+      },
+      {
+        "name": "Clases",
+        "type": "folder",
+        "id": "1S8KoofwBMQnLXD9WpKj6UmW543KoUQVm",
+        "children": [
+          {
+            "name": "BD2-ARQUITECTURA.pdf",
+            "type": "file",
+            "id": "1oDvCntIn0dfGnSXdDLqeC-UkIKPeiV5o",
+            "mimeType": "application/pdf",
+            "size": "431662"
+          },
+          {
+            "name": "BD1-REQUERMTO-DISEÑO.pdf",
+            "type": "file",
+            "id": "1mRn9bhR5H7dsTRZBNXbPREg8svA2F8FQ",
+            "mimeType": "application/pdf",
+            "size": "903545"
+          },
+          {
+            "name": "BD6-MOD-FIS.pdf",
+            "type": "file",
+            "id": "111ps91bxujjC4Gt6lfcTgTSKu8ndGBen",
+            "mimeType": "application/pdf",
+            "size": "616585"
+          },
+          {
+            "name": "BD15-ARQGESTORBD.pdf",
+            "type": "file",
+            "id": "1ZeVSfFYbGYcHtzdpnFNXGAcw-F_KU5xO",
+            "mimeType": "application/pdf",
+            "size": "1055116"
+          },
+          {
+            "name": "BD5-MOD-LOG.pdf",
+            "type": "file",
+            "id": "1aGbvK97q0WirCiQKDJg51cu7iFPkm2CI",
+            "mimeType": "application/pdf",
+            "size": "548865"
+          },
+          {
+            "name": "BD7-IND-REL.pdf",
+            "type": "file",
+            "id": "18-RbznDFRmDUK8r2H1deLjElCXT_auwi",
+            "mimeType": "application/pdf",
+            "size": "493655"
+          },
+          {
+            "name": "BD3-MOD-EXT.pdf",
+            "type": "file",
+            "id": "1tzLxGYEsUP5JK8gTwJTKNRbO4alaTGfl",
+            "mimeType": "application/pdf",
+            "size": "594474"
+          },
+          {
+            "name": "BD13-OPTIMIZACION-GESTORBD.pdf",
+            "type": "file",
+            "id": "1rGgGME2EjT4wrtNYA2RGR4zsVKwh6j8t",
+            "mimeType": "application/pdf",
+            "size": "513150"
+          },
+          {
+            "name": "BD9-ON-LINE.pdf",
+            "type": "file",
+            "id": "1z63C_9X9qtFh2WHNM1zin3jfgrGQVpg_",
+            "mimeType": "application/pdf",
+            "size": "186562"
+          },
+          {
+            "name": "BD10-BATCH.pdf",
+            "type": "file",
+            "id": "1_rCaoENCfsNwU0AThOImWwz3tM8Fd4YD",
+            "mimeType": "application/pdf",
+            "size": "576768"
+          }
+        ],
+        "total_files": 10
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1WIdRlE4nu-m0Ha3kLNHouPO_Oua62Fa8",
+        "children": [
+          {
+            "name": "MONOGRAFÍA_FINAL",
+            "type": "folder",
+            "id": "1Stmbm1TprjlUNSGzUsXGtgl8Xh1JHyYY",
+            "children": [
+              {
+                "name": "mantenimiento_final.pdf",
+                "type": "file",
+                "id": "1d5nmL78jjCVmH3d9zxo7Qdqt7lbvbxe8",
+                "mimeType": "application/pdf",
+                "size": "1563510"
+              },
+              {
+                "name": "sistema_de_almacenamiento_entregable_final.pdf",
+                "type": "file",
+                "id": "1Ye-YKT-aoYApmrFW_rqPKfK9HupSL3vq",
+                "mimeType": "application/pdf",
+                "size": "3269687"
+              },
+              {
+                "name": "monografía_cobranzas_dbd.pdf",
+                "type": "file",
+                "id": "1iZ2NIKT6TLKehsMU_LvWP9_IyL0KFfqz",
+                "mimeType": "application/pdf",
+                "size": "19407423"
+              },
+              {
+                "name": "cierre_de_ventas_monografía_entrega_final.pdf",
+                "type": "file",
+                "id": "1yRVBKl-Tal5MPRzWp8TGx0wp6pHKecF6",
+                "mimeType": "application/pdf",
+                "size": "7655144"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1-iDUiYtuP2gQ8O9WS77SN2i5S9R6rLrt",
+            "children": [
+              {
+                "name": "SOLUCION-PARCIAL_DISEÑO_BASE_DATOS.docx",
+                "type": "file",
+                "id": "1QpcRCnMb-r5izU8QNu3VyZQS2ORi7rIY",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1339317"
+              },
+              {
+                "name": "PARCIAL_DISEÑO_BASE_DATOS.docx",
+                "type": "file",
+                "id": "1v-vv7fM4ab_e9Q1l1ci3LK5Ia6XtW_jd",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "16870"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "1P7S5GWsO5qjrqX60lZ7qt1o6XjOwqMr5",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL_DE_BASE_DATOS_2024-1.docx",
+                "type": "file",
+                "id": "1xZi6kb3sWy6GsBfvaynS1hH5sQy1MGzA",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "31504"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "ES",
+            "type": "folder",
+            "id": "1__AG9qz4qLmT1kj3sV9BFt4x7cKREQLu",
+            "children": [
+              {
+                "name": "examen-Susti-BASE-DATOS.docx",
+                "type": "file",
+                "id": "1UdKUiZSAUEmmLJXg2lTyWDRUzQAXYM2X",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "20398"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC4",
+            "type": "folder",
+            "id": "1LpH7na0tCvB0YWI7_Bk5EcEFUM0eiCZ8",
+            "children": [
+              {
+                "name": "TAREA_3_DBD_HECHA.pdf",
+                "type": "file",
+                "id": "1Sgzcxo2UdX9J43-P5De9TpPNxNRG_EC8",
+                "mimeType": "application/pdf",
+                "size": "542383"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC3",
+            "type": "folder",
+            "id": "1HsxzUF0tGYPmLKbMfN9vyVm2dXc-g8WP",
+            "children": [
+              {
+                "name": "ENTREGABLE_2_TERMINADO.pdf",
+                "type": "file",
+                "id": "1Ce5ATqiJ-WBDbXwe9sKEYZ1rU6t7zrFr",
+                "mimeType": "application/pdf",
+                "size": "402463"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC2",
+            "type": "folder",
+            "id": "1MMhON-pniWc3Rba_WFruklMj-SjUkwTQ",
+            "children": [
+              {
+                "name": "PC2_-_SIST._ACADÉMICO_-_25_-_1_(1).pdf",
+                "type": "file",
+                "id": "1aVp1s7nxetTZ1YErUCVJSmxRKKWJR57t",
+                "mimeType": "application/pdf",
+                "size": "813503"
+              },
+              {
+                "name": "PC2_SI505U_2024-1.jpeg",
+                "type": "file",
+                "id": "14PuteDzUmUWVkpYuLKA7Hklk60LGfNEW",
+                "mimeType": "image/jpeg",
+                "size": "149166"
+              },
+              {
+                "name": "entregable_2_contabilidad.drawio",
+                "type": "file",
+                "id": "1SN4xO5iilvz-ENx_rhXae-UkKqfLjP_S",
+                "mimeType": "application/octet-stream",
+                "size": "81700"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "PC1",
+            "type": "folder",
+            "id": "1rPPQHQMZqKdViqn2PKs24aSUPDFeWVPC",
+            "children": [
+              {
+                "name": "entregable_1_mantenimiento.pdf",
+                "type": "file",
+                "id": "1zU_z5A3qk_1iosTdnhOXSVK7AtoO03vz",
+                "mimeType": "application/pdf",
+                "size": "717140"
+              },
+              {
+                "name": "entregable_1_sistema_de_reclamos.docx",
+                "type": "file",
+                "id": "1wTIBQslDAa1zx9QZplP9kW3j1x4tgX96",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "3542325"
+              },
+              {
+                "name": "entregable_1_transporte.docx",
+                "type": "file",
+                "id": "1cfgINzIsrhghRO9Xr0Dc5cRkw9iKV4kZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "2429764"
+              },
+              {
+                "name": "entregable_1_contabilidad.docx",
+                "type": "file",
+                "id": "1doYll2i6NUq-j_RKEkylYpEY9CZhzvTz",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "2623297"
+              }
+            ],
+            "total_files": 4
+          }
+        ],
+        "total_files": 17
+      },
+      {
+        "name": "Libros",
+        "type": "folder",
+        "id": "1TFs3ayO-KUYVJfPICZv9gjgeJb32eNaX",
+        "children": [
+          {
+            "name": "Libro_Tino_completo.pdf",
+            "type": "file",
+            "id": "1gIYxVJpq2x2-HU2pwJ2tYRgFpQlRc2jA",
+            "mimeType": "application/pdf",
+            "size": "5997756"
+          },
+          {
+            "name": "Libro-Fundamentos_de_Base_de_Datos-SILBERSCHATZ-5ta_Ed.-2006_reducido.pdf",
+            "type": "file",
+            "id": "13_wVXHkH1Mdhsm0X4FldU_w9I-YW9GoK",
+            "mimeType": "application/pdf",
+            "size": "7141667"
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 58
+  }
+}

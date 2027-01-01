@@ -2,12 +2,1663 @@
   "course_id": "FB405",
   "course_name": "Estadística_Aplicada",
   "id": "1Qbqb5ZyH4C6y-3SY-ApL5ofhY3HsTOwY",
-  "scanned_at": "2026-08-22T08:48:15.229065+00:00",
+  "scanned_at": "2027-01-01T04:03:48.483551+00:00",
   "tree": {
     "name": "Estadística_Aplicada",
     "type": "folder",
     "id": "1Qbqb5ZyH4C6y-3SY-ApL5ofhY3HsTOwY",
     "children": [
+      {
+        "name": "Apuntes_Yolanda_(Estadística_Aplicada).pdf",
+        "type": "file",
+        "id": "1BgVJ_-gEAIns19PyDTMVKIrZBdsZxpYz",
+        "mimeType": "application/pdf",
+        "size": "4548206"
+      },
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "1oqXpDZIfFI0mDWSvHoLH3p5KIzV7I9ww",
+        "children": [
+          {
+            "name": "Prof._Yolanda",
+            "type": "folder",
+            "id": "1-iSOA67Y9bZRsMPPnOB8hR6ozDiy2qfd",
+            "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1NDlLJxd3xVIuNEkGkOoDh_0SZxvPikyu",
+                "children": [
+                  {
+                    "name": "FB405_ES_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1SQ-v0BFpogHPNq2GZnZQukjqWMYIYoVk",
+                    "mimeType": "application/pdf",
+                    "size": "414984"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1KHVJOfsoxrqyip8nu6g_2ip8e7GX1iGu",
+                "children": [
+                  {
+                    "name": "FB405_PC4_25-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "141d_Ae-cxn-BLcOQFiJiRvzmot-Yq0EP",
+                    "mimeType": "application/pdf",
+                    "size": "311126"
+                  },
+                  {
+                    "name": "FB405_PC4_26-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1dCQ_bRNIr59Rpc2ErpNNYRflXUToSP7k",
+                    "mimeType": "application/pdf",
+                    "size": "646235"
+                  },
+                  {
+                    "name": "FB405_PC4_23-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1ze9xT--qywwD1aprR2PvGKk7nATBfgYR",
+                    "mimeType": "image/jpeg",
+                    "size": "368199"
+                  },
+                  {
+                    "name": "FB405_PC4_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1IrDN9f6G52l2ltMW4cV6ophKEUDKVLQM",
+                    "mimeType": "application/pdf",
+                    "size": "234373"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1K8NW-4NA2-7nhsBG6QQD5Us_Bn7X6U2y",
+                "children": [
+                  {
+                    "name": "FB405_PC3_25-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "117MRvaVzd9GbJB5qjANBrZ9lpv9uDx-m",
+                    "mimeType": "application/pdf",
+                    "size": "237847"
+                  },
+                  {
+                    "name": "FB405_PC3_26-1_Yolanda",
+                    "type": "file",
+                    "id": "1SLvK39Fz2RtMRGUcc04AEZlRILu4oqTj",
+                    "mimeType": "application/pdf",
+                    "size": "788385"
+                  },
+                  {
+                    "name": "FB405_PC3_23-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1mjdhh1q_qZCT53E6n3KS498jWt-bvoGp",
+                    "mimeType": "image/jpeg",
+                    "size": "212179"
+                  },
+                  {
+                    "name": "FB405_PC3_24-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1tTaq_oqBcPLzqkopFJ2f1EKkubmiXxcf",
+                    "mimeType": "image/jpeg",
+                    "size": "223928"
+                  },
+                  {
+                    "name": "FB405_PC3_24-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1r2Gr-rmYi-sW_yBM-r2RR1QKKrqsuxkb",
+                    "mimeType": "image/jpeg",
+                    "size": "279427"
+                  },
+                  {
+                    "name": "FB405_PC3_23-2_Yolanda_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1dBJHBgNBEwPpMqxr0J26egQr0P7_6EJi",
+                    "mimeType": "application/pdf",
+                    "size": "405917"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "15VbE9WK4jllzYUZJTssuR8DpYB2oRdDS",
+                "children": [
+                  {
+                    "name": "FB405_PC2_25-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1KmZASlWx3JGdn-UT2qsPGL_K9QehoHd2",
+                    "mimeType": "application/pdf",
+                    "size": "261793"
+                  },
+                  {
+                    "name": "FB405_PC2_25-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1lIh-pz7Kl-R2BjPPWFGN6L3xLsSvjCgQ",
+                    "mimeType": "application/pdf",
+                    "size": "223712"
+                  },
+                  {
+                    "name": "FB405_PC2_26-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1PAp_4gMgwXn7vezMGdqvnIqg8esIZXoy",
+                    "mimeType": "image/jpeg",
+                    "size": "284112"
+                  },
+                  {
+                    "name": "FB405_PC2_26-1_Yolanda_Sol.",
+                    "type": "file",
+                    "id": "12tISvi7_baIRO3Q9Y0FV1zuyPX5-w7JF",
+                    "mimeType": "application/pdf",
+                    "size": "9979577"
+                  },
+                  {
+                    "name": "FB405_PC2_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "13ZIVHPJHBJW4GCLRL_p7Gjy0drpbIBqO",
+                    "mimeType": "application/pdf",
+                    "size": "394291"
+                  },
+                  {
+                    "name": "FB405_PC2_22-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1cQC9GgOFNbkb_usA5BwtVUIchElNtPTk",
+                    "mimeType": "application/pdf",
+                    "size": "210115"
+                  },
+                  {
+                    "name": "FB405_PC2_24-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1KpiLk6diTmF0tsNClpXvrL-PO_HK2CQ_",
+                    "mimeType": "image/jpeg",
+                    "size": "429436"
+                  },
+                  {
+                    "name": "FB405_PC2_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1eWc-7CoWslma0RBfTtMW96tDrjeHPDga",
+                    "mimeType": "application/pdf",
+                    "size": "285962"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1p3-TBiq8ypLDtkzxHrittH8KEucZb92I",
+                "children": [
+                  {
+                    "name": "FB405_PC1_26-2_Yolanda",
+                    "type": "file",
+                    "id": "1V4_xdWv3KJDy8vIQ5DtieDm4S7DttUK9",
+                    "mimeType": "image/jpeg",
+                    "size": "300537"
+                  },
+                  {
+                    "name": "FB405_PC1_26-1_Yolanda_Sol.",
+                    "type": "file",
+                    "id": "1jsTQvUQJ7XwdcqFmdEdwrYkYY0TDNBYj",
+                    "mimeType": "application/pdf",
+                    "size": "3632121"
+                  },
+                  {
+                    "name": "FB405_PC1_23-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1q8-Odc-Aa7IWLaxvxIAgNg5OoSvVXgPD",
+                    "mimeType": "image/jpeg",
+                    "size": "333436"
+                  },
+                  {
+                    "name": "FB405_PC1_23-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1u2SsFyW4wQR2ldHRfeFhb6H2nM7CXWNq",
+                    "mimeType": "image/jpeg",
+                    "size": "179575"
+                  },
+                  {
+                    "name": "FB405_PC1_24-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1yLz6D4JELOG3dfaoiSza4F7-7GjWAEx8",
+                    "mimeType": "image/jpeg",
+                    "size": "469167"
+                  },
+                  {
+                    "name": "FB405_PC1_24-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1gpEvUP-Z0gC11iKtRsA24jqu33UDhgVi",
+                    "mimeType": "image/jpeg",
+                    "size": "623765"
+                  },
+                  {
+                    "name": "FB405_PC1_25-2_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "14kq3lSNL4vl2suNOFuYd6tks_amJnIui",
+                    "mimeType": "image/jpeg",
+                    "size": "328411"
+                  },
+                  {
+                    "name": "FB405_PC1_25-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1C_4PPLF5TE-HH0WGEtAvF8bqFcCsWsVM",
+                    "mimeType": "image/jpeg",
+                    "size": "311912"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1yGm3g3HQJTUX19aI-fbxeCUu1kN0OdOo",
+                "children": [
+                  {
+                    "name": "FB405_EF_26-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "17pGhaVYVBmfbfnrWhnvOnuLvW0z_b2m4",
+                    "mimeType": "application/pdf",
+                    "size": "400650"
+                  },
+                  {
+                    "name": "FB405_EF_26-1_Yolanda_Sol.",
+                    "type": "file",
+                    "id": "1f0Hg0qec8Y-oPoSdhnPSB_M8AmMJxMrJ",
+                    "mimeType": "application/pdf",
+                    "size": "7988885"
+                  },
+                  {
+                    "name": "FB405_EF_24-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1ET6PmNVsCOotvMQMiPb75n_p4x4SkE4v",
+                    "mimeType": "application/pdf",
+                    "size": "116650"
+                  },
+                  {
+                    "name": "FB405_EF_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "184PEnEZBPs1BKa9Y8T8iPYksuD3n4qL3",
+                    "mimeType": "application/pdf",
+                    "size": "433684"
+                  },
+                  {
+                    "name": "FB405_EF_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1RBS-kJK9IUijZ4eGiCJLzfV0zGgd_wNb",
+                    "mimeType": "application/pdf",
+                    "size": "209156"
+                  },
+                  {
+                    "name": "FB405_EF_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1M5pv3B5v_frmJ_pW3-bSWv38HOQMLrVE",
+                    "mimeType": "application/pdf",
+                    "size": "519308"
+                  },
+                  {
+                    "name": "FB405_EF_25-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1uVlbQ8JuYnfTwfduE71YIUw0to6bUfj9",
+                    "mimeType": "application/pdf",
+                    "size": "1228048"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1lxmC5gA9Y2l123S1XY5NfVB374OWbruZ",
+                "children": [
+                  {
+                    "name": "FB405_EP_26-1_Yolanda_Sol.",
+                    "type": "file",
+                    "id": "17A1t1JqPZ_BZSjutzwce5vvjL8bNHIDF",
+                    "mimeType": "application/pdf",
+                    "size": "7411315"
+                  },
+                  {
+                    "name": "FB405_EP_25-2_Yolanda_Sol..jpeg",
+                    "type": "file",
+                    "id": "1Gg0CUgH8_8VXYZs8yZRN18tdQ4G_7Kww",
+                    "mimeType": "image/jpeg",
+                    "size": "361648"
+                  },
+                  {
+                    "name": "FB405_EP_23-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1t89fEAAdN0almvGm4TgVG5AGffVyHcIY",
+                    "mimeType": "application/pdf",
+                    "size": "450565"
+                  },
+                  {
+                    "name": "FB405_EP_23-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1DY_KemKk8PMUWVilNHqDwNFjuztxEoPA",
+                    "mimeType": "application/pdf",
+                    "size": "6086856"
+                  },
+                  {
+                    "name": "FB405_EP_24-2_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1PdozCPSXbCO0e8tH1Vu1EU7XiFrE8bHQ",
+                    "mimeType": "application/pdf",
+                    "size": "332146"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1G72rDtoDMOte8omFVMnFA10-3izB8hZn",
+                "children": [
+                  {
+                    "name": "FB405_PE_24-1_Yolanda.pdf",
+                    "type": "file",
+                    "id": "1YDvG7ITkFrWeYL1dCu_QKWSFIH7QyCE0",
+                    "mimeType": "application/pdf",
+                    "size": "127072"
+                  },
+                  {
+                    "name": "FB405_PE_25-1_Yolanda.jpeg",
+                    "type": "file",
+                    "id": "1FRvlL8zu0vPH7OkGxpCeFa5yULrzjCYB",
+                    "mimeType": "image/jpeg",
+                    "size": "282186"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 41
+          },
+          {
+            "name": "Prof._Yarko",
+            "type": "folder",
+            "id": "1sw10e9QlioPl6ZYE2BHa8yau9F9AiSJc",
+            "children": [
+              {
+                "name": "ES",
+                "type": "folder",
+                "id": "1NCPerfox4nc-GInsdzQGVr75kukfpdMd",
+                "children": [
+                  {
+                    "name": "FB405_ES_26-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1S33ts2s1_TjhEWWbMCxhxSvF0u5SlwMO",
+                    "mimeType": "application/pdf",
+                    "size": "1109719"
+                  },
+                  {
+                    "name": "FB405_ES_22-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "17SXSwiQ63cYpPodJByMh_vaoIcWsEG_r",
+                    "mimeType": "application/pdf",
+                    "size": "74081"
+                  },
+                  {
+                    "name": "FB405_ES_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1zNtr-SgloDzs3n-P8hOiYBpmc3C_mKN4",
+                    "mimeType": "image/jpeg",
+                    "size": "118822"
+                  },
+                  {
+                    "name": "FB405_ES_21-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1RuZW7N_AmAYTo6BcUYxVXFjJyGyKv8XJ",
+                    "mimeType": "application/pdf",
+                    "size": "230870"
+                  },
+                  {
+                    "name": "FB405_ES_26-1_YarkoUbeda.jpg",
+                    "type": "file",
+                    "id": "1mNo4k-DD_C-11f0Io9GGfyNdpWYqQCRl",
+                    "mimeType": "image/jpeg",
+                    "size": "124947"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1jOEW7vdJKho3UwHb0T0CWRg93z7AB8Dx",
+                    "children": [
+                      {
+                        "name": "FB405_ES_10-2.jpg",
+                        "type": "file",
+                        "id": "1Ibi4v15ySw31RqkrkyDrGrQ0WNZZYWeT",
+                        "mimeType": "image/jpeg",
+                        "size": "96264"
+                      },
+                      {
+                        "name": "FB405_ES_17-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1Y78Hdq8_HsJVgCbIYP3g5t4_tdM8IFS4",
+                        "mimeType": "image/jpeg",
+                        "size": "326174"
+                      },
+                      {
+                        "name": "FB405_ES_17-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "1EjyiebH6sKyqy2AYsZsPn_mjnaMYN_Ny",
+                        "mimeType": "image/jpeg",
+                        "size": "334252"
+                      },
+                      {
+                        "name": "FB405_ES_18-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1KlaDcP69VlxkAsTlCUy0Gfo3dnRioNKE",
+                        "mimeType": "image/jpeg",
+                        "size": "59866"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "FB405_ES_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Zu9AoJFXLnpNcw04ZU4tb33aOioZFMg7",
+                    "mimeType": "image/jpeg",
+                    "size": "319080"
+                  },
+                  {
+                    "name": "FB405_ES_23-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Z_MH9PGuSFNBAJiRd_5AsvMbbRRoOw_R",
+                    "mimeType": "image/jpeg",
+                    "size": "332868"
+                  },
+                  {
+                    "name": "FB405_ES_24-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "17Fixqfv9yz--uKnE_yf31lxMubbDU5EY",
+                    "mimeType": "application/pdf",
+                    "size": "184327"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "EP",
+                "type": "folder",
+                "id": "1RaTxQc5ucm8XRL6pjtOxmZ-WOa4UTAXw",
+                "children": [
+                  {
+                    "name": "FB405_EP_24-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1IvkzKEtR0MkiMRrvjk71acdMBiArciuy",
+                    "mimeType": "image/jpeg",
+                    "size": "202298"
+                  },
+                  {
+                    "name": "FB405_EP_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1Hcd84Ip4dCRd7V0E6KtxNkz_cbyeq-U3",
+                    "mimeType": "image/jpeg",
+                    "size": "138346"
+                  },
+                  {
+                    "name": "FB405_EP_20-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1_aVKTAKeP26A6zoCdMmauIZgFzDMvlL0",
+                    "mimeType": "application/pdf",
+                    "size": "141633"
+                  },
+                  {
+                    "name": "FB405_EP_26-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1ixFSc4Fbg7Z-q83tn4pIR6wgcYuzWQ1M",
+                    "mimeType": "image/jpeg",
+                    "size": "5956255"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1-PpkpyD3ruRqLAwZswWHHlwzXvY_YCU-",
+                    "children": [
+                      {
+                        "name": "FB405_EP_12-2.png",
+                        "type": "file",
+                        "id": "1twTZQAFozPiEKHMsC9odlfaLsWLGeMdk",
+                        "mimeType": "image/png",
+                        "size": "607568"
+                      },
+                      {
+                        "name": "FB405_EP_16-2_Sol.",
+                        "type": "file",
+                        "id": "1CE3ETYl0KrJC7LfFEKI_R-MCPU5cP-W1",
+                        "mimeType": "application/pdf",
+                        "size": "1981849"
+                      },
+                      {
+                        "name": "FB405_EP_16-2_Yarko.png",
+                        "type": "file",
+                        "id": "1ojiOef8TzZMB6Lj6HBYv-WtYHxKa6CgV",
+                        "mimeType": "image/png",
+                        "size": "572285"
+                      },
+                      {
+                        "name": "FB405_EP_10-2.jpg",
+                        "type": "file",
+                        "id": "18zs-ZvUJJwwpaIifuecWeBG2SNUwmUn_",
+                        "mimeType": "image/jpeg",
+                        "size": "481253"
+                      },
+                      {
+                        "name": "FB405_EP_11-1.jpg",
+                        "type": "file",
+                        "id": "1KaokOR2kzc4TY5GBgmlcsxoSpUcTMejQ",
+                        "mimeType": "image/jpeg",
+                        "size": "333874"
+                      },
+                      {
+                        "name": "FB405_EP_16-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1-L0ig8k_CYyEoMYuOnfFeRCdCbsfiMoe",
+                        "mimeType": "image/jpeg",
+                        "size": "623178"
+                      },
+                      {
+                        "name": "FB405_EP_19-3_Yarko.jpg",
+                        "type": "file",
+                        "id": "1VY5Km1pQef8de6o6lxtBrINhHmk9iEeG",
+                        "mimeType": "image/jpeg",
+                        "size": "373341"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "FB405_EP_22-2_Yarko.jpg",
+                    "type": "file",
+                    "id": "1Is7VxuA6X9Q7IofLIAxhZoiJIPbDRbTs",
+                    "mimeType": "image/jpeg",
+                    "size": "189977"
+                  },
+                  {
+                    "name": "FB405_EP_21-2_Yarko.png",
+                    "type": "file",
+                    "id": "1xY6Z_nTdyta1dqX0z51ZOGjE-QZgvRhL",
+                    "mimeType": "image/png",
+                    "size": "874535"
+                  },
+                  {
+                    "name": "FB405_EP_25-3_Yarko.jpg",
+                    "type": "file",
+                    "id": "18v4mJB9c7VCVQQ9jxrHGG07JEQS3_7Mz",
+                    "mimeType": "image/jpeg",
+                    "size": "357874"
+                  },
+                  {
+                    "name": "FB405_EP_26-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1tvVjh7TRG7KX2vDkF4-2g2gA6rAT1I6d",
+                    "mimeType": "image/jpeg",
+                    "size": "297574"
+                  },
+                  {
+                    "name": "FB405_EP_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1JRVIXsW0KKfYLGtDraQmcOnpw6qEpnYw",
+                    "mimeType": "image/jpeg",
+                    "size": "550145"
+                  },
+                  {
+                    "name": "FB405_EP_23-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1zSJ2I0L4je0DfcjL34mLowypL-Hk7VIv",
+                    "mimeType": "image/jpeg",
+                    "size": "534343"
+                  },
+                  {
+                    "name": "FB405_EP_23-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1PE_Vuu2n077g7kaLwghYJCAc8WqbftzA",
+                    "mimeType": "image/jpeg",
+                    "size": "545494"
+                  },
+                  {
+                    "name": "FB405_EP_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1536rWEMWalV1kKy2waBzMuuDq1QNOjI6",
+                    "mimeType": "image/jpeg",
+                    "size": "607035"
+                  },
+                  {
+                    "name": "FB405_EP_25-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1OMpOw5a-WaRK07u5iwB_NF6-P7ErGtH4",
+                    "mimeType": "image/jpeg",
+                    "size": "378237"
+                  },
+                  {
+                    "name": "FB405_EP_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "12Nwy8V2FCvo3gw8QQHzcmdZ_nH98q4aJ",
+                    "mimeType": "image/jpeg",
+                    "size": "677870"
+                  }
+                ],
+                "total_files": 21
+              },
+              {
+                "name": "EF",
+                "type": "folder",
+                "id": "1XaI_pRsFV3Ff3inkLnnjQDKNDHQENlnh",
+                "children": [
+                  {
+                    "name": "FB405_EF_26-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1XAFzabOYwFJZf7hB4z2jnJhsToqJ1iWt",
+                    "mimeType": "application/pdf",
+                    "size": "266784"
+                  },
+                  {
+                    "name": "FB405_EF_25-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1HEa-ovG0Ob6F1-pg1OwuXphhJsC1zB0v",
+                    "mimeType": "image/jpeg",
+                    "size": "139233"
+                  },
+                  {
+                    "name": "FB405_EF_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1go_QxDTqXb9tzpeMwMYdqan2cjRD58Sm",
+                    "mimeType": "image/jpeg",
+                    "size": "86281"
+                  },
+                  {
+                    "name": "FB405_EF_21-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1f-46TtTy8QS_uf5LgG5hz7lsoYXr7PRk",
+                    "mimeType": "application/pdf",
+                    "size": "170163"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1FDh5I4NX7bg4qNX8bRXbVCSRJ5_n0WId",
+                    "children": [
+                      {
+                        "name": "FB405_EF_17-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "1aBHdeWA7Ive85SOqgs2fiC7ir9mit4hp",
+                        "mimeType": "image/jpeg",
+                        "size": "366723"
+                      },
+                      {
+                        "name": "FB405_EF_12-2.jpg",
+                        "type": "file",
+                        "id": "1t8xdnl_2yn1Fob6SiTnvnjrI-J12wCoS",
+                        "mimeType": "image/jpeg",
+                        "size": "1887650"
+                      },
+                      {
+                        "name": "FB405_EF_11-2.jpg",
+                        "type": "file",
+                        "id": "1Bt6zSLT4FpNCAyIyZzWrlH-Utdy5CMbr",
+                        "mimeType": "image/jpeg",
+                        "size": "1912553"
+                      },
+                      {
+                        "name": "FB405_EF_16-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1aata7rbMoA67QfwJzi9GO8S0d8CWNpJd",
+                        "mimeType": "image/jpeg",
+                        "size": "2807073"
+                      },
+                      {
+                        "name": "FB405_EF_10-2.png",
+                        "type": "file",
+                        "id": "1UJ8cEPi7rMpEjM7WDXxdHnR88tkgG1bS",
+                        "mimeType": "image/png",
+                        "size": "623720"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "FB405_EF_21-3_Yarko.pdf",
+                    "type": "file",
+                    "id": "1TUpMwxk6JrSOdEPpdajOfKgHBNpgELVe",
+                    "mimeType": "application/pdf",
+                    "size": "223667"
+                  },
+                  {
+                    "name": "FB405_EF_20-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1cMlsnT89mmAu21czz5OZSW_V7Kr8s3B2",
+                    "mimeType": "application/pdf",
+                    "size": "151658"
+                  },
+                  {
+                    "name": "FB405_EF_26-1_YarkoUbeda.jpeg",
+                    "type": "file",
+                    "id": "1avYiK4yFF5SZpnpTioq-fMdxyheln-ra",
+                    "mimeType": "image/jpeg",
+                    "size": "213594"
+                  },
+                  {
+                    "name": "FB405_EF_23-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1eTbc9Hc5iICcNKiJDrAxNIdRHbqYpYJA",
+                    "mimeType": "application/pdf",
+                    "size": "381917"
+                  },
+                  {
+                    "name": "FB405_EF_24-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1RMlsruBhNcwWf1Yht6L5QlQ-z9MJXoKN",
+                    "mimeType": "image/jpeg",
+                    "size": "298214"
+                  },
+                  {
+                    "name": "FB405_EF_23-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1h1W3GrrDKw20YGMQ124lJSBJM1PO_OaF",
+                    "mimeType": "image/jpeg",
+                    "size": "523161"
+                  },
+                  {
+                    "name": "FB405_EF_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1kx7Vmbu2K1Ux6MAgTRzsOe4WWfGQzN-s",
+                    "mimeType": "image/jpeg",
+                    "size": "606964"
+                  },
+                  {
+                    "name": "FB405_EF_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1GrRMBwtLdEo-0YW2YpC-RBZvR8RMlA3m",
+                    "mimeType": "image/jpeg",
+                    "size": "665406"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "18-YUCHA5vWDWuCf-SmQllqrJH2UnUtjB",
+                "children": [
+                  {
+                    "name": "FB405_PC4_26-2_Yarko.jpg",
+                    "type": "file",
+                    "id": "18XRC6yR3w8VNhrRe7Sxpjheiveaigo_1",
+                    "mimeType": "image/jpeg",
+                    "size": "223174"
+                  },
+                  {
+                    "name": "FB405_PC4_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1HQx0Not1KDloEjRCtRx92bgMothDXIUQ",
+                    "mimeType": "image/jpeg",
+                    "size": "79996"
+                  },
+                  {
+                    "name": "FB405_PC4_21-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1mcgOG642EiPW9YNriA3DfYysSxYIwtAw",
+                    "mimeType": "application/pdf",
+                    "size": "291318"
+                  },
+                  {
+                    "name": "FB405_PC4_20-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1iqtBg-tUi8WDotwD3b42kFTSDGgYMT_5",
+                    "mimeType": "application/pdf",
+                    "size": "158342"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "15SdHI-m_N-3c1t9oORd9AT2t86q4NMWC",
+                    "children": [
+                      {
+                        "name": "FB405_PC4_19-3_Yarko.pdf",
+                        "type": "file",
+                        "id": "1SjCq3Xvolop1brfVuGtS-Za2qB3ybeeS",
+                        "mimeType": "application/pdf",
+                        "size": "302546"
+                      },
+                      {
+                        "name": "FB405_PC4_13-2_Yarko.png",
+                        "type": "file",
+                        "id": "1BUUeIAgL6EK25k80dGaP1tH-9Q6oNHHW",
+                        "mimeType": "image/png",
+                        "size": "260142"
+                      },
+                      {
+                        "name": "FB405_PC4_16-2_Yarko.png",
+                        "type": "file",
+                        "id": "1onlHW5jbEjL1hYGNkIxp7PgcqAdKO3y8",
+                        "mimeType": "image/png",
+                        "size": "494648"
+                      },
+                      {
+                        "name": "FB405_PC4_16-1_Yarko.png",
+                        "type": "file",
+                        "id": "16RsqTiAk3Ofz4Kw413uwZT42S3V0bdkf",
+                        "mimeType": "image/png",
+                        "size": "509574"
+                      },
+                      {
+                        "name": "FB405_PC4_10-2.jpg",
+                        "type": "file",
+                        "id": "1OfGvCFgQdhbMjzVXxWcOjIHB13XqeO8U",
+                        "mimeType": "image/jpeg",
+                        "size": "2079949"
+                      },
+                      {
+                        "name": "FB405_PC4_9-2.png",
+                        "type": "file",
+                        "id": "19KS9KZ-dH3--x989SpixacehFkCrUuTK",
+                        "mimeType": "image/png",
+                        "size": "1022860"
+                      },
+                      {
+                        "name": "FB405_PC4_8-1.png",
+                        "type": "file",
+                        "id": "1DWO7CavQWoKIubp0Ms4A5E0PPoXZ-OFC",
+                        "mimeType": "image/png",
+                        "size": "958502"
+                      },
+                      {
+                        "name": "FB405_PC4_9-1.png",
+                        "type": "file",
+                        "id": "1LJTbipdN5hhR7no-a5rI4jkCjTxsd9hb",
+                        "mimeType": "image/png",
+                        "size": "1102529"
+                      },
+                      {
+                        "name": "FB405_PC4_8-2.png",
+                        "type": "file",
+                        "id": "1vwD2kd8ztTsKKMXxONv8L8s6tOJTZ66X",
+                        "mimeType": "image/png",
+                        "size": "1159379"
+                      },
+                      {
+                        "name": "FB405_PC4_19-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "12dl6iiyKiNXvD8Rk226nU2Jsus8PLli6",
+                        "mimeType": "image/jpeg",
+                        "size": "71950"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "FB405_PC4_23-3_Yarko.jpg",
+                    "type": "file",
+                    "id": "1mOnKjImXjLT667BMbktMTsamS2BMZyfu",
+                    "mimeType": "image/jpeg",
+                    "size": "139843"
+                  },
+                  {
+                    "name": "FB405_PC4_26-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1S4XTJEEGupRntS5TXrqbRIYmtilpNl3g",
+                    "mimeType": "image/jpeg",
+                    "size": "167838"
+                  },
+                  {
+                    "name": "FB405_PC4_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "17vFtsgv9bEYA0GTIc6b8kqvlpMo8G8bK",
+                    "mimeType": "image/jpeg",
+                    "size": "191729"
+                  },
+                  {
+                    "name": "FB405_PC4_24-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1eloxd0Zo7kT8xMOXsRdjo80gYff_nN2j",
+                    "mimeType": "image/jpeg",
+                    "size": "432573"
+                  },
+                  {
+                    "name": "FB405_PC4_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1EIQ1XPv2fQ-adXaJxN6v4v1gjXThdTYW",
+                    "mimeType": "image/jpeg",
+                    "size": "462521"
+                  },
+                  {
+                    "name": "FB405_PC4_23-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "11i6iLdLxOMXT7Rl1V-ovt8Aa5kD17FJZ",
+                    "mimeType": "image/jpeg",
+                    "size": "289346"
+                  },
+                  {
+                    "name": "FB405_PC4_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Iq2GWl4bhsDJlsIEyh179pWOCDVL4-2w",
+                    "mimeType": "image/jpeg",
+                    "size": "517049"
+                  }
+                ],
+                "total_files": 21
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1lUzi4U8nsXbOk9ADWm5YMP5as3CirtvR",
+                "children": [
+                  {
+                    "name": "FB405_PC3_23-2_Yarko.jpg",
+                    "type": "file",
+                    "id": "1JGCsRws6zZbWE-1jIz_VOSI5RixKrEgE",
+                    "mimeType": "image/jpeg",
+                    "size": "204558"
+                  },
+                  {
+                    "name": "FB405_PC3_25-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1vgXdoatsvwjX_osaYJ1hPyYbouahoc6D",
+                    "mimeType": "application/pdf",
+                    "size": "400017"
+                  },
+                  {
+                    "name": "FB405_PC3_26-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1hwuXbRVraguMwVuPkwhDBMqSy-EgMBlV",
+                    "mimeType": "image/jpeg",
+                    "size": "188326"
+                  },
+                  {
+                    "name": "FB405_PC2_20-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "15q5Vk_wIVzpx-0drabQKlzVBIg1ozmNI",
+                    "mimeType": "application/pdf",
+                    "size": "143652"
+                  },
+                  {
+                    "name": "FB405_PC3_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1QsY2IP1f9secsqDJhtlAqasvom54iupR",
+                    "mimeType": "image/jpeg",
+                    "size": "114595"
+                  },
+                  {
+                    "name": "FB405_PC3_21-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1pBnnXyO-g7ry-UQVaUsvA4lPyZcgMhhh",
+                    "mimeType": "application/pdf",
+                    "size": "220978"
+                  },
+                  {
+                    "name": "FB405_PC3_26-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1E6D4lcIvQvf9B6P-ay2RQTcXzJixc3Cc",
+                    "mimeType": "image/jpeg",
+                    "size": "160257"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1KBsqB98YqOvCobVex13nl3CCxdd3EJry",
+                    "children": [
+                      {
+                        "name": "FB405_PC3_7-2.png",
+                        "type": "file",
+                        "id": "1RAFxnmscY7Bj2KZZYOLfZK5MEOTdk80f",
+                        "mimeType": "image/jpeg",
+                        "size": "1915037"
+                      },
+                      {
+                        "name": "FB405_PC3_11-1_Sol..pdf",
+                        "type": "file",
+                        "id": "1AJScQwP8L2zpiZlz_oeXo_wb8kwCeU4P",
+                        "mimeType": "application/pdf",
+                        "size": "3560384"
+                      },
+                      {
+                        "name": "FB405_PC3_19-3_Yarko.pdf",
+                        "type": "file",
+                        "id": "1XBW6yoqs7Yylz_dlUs-WN15Pjuph-MjJ",
+                        "mimeType": "application/pdf",
+                        "size": "319678"
+                      },
+                      {
+                        "name": "FB405_PC3_14-3_Yarko.jpeg",
+                        "type": "file",
+                        "id": "1EbIt6d2xXhkrVkQzqTgm4mClJ7yVmwbt",
+                        "mimeType": "image/jpeg",
+                        "size": "1903247"
+                      },
+                      {
+                        "name": "FB405_PC3_13-1.jpeg",
+                        "type": "file",
+                        "id": "1reZFuDcwB5l3p_CX9w1Hm0bj5X3MwJWW",
+                        "mimeType": "image/jpeg",
+                        "size": "1896732"
+                      },
+                      {
+                        "name": "FB405_PC3_10-1.jpeg",
+                        "type": "file",
+                        "id": "1-WZKmHq9wnh_mh-sPjNZu2cSkqfjmhQj",
+                        "mimeType": "image/jpeg",
+                        "size": "2529451"
+                      },
+                      {
+                        "name": "FB405_PC3_10-2.jpeg",
+                        "type": "file",
+                        "id": "1nQH9SW6NvsN2kNFOPHa_JB8WXgqevm8v",
+                        "mimeType": "image/jpeg",
+                        "size": "2243623"
+                      },
+                      {
+                        "name": "FB405_PC3_11-2.jpeg",
+                        "type": "file",
+                        "id": "1zQGZHxzF66RE3eJISzRnrqrE2cFc6Rqo",
+                        "mimeType": "image/jpeg",
+                        "size": "2316601"
+                      },
+                      {
+                        "name": "FB405_PC3_12-1.jpeg",
+                        "type": "file",
+                        "id": "1sNCSXJK9H_A7V6NPGPe9VkgesrCxL_MX",
+                        "mimeType": "image/jpeg",
+                        "size": "1556144"
+                      },
+                      {
+                        "name": "FB405_PC3_11-1.png",
+                        "type": "file",
+                        "id": "1E8z3GGQntPAk7YyTyLmoJNPUkqpZO6HV",
+                        "mimeType": "image/png",
+                        "size": "667654"
+                      },
+                      {
+                        "name": "FB405_PC3_8-1.png",
+                        "type": "file",
+                        "id": "1IqskyV-oLcJmFi86gq2W6e-glW4Qzpuz",
+                        "mimeType": "image/png",
+                        "size": "463673"
+                      },
+                      {
+                        "name": "FB405_PC3_16-2_Yarko_Sol..pdf",
+                        "type": "file",
+                        "id": "191HuK59j789MQaTUmA39MLpYcJwYeWv-",
+                        "mimeType": "application/pdf",
+                        "size": "2405963"
+                      },
+                      {
+                        "name": "FB405_PC3_12-2.png",
+                        "type": "file",
+                        "id": "1oOXKv3g9bvaTIpl_RMxiMiKzVFq21rH9",
+                        "mimeType": "image/png",
+                        "size": "379925"
+                      },
+                      {
+                        "name": "FB405_PC3_16-2_Yarko.png",
+                        "type": "file",
+                        "id": "1DFBaBR7yPYjOMAzAxQGYvw7gxu5RBo9H",
+                        "mimeType": "image/png",
+                        "size": "565250"
+                      },
+                      {
+                        "name": "FB405_PC3_16-1_Yarko.png",
+                        "type": "file",
+                        "id": "12WpL2lfIoLn_47B6KlT2mAf0INpKCsOJ",
+                        "mimeType": "image/png",
+                        "size": "390969"
+                      },
+                      {
+                        "name": "FB405_PC3_16-1_Yarko_Sol..pdf",
+                        "type": "file",
+                        "id": "1R7j47jP2aNbh1muKEtSEbg_9NNSYY9-n",
+                        "mimeType": "application/pdf",
+                        "size": "1981849"
+                      },
+                      {
+                        "name": "FB405_PC3_19-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "1_gPFDNII1FAgXBTHHOarvflG2t9DQkaa",
+                        "mimeType": "image/jpeg",
+                        "size": "54945"
+                      }
+                    ],
+                    "total_files": 17
+                  },
+                  {
+                    "name": "FB405_PC3_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1_Wmd0Wpm7Q0yycvV9NcDqXXIFDPAU7ye",
+                    "mimeType": "image/jpeg",
+                    "size": "279333"
+                  },
+                  {
+                    "name": "FB405_PC3_24-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1jQu7iZMZpTqjqP791rjrgHKaScj_dqGD",
+                    "mimeType": "image/jpeg",
+                    "size": "453134"
+                  },
+                  {
+                    "name": "FB405_PC3_23-3_Yarko_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1Jb_jRJg0naU9SY_nxupFVdmMwC3Zpbp5",
+                    "mimeType": "application/pdf",
+                    "size": "678202"
+                  },
+                  {
+                    "name": "FB405_PC3_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "17F34PF0JfyJ0uWgafmMVw3Ah_6Q8c0_K",
+                    "mimeType": "image/jpeg",
+                    "size": "529016"
+                  },
+                  {
+                    "name": "FB405_PC3_25-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "16HWs9EFZv2n8zYmD8vqg3ROg3_q3S_JC",
+                    "mimeType": "image/jpeg",
+                    "size": "614862"
+                  },
+                  {
+                    "name": "FB405_PC3_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1FhExmgdHBIknHUGNpAj6mUCDbmEx4KAS",
+                    "mimeType": "image/jpeg",
+                    "size": "583841"
+                  }
+                ],
+                "total_files": 30
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "1cH4flP8msR_AQKblI1hlBfdRBHs0bY4E",
+                "children": [
+                  {
+                    "name": "FB405_PC2_20-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1rJtzeGZ4v7roizW_zFjAsM4adtwOCZJy",
+                    "mimeType": "application/pdf",
+                    "size": "158147"
+                  },
+                  {
+                    "name": "FB405_PC2_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1QKKvFydYlGqsXaUCafLJljNr5aKsBwHL",
+                    "mimeType": "image/jpeg",
+                    "size": "137580"
+                  },
+                  {
+                    "name": "FB405_PC2_20-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1FNhGowmTltwEyngvb4GjGRg12ZT44aSB",
+                    "mimeType": "application/pdf",
+                    "size": "142445"
+                  },
+                  {
+                    "name": "FB405_PC2_21-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1p62aa8XFz6RLqjK4ikGEzuvRTjnEy1eq",
+                    "mimeType": "application/pdf",
+                    "size": "285278"
+                  },
+                  {
+                    "name": "FB405_PC2_22-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1cCcoRkCBIMTyFil9Gdb53wsFs6udKb5M",
+                    "mimeType": "application/pdf",
+                    "size": "116187"
+                  },
+                  {
+                    "name": "FB405_PC2_26-2_Yarko_W.jpeg",
+                    "type": "file",
+                    "id": "1mbJj_zJWvaGRY3bXTmcGpNLtAGPz0ci3",
+                    "mimeType": "image/jpeg",
+                    "size": "5332773"
+                  },
+                  {
+                    "name": "FB405_PC2_26-2_Yarko_V.pdf",
+                    "type": "file",
+                    "id": "1L77UjKOMooTCkewhqNF4luVcIkjr3Djd",
+                    "mimeType": "application/pdf",
+                    "size": "513996"
+                  },
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "1O0otjMHh6H_KXLh_8GHSW3bhEhLITxoa",
+                    "children": [
+                      {
+                        "name": "FB405_PC2_12-2.png",
+                        "type": "file",
+                        "id": "1edJcXhnxwK8ZeZlyb8PvlqC4AZ0syDdB",
+                        "mimeType": "image/png",
+                        "size": "599734"
+                      },
+                      {
+                        "name": "FB405_PC2_19-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1tuSW2i0U1Tzh-dQN2ElbppSefdxaDWdI",
+                        "mimeType": "image/jpeg",
+                        "size": "89840"
+                      },
+                      {
+                        "name": "FB405_PC2_19-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "1JU63CGRMtWJ7-G_NjCTmr4b8gIwfD3Vt",
+                        "mimeType": "image/jpeg",
+                        "size": "137956"
+                      },
+                      {
+                        "name": "FB405_PC2_19-3_Yarko.jpg",
+                        "type": "file",
+                        "id": "12XbY_NLl91O1XboVXtNtzQTsNLrtVWha",
+                        "mimeType": "image/jpeg",
+                        "size": "413073"
+                      },
+                      {
+                        "name": "FB405_PC2_11-1.png",
+                        "type": "file",
+                        "id": "1yVj9dLPzDYy_jXFJok1i7a_duawgWakf",
+                        "mimeType": "image/png",
+                        "size": "722798"
+                      },
+                      {
+                        "name": "FB405_PC2_17-1_Yarko_Sol.",
+                        "type": "file",
+                        "id": "1ptyKWcGlazz38zu1N98TbH-6msduGp2f",
+                        "mimeType": "application/pdf",
+                        "size": "1348040"
+                      },
+                      {
+                        "name": "FB405_PC2_16-2_Yarko.png",
+                        "type": "file",
+                        "id": "1XmwcrGFY5ojXZnVpl1X5Dw-5tkWEZBYd",
+                        "mimeType": "image/png",
+                        "size": "681207"
+                      },
+                      {
+                        "name": "FB405_PC2_17-1_Yarko.png",
+                        "type": "file",
+                        "id": "1CZKMHTTDscO0ePiyWggRqRvuiz2qCQ_o",
+                        "mimeType": "image/png",
+                        "size": "729251"
+                      },
+                      {
+                        "name": "FB405_PC2_17-2_Yarko_Sol.",
+                        "type": "file",
+                        "id": "1B9OUCJfV4LEUkard-_sD77WCxeFKoC69",
+                        "mimeType": "application/pdf",
+                        "size": "2210940"
+                      },
+                      {
+                        "name": "FB405_PC2_15-1_Yarko",
+                        "type": "file",
+                        "id": "1L8X6F8k_Z3mQSL86q3LZsj9P1XMmlo3f",
+                        "mimeType": "image/jpeg",
+                        "size": "2330483"
+                      },
+                      {
+                        "name": "FB405_PC2_16-1_Yarko",
+                        "type": "file",
+                        "id": "1voQDTN3GzXMxSmFwCf5Og8CLD_dSSPUb",
+                        "mimeType": "image/jpeg",
+                        "size": "3273924"
+                      },
+                      {
+                        "name": "FB405_PC2_17-2_Yarko",
+                        "type": "file",
+                        "id": "1Vw_bZ5qx6C4cMc90wtaQfKmKOW9HK2bZ",
+                        "mimeType": "application/pdf",
+                        "size": "657020"
+                      },
+                      {
+                        "name": "FB405_PC2_14-2",
+                        "type": "file",
+                        "id": "1PzbLcEZIjLAFmLCkf1-yTpdJ7x0teMCx",
+                        "mimeType": "image/jpeg",
+                        "size": "2030614"
+                      },
+                      {
+                        "name": "FB405_PC2_09-2.png",
+                        "type": "file",
+                        "id": "1Hv41AJ1uE6grsVKqZfA6v-Q-1f6DK1CP",
+                        "mimeType": "image/png",
+                        "size": "882473"
+                      },
+                      {
+                        "name": "FB405_PC2_10-1.png",
+                        "type": "file",
+                        "id": "1YwQK0X3dHi3K1cSMMWKIAytcNVziTQp6",
+                        "mimeType": "image/png",
+                        "size": "882447"
+                      },
+                      {
+                        "name": "FB405_PC2_09-1.png",
+                        "type": "file",
+                        "id": "154KAFZwSEY3S1AOkfS796RQG9LBEwpei",
+                        "mimeType": "image/png",
+                        "size": "788820"
+                      }
+                    ],
+                    "total_files": 16
+                  },
+                  {
+                    "name": "FB405_PC2_26-1_Yarko_Sol..pdf",
+                    "type": "file",
+                    "id": "1j9fUDQNqeQO_FzToTdPgadsvgpafwzdQ",
+                    "mimeType": "application/pdf",
+                    "size": "1433183"
+                  },
+                  {
+                    "name": "FB405_PC2_25-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1JCmpSS-g6zkpyR7FARGV_uBvfT8IgnMB",
+                    "mimeType": "application/pdf",
+                    "size": "315575"
+                  },
+                  {
+                    "name": "FB405_PC2_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1PiVIazmzzqEN4DXX_Xe9rFF6AZlAmNAn",
+                    "mimeType": "image/jpeg",
+                    "size": "162914"
+                  },
+                  {
+                    "name": "FB405_PC2_23-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1eLEj5HgqPqewOT6TQXr1YwoO-kxIRIur",
+                    "mimeType": "image/jpeg",
+                    "size": "521620"
+                  },
+                  {
+                    "name": "FB405_PC2_23-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Nd5JtXBOmmvKGUe1S3X0a5Y9TnuRv0cx",
+                    "mimeType": "image/jpeg",
+                    "size": "296438"
+                  },
+                  {
+                    "name": "FB405_PC2_24-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1-FJjuyFP7n8Mb4ZK7l0eUpQKWURMIjwh",
+                    "mimeType": "image/jpeg",
+                    "size": "426184"
+                  },
+                  {
+                    "name": "FB405_PC2_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1p_PMVvikS4Xwi14WqUD29KvdC0FA5gNT",
+                    "mimeType": "image/jpeg",
+                    "size": "648927"
+                  },
+                  {
+                    "name": "FB405_PC2_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "12_xDkzS2SiVivMSQVu2UhWPJZoRKffE4",
+                    "mimeType": "image/jpeg",
+                    "size": "717965"
+                  }
+                ],
+                "total_files": 31
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1veAC2F6MomacV-7K7cO_4ETMcI1jrgpw",
+                "children": [
+                  {
+                    "name": "FB405_PC1_21-1_Yarko.jpg",
+                    "type": "file",
+                    "id": "1mwmks08nIWbvvOVwMESzLCgc_uX0k7-f",
+                    "mimeType": "image/jpeg",
+                    "size": "81274"
+                  },
+                  {
+                    "name": "FB405_PC1_21-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1rjEXPde5oHz32qJFlcLPTtLKRvg6d8uK",
+                    "mimeType": "application/pdf",
+                    "size": "298950"
+                  },
+                  {
+                    "name": "FB405_PC1_20-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1yvXD1eaYjtCIOthuMheVksGlXwMSwd2R",
+                    "mimeType": "application/pdf",
+                    "size": "147029"
+                  },
+                  {
+                    "name": "FB405_PC1_22-2_Yarko.jpg",
+                    "type": "file",
+                    "id": "1KnbpN2K-5QGg05rdqFXXtLlG3Pp8oNyR",
+                    "mimeType": "image/jpeg",
+                    "size": "164272"
+                  },
+                  {
+                    "name": "FB405_PC1_26-2_Yarko_V.jpg",
+                    "type": "file",
+                    "id": "1q88XTe7xcLKVR3A-GwmhPIszx1vKruPN",
+                    "mimeType": "image/jpeg",
+                    "size": "180315"
+                  },
+                  {
+                    "name": "FB405_PC1_26-2_Yarko_W.jpg",
+                    "type": "file",
+                    "id": "1E_oOgW4RjiJ-1x2rwF_2JblSzzbxpv1K",
+                    "mimeType": "image/jpeg",
+                    "size": "230061"
+                  },
+                  {
+                    "name": "Material_Antiguo",
+                    "type": "folder",
+                    "id": "1TEFZoEN4IYl7FlKzgZnPVW7xm95goxWl",
+                    "children": [
+                      {
+                        "name": "FB405_PC1_9-2.jpeg",
+                        "type": "file",
+                        "id": "1XsxINug3brA2E9p2bcYsAUGd43XDfD6d",
+                        "mimeType": "image/jpeg",
+                        "size": "1636451"
+                      },
+                      {
+                        "name": "FB405_PC1_10-1.jpeg",
+                        "type": "file",
+                        "id": "1W_QQxEwlu7Of9ufHtoDIG5bGi7rxxmSb",
+                        "mimeType": "image/jpeg",
+                        "size": "1933628"
+                      },
+                      {
+                        "name": "FB405_PC1_10-2.jpeg",
+                        "type": "file",
+                        "id": "18AAENAAf9lupAFYfbVlJKbHDeQRfrZ9F",
+                        "mimeType": "image/jpeg",
+                        "size": "1935788"
+                      },
+                      {
+                        "name": "FB405_PC1_11-1.jpeg",
+                        "type": "file",
+                        "id": "1YvEwu_cHeIzoHLYguzv_-Dt6exOh6DUl",
+                        "mimeType": "image/jpeg",
+                        "size": "1653747"
+                      },
+                      {
+                        "name": "FB405_PC1_14-2.jpeg",
+                        "type": "file",
+                        "id": "1r9B5qTN9zq7022PYFMNQL0Jrhl5RiBZP",
+                        "mimeType": "image/jpeg",
+                        "size": "1871725"
+                      },
+                      {
+                        "name": "FB405_PC1_16-1_Yarko.jpeg",
+                        "type": "file",
+                        "id": "1jZfNwu8Bu9zY7TCn-IYmhV4jtolTRRBl",
+                        "mimeType": "image/jpeg",
+                        "size": "2872630"
+                      },
+                      {
+                        "name": "FB405_PC1_19-1_Yarko.jpg",
+                        "type": "file",
+                        "id": "1TxO-WZx1VIVCs7a3KIIyLZ7A4xmFpxgY",
+                        "mimeType": "image/jpeg",
+                        "size": "92316"
+                      },
+                      {
+                        "name": "FB405_PC1_19-2_Yarko.jpg",
+                        "type": "file",
+                        "id": "1ShXESqaZkkRMHkwWMS6pY5KQFzbcA7VT",
+                        "mimeType": "image/jpeg",
+                        "size": "88812"
+                      },
+                      {
+                        "name": "FB405_PC1_19-3_Yarko.jpg",
+                        "type": "file",
+                        "id": "1qnCasTX2xsL9CuDFxIzQs3qJ45JfOFkv",
+                        "mimeType": "image/jpeg",
+                        "size": "285299"
+                      },
+                      {
+                        "name": "FB405_PC1_16-1_Yarko_Sol.",
+                        "type": "file",
+                        "id": "1oeF4-YpwNsq6YSD56TQb9HtcYx2y2OcF",
+                        "mimeType": "application/pdf",
+                        "size": "1219685"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "FB405_PC1_26-1_YarkoUbeda",
+                    "type": "file",
+                    "id": "1_c0_gq4TQ0XUfjffhifzAPSIiUz4OBlg",
+                    "mimeType": "application/pdf",
+                    "size": "392647"
+                  },
+                  {
+                    "name": "FB405_PC1_25-2_Yarko.pdf",
+                    "type": "file",
+                    "id": "1vDZ7_U6MLxXSq9dX2heS9ulCEUDqPfBQ",
+                    "mimeType": "application/pdf",
+                    "size": "338067"
+                  },
+                  {
+                    "name": "FB405_PC1_23-3_Yarko",
+                    "type": "file",
+                    "id": "1Xnm_bR_AinBMzwtE3xCrSWTu08pQ2xFB",
+                    "mimeType": "image/jpeg",
+                    "size": "8078061"
+                  },
+                  {
+                    "name": "FB405_PC1_26-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1B7TqMrFMiRVRAHdGAW882PSMOxFrbMVX",
+                    "mimeType": "image/jpeg",
+                    "size": "204140"
+                  },
+                  {
+                    "name": "FB405_PC1_24-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Hc1jkQrEtC_8_va557cqs16C2h-k6_m2",
+                    "mimeType": "image/jpeg",
+                    "size": "289544"
+                  },
+                  {
+                    "name": "FB405_PC1_23-1_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1Br_l4mi7frF6NEYy3hqLDehdGzE3EeFk",
+                    "mimeType": "image/jpeg",
+                    "size": "580738"
+                  },
+                  {
+                    "name": "FB405_PC1_23-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "12F-rwxk6x_TP1qMVM73upECOPP2KAavq",
+                    "mimeType": "image/jpeg",
+                    "size": "552572"
+                  },
+                  {
+                    "name": "FB405_PC1_24-2_Yarko.jpeg",
+                    "type": "file",
+                    "id": "1SSsGUf71qjGogA0fZsmfXEGJ1sE9nqA-",
+                    "mimeType": "image/jpeg",
+                    "size": "444189"
+                  },
+                  {
+                    "name": "FB405_PC1_24-3_Yarko.jpeg",
+                    "type": "file",
+                    "id": "15hK2EgPKHRhLCOjzStGybgypDC2-I_aI",
+                    "mimeType": "image/jpeg",
+                    "size": "750517"
+                  }
+                ],
+                "total_files": 25
+              },
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1J7toKcV3ftAogBTHKUCNdadJCUMia-Ks",
+                "children": [
+                  {
+                    "name": "Planchas_Antiguas",
+                    "type": "folder",
+                    "id": "179kfPwEby9kNI31aKwageZuz90kQupWt",
+                    "children": [
+                      {
+                        "name": "FB405_PE_19-1_Yarko.pdf",
+                        "type": "file",
+                        "id": "1JvwRTQNkgM0QXJUCtw9W3TA9UImZdd_w",
+                        "mimeType": "application/pdf",
+                        "size": "113078"
+                      },
+                      {
+                        "name": "FB405_PE_17-1_Yarko.pdf",
+                        "type": "file",
+                        "id": "14BAygc22QG67x7vpZjUZx7VZKXV21-vI",
+                        "mimeType": "application/pdf",
+                        "size": "175035"
+                      },
+                      {
+                        "name": "FB405_PE_17-2_Yarko.pdf",
+                        "type": "file",
+                        "id": "1R8y1igtT47sUAi5ME_Hpl0c9aR9ElyVn",
+                        "mimeType": "application/pdf",
+                        "size": "126358"
+                      },
+                      {
+                        "name": "FB405_PE_16-2_Yarko.pdf",
+                        "type": "file",
+                        "id": "1evrhiqGxL9aBSOPmHO_3xYQcwfrBOdD1",
+                        "mimeType": "application/pdf",
+                        "size": "123765"
+                      },
+                      {
+                        "name": "FB405_PE_16-1_Yarko.pdf",
+                        "type": "file",
+                        "id": "15zSXYORcaTEesmF3bYtVEd5QSrLUOnju",
+                        "mimeType": "application/pdf",
+                        "size": "602459"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "FB405_PE_25-1_Yarko.pdf",
+                    "type": "file",
+                    "id": "1CqumicEcOcPPxxCEUV16Kdb50-_mjKA3",
+                    "mimeType": "application/pdf",
+                    "size": "208775"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 163
+          }
+        ],
+        "total_files": 204
+      },
       {
         "name": "Tabla_General",
         "type": "file",
@@ -35,55 +1686,97 @@
         "id": "14vtyZXV7DLnDpFhbV95B-XpF8l0mA58d",
         "children": [
           {
-            "name": "Cómo_mentir_con_estadisticas.pdf",
+            "name": "Estadística_Inferencial_(Córdova)",
             "type": "file",
-            "id": "1c_ZXqpzU-gvKImHMet7urtiX-j1JFdYF",
+            "id": "1by2GLfJZ5-XwdK3wL1ikG6O2Ce6d-M95",
             "mimeType": "application/pdf",
-            "size": "2303627"
+            "size": "99311066"
           },
           {
-            "name": "Mendenhall_(2006)_-_INT_A_LA_PROBABILIDAD_Y_ESTADISTICA.pdf",
-            "type": "file",
-            "id": "10npiEVHJIlkaXA_acKVhIDwUnAE6hUbb",
-            "mimeType": "application/pdf",
-            "size": "8502103"
-          },
-          {
-            "name": "disec3b1o-de-experimentosmontgomery_(1).pdf",
-            "type": "file",
-            "id": "1liz6Ot_ETqHtSJQrr-T1NJ5_uuE2ODoq",
-            "mimeType": "application/pdf",
-            "size": "27685403"
-          },
-          {
-            "name": "HINES_Y_MONTOGGOMERY_-_PROBABILIDAD_Y_ESTADISTICA.pdf",
-            "type": "file",
-            "id": "1zBG6_LqlRBKl0Gh8a3x39IOawEbWJRfm",
-            "mimeType": "application/pdf",
-            "size": "31341220"
-          },
-          {
-            "name": "metodos-cuantitativos-para-los-negocios-anderson-11th.pdf",
+            "name": "Métodos_cuantitativos_para_los_negocios_(Anderson)",
             "type": "file",
             "id": "1Sx8K-rhaIvj1FP7SQ6PQHnH4I9yfTKQ9",
             "mimeType": "application/pdf",
             "size": "4742422"
           },
           {
-            "name": "EA._Econometria.pdf",
+            "name": "Introducción_a_la_probabilidad_y_estadística_(Mendenhall)",
+            "type": "file",
+            "id": "10npiEVHJIlkaXA_acKVhIDwUnAE6hUbb",
+            "mimeType": "application/pdf",
+            "size": "8502103"
+          },
+          {
+            "name": "Probabilidad_y_estadística_para_ingeniería_y_administración",
+            "type": "file",
+            "id": "1zBG6_LqlRBKl0Gh8a3x39IOawEbWJRfm",
+            "mimeType": "application/pdf",
+            "size": "31341220"
+          },
+          {
+            "name": "Econometría_básica_Aplicada_con_Gretl",
             "type": "file",
             "id": "1m8NxI6B7aPOeACRP1X8sDh5hNiuA0BM2",
             "mimeType": "application/pdf",
             "size": "1635416"
+          },
+          {
+            "name": "Diseño_y_Análisis_de_Experimentos_(Montgomery)",
+            "type": "file",
+            "id": "1liz6Ot_ETqHtSJQrr-T1NJ5_uuE2ODoq",
+            "mimeType": "application/pdf",
+            "size": "27685403"
+          },
+          {
+            "name": "Cómo_mentir_con_estadisticas.pdf",
+            "type": "file",
+            "id": "1c_ZXqpzU-gvKImHMet7urtiX-j1JFdYF",
+            "mimeType": "application/pdf",
+            "size": "2303627"
           }
         ],
-        "total_files": 6
+        "total_files": 7
       },
       {
         "name": "Teoría",
         "type": "folder",
         "id": "13PTabY63T5tzrrAlDTpGU9R8rvKrjPaC",
         "children": [
+          {
+            "name": "5.4._Regresión_No_Lineal.pdf",
+            "type": "file",
+            "id": "1baPnNjIuTR1dEBt0_og18tyJnQYT174b",
+            "mimeType": "application/pdf",
+            "size": "2052056"
+          },
+          {
+            "name": "5.3._Descripciones_bivariantes_y_regresión_Ejercicios.pdf",
+            "type": "file",
+            "id": "1pzhGFbgUEEeiIyuyzlIav-cUOiU07j5h",
+            "mimeType": "application/pdf",
+            "size": "1103636"
+          },
+          {
+            "name": "4.2._Vector_Aleatorio_Continuo.pdf",
+            "type": "file",
+            "id": "1IvnAfEIgQ3dZCP3zZsg5zMYVAscaBGEZ",
+            "mimeType": "application/pdf",
+            "size": "1124767"
+          },
+          {
+            "name": "4.1._Vector_Aleatorio_Discreto.pdf",
+            "type": "file",
+            "id": "1lYneAlgiV2yuqPhNjqwImK_YOQzD6T81",
+            "mimeType": "application/pdf",
+            "size": "716438"
+          },
+          {
+            "name": "6.3._Modelos_con_Variables_Cualitativas.pdf",
+            "type": "file",
+            "id": "1yBAoDRV0fyw0UHJjRaJKTpfdHKBgEEDI",
+            "mimeType": "application/pdf",
+            "size": "118307"
+          },
           {
             "name": "1.3._Estimación_puntual_y_por_intervalo_Ejercicios.pdf",
             "type": "file",
@@ -97,13 +1790,6 @@
             "id": "1kBQOtVFjWXgQqj_sKX01iqfldB-Lh93g",
             "mimeType": "application/pdf",
             "size": "1164576"
-          },
-          {
-            "name": "7.2._Descripciones_bivariantes_y_regresión_Ejercicios.pdf",
-            "type": "file",
-            "id": "1pzhGFbgUEEeiIyuyzlIav-cUOiU07j5h",
-            "mimeType": "application/pdf",
-            "size": "1103636"
           },
           {
             "name": "7.1._Series_de_tiempo.pdf",
@@ -120,13 +1806,6 @@
             "size": "1484899"
           },
           {
-            "name": "6.3._Regresión_Lineal_Múltiple_Variables_Dicotómicas.pdf",
-            "type": "file",
-            "id": "1yBAoDRV0fyw0UHJjRaJKTpfdHKBgEEDI",
-            "mimeType": "application/pdf",
-            "size": "118307"
-          },
-          {
             "name": "6.2._Regresion_Lineal_Multiple_Fórmulas.pdf",
             "type": "file",
             "id": "1BSPiwD51cC_fD50lEWLgy_ZG0V2ACqUN",
@@ -141,13 +1820,6 @@
             "size": "725907"
           },
           {
-            "name": "5.3._Regresión_No_Lineal.pdf",
-            "type": "file",
-            "id": "1baPnNjIuTR1dEBt0_og18tyJnQYT174b",
-            "mimeType": "application/pdf",
-            "size": "2052056"
-          },
-          {
             "name": "5.2._Regresión_Lineal_Simple_alt..pdf",
             "type": "file",
             "id": "1aIGeptFIbqa8Zln8kQE7zhiqSLV0jR2a",
@@ -160,20 +1832,6 @@
             "id": "1lNnR9L-nANIw7E167agjyhMoJ0V6_g1s",
             "mimeType": "application/pdf",
             "size": "809099"
-          },
-          {
-            "name": "4.2._Vector_Aleatorio_Discreto.pdf",
-            "type": "file",
-            "id": "1lYneAlgiV2yuqPhNjqwImK_YOQzD6T81",
-            "mimeType": "application/pdf",
-            "size": "716438"
-          },
-          {
-            "name": "4.1._Vector_Aleatorio_Continuo.pdf",
-            "type": "file",
-            "id": "1IvnAfEIgQ3dZCP3zZsg5zMYVAscaBGEZ",
-            "mimeType": "application/pdf",
-            "size": "1124767"
           },
           {
             "name": "3.3._Contrastes_No_Paramétricos_II.pdf",
@@ -228,647 +1886,6 @@
         "total_files": 20
       },
       {
-        "name": "Prof._Yolanda",
-        "type": "folder",
-        "id": "1-iSOA67Y9bZRsMPPnOB8hR6ozDiy2qfd",
-        "children": [
-          {
-            "name": "ES",
-            "type": "folder",
-            "id": "1NDlLJxd3xVIuNEkGkOoDh_0SZxvPikyu",
-            "children": [
-              {
-                "name": "FB405_ES_23-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1SQ-v0BFpogHPNq2GZnZQukjqWMYIYoVk",
-                "mimeType": "application/pdf",
-                "size": "414984"
-              }
-            ],
-            "total_files": 1
-          },
-          {
-            "name": "PC4",
-            "type": "folder",
-            "id": "1KHVJOfsoxrqyip8nu6g_2ip8e7GX1iGu",
-            "children": [
-              {
-                "name": "FB405_PC4_23-2_Yolanda.jpeg",
-                "type": "file",
-                "id": "1ze9xT--qywwD1aprR2PvGKk7nATBfgYR",
-                "mimeType": "image/jpeg",
-                "size": "368199"
-              },
-              {
-                "name": "FB405_PC4_24-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1IrDN9f6G52l2ltMW4cV6ophKEUDKVLQM",
-                "mimeType": "application/pdf",
-                "size": "234373"
-              }
-            ],
-            "total_files": 2
-          },
-          {
-            "name": "PC3",
-            "type": "folder",
-            "id": "1K8NW-4NA2-7nhsBG6QQD5Us_Bn7X6U2y",
-            "children": [
-              {
-                "name": "FB405_PC3_23-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1mjdhh1q_qZCT53E6n3KS498jWt-bvoGp",
-                "mimeType": "image/jpeg",
-                "size": "212179"
-              },
-              {
-                "name": "FB405_PC3_24-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1tTaq_oqBcPLzqkopFJ2f1EKkubmiXxcf",
-                "mimeType": "image/jpeg",
-                "size": "223928"
-              },
-              {
-                "name": "FB405_PC3_24-2_Yolanda.jpeg",
-                "type": "file",
-                "id": "1r2Gr-rmYi-sW_yBM-r2RR1QKKrqsuxkb",
-                "mimeType": "image/jpeg",
-                "size": "279427"
-              },
-              {
-                "name": "FB405_PC3_23-2_Yolanda_Solucionario.pdf",
-                "type": "file",
-                "id": "1dBJHBgNBEwPpMqxr0J26egQr0P7_6EJi",
-                "mimeType": "application/pdf",
-                "size": "405917"
-              }
-            ],
-            "total_files": 4
-          },
-          {
-            "name": "PC2",
-            "type": "folder",
-            "id": "15VbE9WK4jllzYUZJTssuR8DpYB2oRdDS",
-            "children": [
-              {
-                "name": "FB405_PC2_23-2_Yolanda.pdf",
-                "type": "file",
-                "id": "13ZIVHPJHBJW4GCLRL_p7Gjy0drpbIBqO",
-                "mimeType": "application/pdf",
-                "size": "394291"
-              },
-              {
-                "name": "FB405_PC2_22-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1cQC9GgOFNbkb_usA5BwtVUIchElNtPTk",
-                "mimeType": "application/pdf",
-                "size": "210115"
-              },
-              {
-                "name": "FB405_PC2_24-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1KpiLk6diTmF0tsNClpXvrL-PO_HK2CQ_",
-                "mimeType": "image/jpeg",
-                "size": "429436"
-              },
-              {
-                "name": "FB405_PC2_24-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1eWc-7CoWslma0RBfTtMW96tDrjeHPDga",
-                "mimeType": "application/pdf",
-                "size": "285962"
-              }
-            ],
-            "total_files": 4
-          },
-          {
-            "name": "PC1",
-            "type": "folder",
-            "id": "1p3-TBiq8ypLDtkzxHrittH8KEucZb92I",
-            "children": [
-              {
-                "name": "FB405_PC1_23-2_Yolanda.jpeg",
-                "type": "file",
-                "id": "1q8-Odc-Aa7IWLaxvxIAgNg5OoSvVXgPD",
-                "mimeType": "image/jpeg",
-                "size": "333436"
-              },
-              {
-                "name": "FB405_PC1_23-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1u2SsFyW4wQR2ldHRfeFhb6H2nM7CXWNq",
-                "mimeType": "image/jpeg",
-                "size": "179575"
-              },
-              {
-                "name": "FB405_PC1_24-2_Yolanda.jpeg",
-                "type": "file",
-                "id": "1yLz6D4JELOG3dfaoiSza4F7-7GjWAEx8",
-                "mimeType": "image/jpeg",
-                "size": "469167"
-              },
-              {
-                "name": "FB405_PC1_24-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1gpEvUP-Z0gC11iKtRsA24jqu33UDhgVi",
-                "mimeType": "image/jpeg",
-                "size": "623765"
-              },
-              {
-                "name": "FB405_PC1_25-2_Yolanda.jpeg",
-                "type": "file",
-                "id": "14kq3lSNL4vl2suNOFuYd6tks_amJnIui",
-                "mimeType": "image/jpeg",
-                "size": "328411"
-              },
-              {
-                "name": "FB405_PC1_25-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1C_4PPLF5TE-HH0WGEtAvF8bqFcCsWsVM",
-                "mimeType": "image/jpeg",
-                "size": "311912"
-              }
-            ],
-            "total_files": 6
-          },
-          {
-            "name": "EF",
-            "type": "folder",
-            "id": "1yGm3g3HQJTUX19aI-fbxeCUu1kN0OdOo",
-            "children": [
-              {
-                "name": "FB405_EF_24-1_Yolanda.pdf",
-                "type": "file",
-                "id": "1ET6PmNVsCOotvMQMiPb75n_p4x4SkE4v",
-                "mimeType": "application/pdf",
-                "size": "116650"
-              },
-              {
-                "name": "FB405_EF_23-2_Yolanda.pdf",
-                "type": "file",
-                "id": "184PEnEZBPs1BKa9Y8T8iPYksuD3n4qL3",
-                "mimeType": "application/pdf",
-                "size": "433684"
-              },
-              {
-                "name": "FB405_EF_23-1_Yolanda.pdf",
-                "type": "file",
-                "id": "1RBS-kJK9IUijZ4eGiCJLzfV0zGgd_wNb",
-                "mimeType": "application/pdf",
-                "size": "209156"
-              },
-              {
-                "name": "FB405_EF_24-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1M5pv3B5v_frmJ_pW3-bSWv38HOQMLrVE",
-                "mimeType": "application/pdf",
-                "size": "519308"
-              },
-              {
-                "name": "FB405_EF_25-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1uVlbQ8JuYnfTwfduE71YIUw0to6bUfj9",
-                "mimeType": "application/pdf",
-                "size": "1228048"
-              }
-            ],
-            "total_files": 5
-          },
-          {
-            "name": "EP",
-            "type": "folder",
-            "id": "1lxmC5gA9Y2l123S1XY5NfVB374OWbruZ",
-            "children": [
-              {
-                "name": "FB405_EP_23-1_Yolanda.pdf",
-                "type": "file",
-                "id": "1t89fEAAdN0almvGm4TgVG5AGffVyHcIY",
-                "mimeType": "application/pdf",
-                "size": "450565"
-              },
-              {
-                "name": "FB405_EP_23-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1DY_KemKk8PMUWVilNHqDwNFjuztxEoPA",
-                "mimeType": "application/pdf",
-                "size": "6086856"
-              },
-              {
-                "name": "FB405_EP_24-2_Yolanda.pdf",
-                "type": "file",
-                "id": "1PdozCPSXbCO0e8tH1Vu1EU7XiFrE8bHQ",
-                "mimeType": "application/pdf",
-                "size": "332146"
-              },
-              {
-                "name": "FB405_EP_25-2_Yolanda_Solucionario.jpeg",
-                "type": "file",
-                "id": "1Gg0CUgH8_8VXYZs8yZRN18tdQ4G_7Kww",
-                "mimeType": "image/jpeg",
-                "size": "361648"
-              }
-            ],
-            "total_files": 4
-          },
-          {
-            "name": "PE",
-            "type": "folder",
-            "id": "1G72rDtoDMOte8omFVMnFA10-3izB8hZn",
-            "children": [
-              {
-                "name": "FB405_PE_24-1_Yolanda.pdf",
-                "type": "file",
-                "id": "1YDvG7ITkFrWeYL1dCu_QKWSFIH7QyCE0",
-                "mimeType": "application/pdf",
-                "size": "127072"
-              },
-              {
-                "name": "FB405_PE_25-1_Yolanda.jpeg",
-                "type": "file",
-                "id": "1FRvlL8zu0vPH7OkGxpCeFa5yULrzjCYB",
-                "mimeType": "image/jpeg",
-                "size": "282186"
-              }
-            ],
-            "total_files": 2
-          }
-        ],
-        "total_files": 28
-      },
-      {
-        "name": "Prof._Yarko",
-        "type": "folder",
-        "id": "1sw10e9QlioPl6ZYE2BHa8yau9F9AiSJc",
-        "children": [
-          {
-            "name": "ES",
-            "type": "folder",
-            "id": "1NCPerfox4nc-GInsdzQGVr75kukfpdMd",
-            "children": [
-              {
-                "name": "FB405_ES_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1Zu9AoJFXLnpNcw04ZU4tb33aOioZFMg7",
-                "mimeType": "image/jpeg",
-                "size": "319080"
-              },
-              {
-                "name": "FB405_ES_23-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1Z_MH9PGuSFNBAJiRd_5AsvMbbRRoOw_R",
-                "mimeType": "image/jpeg",
-                "size": "332868"
-              },
-              {
-                "name": "FB405_ES_24-2_Yarko.pdf",
-                "type": "file",
-                "id": "17Fixqfv9yz--uKnE_yf31lxMubbDU5EY",
-                "mimeType": "application/pdf",
-                "size": "184327"
-              }
-            ],
-            "total_files": 3
-          },
-          {
-            "name": "EP",
-            "type": "folder",
-            "id": "1RaTxQc5ucm8XRL6pjtOxmZ-WOa4UTAXw",
-            "children": [
-              {
-                "name": "FB405_EP_26-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1tvVjh7TRG7KX2vDkF4-2g2gA6rAT1I6d",
-                "mimeType": "image/jpeg",
-                "size": "297574"
-              },
-              {
-                "name": "FB405_EP_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1JRVIXsW0KKfYLGtDraQmcOnpw6qEpnYw",
-                "mimeType": "image/jpeg",
-                "size": "550145"
-              },
-              {
-                "name": "FB405_EP_23-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1zSJ2I0L4je0DfcjL34mLowypL-Hk7VIv",
-                "mimeType": "image/jpeg",
-                "size": "534343"
-              },
-              {
-                "name": "FB405_EP_23-3_Yarko.jpeg",
-                "type": "file",
-                "id": "1PE_Vuu2n077g7kaLwghYJCAc8WqbftzA",
-                "mimeType": "image/jpeg",
-                "size": "545494"
-              },
-              {
-                "name": "FB405_EP_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1536rWEMWalV1kKy2waBzMuuDq1QNOjI6",
-                "mimeType": "image/jpeg",
-                "size": "607035"
-              },
-              {
-                "name": "FB405_EP_25-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1OMpOw5a-WaRK07u5iwB_NF6-P7ErGtH4",
-                "mimeType": "image/jpeg",
-                "size": "378237"
-              },
-              {
-                "name": "FB405_EP_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "12Nwy8V2FCvo3gw8QQHzcmdZ_nH98q4aJ",
-                "mimeType": "image/jpeg",
-                "size": "677870"
-              }
-            ],
-            "total_files": 7
-          },
-          {
-            "name": "EF",
-            "type": "folder",
-            "id": "1XaI_pRsFV3Ff3inkLnnjQDKNDHQENlnh",
-            "children": [
-              {
-                "name": "FB405_EF_25-3_Yarko",
-                "type": "file",
-                "id": "1HEa-ovG0Ob6F1-pg1OwuXphhJsC1zB0v",
-                "mimeType": "image/jpeg",
-                "size": "139233"
-              },
-              {
-                "name": "FB405_EF_26-1_YarkoUbeda.jpeg",
-                "type": "file",
-                "id": "1avYiK4yFF5SZpnpTioq-fMdxyheln-ra",
-                "mimeType": "image/jpeg",
-                "size": "213594"
-              },
-              {
-                "name": "FB405_EF_23-1_Yarko.pdf",
-                "type": "file",
-                "id": "1eTbc9Hc5iICcNKiJDrAxNIdRHbqYpYJA",
-                "mimeType": "application/pdf",
-                "size": "381917"
-              },
-              {
-                "name": "FB405_EF_24-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1RMlsruBhNcwWf1Yht6L5QlQ-z9MJXoKN",
-                "mimeType": "image/jpeg",
-                "size": "298214"
-              },
-              {
-                "name": "FB405_EF_23-3_Yarko.jpeg",
-                "type": "file",
-                "id": "1h1W3GrrDKw20YGMQ124lJSBJM1PO_OaF",
-                "mimeType": "image/jpeg",
-                "size": "523161"
-              },
-              {
-                "name": "FB405_EF_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1kx7Vmbu2K1Ux6MAgTRzsOe4WWfGQzN-s",
-                "mimeType": "image/jpeg",
-                "size": "606964"
-              },
-              {
-                "name": "FB405_EF_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "1GrRMBwtLdEo-0YW2YpC-RBZvR8RMlA3m",
-                "mimeType": "image/jpeg",
-                "size": "665406"
-              }
-            ],
-            "total_files": 7
-          },
-          {
-            "name": "PC4",
-            "type": "folder",
-            "id": "18-YUCHA5vWDWuCf-SmQllqrJH2UnUtjB",
-            "children": [
-              {
-                "name": "FB405_PC4_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "17vFtsgv9bEYA0GTIc6b8kqvlpMo8G8bK",
-                "mimeType": "image/jpeg",
-                "size": "191729"
-              },
-              {
-                "name": "FB405_PC4_24-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1eloxd0Zo7kT8xMOXsRdjo80gYff_nN2j",
-                "mimeType": "image/jpeg",
-                "size": "432573"
-              },
-              {
-                "name": "FB405_PC4_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1EIQ1XPv2fQ-adXaJxN6v4v1gjXThdTYW",
-                "mimeType": "image/jpeg",
-                "size": "462521"
-              },
-              {
-                "name": "FB405_PC4_23-2_Yarko.jpeg",
-                "type": "file",
-                "id": "11i6iLdLxOMXT7Rl1V-ovt8Aa5kD17FJZ",
-                "mimeType": "image/jpeg",
-                "size": "289346"
-              },
-              {
-                "name": "FB405_PC4_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1Iq2GWl4bhsDJlsIEyh179pWOCDVL4-2w",
-                "mimeType": "image/jpeg",
-                "size": "517049"
-              }
-            ],
-            "total_files": 5
-          },
-          {
-            "name": "PC3",
-            "type": "folder",
-            "id": "1lUzi4U8nsXbOk9ADWm5YMP5as3CirtvR",
-            "children": [
-              {
-                "name": "FB405_PC3_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1_Wmd0Wpm7Q0yycvV9NcDqXXIFDPAU7ye",
-                "mimeType": "image/jpeg",
-                "size": "279333"
-              },
-              {
-                "name": "FB405_PC3_24-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1jQu7iZMZpTqjqP791rjrgHKaScj_dqGD",
-                "mimeType": "image/jpeg",
-                "size": "453134"
-              },
-              {
-                "name": "FB405_PC3_23-3_Yarko_Solucionario.pdf",
-                "type": "file",
-                "id": "1Jb_jRJg0naU9SY_nxupFVdmMwC3Zpbp5",
-                "mimeType": "application/pdf",
-                "size": "678202"
-              },
-              {
-                "name": "FB405_PC3_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "17F34PF0JfyJ0uWgafmMVw3Ah_6Q8c0_K",
-                "mimeType": "image/jpeg",
-                "size": "529016"
-              },
-              {
-                "name": "FB405_PC3_25-1_Yarko.jpeg",
-                "type": "file",
-                "id": "16HWs9EFZv2n8zYmD8vqg3ROg3_q3S_JC",
-                "mimeType": "image/jpeg",
-                "size": "614862"
-              },
-              {
-                "name": "FB405_PC3_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "1FhExmgdHBIknHUGNpAj6mUCDbmEx4KAS",
-                "mimeType": "image/jpeg",
-                "size": "583841"
-              }
-            ],
-            "total_files": 6
-          },
-          {
-            "name": "PC2",
-            "type": "folder",
-            "id": "1cH4flP8msR_AQKblI1hlBfdRBHs0bY4E",
-            "children": [
-              {
-                "name": "FB405_PC2_26-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1Cp1PyrXgFgqLLlXcophUKJqAPcZ2Y2hr",
-                "mimeType": "image/jpeg",
-                "size": "354374"
-              },
-              {
-                "name": "FB405_PC2_20-1_Yarko.pdf",
-                "type": "file",
-                "id": "1XUUgekiyLWDKIg_VUClq12sVNugWAUtt",
-                "mimeType": "application/pdf",
-                "size": "158147"
-              },
-              {
-                "name": "FB405_PC2_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1PiVIazmzzqEN4DXX_Xe9rFF6AZlAmNAn",
-                "mimeType": "image/jpeg",
-                "size": "162914"
-              },
-              {
-                "name": "FB405_PC2_23-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1eLEj5HgqPqewOT6TQXr1YwoO-kxIRIur",
-                "mimeType": "image/jpeg",
-                "size": "521620"
-              },
-              {
-                "name": "FB405_PC2_23-3_Yarko.jpeg",
-                "type": "file",
-                "id": "1Nd5JtXBOmmvKGUe1S3X0a5Y9TnuRv0cx",
-                "mimeType": "image/jpeg",
-                "size": "296438"
-              },
-              {
-                "name": "FB405_PC2_24-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1-FJjuyFP7n8Mb4ZK7l0eUpQKWURMIjwh",
-                "mimeType": "image/jpeg",
-                "size": "426184"
-              },
-              {
-                "name": "FB405_PC2_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1p_PMVvikS4Xwi14WqUD29KvdC0FA5gNT",
-                "mimeType": "image/jpeg",
-                "size": "648927"
-              },
-              {
-                "name": "FB405_PC2_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "12_xDkzS2SiVivMSQVu2UhWPJZoRKffE4",
-                "mimeType": "image/jpeg",
-                "size": "717965"
-              }
-            ],
-            "total_files": 8
-          },
-          {
-            "name": "PC1",
-            "type": "folder",
-            "id": "1veAC2F6MomacV-7K7cO_4ETMcI1jrgpw",
-            "children": [
-              {
-                "name": "FB405_PC1_26-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1B7TqMrFMiRVRAHdGAW882PSMOxFrbMVX",
-                "mimeType": "image/jpeg",
-                "size": "204140"
-              },
-              {
-                "name": "FB405_PC1_24-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1Hc1jkQrEtC_8_va557cqs16C2h-k6_m2",
-                "mimeType": "image/jpeg",
-                "size": "289544"
-              },
-              {
-                "name": "FB405_PC1_23-1_Yarko.jpeg",
-                "type": "file",
-                "id": "1Br_l4mi7frF6NEYy3hqLDehdGzE3EeFk",
-                "mimeType": "image/jpeg",
-                "size": "580738"
-              },
-              {
-                "name": "FB405_PC1_23-2_Yarko.jpeg",
-                "type": "file",
-                "id": "12F-rwxk6x_TP1qMVM73upECOPP2KAavq",
-                "mimeType": "image/jpeg",
-                "size": "552572"
-              },
-              {
-                "name": "FB405_PC1_24-2_Yarko.jpeg",
-                "type": "file",
-                "id": "1SSsGUf71qjGogA0fZsmfXEGJ1sE9nqA-",
-                "mimeType": "image/jpeg",
-                "size": "444189"
-              },
-              {
-                "name": "FB405_PC1_24-3_Yarko.jpeg",
-                "type": "file",
-                "id": "15hK2EgPKHRhLCOjzStGybgypDC2-I_aI",
-                "mimeType": "image/jpeg",
-                "size": "750517"
-              }
-            ],
-            "total_files": 6
-          },
-          {
-            "name": "PE",
-            "type": "folder",
-            "id": "1J7toKcV3ftAogBTHKUCNdadJCUMia-Ks",
-            "children": [
-              {
-                "name": "FB405_PE_25-1_Yarko.pdf",
-                "type": "file",
-                "id": "1CqumicEcOcPPxxCEUV16Kdb50-_mjKA3",
-                "mimeType": "application/pdf",
-                "size": "208775"
-              }
-            ],
-            "total_files": 1
-          }
-        ],
-        "total_files": 43
-      },
-      {
         "name": "Apuntes_Estadística_Aplicada_(Yolanda_25-1).pdf",
         "type": "file",
         "id": "1ef7yH36kb_DRr9_q3kqMsHXZZlGB0g_3",
@@ -876,6 +1893,6 @@
         "size": "140476986"
       }
     ],
-    "total_files": 101
+    "total_files": 236
   }
 }

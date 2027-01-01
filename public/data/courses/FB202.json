@@ -2,14 +2,21 @@
   "course_id": "FB202",
   "course_name": "Química_II",
   "id": "1UGzmLpXHFlBij8LUOT5UBFdsznMM5MSc",
-  "scanned_at": "2026-08-22T08:51:06.753683+00:00",
+  "scanned_at": "2027-01-01T04:07:45.027299+00:00",
   "tree": {
     "name": "Química_II",
     "type": "folder",
     "id": "1UGzmLpXHFlBij8LUOT5UBFdsznMM5MSc",
     "children": [
       {
-        "name": "LABORATORIO",
+        "name": "CUADERNO_DE_QUIMICA_II-FINAL.pdf",
+        "type": "file",
+        "id": "1jDAp-unz7NIvVDkWar3nVxfxHdFHjN69",
+        "mimeType": "application/pdf",
+        "size": "41089662"
+      },
+      {
+        "name": "Laboratorios",
         "type": "folder",
         "id": "1hswnXBkEFwRnd2il4wTor3d9sDM0UOAh",
         "children": [
@@ -946,6 +953,13 @@
                 "id": "1DOnbuGsHCRj_sV_PFRvZ0wGwDvef6_NK",
                 "children": [
                   {
+                    "name": "ES_26-2",
+                    "type": "file",
+                    "id": "1lRSu0bBJn21iERIZrf3xiyagh_ign0Yl",
+                    "mimeType": "application/pdf",
+                    "size": "891935"
+                  },
+                  {
                     "name": "ES_25-2",
                     "type": "file",
                     "id": "1lVC3GG_OzzCiXqSZpMZXccmSwR1BAyJA",
@@ -1016,7 +1030,7 @@
                     "size": "586557"
                   }
                 ],
-                "total_files": 10
+                "total_files": 11
               },
               {
                 "name": "EF",
@@ -1074,6 +1088,20 @@
                 "id": "1PA2rfm4DCqptN3Rqj7fssu56ySVFlG3d",
                 "children": [
                   {
+                    "name": "EP-_26_2_Pt._1",
+                    "type": "file",
+                    "id": "1u4GiSKikRrySOWZz2XLTb6TkqBiIhTFP",
+                    "mimeType": "image/jpeg",
+                    "size": "68481"
+                  },
+                  {
+                    "name": "EP_26-2_Pt.2",
+                    "type": "file",
+                    "id": "1G797m61jgG0d9pLIkdXOyrTFcKQ8Apk7",
+                    "mimeType": "image/jpeg",
+                    "size": "45974"
+                  },
+                  {
                     "name": "EP_21-1_Virtual.pdf",
                     "type": "file",
                     "id": "1iMfD6X4mKxVyVjfiDO9f6QHuGih7GUyz",
@@ -1095,7 +1123,7 @@
                     "size": "1776668"
                   }
                 ],
-                "total_files": 3
+                "total_files": 5
               },
               {
                 "name": "PC4",
@@ -1166,6 +1194,13 @@
                 "type": "folder",
                 "id": "1VMi7hNrTBGtmx5Tfy-6-IB151Q6kauKC",
                 "children": [
+                  {
+                    "name": "PC3_26-2",
+                    "type": "file",
+                    "id": "1HwTenjmWscDtmWp1Pd2106ZAG-fg8Fwk",
+                    "mimeType": "application/pdf",
+                    "size": "114203"
+                  },
                   {
                     "name": "PC3_2022-I.pdf",
                     "type": "file",
@@ -1251,7 +1286,7 @@
                     "size": "114203"
                   }
                 ],
-                "total_files": 12
+                "total_files": 13
               },
               {
                 "name": "PC2",
@@ -1424,13 +1459,28 @@
                 "total_files": 17
               }
             ],
-            "total_files": 63
+            "total_files": 67
           },
           {
             "name": "Daniel_Alcántara",
             "type": "folder",
             "id": "1lIvaKjG7bfAky6emJlrlFHVVpNED1Lyk",
             "children": [
+              {
+                "name": "PE",
+                "type": "folder",
+                "id": "1ZBWkDBgu8vaf_J_R_f6bS2XJgppsqsDx",
+                "children": [
+                  {
+                    "name": "FB202_PE_26-2_Alcántara.jpg",
+                    "type": "file",
+                    "id": "1fxWZZvfrRIuz12N7HTs6hrqc5rMSNdDi",
+                    "mimeType": "image/jpeg",
+                    "size": "105475"
+                  }
+                ],
+                "total_files": 1
+              },
               {
                 "name": "ES",
                 "type": "folder",
@@ -1458,6 +1508,20 @@
                 "type": "folder",
                 "id": "14ftIbc5shRRVX2jlwcPlTVdntPJPLq4g",
                 "children": [
+                  {
+                    "name": "EF_24-I.jpg",
+                    "type": "file",
+                    "id": "1keXGk-ALfDgVGdvcMPGIsEwXx9Q5ElK1",
+                    "mimeType": "image/jpeg",
+                    "size": "77314"
+                  },
+                  {
+                    "name": "EF_26-II.jpeg",
+                    "type": "file",
+                    "id": "1_OLpSv-Fo4i3eKg7ucwaA4PlRctMUKQR",
+                    "mimeType": "image/jpeg",
+                    "size": "102151"
+                  },
                   {
                     "name": "EF_08-I_ALCANTARA.pdf",
                     "type": "file",
@@ -1492,16 +1556,9 @@
                     "id": "15lDj9qXNx6gH2oEJP_ZxfNpiCzE7OuXI",
                     "mimeType": "application/pdf",
                     "size": "244196"
-                  },
-                  {
-                    "name": "EF-24-1.jpg",
-                    "type": "file",
-                    "id": "1keXGk-ALfDgVGdvcMPGIsEwXx9Q5ElK1",
-                    "mimeType": "image/jpeg",
-                    "size": "77314"
                   }
                 ],
-                "total_files": 6
+                "total_files": 7
               },
               {
                 "name": "EP",
@@ -1614,7 +1671,7 @@
                 "total_files": 3
               }
             ],
-            "total_files": 18
+            "total_files": 20
           },
           {
             "name": "Seminarios",
@@ -1688,7 +1745,7 @@
             "total_files": 9
           }
         ],
-        "total_files": 129
+        "total_files": 135
       },
       {
         "name": "Libros",
@@ -1720,6 +1777,6 @@
         "size": "503376"
       }
     ],
-    "total_files": 192
+    "total_files": 199
   }
 }

@@ -2,22 +2,424 @@
   "course_id": "TE205",
   "course_name": "Dibujo_Técnico_y_Geometría_Descriptiva",
   "id": "1oL0s4f3q-j2f7n4IYfzs1UVw0MdXM9ph",
-  "scanned_at": "2026-08-22T08:37:04.768616+00:00",
+  "scanned_at": "2027-01-01T03:51:03.407943+00:00",
   "tree": {
     "name": "Dibujo_Técnico_y_Geometría_Descriptiva",
     "type": "folder",
     "id": "1oL0s4f3q-j2f7n4IYfzs1UVw0MdXM9ph",
     "children": [
       {
-        "name": "PLANCHAS",
+        "name": "Teoría/Herramientas",
+        "type": "folder",
+        "id": "18QGwRAyojDx9zuSAOYWrFjoqVw8KHeSp",
+        "children": [
+          {
+            "name": "Plantilla_de_informe_sección_V.pdf",
+            "type": "file",
+            "id": "1878y_uLwsWMosksmyqKL8HtU1uoe5Mrr",
+            "mimeType": "application/pdf",
+            "size": "92858"
+          },
+          {
+            "name": "Cabri_Geometry_II_Plus_[Wolf]_(1).zip",
+            "type": "file",
+            "id": "1UzzP3UKEs8rqm1H9_2PsC-RGRr62HkN9",
+            "mimeType": "application/x-zip-compressed",
+            "size": "3857950"
+          },
+          {
+            "name": "Descriptiva_(vistas_planos_etc)",
+            "type": "folder",
+            "id": "1aSc1k7-iQr1OLKeTwCC6NU18Z2vd2so2",
+            "children": [
+              {
+                "name": "PDF_teoria_Geometria_descriptiva.pdf",
+                "type": "file",
+                "id": "1q99kXofElDZCGOH-uojaJDk-pOe0bQmM",
+                "mimeType": "application/pdf",
+                "size": "10067964"
+              },
+              {
+                "name": "Teoria_de_INTERSECCIONES.docx",
+                "type": "file",
+                "id": "1o7KSco9pj-vJ_bVnhOTMwIBHBGaRPY3u",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1408131"
+              },
+              {
+                "name": "TEORIA_INTERSECCIONES_I.pdf",
+                "type": "file",
+                "id": "1V8Hi9PeIFwuIE_zXmzeNbJnNE__GSlt4",
+                "mimeType": "application/pdf",
+                "size": "369788"
+              },
+              {
+                "name": "teoria_3a_PC_Proyecciones_y_El_Punto.pdf",
+                "type": "file",
+                "id": "1C-njGcR7Lu1YJC8QuhBprSOzwHkcpRtA",
+                "mimeType": "application/pdf",
+                "size": "5247479"
+              },
+              {
+                "name": "Problemas_resueltos_El_Punto_y_Proyecciones.pdf",
+                "type": "file",
+                "id": "1ZMp72Liw8cuCAWgEb4CjBoLGSwXEyI9a",
+                "mimeType": "application/pdf",
+                "size": "828877"
+              },
+              {
+                "name": "Teoría_Proyecciones_y_el_Punto.pdf",
+                "type": "file",
+                "id": "1-0ZnT18SUkOaaLoIb1lYnKhb88BMs73e",
+                "mimeType": "application/pdf",
+                "size": "2222294"
+              },
+              {
+                "name": "Problemas_resueltos_Recta_y_Planos.pdf",
+                "type": "file",
+                "id": "1l3PeBBb-e_79okmnKOIpr0YHdQg8-23S",
+                "mimeType": "application/pdf",
+                "size": "2957173"
+              },
+              {
+                "name": "Problema_de_sólidos_en_vistas.pdf",
+                "type": "file",
+                "id": "1V-hIQqXzzoVBZkv5Emgf9wwlLphAcmKb",
+                "mimeType": "application/pdf",
+                "size": "135122"
+              },
+              {
+                "name": "Teoría_de_PLANOS.pdf",
+                "type": "file",
+                "id": "1HxQ6kwzpZPXlEgnWq5y9jNJGh8X29CP8",
+                "mimeType": "application/pdf",
+                "size": "1327178"
+              },
+              {
+                "name": "Teoría_basica_de_rectas-Dibujo.pdf",
+                "type": "file",
+                "id": "1x3K4YK4V97SRLcxSl5cud15h4zpWkk4u",
+                "mimeType": "application/pdf",
+                "size": "2053189"
+              },
+              {
+                "name": "problemas_de_Intersecciones.pdf",
+                "type": "file",
+                "id": "1q2iP1VxpMF2Va5aZhtug66Vb8KedDHf2",
+                "mimeType": "application/pdf",
+                "size": "1311064"
+              },
+              {
+                "name": "Problemas_de_VISTAS_SUCESIVAS.pdf",
+                "type": "file",
+                "id": "1Pch38hD3Y-GN5PaB88qXOuUd3cWczSxq",
+                "mimeType": "application/pdf",
+                "size": "587968"
+              },
+              {
+                "name": "Intersecciones_problema_resuelto.pdf",
+                "type": "file",
+                "id": "1YC6jatTd-tnOFdOKNMRnC42-7p8TWCCz",
+                "mimeType": "application/pdf",
+                "size": "1020225"
+              },
+              {
+                "name": "Intersección_Prisma-Piramide.pdf",
+                "type": "file",
+                "id": "1BhQ85QCcZjGGsIUX2P8rBDZDt2V7uy1L",
+                "mimeType": "application/pdf",
+                "size": "321415"
+              },
+              {
+                "name": "Teoría_de_RECTA_(descriptiva).pdf",
+                "type": "file",
+                "id": "1hzCOnP2AvEWwdjo_6eig_yLBzYnC9Gfq",
+                "mimeType": "application/pdf",
+                "size": "1478626"
+              },
+              {
+                "name": "Intersección_de_pirámides.pdf",
+                "type": "file",
+                "id": "1po9qijQxJ3RsTCIu34OhMkJuDLIwoBzX",
+                "mimeType": "application/pdf",
+                "size": "396788"
+              },
+              {
+                "name": "Teoría_básica_de_planos.pdf",
+                "type": "file",
+                "id": "1WzhKV7Xs54htEadONKSpto5UJ3kFujAQ",
+                "mimeType": "application/pdf",
+                "size": "1581066"
+              },
+              {
+                "name": "Problemas_de_PLANOS.pdf",
+                "type": "file",
+                "id": "1YJeXzhcsXlkQinWuRc6S1BVkHD8HxOoh",
+                "mimeType": "application/pdf",
+                "size": "530283"
+              },
+              {
+                "name": "Teoría_de_PUNTOS_y_EJEMPLOS_(planchas_resueltas).pdf",
+                "type": "file",
+                "id": "1_uBNGK_MAvI6lZy5-fMAFxont32iHy4l",
+                "mimeType": "application/pdf",
+                "size": "1819475"
+              },
+              {
+                "name": "Intersección_de_prismas.pdf",
+                "type": "file",
+                "id": "1tVH88fXI1J7okG0drCY96CtygTsusWjF",
+                "mimeType": "application/pdf",
+                "size": "396923"
+              },
+              {
+                "name": "Teoría_intersección_de_planos.pdf",
+                "type": "file",
+                "id": "1MruMJK7wU5V3uTrmb4d7JvMWq7gyUZH0",
+                "mimeType": "application/pdf",
+                "size": "1096426"
+              },
+              {
+                "name": "Problemas_Intersecciones.pdf",
+                "type": "file",
+                "id": "1L5a-RIUppJTygfjoQVIAwF0OfuYn0O-z",
+                "mimeType": "application/pdf",
+                "size": "1597228"
+              },
+              {
+                "name": "Resoluciones_Intersecciones.pdf",
+                "type": "file",
+                "id": "1E9tBJVJBXMkOjUdKSZsMddEciLNOdToU",
+                "mimeType": "application/pdf",
+                "size": "401117"
+              },
+              {
+                "name": "Intersecciones_2021-2.pdf",
+                "type": "file",
+                "id": "1L5Na_kmD6yzfkOwgsfsJcwwa2rrFQelm",
+                "mimeType": "application/pdf",
+                "size": "1951081"
+              },
+              {
+                "name": "Intersecciones_problemas_de_ejemplo.pdf",
+                "type": "file",
+                "id": "1KqW4PqLT2XZ01SL8DPhAiCxm8WfoOuPj",
+                "mimeType": "application/pdf",
+                "size": "705893"
+              },
+              {
+                "name": "Intersecciones_resolución.pdf",
+                "type": "file",
+                "id": "1tv1pyIVjMEr11IOs8noEz2eTajKv51Ee",
+                "mimeType": "application/pdf",
+                "size": "1096386"
+              },
+              {
+                "name": "Prob_de_Rectas_y_Planos.pdf",
+                "type": "file",
+                "id": "1bagMRsqBDpHrthbI1KfbMcdaWA4gCf_4",
+                "mimeType": "application/pdf",
+                "size": "450687"
+              },
+              {
+                "name": "Prob_de_Planos.pdf",
+                "type": "file",
+                "id": "1kXAQPEdW253Qp7MSwZlpBRktsev8Pjnb",
+                "mimeType": "application/pdf",
+                "size": "634401"
+              },
+              {
+                "name": "El_Plano_y_4aPC_resueltos.pdf",
+                "type": "file",
+                "id": "1CmKvv08sXhVLBz977IJZviWcVmi9_VSa",
+                "mimeType": "application/pdf",
+                "size": "3680954"
+              },
+              {
+                "name": "El_Plano_Teorìa.pdf",
+                "type": "file",
+                "id": "1u2q5nlN6k42s7r0Z7KCJPU0623YAOK36",
+                "mimeType": "application/pdf",
+                "size": "1327178"
+              }
+            ],
+            "total_files": 30
+          },
+          {
+            "name": "Geometría_Dibujo_(Construcciones_y_cónicas)",
+            "type": "folder",
+            "id": "1FcwTQ7Rtp6WFDwtWsKPAslz9orbk6Dlp",
+            "children": [
+              {
+                "name": "Introducción.pdf",
+                "type": "file",
+                "id": "1sIkD6umXaJ9sqbc20DVMkw5uAr1zvlaB",
+                "mimeType": "application/pdf",
+                "size": "527548"
+              },
+              {
+                "name": "Teoría_de_ELIPSE_y_PARÁBOLA.pdf",
+                "type": "file",
+                "id": "1nEvIR9FdJBNAs-jZMCTlHnVTRarVkrlY",
+                "mimeType": "application/pdf",
+                "size": "1365046"
+              },
+              {
+                "name": "Teoría_Cónicas_y_Tangencias.pdf",
+                "type": "file",
+                "id": "1_5q2swKr-utbUQLgEpUs7s5Den9fOzXD",
+                "mimeType": "application/pdf",
+                "size": "656716"
+              },
+              {
+                "name": "Teoria_tangencias,_cónicas_y_plancha_resuelta.pdf",
+                "type": "file",
+                "id": "1K7YdQQ0mMcDuuf2jit0jgT4w-Bu_XvKq",
+                "mimeType": "application/pdf",
+                "size": "1175312"
+              },
+              {
+                "name": "Proporcionalidad_de_segmentos.pdf",
+                "type": "file",
+                "id": "1XgBGUds2ujMGy2utnDi4yJD1Pt5gTdEr",
+                "mimeType": "application/pdf",
+                "size": "1203011"
+              },
+              {
+                "name": "Circunf_Apolonio.ppsx",
+                "type": "file",
+                "id": "1K4PF1tGnSdoySVRilsVtKKJ9ghJoNv4R",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                "size": "706455"
+              },
+              {
+                "name": "Cónicas_y_tangentes_a_cónicas.ppt",
+                "type": "file",
+                "id": "1C79jMfrsSxSr12DnWdrIzLvQz4yNvPfz",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "6743040"
+              },
+              {
+                "name": "Mediatriz,_rectas,_angulos_y_poligonos_regulares.ppt",
+                "type": "file",
+                "id": "1NBaSHDEClumLRkaok9CMBHPHY81JAGbl",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1358848"
+              },
+              {
+                "name": "Circunferencia_y_tangentes.pptx",
+                "type": "file",
+                "id": "1fE1HqCony6qhVj35OVurCYzO-gXv-RdK",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1193766"
+              },
+              {
+                "name": "Solución_PC_1_17-II.pdf",
+                "type": "file",
+                "id": "1qvQOQ2UGNfZsDCGlwZCi8XApGMLYW9Bg",
+                "mimeType": "application/pdf",
+                "size": "2093687"
+              },
+              {
+                "name": "INSTRUMENTOS_para_dibujo.pdf",
+                "type": "file",
+                "id": "1jDsLYjydchHmYTTS_CtDe9V356nLGJ4r",
+                "mimeType": "application/pdf",
+                "size": "229726"
+              },
+              {
+                "name": "Teoría_PUNTO_POTENCIA_(circunferencia).pdf",
+                "type": "file",
+                "id": "10hjrlIjF8Spr3IKeXfjXmI16uEx9KwLP",
+                "mimeType": "application/pdf",
+                "size": "1934473"
+              },
+              {
+                "name": "Construcciones_geométricas_con_regla_y_compás.pdf",
+                "type": "file",
+                "id": "1biCergbueduR4KvrDuIDLiZqRYnP__em",
+                "mimeType": "application/pdf",
+                "size": "132173"
+              },
+              {
+                "name": "Construcciones_Geometricas.pdf",
+                "type": "file",
+                "id": "1O7vbcNoBzwcymYQN5_JoddHyVPCEYa6e",
+                "mimeType": "application/pdf",
+                "size": "530095"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "TAREA_DIBUJO_FORMATO_3.docx",
+            "type": "file",
+            "id": "1PV4BIjF81TMRtdIeJYA8dQM0nkJzCKsp",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "19367"
+          },
+          {
+            "name": "FORMATO_TAREA2.docx",
+            "type": "file",
+            "id": "1JykUhKtWn2_KzqfWda7FLGmSJTBy0tFh",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "23084"
+          },
+          {
+            "name": "TE-101_DIBUJO_DE_INGENIERIA_SILABO_POR_COMPETENCIA_2020-1[1820].pdf",
+            "type": "file",
+            "id": "1Dm27RuJa84f8qm01KB34YaCjbHO0Nd9x",
+            "mimeType": "application/pdf",
+            "size": "104409"
+          },
+          {
+            "name": "FORMATO_TAREA.docx",
+            "type": "file",
+            "id": "1Tl9ALKZpDDdgI8DiWfg56MZkrdbMgqwm",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "21982"
+          },
+          {
+            "name": "Instrumentos_de_Dibujo.docx",
+            "type": "file",
+            "id": "1cXPiA_lsbaTZkwVfacmYiQ707hMmzduG",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "283916"
+          },
+          {
+            "name": "Letras_y_números.pdf",
+            "type": "file",
+            "id": "1JTIKPzlmwb6mDrmvrK6vhSFVVecG5K0a",
+            "mimeType": "application/pdf",
+            "size": "695928"
+          }
+        ],
+        "total_files": 52
+      },
+      {
+        "name": "Planchas",
         "type": "folder",
         "id": "1brau5y73VVte-zolIFFzNyLr6S0jScXt",
         "children": [
+          {
+            "name": "CB501_PC1_14-2.docx",
+            "type": "file",
+            "id": "1nBQySJvccaswrMDmR571JOaYRsfKbf5V",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "87397"
+          },
           {
             "name": "PC5",
             "type": "folder",
             "id": "1jHbmPFetCCfK6774xfJAL4IR4Oau4QGm",
             "children": [
+              {
+                "name": "PC5_DIBUJO_26-2.pdf",
+                "type": "file",
+                "id": "1QVK59fHpiUQdAMe21yJnUXCNxltTUorX",
+                "mimeType": "application/pdf",
+                "size": "138045"
+              },
               {
                 "name": "5aPC_2020-1_FIIS_(2).pdf",
                 "type": "file",
@@ -33,7 +435,7 @@
                 "size": "62464"
               }
             ],
-            "total_files": 2
+            "total_files": 3
           },
           {
             "name": "PC1",
@@ -41,109 +443,165 @@
             "id": "1LlSSwXS2x7fF-qtPfpZk8MOLhtYEjuvy",
             "children": [
               {
-                "name": "PC1_21-1_merged.pdf",
-                "type": "file",
-                "id": "1i6joJA_dDQBye4nUa2EIyLNXiFi2nJjK",
-                "mimeType": "application/pdf",
-                "size": "52983"
-              },
-              {
-                "name": "CB-501-2013-1-PC1.doc",
-                "type": "file",
-                "id": "1ITANnJEj_TkmkuRP049rYHWlwH-L_k6q",
-                "mimeType": "application/msword",
-                "size": "38400"
-              },
-              {
-                "name": "1aPC_2016-1_FIIS.docx",
-                "type": "file",
-                "id": "1vkR0F_8t7tFamdXPopWmBDWETms6D5GH",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "71159"
-              },
-              {
-                "name": "Resolución_de_la_Primera_PC_(alumno_xd)_22-II.pdf",
-                "type": "file",
-                "id": "1BzChmHCQ-0JjFL0TjqIgmPN2p9AsqKJy",
-                "mimeType": "application/pdf",
-                "size": "479299"
-              },
-              {
-                "name": "1aPC_2015-2_FIIS.docx",
-                "type": "file",
-                "id": "1nisf2YAXSrHTyA03kBKCDOw38jRq4aTe",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "52608"
-              },
-              {
-                "name": "1aPC_2014-2_FIIS.doc",
-                "type": "file",
-                "id": "15weVnU-gv83Q8HVr4TiQ3UtlBJE66s5M",
-                "mimeType": "application/msword",
-                "size": "109056"
-              },
-              {
-                "name": "1aPC_2017-1_FIIS.docx",
-                "type": "file",
-                "id": "1PKH2Zu8frAUg8KCX_1WA_b-DaL0jtz9A",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "68398"
-              },
-              {
-                "name": "Resolución_de_la_Primera_PC_22-II.pdf",
-                "type": "file",
-                "id": "1ok-SEc2bszuM408ZqN4NldylofJm5oNG",
-                "mimeType": "application/pdf",
-                "size": "713328"
-              },
-              {
-                "name": "1aPC_2019-1_FIIS.docx",
-                "type": "file",
-                "id": "1n6FP3RwfoVt5PPy-VXm_ZYmf5KmMY1J-",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "63070"
-              },
-              {
-                "name": "1aPC_2015-3_FIIS.docx",
-                "type": "file",
-                "id": "1GfTmf12ovwQ-wIfo0NUkjfinxGnGzvZX",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "69182"
-              },
-              {
-                "name": "1aPC_2019-2_FIIS.docx",
-                "type": "file",
-                "id": "119ZFjxvMjAPNqNbsuPNzgZxNCpznUNsY",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "71205"
-              },
-              {
-                "name": "1aPC_2014-1_FIIS.doc",
-                "type": "file",
-                "id": "17JWtMlkIQ6KEmtQXVKw1O7Cx01gLWsh-",
-                "mimeType": "application/msword",
-                "size": "43520"
-              },
-              {
-                "name": "1aPC_2017-2_FIIS.docx",
+                "name": "TP301_PC1_17-2.docx",
                 "type": "file",
                 "id": "14921BOVJax_Pya-tEL1jUuKLgvlVyLo_",
                 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                 "size": "47268"
               },
               {
-                "name": "CB-501-20122-PC1.doc",
+                "name": "TP301_PC1_17-1.docx",
+                "type": "file",
+                "id": "1PKH2Zu8frAUg8KCX_1WA_b-DaL0jtz9A",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "68398"
+              },
+              {
+                "name": "TP301_PC1_16-1.docx",
+                "type": "file",
+                "id": "1vkR0F_8t7tFamdXPopWmBDWETms6D5GH",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "71159"
+              },
+              {
+                "name": "TP301_PC1_15-3.docx",
+                "type": "file",
+                "id": "1GfTmf12ovwQ-wIfo0NUkjfinxGnGzvZX",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "69182"
+              },
+              {
+                "name": "TP301_PC1_15-2.docx",
+                "type": "file",
+                "id": "1nisf2YAXSrHTyA03kBKCDOw38jRq4aTe",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52608"
+              },
+              {
+                "name": "TP301_PC1_14-2.doc",
+                "type": "file",
+                "id": "15weVnU-gv83Q8HVr4TiQ3UtlBJE66s5M",
+                "mimeType": "application/msword",
+                "size": "109056"
+              },
+              {
+                "name": "TP301_PC1_14-1.doc",
+                "type": "file",
+                "id": "17JWtMlkIQ6KEmtQXVKw1O7Cx01gLWsh-",
+                "mimeType": "application/msword",
+                "size": "43520"
+              },
+              {
+                "name": "TE101_PC1_21-2_Sol.docx",
+                "type": "file",
+                "id": "1nlkxFZ_3z8C6obqhziSU-k7uUJgCs8JU",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "297412"
+              },
+              {
+                "name": "TE101_PC1_20-2_Sol.pdf",
+                "type": "file",
+                "id": "1BzChmHCQ-0JjFL0TjqIgmPN2p9AsqKJy",
+                "mimeType": "application/pdf",
+                "size": "479299"
+              },
+              {
+                "name": "TE101_PC1_20-2_Sol_Moncada.pdf",
+                "type": "file",
+                "id": "11QkzG6iH_3vgaKftwP8whn-V2GcYFglj",
+                "mimeType": "application/pdf",
+                "size": "594374"
+              },
+              {
+                "name": "TE101_PC1_21-1.docx",
+                "type": "file",
+                "id": "1Dalco5OFeD85GFgEI_vbz7qTDDMhKrRO",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "40089"
+              },
+              {
+                "name": "TE101_PC1_24-1.pdf",
+                "type": "file",
+                "id": "1k3WqhogUZYAH9bVD8FJF4KnUMwnEGamb",
+                "mimeType": "application/pdf",
+                "size": "231072"
+              },
+              {
+                "name": "TE101_PC1_21-1.pdf",
+                "type": "file",
+                "id": "1i6joJA_dDQBye4nUa2EIyLNXiFi2nJjK",
+                "mimeType": "application/pdf",
+                "size": "52983"
+              },
+              {
+                "name": "TE101_PC1_19-3.pdf",
+                "type": "file",
+                "id": "1axwagiGVE6WbwwXoVtW9Vsm-AuCV6v0D",
+                "mimeType": "application/pdf",
+                "size": "40892"
+              },
+              {
+                "name": "CB501_PC1_12-2.doc",
                 "type": "file",
                 "id": "1FaSHtnLuSprFhPv0pZxXRqwJoHhQ4SCF",
                 "mimeType": "application/msword",
                 "size": "41984"
               },
               {
-                "name": "1aPC_Dibujo_UNI.docx",
+                "name": "CB501_PC1_13-1.doc",
                 "type": "file",
-                "id": "1nBQySJvccaswrMDmR571JOaYRsfKbf5V",
+                "id": "1ITANnJEj_TkmkuRP049rYHWlwH-L_k6q",
+                "mimeType": "application/msword",
+                "size": "38400"
+              },
+              {
+                "name": "TE101_22-1_Compendio_PC1_y_PE.pdf",
+                "type": "file",
+                "id": "1K0dlgIGiGi53sJIdI4zKAEZoL1I6-9sd",
+                "mimeType": "application/pdf",
+                "size": "2939072"
+              },
+              {
+                "name": "TE101_PC1_23-1.pdf",
+                "type": "file",
+                "id": "14how_-QsQHfk4hSPBiKXFcaNC6xVCAO6",
+                "mimeType": "application/pdf",
+                "size": "96998"
+              },
+              {
+                "name": "TE101_PC1_22-3_Compendio.pdf",
+                "type": "file",
+                "id": "1e_SwXobcBOm-4-BPHdukux8CV4qmCVV1",
+                "mimeType": "application/pdf",
+                "size": "220424"
+              },
+              {
+                "name": "TE101_PC1_19-2_Callo.docx",
+                "type": "file",
+                "id": "119ZFjxvMjAPNqNbsuPNzgZxNCpznUNsY",
                 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "87397"
+                "size": "71205"
+              },
+              {
+                "name": "TE101_PC1_19-1_Callo.docx",
+                "type": "file",
+                "id": "1n6FP3RwfoVt5PPy-VXm_ZYmf5KmMY1J-",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "63070"
+              },
+              {
+                "name": "TE205_PC2_2026-2_Moncada.pdf",
+                "type": "file",
+                "id": "1Qb0xeRGla88hcj8M41du4Zt96hq3i-j_",
+                "mimeType": "application/pdf",
+                "size": "96082"
+              },
+              {
+                "name": "TP301_PC1_16-3.docx",
+                "type": "file",
+                "id": "1cMAjydEd6HfhQmLWkKBo-2gNY3kSwG7Y",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "42165"
               },
               {
                 "name": "1aPC_Tarea_2015-3_FIIS.docx",
@@ -153,104 +611,27 @@
                 "size": "69070"
               },
               {
-                "name": "1aPC_2014-2_FIIS.docx",
-                "type": "file",
-                "id": "1HXLAuXQFMu1v-UXeSat-w7E-NGFTxeFk",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "70069"
-              },
-              {
-                "name": "1aEC_2016-3_FIIS.docx",
-                "type": "file",
-                "id": "1cMAjydEd6HfhQmLWkKBo-2gNY3kSwG7Y",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "42165"
-              },
-              {
                 "name": "1aPC_Tarea_2016-2_FIIS.docx",
                 "type": "file",
                 "id": "1-aQbVTHbsdpCRRkXiOLffMMjxS26uQP7",
                 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                 "size": "59376"
-              },
-              {
-                "name": "1aPC_2022-3_FIIS_Problemas.pdf",
-                "type": "file",
-                "id": "1e_SwXobcBOm-4-BPHdukux8CV4qmCVV1",
-                "mimeType": "application/pdf",
-                "size": "220424"
-              },
-              {
-                "name": "1aPC_2023-1_FIIS_UNI.pdf",
-                "type": "file",
-                "id": "14how_-QsQHfk4hSPBiKXFcaNC6xVCAO6",
-                "mimeType": "application/pdf",
-                "size": "96998"
-              },
-              {
-                "name": "PC1_24-1_CALLO_parte_1.jpeg",
-                "type": "file",
-                "id": "1kHGjzJPXa-uXQ1UBXWNXLCoz9bNDrlUk",
-                "mimeType": "image/jpeg",
-                "size": "54213"
-              },
-              {
-                "name": "PC1_24-1_CALLO_parte_2.jpeg",
-                "type": "file",
-                "id": "1g_ggn-Ts-SBrL3hB7OZqlU2iq8jwN-65",
-                "mimeType": "image/jpeg",
-                "size": "175521"
-              },
-              {
-                "name": "1aPCs_y_PE_2022.pdf",
-                "type": "file",
-                "id": "1K0dlgIGiGi53sJIdI4zKAEZoL1I6-9sd",
-                "mimeType": "application/pdf",
-                "size": "2939072"
-              },
-              {
-                "name": "Solucionario_1aPC_Dibujo_22-2.pdf",
-                "type": "file",
-                "id": "11QkzG6iH_3vgaKftwP8whn-V2GcYFglj",
-                "mimeType": "application/pdf",
-                "size": "594374"
-              },
-              {
-                "name": "PC1_2021-1_(60_)_(1)_CALLO.docx",
-                "type": "file",
-                "id": "1Dalco5OFeD85GFgEI_vbz7qTDDMhKrRO",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "40089"
-              },
-              {
-                "name": "PC1_19-3_2.jpg",
-                "type": "file",
-                "id": "14DabNSCCspq0AwYdWQadTrFsHz0GkjqZ",
-                "mimeType": "image/jpeg",
-                "size": "20672"
-              },
-              {
-                "name": "PC1_19-3_1.jpg",
-                "type": "file",
-                "id": "18PQui512nbZU05fol9PmM2eKWUCmB8q9",
-                "mimeType": "image/jpeg",
-                "size": "18900"
-              },
-              {
-                "name": "PC1_2021-2_(60_)_CALLO.docx",
-                "type": "file",
-                "id": "1nlkxFZ_3z8C6obqhziSU-k7uUJgCs8JU",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "297412"
               }
             ],
-            "total_files": 29
+            "total_files": 25
           },
           {
             "name": "PC6",
             "type": "folder",
             "id": "1HW_zN3WIYrc8bLrfTBCTb52qqSbYBYjb",
             "children": [
+              {
+                "name": "6aPC_2018-2_FIIS_(1).docx",
+                "type": "file",
+                "id": "1MTdnfWqjzPzoeMjIViW9HQ4tvpMjtQUZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "18046"
+              },
               {
                 "name": "Copia_de_6aPC_2021-2_FIIS.pdf",
                 "type": "file",
@@ -278,13 +659,6 @@
                 "id": "1vpmTPSkAxMEBfQCkEphYo6syGYxSij5c",
                 "mimeType": "application/msword",
                 "size": "143872"
-              },
-              {
-                "name": "6aPC_2018-2_FIIS_(1).docx",
-                "type": "file",
-                "id": "1MTdnfWqjzPzoeMjIViW9HQ4tvpMjtQUZ",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "85808"
               }
             ],
             "total_files": 5
@@ -295,81 +669,81 @@
             "id": "18Pl6sKchFk-kQp1eKgcVYHaWXSI4NBLl",
             "children": [
               {
-                "name": "Prueba_de_Entrada_FIIS.docx",
+                "name": "TP301_PE_14-2_Callo.docx",
+                "type": "file",
+                "id": "1HXLAuXQFMu1v-UXeSat-w7E-NGFTxeFk",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "70069"
+              },
+              {
+                "name": "TE205_PE_26-2_Callo_U,V,W.pdf",
+                "type": "file",
+                "id": "1kxfCzVpauOrA_X2wq_-8g6x_qc1iIvcA",
+                "mimeType": "text/plain",
+                "size": "4254"
+              },
+              {
+                "name": "TP301_PE_16-1_Callo.pdf",
                 "type": "file",
                 "id": "1ZUgCGc9D3N0QNhGjAb1d-_IoCuqd-nNF",
                 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                 "size": "46645"
               },
               {
-                "name": "Prueba_de_Entrada_2016-2_FIIS.docx",
-                "type": "file",
-                "id": "1TM6KXwQNpohnw4VsBu0U30OhIczIR1Vd",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "45833"
-              },
-              {
-                "name": "Resolución_Prueba_de_entrada_2020-1.pdf",
-                "type": "file",
-                "id": "1ZHhLja8EC9NbkuRoQ_mMe2Ay48ck8xHU",
-                "mimeType": "application/pdf",
-                "size": "390975"
-              },
-              {
-                "name": "Prueba_de_Entrada_2017-2_FIIS.docx",
-                "type": "file",
-                "id": "1BJtWZ-nsA8W-o6nwPBJhjhE_CoaHaO9D",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "63178"
-              },
-              {
-                "name": "Prueba_de_Entrada_2019-1_FIIS.docx",
-                "type": "file",
-                "id": "1sLgYbiMM30HchSVCjESdxXFuEQVCvdKJ",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "48184"
-              },
-              {
-                "name": "(Mi)_Resolución_Prueba_de_entrada_2020-1.pdf",
+                "name": "TP301_PE_20-1_Callo.pdf",
                 "type": "file",
                 "id": "1yY06y3gn6P8wZmE77hk0elFoPLJsece3",
                 "mimeType": "application/pdf",
                 "size": "390975"
               },
               {
-                "name": "PE_2023-2_FIIS.pdf",
+                "name": "TP301_PE_17-2_Callo.docx",
+                "type": "file",
+                "id": "1BJtWZ-nsA8W-o6nwPBJhjhE_CoaHaO9D",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "63178"
+              },
+              {
+                "name": "TP301_PE_16-2_Callo.docx",
+                "type": "file",
+                "id": "1TM6KXwQNpohnw4VsBu0U30OhIczIR1Vd",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "45833"
+              },
+              {
+                "name": "TE101_PE_19-1_Callo.docx",
+                "type": "file",
+                "id": "1sLgYbiMM30HchSVCjESdxXFuEQVCvdKJ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "48184"
+              },
+              {
+                "name": "TE101_PE_24-2_Moncada.pdf",
+                "type": "file",
+                "id": "1RrUYExDOrDcOs1auOrQgclCENc7mWBjn",
+                "mimeType": "application/pdf",
+                "size": "127411"
+              },
+              {
+                "name": "TE101_PE_23-2_Callo.pdf",
                 "type": "file",
                 "id": "1t0a2s9DNixFyT3Ay0pLKPUyDBeeEVzaf",
                 "mimeType": "application/pdf",
                 "size": "90313"
               },
               {
-                "name": "PE-24-2_MONCADA-PARTE1.jpg",
-                "type": "file",
-                "id": "1Qmt8ZTYeX1CWZSRYZtiFUFXBAWwGQzbi",
-                "mimeType": "image/jpeg",
-                "size": "108245"
-              },
-              {
-                "name": "PE-24-2_MONCADA-PARTE2.jpg",
-                "type": "file",
-                "id": "1JPVrVvVZWf_zvtETC6ydTZFfFvqevv25",
-                "mimeType": "image/jpeg",
-                "size": "144922"
-              },
-              {
-                "name": "PE_21-2_CALLO.docx.pdf",
-                "type": "file",
-                "id": "1lVwCvSs51maInAlwyh3y1pDnzOx_g9cT",
-                "mimeType": "application/pdf",
-                "size": "82042"
-              },
-              {
-                "name": "PE_2021-2_CALLO_2.pdf",
+                "name": "TE101_PE_21-2_Callo_(2).pdf",
                 "type": "file",
                 "id": "1QyDhDRzY2Y92FHDOZnT_OYfCpHi54sSC",
                 "mimeType": "application/pdf",
                 "size": "97213"
+              },
+              {
+                "name": "TE101_PE_21-2_Callo_(1).pdf",
+                "type": "file",
+                "id": "1lVwCvSs51maInAlwyh3y1pDnzOx_g9cT",
+                "mimeType": "application/pdf",
+                "size": "82042"
               }
             ],
             "total_files": 11
@@ -655,6 +1029,20 @@
             "id": "1NJnfHOukL-enA_dhFVntk_rpuTdjeJkZ",
             "children": [
               {
+                "name": "TE205_PC2_2026-2_Moncada_con_solu.pdf",
+                "type": "file",
+                "id": "1GcIyXLeyc53ZtaA3Arr1qu6Ze5OKuyOK",
+                "mimeType": "application/pdf",
+                "size": "3582129"
+              },
+              {
+                "name": "TE205_PC2_2026-2_Callo.pdf",
+                "type": "file",
+                "id": "1Te1c78nmsR6kJm__p7HHYlKZ6SNW6tJw",
+                "mimeType": "application/pdf",
+                "size": "108520"
+              },
+              {
                 "name": "CB-501-2011-2-PC2.doc",
                 "type": "file",
                 "id": "1CB19TkD9MLA3cpTG2GxyFpUJTtPAQ6j6",
@@ -936,422 +1324,62 @@
                 "size": "31317"
               }
             ],
-            "total_files": 39
+            "total_files": 41
           }
         ],
         "total_files": 123
       },
       {
-        "name": "Teoría",
+        "name": "Libros",
         "type": "folder",
-        "id": "18QGwRAyojDx9zuSAOYWrFjoqVw8KHeSp",
+        "id": "1BGJaDYD0I_CkYP2X-AimIOl20eBb_s6a",
         "children": [
           {
-            "name": "LIBROS",
-            "type": "folder",
-            "id": "11dRTz4lIN1HIkvQJVDdNuLR_vdrOVc61",
-            "children": [
-              {
-                "name": "Geometría_Descriptiva_-_Jorge_Nakamura.pdf",
-                "type": "file",
-                "id": "1qdprBZ37Ssa0aQOpfHcc5qfgI2xw7-Hs",
-                "mimeType": "application/pdf",
-                "size": "134207818"
-              },
-              {
-                "name": "Diseño_Dibujo_de_Ingeniería_Jensen.pdf",
-                "type": "file",
-                "id": "1I-AzCKXDCqPbKXTzoK4XwhUhui4ZCSB2",
-                "mimeType": "application/pdf",
-                "size": "40418624"
-              },
-              {
-                "name": "La_montaña_del_movimiento_LIBRO.pdf",
-                "type": "file",
-                "id": "1E9kskgHHHhBrdJkKcRPs3sQ1y8S4L9bU",
-                "mimeType": "application/pdf",
-                "size": "43677281"
-              },
-              {
-                "name": "DIBUJO_Y_COMUNIC_GRAFICA_GIESECKE.pdf",
-                "type": "file",
-                "id": "1Ye2Ilq8L7BGFica85UyC0Q3I-ttIUwVn",
-                "mimeType": "application/pdf",
-                "size": "24501749"
-              }
-            ],
-            "total_files": 4
-          },
-          {
-            "name": "Descriptiva_(vistas_planos_etc)",
-            "type": "folder",
-            "id": "1aSc1k7-iQr1OLKeTwCC6NU18Z2vd2so2",
-            "children": [
-              {
-                "name": "PDF_teoria_Geometria_descriptiva.pdf",
-                "type": "file",
-                "id": "1q99kXofElDZCGOH-uojaJDk-pOe0bQmM",
-                "mimeType": "application/pdf",
-                "size": "10067964"
-              },
-              {
-                "name": "Teoria_de_INTERSECCIONES.docx",
-                "type": "file",
-                "id": "1o7KSco9pj-vJ_bVnhOTMwIBHBGaRPY3u",
-                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": "1408131"
-              },
-              {
-                "name": "TEORIA_INTERSECCIONES_I.pdf",
-                "type": "file",
-                "id": "1V8Hi9PeIFwuIE_zXmzeNbJnNE__GSlt4",
-                "mimeType": "application/pdf",
-                "size": "369788"
-              },
-              {
-                "name": "teoria_3a_PC_Proyecciones_y_El_Punto.pdf",
-                "type": "file",
-                "id": "1C-njGcR7Lu1YJC8QuhBprSOzwHkcpRtA",
-                "mimeType": "application/pdf",
-                "size": "5247479"
-              },
-              {
-                "name": "Problemas_resueltos_El_Punto_y_Proyecciones.pdf",
-                "type": "file",
-                "id": "1ZMp72Liw8cuCAWgEb4CjBoLGSwXEyI9a",
-                "mimeType": "application/pdf",
-                "size": "828877"
-              },
-              {
-                "name": "Teoría_Proyecciones_y_el_Punto.pdf",
-                "type": "file",
-                "id": "1-0ZnT18SUkOaaLoIb1lYnKhb88BMs73e",
-                "mimeType": "application/pdf",
-                "size": "2222294"
-              },
-              {
-                "name": "Problemas_resueltos_Recta_y_Planos.pdf",
-                "type": "file",
-                "id": "1l3PeBBb-e_79okmnKOIpr0YHdQg8-23S",
-                "mimeType": "application/pdf",
-                "size": "2957173"
-              },
-              {
-                "name": "Problema_de_sólidos_en_vistas.pdf",
-                "type": "file",
-                "id": "1V-hIQqXzzoVBZkv5Emgf9wwlLphAcmKb",
-                "mimeType": "application/pdf",
-                "size": "135122"
-              },
-              {
-                "name": "Teoría_de_PLANOS.pdf",
-                "type": "file",
-                "id": "1HxQ6kwzpZPXlEgnWq5y9jNJGh8X29CP8",
-                "mimeType": "application/pdf",
-                "size": "1327178"
-              },
-              {
-                "name": "Teoría_basica_de_rectas-Dibujo.pdf",
-                "type": "file",
-                "id": "1x3K4YK4V97SRLcxSl5cud15h4zpWkk4u",
-                "mimeType": "application/pdf",
-                "size": "2053189"
-              },
-              {
-                "name": "problemas_de_Intersecciones.pdf",
-                "type": "file",
-                "id": "1q2iP1VxpMF2Va5aZhtug66Vb8KedDHf2",
-                "mimeType": "application/pdf",
-                "size": "1311064"
-              },
-              {
-                "name": "Problemas_de_VISTAS_SUCESIVAS.pdf",
-                "type": "file",
-                "id": "1Pch38hD3Y-GN5PaB88qXOuUd3cWczSxq",
-                "mimeType": "application/pdf",
-                "size": "587968"
-              },
-              {
-                "name": "Intersecciones_problema_resuelto.pdf",
-                "type": "file",
-                "id": "1YC6jatTd-tnOFdOKNMRnC42-7p8TWCCz",
-                "mimeType": "application/pdf",
-                "size": "1020225"
-              },
-              {
-                "name": "Intersección_Prisma-Piramide.pdf",
-                "type": "file",
-                "id": "1BhQ85QCcZjGGsIUX2P8rBDZDt2V7uy1L",
-                "mimeType": "application/pdf",
-                "size": "321415"
-              },
-              {
-                "name": "Teoría_de_RECTA_(descriptiva).pdf",
-                "type": "file",
-                "id": "1hzCOnP2AvEWwdjo_6eig_yLBzYnC9Gfq",
-                "mimeType": "application/pdf",
-                "size": "1478626"
-              },
-              {
-                "name": "Intersección_de_pirámides.pdf",
-                "type": "file",
-                "id": "1po9qijQxJ3RsTCIu34OhMkJuDLIwoBzX",
-                "mimeType": "application/pdf",
-                "size": "396788"
-              },
-              {
-                "name": "Teoría_básica_de_planos.pdf",
-                "type": "file",
-                "id": "1WzhKV7Xs54htEadONKSpto5UJ3kFujAQ",
-                "mimeType": "application/pdf",
-                "size": "1581066"
-              },
-              {
-                "name": "Problemas_de_PLANOS.pdf",
-                "type": "file",
-                "id": "1YJeXzhcsXlkQinWuRc6S1BVkHD8HxOoh",
-                "mimeType": "application/pdf",
-                "size": "530283"
-              },
-              {
-                "name": "Teoría_de_PUNTOS_y_EJEMPLOS_(planchas_resueltas).pdf",
-                "type": "file",
-                "id": "1_uBNGK_MAvI6lZy5-fMAFxont32iHy4l",
-                "mimeType": "application/pdf",
-                "size": "1819475"
-              },
-              {
-                "name": "Intersección_de_prismas.pdf",
-                "type": "file",
-                "id": "1tVH88fXI1J7okG0drCY96CtygTsusWjF",
-                "mimeType": "application/pdf",
-                "size": "396923"
-              },
-              {
-                "name": "Teoría_intersección_de_planos.pdf",
-                "type": "file",
-                "id": "1MruMJK7wU5V3uTrmb4d7JvMWq7gyUZH0",
-                "mimeType": "application/pdf",
-                "size": "1096426"
-              },
-              {
-                "name": "Problemas_Intersecciones.pdf",
-                "type": "file",
-                "id": "1L5a-RIUppJTygfjoQVIAwF0OfuYn0O-z",
-                "mimeType": "application/pdf",
-                "size": "1597228"
-              },
-              {
-                "name": "Resoluciones_Intersecciones.pdf",
-                "type": "file",
-                "id": "1E9tBJVJBXMkOjUdKSZsMddEciLNOdToU",
-                "mimeType": "application/pdf",
-                "size": "401117"
-              },
-              {
-                "name": "Intersecciones_2021-2.pdf",
-                "type": "file",
-                "id": "1L5Na_kmD6yzfkOwgsfsJcwwa2rrFQelm",
-                "mimeType": "application/pdf",
-                "size": "1951081"
-              },
-              {
-                "name": "Intersecciones_problemas_de_ejemplo.pdf",
-                "type": "file",
-                "id": "1KqW4PqLT2XZ01SL8DPhAiCxm8WfoOuPj",
-                "mimeType": "application/pdf",
-                "size": "705893"
-              },
-              {
-                "name": "Intersecciones_resolución.pdf",
-                "type": "file",
-                "id": "1tv1pyIVjMEr11IOs8noEz2eTajKv51Ee",
-                "mimeType": "application/pdf",
-                "size": "1096386"
-              },
-              {
-                "name": "Prob_de_Rectas_y_Planos.pdf",
-                "type": "file",
-                "id": "1bagMRsqBDpHrthbI1KfbMcdaWA4gCf_4",
-                "mimeType": "application/pdf",
-                "size": "450687"
-              },
-              {
-                "name": "Prob_de_Planos.pdf",
-                "type": "file",
-                "id": "1kXAQPEdW253Qp7MSwZlpBRktsev8Pjnb",
-                "mimeType": "application/pdf",
-                "size": "634401"
-              },
-              {
-                "name": "El_Plano_y_4aPC_resueltos.pdf",
-                "type": "file",
-                "id": "1CmKvv08sXhVLBz977IJZviWcVmi9_VSa",
-                "mimeType": "application/pdf",
-                "size": "3680954"
-              },
-              {
-                "name": "El_Plano_Teorìa.pdf",
-                "type": "file",
-                "id": "1u2q5nlN6k42s7r0Z7KCJPU0623YAOK36",
-                "mimeType": "application/pdf",
-                "size": "1327178"
-              }
-            ],
-            "total_files": 30
-          },
-          {
-            "name": "Geometría_Dibujo_(Construcciones_y_cónicas)",
-            "type": "folder",
-            "id": "1FcwTQ7Rtp6WFDwtWsKPAslz9orbk6Dlp",
-            "children": [
-              {
-                "name": "Teoría_de_ELIPSE_y_PARÁBOLA.pdf",
-                "type": "file",
-                "id": "1nEvIR9FdJBNAs-jZMCTlHnVTRarVkrlY",
-                "mimeType": "application/pdf",
-                "size": "1365046"
-              },
-              {
-                "name": "Teoría_Cónicas_y_Tangencias.pdf",
-                "type": "file",
-                "id": "1_5q2swKr-utbUQLgEpUs7s5Den9fOzXD",
-                "mimeType": "application/pdf",
-                "size": "656716"
-              },
-              {
-                "name": "Teoria_tangencias,_cónicas_y_plancha_resuelta.pdf",
-                "type": "file",
-                "id": "1K7YdQQ0mMcDuuf2jit0jgT4w-Bu_XvKq",
-                "mimeType": "application/pdf",
-                "size": "1175312"
-              },
-              {
-                "name": "Proporcionalidad_de_segmentos.pdf",
-                "type": "file",
-                "id": "1XgBGUds2ujMGy2utnDi4yJD1Pt5gTdEr",
-                "mimeType": "application/pdf",
-                "size": "1203011"
-              },
-              {
-                "name": "Circunf_Apolonio.ppsx",
-                "type": "file",
-                "id": "1K4PF1tGnSdoySVRilsVtKKJ9ghJoNv4R",
-                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
-                "size": "706455"
-              },
-              {
-                "name": "Cónicas_y_tangentes_a_cónicas.ppt",
-                "type": "file",
-                "id": "1C79jMfrsSxSr12DnWdrIzLvQz4yNvPfz",
-                "mimeType": "application/vnd.ms-powerpoint",
-                "size": "6743040"
-              },
-              {
-                "name": "Mediatriz,_rectas,_angulos_y_poligonos_regulares.ppt",
-                "type": "file",
-                "id": "1NBaSHDEClumLRkaok9CMBHPHY81JAGbl",
-                "mimeType": "application/vnd.ms-powerpoint",
-                "size": "1358848"
-              },
-              {
-                "name": "Circunferencia_y_tangentes.pptx",
-                "type": "file",
-                "id": "1fE1HqCony6qhVj35OVurCYzO-gXv-RdK",
-                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                "size": "1193766"
-              },
-              {
-                "name": "Solución_PC_1_17-II.pdf",
-                "type": "file",
-                "id": "1qvQOQ2UGNfZsDCGlwZCi8XApGMLYW9Bg",
-                "mimeType": "application/pdf",
-                "size": "2093687"
-              },
-              {
-                "name": "INSTRUMENTOS_para_dibujo.pdf",
-                "type": "file",
-                "id": "1jDsLYjydchHmYTTS_CtDe9V356nLGJ4r",
-                "mimeType": "application/pdf",
-                "size": "229726"
-              },
-              {
-                "name": "Teoría_PUNTO_POTENCIA_(circunferencia).pdf",
-                "type": "file",
-                "id": "10hjrlIjF8Spr3IKeXfjXmI16uEx9KwLP",
-                "mimeType": "application/pdf",
-                "size": "1934473"
-              },
-              {
-                "name": "Construcciones_geométricas_con_regla_y_compás.pdf",
-                "type": "file",
-                "id": "1biCergbueduR4KvrDuIDLiZqRYnP__em",
-                "mimeType": "application/pdf",
-                "size": "132173"
-              },
-              {
-                "name": "Construcciones_Geometricas.pdf",
-                "type": "file",
-                "id": "1O7vbcNoBzwcymYQN5_JoddHyVPCEYa6e",
-                "mimeType": "application/pdf",
-                "size": "530095"
-              }
-            ],
-            "total_files": 13
-          },
-          {
-            "name": "TAREA_DIBUJO_FORMATO_3.docx",
+            "name": "Geometría_Descriptiva_-_Jorge_Nakamura.pdf",
             "type": "file",
-            "id": "1PV4BIjF81TMRtdIeJYA8dQM0nkJzCKsp",
-            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-            "size": "19367"
+            "id": "1qdprBZ37Ssa0aQOpfHcc5qfgI2xw7-Hs",
+            "mimeType": "application/pdf",
+            "size": "134207818"
           },
           {
-            "name": "FORMATO_TAREA2.docx",
+            "name": "Diseño_Dibujo_de_Ingeniería_Jensen.pdf",
             "type": "file",
-            "id": "1JykUhKtWn2_KzqfWda7FLGmSJTBy0tFh",
-            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-            "size": "23084"
+            "id": "1I-AzCKXDCqPbKXTzoK4XwhUhui4ZCSB2",
+            "mimeType": "application/pdf",
+            "size": "40418624"
           },
           {
-            "name": "FORMATO_TAREA.docx",
+            "name": "La_montaña_del_movimiento_LIBRO.pdf",
             "type": "file",
-            "id": "1Tl9ALKZpDDdgI8DiWfg56MZkrdbMgqwm",
-            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-            "size": "21982"
+            "id": "1E9kskgHHHhBrdJkKcRPs3sQ1y8S4L9bU",
+            "mimeType": "application/pdf",
+            "size": "43677281"
+          },
+          {
+            "name": "DIBUJO_Y_COMUNIC_GRAFICA_GIESECKE.pdf",
+            "type": "file",
+            "id": "1Ye2Ilq8L7BGFica85UyC0Q3I-ttIUwVn",
+            "mimeType": "application/pdf",
+            "size": "24501749"
+          },
+          {
+            "name": "Dibujo_y_Diseño_en_Ingeniería_por_Jensen_Original.pdf",
+            "type": "file",
+            "id": "1bZYFXf5ABJYwUP5LZlYhpQmWKOuHFN09",
+            "mimeType": "application/pdf",
+            "size": "40418624"
           }
         ],
-        "total_files": 50
+        "total_files": 5
       },
       {
-        "name": "TE-101_DIBUJO_DE_INGENIERIA_SILABO_POR_COMPETENCIA_2020-1[1820].pdf",
+        "name": "TE205_Silabus.pdf",
         "type": "file",
-        "id": "1Dm27RuJa84f8qm01KB34YaCjbHO0Nd9x",
+        "id": "12Bx3wavE1GAAGjH_YBSkiqO9wiYKh0Bq",
         "mimeType": "application/pdf",
-        "size": "104409"
-      },
-      {
-        "name": "Instrumentos_de_Dibujo.docx",
-        "type": "file",
-        "id": "1cXPiA_lsbaTZkwVfacmYiQ707hMmzduG",
-        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "size": "283916"
-      },
-      {
-        "name": "Letras_y_números.pdf",
-        "type": "file",
-        "id": "1JTIKPzlmwb6mDrmvrK6vhSFVVecG5K0a",
-        "mimeType": "application/pdf",
-        "size": "695928"
-      },
-      {
-        "name": "Dibujo_y_Diseño_en_Ingeniería_por_Jensen_Original.pdf",
-        "type": "file",
-        "id": "1bZYFXf5ABJYwUP5LZlYhpQmWKOuHFN09",
-        "mimeType": "application/pdf",
-        "size": "40418624"
+        "size": "156199"
       }
     ],
-    "total_files": 177
+    "total_files": 181
   }
 }

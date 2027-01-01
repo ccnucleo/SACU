@@ -2,19 +2,339 @@
   "course_id": "FB402",
   "course_name": "Cálculo_Numérico",
   "id": "1z-Dey9Yhli1wJaUTIbd-TCYnRHChtx1D",
-  "scanned_at": "2026-08-22T08:48:48.248752+00:00",
+  "scanned_at": "2027-01-01T03:50:10.559154+00:00",
   "tree": {
     "name": "Cálculo_Numérico",
     "type": "folder",
     "id": "1z-Dey9Yhli1wJaUTIbd-TCYnRHChtx1D",
     "children": [
       {
-        "name": "TEORÍA",
+        "name": "Material_Adicional",
+        "type": "folder",
+        "id": "1y23VAG0re_9rIja2ew_Tcs6mY1u74Hb-",
+        "children": [
+          {
+            "name": "Material_antiguo_de_Cálculo_Numérico",
+            "type": "folder",
+            "id": "1BhYDyLTQeagcb2oGHS8kLtZ8dA54Gtl_",
+            "children": [
+              {
+                "name": "Mat_2-SI.PDF",
+                "type": "file",
+                "id": "1FtA1U1bYrmFsMPMGKDfUKzWZdUy9GYOc",
+                "mimeType": "application/pdf",
+                "size": "71494"
+              },
+              {
+                "name": "Mat_1-Magnitudes_y_unidades.pdf",
+                "type": "file",
+                "id": "1JFlSNQRaLVdTBNwQK3FNOXy58Vpskc-C",
+                "mimeType": "application/pdf",
+                "size": "475608"
+              },
+              {
+                "name": "Sistemas_de_ecuaciones_lineales.xlsx",
+                "type": "file",
+                "id": "1a9e_2dTfAKt6mtPSxkktQgcKTNl0f2qt",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "9577"
+              },
+              {
+                "name": "Met_Newton_2_v.xlsx",
+                "type": "file",
+                "id": "1P3PhS1Cdrtncr-Ue94pIZHzmAFc2dlcP",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "16319"
+              },
+              {
+                "name": "Mat_4-Unidades-CENAM.pdf",
+                "type": "file",
+                "id": "1BmKjdO-tkD3b-5kmBAYUvNjCVaKjTwFx",
+                "mimeType": "application/pdf",
+                "size": "766857"
+              },
+              {
+                "name": "Mat_0-Fuentes-del-material-1-2-3-4.docx",
+                "type": "file",
+                "id": "10i_iw-DOkNaU1iTZJI6BRO8jGFW7F-oj",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "13616"
+              },
+              {
+                "name": "CRONOGRAMA_DE_PRACT_Y_EXAMENES_2017-II.xlsx",
+                "type": "file",
+                "id": "1U6UaxRjSVgfdt7nniQTTqS14HY1Ln7kb",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "39071"
+              },
+              {
+                "name": "biseccion-_falsa_posicion.xlsx",
+                "type": "file",
+                "id": "1y8IPT81bkG0O6Nz2fM3xHDnsJz2GRjII",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "10512"
+              },
+              {
+                "name": "2017-2-Silabo_por_Competencias_-Calculo-Numerico.docx",
+                "type": "file",
+                "id": "1jQvd_aBWHBOZW-wwG6soh7KNSRtq0NYs",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "89641"
+              },
+              {
+                "name": "2017-2-CalculoN-01.pptx",
+                "type": "file",
+                "id": "1BXlmfpBoOWl9wFam1Bjn8x2E3xhfHE4t",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "660715"
+              },
+              {
+                "name": "Mat_3-SIGNIFICANT_figures_1551.pdf",
+                "type": "file",
+                "id": "1dslNJcI9XiBJZMN-qK5l42fDepiTnP1c",
+                "mimeType": "application/pdf",
+                "size": "272546"
+              },
+              {
+                "name": "2017-2-08-24-asistencia.xlsx",
+                "type": "file",
+                "id": "1YwaqWal_Qdvo2s756qlf4qIeQ2PY5Q-a",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "12570"
+              },
+              {
+                "name": ".dropbox",
+                "type": "file",
+                "id": "1K_ykcDRUXo7i9MPqanqteSANON3WViYN",
+                "mimeType": "application/octet-stream",
+                "size": "45"
+              },
+              {
+                "name": "ciclos_anteriores",
+                "type": "folder",
+                "id": "1_acPSsaOzAmOJfHBXrgG9pajdn-bw5hi",
+                "children": [
+                  {
+                    "name": "2016-1-pract-1-sol.docx",
+                    "type": "file",
+                    "id": "15CIdV34R2O4_255P10qdQdVrBZjiASF_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "149760"
+                  },
+                  {
+                    "name": "2017-0-practica-2-SOL.doc",
+                    "type": "file",
+                    "id": "1AZSLorQpkNuvPWljBFRORZ47w6UPKhaG",
+                    "mimeType": "application/msword",
+                    "size": "519680"
+                  },
+                  {
+                    "name": "2016-0-pract-3-sol.doc",
+                    "type": "file",
+                    "id": "1OIZX1uVs7aSO2cxxrHUxe_6eaBfOdkCB",
+                    "mimeType": "application/msword",
+                    "size": "412672"
+                  },
+                  {
+                    "name": "2017-0-practica-1-sol.doc",
+                    "type": "file",
+                    "id": "1dJkkWto5eXGhh0JfX4O0iXXv77iumWQ4",
+                    "mimeType": "application/msword",
+                    "size": "283136"
+                  },
+                  {
+                    "name": "2017-0-ex-parcial-sol.doc",
+                    "type": "file",
+                    "id": "1L1Ji0BU0OdIgw8LBhyUUmrpErEjA2zRY",
+                    "mimeType": "application/msword",
+                    "size": "283136"
+                  },
+                  {
+                    "name": "2016-0-pract-4-sol.doc",
+                    "type": "file",
+                    "id": "1U--mmuBG8YvCotyMddCOSI13e_HNniuB",
+                    "mimeType": "application/msword",
+                    "size": "316928"
+                  },
+                  {
+                    "name": "Punto_fijo_y_Newton_2f.xlsx",
+                    "type": "file",
+                    "id": "1YaIj6l7vz9g7Q4cYxidwzOdX1B5kHfoL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "18247"
+                  },
+                  {
+                    "name": "Integracion_numerica.xlsx",
+                    "type": "file",
+                    "id": "1-RI5_8jR5oEgX2NbhZ3C9yMO1-0oxORu",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "12425"
+                  },
+                  {
+                    "name": "ceros_de_funciones.xlsx",
+                    "type": "file",
+                    "id": "17mKYobykVJUqgWgwZv1_eZyDFVOLXIY3",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "24792"
+                  },
+                  {
+                    "name": "2017-0-Silabo_por_Competencias_-Calculo-Numerico.docx",
+                    "type": "file",
+                    "id": "1-XdMjpry7sUMDey4HPTHmwBXP3IPTS62",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "99358"
+                  },
+                  {
+                    "name": "Autovectores.xlsx",
+                    "type": "file",
+                    "id": "1MhDpjYRtH-Q1f-Mpnx80acAqfeWGHJcS",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "12158"
+                  },
+                  {
+                    "name": "2016-0-pract-1-sol.doc",
+                    "type": "file",
+                    "id": "1jzW1JcR-7zpdTg376pREkyISW21foeeI",
+                    "mimeType": "application/msword",
+                    "size": "304128"
+                  },
+                  {
+                    "name": "2017-0-Newton-Raphson.xlsx",
+                    "type": "file",
+                    "id": "1GRysOAXzdmvJxF6-QuYkJVMpFawvx-tV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "21840"
+                  },
+                  {
+                    "name": "2017-0-_cronograma_practicas.xlsx",
+                    "type": "file",
+                    "id": "1vIG0s0Cf17UUHuDeSnL8PTF-pekcYcIu",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "8504"
+                  },
+                  {
+                    "name": "2016-2-pract-2-sol.doc",
+                    "type": "file",
+                    "id": "1vtFDoh12OwsArct9KOWZ9E0TMLkjSM-m",
+                    "mimeType": "application/msword",
+                    "size": "1058816"
+                  }
+                ],
+                "total_files": 15
+              }
+            ],
+            "total_files": 28
+          },
+          {
+            "name": "CALCULOS-COMPLETOS-CURSO-CÁLCULO-NUMERICO.xlsx",
+            "type": "file",
+            "id": "1TAOJn7zltZf6KQIrG3G-FUH9bnSgxGdD",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": "275343"
+          }
+        ],
+        "total_files": 29
+      },
+      {
+        "name": "Apuntes_CN_(Huallpa_25-1).pdf",
+        "type": "file",
+        "id": "1-vYaQGJQVIHmuSdSvb5WszQ8aQlz6JQ4",
+        "mimeType": "application/pdf",
+        "size": "108317615"
+      },
+      {
+        "name": "Cuaderno_Resumen-Cálculo_Numérico-Sotomayor.pdf",
+        "type": "file",
+        "id": "1VU0wbDyNHdNYIWO73w4zh38t8L0Heb-I",
+        "mimeType": "application/pdf",
+        "size": "8368104"
+      },
+      {
+        "name": "Libros",
+        "type": "folder",
+        "id": "1W9nVqmde_6lTEQg1WjOCPiQahZY_wMyf",
+        "children": [
+          {
+            "name": "CN._Sol._Chapra.pdf",
+            "type": "file",
+            "id": "1rVJGqCzWtW3xsqaV9IIJdgeOoUP4YeVN",
+            "mimeType": "application/pdf",
+            "size": "2080620"
+          },
+          {
+            "name": "Chapra.pdf",
+            "type": "file",
+            "id": "1LgB1WK_d_zHxmof12M3PeobfsbIjbro1",
+            "mimeType": "application/pdf",
+            "size": "14505392"
+          },
+          {
+            "name": "CN._Seminario_Vazquez.pdf",
+            "type": "file",
+            "id": "1Nl65Km3SuqbyZGJrFUrdJlBU2_qZCGqm",
+            "mimeType": "application/pdf",
+            "size": "938107"
+          },
+          {
+            "name": "CN._anonimo.pdf",
+            "type": "file",
+            "id": "1Ij81uA7w6wZLaRPtBGtuuulQfeKXAsUP",
+            "mimeType": "application/pdf",
+            "size": "19733247"
+          },
+          {
+            "name": "CN._CHAPRA.pdf",
+            "type": "file",
+            "id": "1ReyIV95C5udFTgyQ0tIHuu4qtBo-tMDd",
+            "mimeType": "application/pdf",
+            "size": "10695642"
+          },
+          {
+            "name": "CN_Numerical_Analysis.pdf",
+            "type": "file",
+            "id": "1pftE6sc_pty7ZhVvy3tm-4pciQWZ5ioA",
+            "mimeType": "application/pdf",
+            "size": "15231115"
+          }
+        ],
+        "total_files": 6
+      },
+      {
+        "name": "Teoría",
         "type": "folder",
         "id": "14e1JZ0Ay7LDl77moX_KGfTfMMZjOUgwe",
         "children": [
           {
-            "name": "HUALLPA",
+            "name": "Prof._Sotomayor",
+            "type": "folder",
+            "id": "1ZVzDNawMKAQuBR9ZgCLQW-g3qFYDE8Sn",
+            "children": [
+              {
+                "name": "METODO_SECANTE_Y_NEWTON.xlsx",
+                "type": "file",
+                "id": "1nJFglubdO4pZODpwo5IwNI4buqWFP9Vl",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "12878"
+              },
+              {
+                "name": "METODO_DE_LA_FALSA_POSICION.xlsx",
+                "type": "file",
+                "id": "1UQlisSOUWSXYTh-NqFz0sp7wXww-UygZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "19221"
+              },
+              {
+                "name": "FB402_Cálculo_Numérico_Sotomayor_(Completo)_26-2.pdf",
+                "type": "file",
+                "id": "1cp07c5HdtPqrYa4NvpoyhjiOMg-2ZjiC",
+                "mimeType": "application/pdf",
+                "size": "1826626"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "Prof._Huallpa",
             "type": "folder",
             "id": "1YYizyXZHq0SMCpVR5lspzFOlDdISNkVY",
             "children": [
@@ -148,57 +468,7 @@
             "total_files": 18
           }
         ],
-        "total_files": 18
-      },
-      {
-        "name": "LIBROS",
-        "type": "folder",
-        "id": "1W9nVqmde_6lTEQg1WjOCPiQahZY_wMyf",
-        "children": [
-          {
-            "name": "CN._Sol._Chapra.pdf",
-            "type": "file",
-            "id": "1rVJGqCzWtW3xsqaV9IIJdgeOoUP4YeVN",
-            "mimeType": "application/pdf",
-            "size": "2080620"
-          },
-          {
-            "name": "Chapra.pdf",
-            "type": "file",
-            "id": "1LgB1WK_d_zHxmof12M3PeobfsbIjbro1",
-            "mimeType": "application/pdf",
-            "size": "14505392"
-          },
-          {
-            "name": "CN._Seminario_Vazquez.pdf",
-            "type": "file",
-            "id": "1Nl65Km3SuqbyZGJrFUrdJlBU2_qZCGqm",
-            "mimeType": "application/pdf",
-            "size": "938107"
-          },
-          {
-            "name": "CN._anonimo.pdf",
-            "type": "file",
-            "id": "1Ij81uA7w6wZLaRPtBGtuuulQfeKXAsUP",
-            "mimeType": "application/pdf",
-            "size": "19733247"
-          },
-          {
-            "name": "CN._CHAPRA.pdf",
-            "type": "file",
-            "id": "1ReyIV95C5udFTgyQ0tIHuu4qtBo-tMDd",
-            "mimeType": "application/pdf",
-            "size": "10695642"
-          },
-          {
-            "name": "CN_Numerical_Analysis.pdf",
-            "type": "file",
-            "id": "1pftE6sc_pty7ZhVvy3tm-4pciQWZ5ioA",
-            "mimeType": "application/pdf",
-            "size": "15231115"
-          }
-        ],
-        "total_files": 6
+        "total_files": 21
       },
       {
         "name": "Planchas",
@@ -206,33 +476,118 @@
         "id": "1XGeYJfa-vJ5PZ5uLbycNajL6djjR-1k-",
         "children": [
           {
+            "name": "PC4/EF_Antiguos.pdf",
+            "type": "file",
+            "id": "1AhnPKXih5OpVQSOiznmmpKMowQmKbstm",
+            "mimeType": "application/pdf",
+            "size": "25513807"
+          },
+          {
             "name": "PC4",
             "type": "folder",
             "id": "1_uw8wMe_qXeuV3K0pStPnD_iOASdnhto",
             "children": [
               {
-                "name": "CN_PC4_17-2.pdf",
+                "name": "FB402_PC4_20-2_Sol..pdf",
                 "type": "file",
-                "id": "1SJwJhC_C_iWk9dpbyqhTKvhv6dX8dM4p",
+                "id": "1GpyhsfRaraShNmf3RBIDdhpXR-HYgIOV",
                 "mimeType": "application/pdf",
-                "size": "175926"
+                "size": "1893872"
               },
               {
-                "name": "CN_PC4_18-2.pdf",
+                "name": "FB402_PC4_26-2.pdf",
                 "type": "file",
-                "id": "1JApxyF5UID5m9rdAl2nQsXQdJu512OnP",
-                "mimeType": "application/pdf",
-                "size": "177470"
+                "id": "192jtX1E7_GrstWXl5WerF82SG-EAKVB-",
+                "mimeType": "image/jpeg",
+                "size": "168371"
               },
               {
-                "name": "CN_PC4_18-1.pdf",
+                "name": "FB402_PC4_23-1_Sol..pdf",
                 "type": "file",
-                "id": "1d-4sUUm_iUieyAazo6vWz1fa39mJfS0a",
+                "id": "1DltX4vhR1L1z2O6Uy-TjRiRdV7BqzOYg",
                 "mimeType": "application/pdf",
-                "size": "187899"
+                "size": "3084203"
+              },
+              {
+                "name": "FB402_PC4_25-1_Sol..pdf",
+                "type": "file",
+                "id": "18lxABHCvZqAvtQg5H9Uh6cyAdCQFVqNj",
+                "mimeType": "application/pdf",
+                "size": "3240779"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1Ii3PD46lGrFStlILfvpLCg3SEA3SadBK",
+                "children": [
+                  {
+                    "name": "CN_PC4_17-2.pdf",
+                    "type": "file",
+                    "id": "1SJwJhC_C_iWk9dpbyqhTKvhv6dX8dM4p",
+                    "mimeType": "application/pdf",
+                    "size": "175926"
+                  },
+                  {
+                    "name": "CN_PC4_18-2.pdf",
+                    "type": "file",
+                    "id": "1JApxyF5UID5m9rdAl2nQsXQdJu512OnP",
+                    "mimeType": "application/pdf",
+                    "size": "177470"
+                  },
+                  {
+                    "name": "CN_PC4_18-1.pdf",
+                    "type": "file",
+                    "id": "1d-4sUUm_iUieyAazo6vWz1fa39mJfS0a",
+                    "mimeType": "application/pdf",
+                    "size": "187899"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "FB402_PC4_22-2.pdf",
+                "type": "file",
+                "id": "1OerZzBbj7xHHi4WYrW9dcDbe9k_RXgiK",
+                "mimeType": "application/pdf",
+                "size": "389342"
+              },
+              {
+                "name": "FB402_PC4_22-1.pdf",
+                "type": "file",
+                "id": "1dclBdqqSNCcXIpQJ3dHg0d8t0Abs0fh0",
+                "mimeType": "application/pdf",
+                "size": "153609"
+              },
+              {
+                "name": "FB402_PC4_20-2.pdf",
+                "type": "file",
+                "id": "1p5GuesmknOKrSnFXSUgy44Z8jyEC9TRo",
+                "mimeType": "application/pdf",
+                "size": "88458"
+              },
+              {
+                "name": "FB402_PC4_24-1.jpg",
+                "type": "file",
+                "id": "1PGk-1b85C1jg2ARc-xXsJtlkYBF_vaqN",
+                "mimeType": "image/jpeg",
+                "size": "340509"
+              },
+              {
+                "name": "FB402_PC4_23-2.jpg",
+                "type": "file",
+                "id": "1GaRgUwrK64x8rPcgHwU18HUcRoxKnPMr",
+                "mimeType": "image/jpeg",
+                "size": "120832"
+              },
+              {
+                "name": "FB402_PC4_23-1.pdf",
+                "type": "file",
+                "id": "1tDlbxRD5qML7jU5U756MxNz-EHb5O2C4",
+                "mimeType": "application/pdf",
+                "size": "309600"
               }
             ],
-            "total_files": 3
+            "total_files": 13
           },
           {
             "name": "PC3",
@@ -240,42 +595,134 @@
             "id": "1qkPWe5Bpid8hcGDJYQkkdBNzdoaswv2z",
             "children": [
               {
-                "name": "CN_PC3_18-2_RES.pdf",
+                "name": "FB402_PC3_26-2.jpeg",
                 "type": "file",
-                "id": "1t1v2FTAzfPqPXXnzrNwP8EQZ80zbiU0F",
-                "mimeType": "application/pdf",
-                "size": "7724530"
+                "id": "1na7K4NLEQi2FnSWi3jnlkEFMcuD1SUZ1",
+                "mimeType": "image/jpeg",
+                "size": "332337"
               },
               {
-                "name": "CN_PC3_18-1.pdf",
+                "name": "FB402_PC3_25-2.pdf",
                 "type": "file",
-                "id": "1HdBMlw3KocAoRD9gyAzLYIItVQiUqG_d",
+                "id": "1sI_frrjOjLAMDHrC6HkfpftYn8FhYvRK",
                 "mimeType": "application/pdf",
-                "size": "187503"
+                "size": "95807"
               },
               {
-                "name": "CN_PC3_17-2.pdf",
+                "name": "FB402_PC3_22-1.pdf",
                 "type": "file",
-                "id": "1E0PeUxOCDZAFInN9DpIuV-PJhtU_z1fJ",
+                "id": "1M0xJVTwbpIFGbQxLtsMarYMyqyeQ1Fh7",
                 "mimeType": "application/pdf",
-                "size": "168189"
+                "size": "268440"
               },
               {
-                "name": "CN_PC3_18-2.pdf",
+                "name": "FB402_PC3_23-1_Sol.pdf",
                 "type": "file",
-                "id": "1icvNuOE1zUv-BFJXxWqUuA9TlSxi8ysg",
+                "id": "1soljRaDujl7yVXPScLkoMk1E3srruSls",
                 "mimeType": "application/pdf",
-                "size": "197154"
+                "size": "1413790"
               },
               {
-                "name": "CN_PC3.pdf",
+                "name": "FB402_PC3_25-1_Sol..pdf",
                 "type": "file",
-                "id": "1gqH2ZwCGhQ9p2iGyFHP3z6kZl5hTXcVF",
+                "id": "1pbhWpgPAk2YVKGxEOz4t1S50ZceTQjH2",
                 "mimeType": "application/pdf",
-                "size": "1548973"
+                "size": "3528572"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1k0RuW0PtbJUpmavTJGzyFEblDA9wCO5a",
+                "children": [
+                  {
+                    "name": "FB402_PC3_19-2.jpg",
+                    "type": "file",
+                    "id": "1hIYH10-d-dKodXQzXA120KgxAsU54g11",
+                    "mimeType": "image/jpeg",
+                    "size": "302991"
+                  },
+                  {
+                    "name": "CN_PC3_18-2_RES.pdf",
+                    "type": "file",
+                    "id": "1t1v2FTAzfPqPXXnzrNwP8EQZ80zbiU0F",
+                    "mimeType": "application/pdf",
+                    "size": "7724530"
+                  },
+                  {
+                    "name": "CN_PC3_18-1.pdf",
+                    "type": "file",
+                    "id": "1HdBMlw3KocAoRD9gyAzLYIItVQiUqG_d",
+                    "mimeType": "application/pdf",
+                    "size": "187503"
+                  },
+                  {
+                    "name": "CN_PC3_17-2.pdf",
+                    "type": "file",
+                    "id": "1E0PeUxOCDZAFInN9DpIuV-PJhtU_z1fJ",
+                    "mimeType": "application/pdf",
+                    "size": "168189"
+                  },
+                  {
+                    "name": "CN_PC3_18-2.pdf",
+                    "type": "file",
+                    "id": "1icvNuOE1zUv-BFJXxWqUuA9TlSxi8ysg",
+                    "mimeType": "application/pdf",
+                    "size": "197154"
+                  },
+                  {
+                    "name": "CN_PC3.pdf",
+                    "type": "file",
+                    "id": "1gqH2ZwCGhQ9p2iGyFHP3z6kZl5hTXcVF",
+                    "mimeType": "application/pdf",
+                    "size": "1548973"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "FB402_PC3_20-2_Sol.pdf",
+                "type": "file",
+                "id": "12b8i940A5Urri_jc9j5BgIexo05fbYlz",
+                "mimeType": "application/pdf",
+                "size": "1258455"
+              },
+              {
+                "name": "FB402_PC3_22-2.pdf",
+                "type": "file",
+                "id": "11kDxHsI8pnRBz5wKBHBlFgKmNe0ZOzzp",
+                "mimeType": "application/pdf",
+                "size": "271619"
+              },
+              {
+                "name": "FB402_PC3_24-2.jpg",
+                "type": "file",
+                "id": "1xqvnaOQ680OSmS3eGS2KLHDAEr1o1eJL",
+                "mimeType": "image/jpeg",
+                "size": "340007"
+              },
+              {
+                "name": "FB402_PC3_24-1.jpg",
+                "type": "file",
+                "id": "1RY_8Ldyg5TUH5HHQ7y4cmyvgGfDNAyD7",
+                "mimeType": "image/jpeg",
+                "size": "161913"
+              },
+              {
+                "name": "FB402_PC3_20-2.jpg",
+                "type": "file",
+                "id": "1bivpTwNjBnPm8tlnelXyK-IcCOLIMJ65",
+                "mimeType": "image/jpeg",
+                "size": "49980"
+              },
+              {
+                "name": "FB402_PC3_23-1.pdf",
+                "type": "file",
+                "id": "18BKiBGKLN62OVPlJ48lLedCl3EEfrsJe",
+                "mimeType": "application/pdf",
+                "size": "330279"
               }
             ],
-            "total_files": 5
+            "total_files": 17
           },
           {
             "name": "PC2",
@@ -283,28 +730,106 @@
             "id": "1lw9tCyX1fnb5RROWN65rsrzSvM6QtnQ6",
             "children": [
               {
-                "name": "CN_PC2_18-1.pdf",
+                "name": "FB402_PC2_21-2.png",
                 "type": "file",
-                "id": "1qr1kxa-6A4c81JXgYsVRWw6FmzddD3i5",
-                "mimeType": "application/pdf",
-                "size": "204516"
+                "id": "1fLf3WqX40ArjBIPlZ1zYuQ8nrzjfoRIm",
+                "mimeType": "image/png",
+                "size": "274590"
               },
               {
-                "name": "CN_PC2_18-2.pdf",
+                "name": "FB402_PC2_21-1.pdf",
                 "type": "file",
-                "id": "1lvsqIAZi0_l1MYUD-T5Ahg1lp4eYaboH",
+                "id": "1gF1LGwYw00cBm2k6PapGINNQ5Zga6pGQ",
                 "mimeType": "application/pdf",
-                "size": "236400"
+                "size": "132693"
               },
               {
-                "name": "CN_PC2_17-2.pdf",
+                "name": "FB402_PC2_26-2.jpeg",
                 "type": "file",
-                "id": "1nr5CHWWypDZd5zbs7_V1B_Zt30MAenri",
+                "id": "1NwL68UXyABYQoJUle_pyxijxGdG8NszB",
+                "mimeType": "image/jpeg",
+                "size": "303023"
+              },
+              {
+                "name": "Planchas",
+                "type": "folder",
+                "id": "1QrzY0fDzQcrKaRUcX_i5TBgeI6bcvbTH",
+                "children": [
+                  {
+                    "name": "CN_PC2_18-1.pdf",
+                    "type": "file",
+                    "id": "1qr1kxa-6A4c81JXgYsVRWw6FmzddD3i5",
+                    "mimeType": "application/pdf",
+                    "size": "204516"
+                  },
+                  {
+                    "name": "CN_PC2_18-2.pdf",
+                    "type": "file",
+                    "id": "1lvsqIAZi0_l1MYUD-T5Ahg1lp4eYaboH",
+                    "mimeType": "application/pdf",
+                    "size": "236400"
+                  },
+                  {
+                    "name": "CN_PC2_17-2.pdf",
+                    "type": "file",
+                    "id": "1nr5CHWWypDZd5zbs7_V1B_Zt30MAenri",
+                    "mimeType": "application/pdf",
+                    "size": "201071"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "FB402_PC2_22-1.pdf",
+                "type": "file",
+                "id": "1mkJFnaizA7W77_Es7OqvL2NpvIVG41Fm",
                 "mimeType": "application/pdf",
-                "size": "201071"
+                "size": "121919"
+              },
+              {
+                "name": "FB402_PC2_22-2.pdf",
+                "type": "file",
+                "id": "13gr_Ydn1azi6XGUwMQIdL7R57EkUZacS",
+                "mimeType": "application/pdf",
+                "size": "129846"
+              },
+              {
+                "name": "FB402_PC2_25-1.pdf",
+                "type": "file",
+                "id": "1XovscjI94Xc_C9y_8rAAbO07FKCpLuNt",
+                "mimeType": "application/pdf",
+                "size": "140191"
+              },
+              {
+                "name": "FB402_PC2_24-1.pdf",
+                "type": "file",
+                "id": "16I87RLY8IIi0eXCDwslXRuSK48x3aKBh",
+                "mimeType": "application/pdf",
+                "size": "148255"
+              },
+              {
+                "name": "FB402_PC2_23-1.pdf",
+                "type": "file",
+                "id": "1ZT_2Zcoe_6scfzQ835dIPGIhMbtO51AV",
+                "mimeType": "application/pdf",
+                "size": "557226"
+              },
+              {
+                "name": "FB402_PC2_23-2.pdf",
+                "type": "file",
+                "id": "1E4zTqhoYFjy-n2lUAQ39ajre-z_uaQA1",
+                "mimeType": "application/pdf",
+                "size": "188686"
+              },
+              {
+                "name": "FB402_PC2_24-2.jpg",
+                "type": "file",
+                "id": "1IlsMwrlnSS9lAT5DVKM_SN_BhTRBkLkq",
+                "mimeType": "image/jpeg",
+                "size": "150011"
               }
             ],
-            "total_files": 3
+            "total_files": 13
           },
           {
             "name": "PC1",
@@ -312,28 +837,134 @@
             "id": "1LNfVbfJBtME4-HrdS3ikVoN_qvzCgkZl",
             "children": [
               {
-                "name": "CN_PC1_17-2.pdf",
+                "name": "FB402_PC1_23-1.pdf",
                 "type": "file",
-                "id": "1MIF1EQbKwcX5ilFhG8neMfNPbJNojrLH",
+                "id": "1-rBrsrC0oBbS8pzrJwCmrilgq4UJSJ7n",
                 "mimeType": "application/pdf",
-                "size": "341006"
+                "size": "4177082"
               },
               {
-                "name": "CN_PC1_18-2.pdf",
+                "name": "FB402_PC1_24-1.pdf",
                 "type": "file",
-                "id": "1z9Q9wR-brrLlX4Ji-XdFUZIzqRyJt9g2",
+                "id": "1JgJnY85lOJnkFGG-4SaaCwsZZKccCruY",
                 "mimeType": "application/pdf",
-                "size": "177598"
+                "size": "1349351"
               },
               {
-                "name": "CN_PC1_18-1.pdf",
+                "name": "FB402_PC1_26-1.pdf",
                 "type": "file",
-                "id": "17aeo9Kqtd3OFdIPtyUGBH0WNlKl-rJL2",
+                "id": "1LbG7Zxc7qvcptRMkwvtcoyhDIGwKKUIZ",
                 "mimeType": "application/pdf",
-                "size": "162820"
+                "size": "1277342"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1XxRAg0Ik_LzQUM9x3xvvIh94YgZ2Ixij",
+                "children": [
+                  {
+                    "name": "FB402_PC1_16-1.pdf",
+                    "type": "file",
+                    "id": "1MA55CybZ5A_XfjeZWXOjsig_NWRI7G3B",
+                    "mimeType": "application/pdf",
+                    "size": "417310"
+                  },
+                  {
+                    "name": "FB402_PC1_18-1",
+                    "type": "file",
+                    "id": "17aeo9Kqtd3OFdIPtyUGBH0WNlKl-rJL2",
+                    "mimeType": "application/pdf",
+                    "size": "162820"
+                  },
+                  {
+                    "name": "FB402_PC1_18-2",
+                    "type": "file",
+                    "id": "1z9Q9wR-brrLlX4Ji-XdFUZIzqRyJt9g2",
+                    "mimeType": "application/pdf",
+                    "size": "177598"
+                  },
+                  {
+                    "name": "FB402_PC1_17-2",
+                    "type": "file",
+                    "id": "1MIF1EQbKwcX5ilFhG8neMfNPbJNojrLH",
+                    "mimeType": "application/pdf",
+                    "size": "341006"
+                  },
+                  {
+                    "name": "FB402_PC1_19-2.jpg",
+                    "type": "file",
+                    "id": "1KMLEqQCWUCD_x5e1ih7ma8s_DXt6OlbJ",
+                    "mimeType": "image/jpeg",
+                    "size": "41728"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "FB402_PC1_26-2.jpg",
+                "type": "file",
+                "id": "13m_oV3_lh0EEtjQVYSV-kBLM-pytEiXd",
+                "mimeType": "image/jpeg",
+                "size": "220289"
+              },
+              {
+                "name": "FB402_PC1_21-2.pdf",
+                "type": "file",
+                "id": "1Y6NE2hJXSNX3dP3m7F_AfWXFGJaR4GaG",
+                "mimeType": "application/pdf",
+                "size": "142431"
+              },
+              {
+                "name": "FB402_PC1_22-2.pdf",
+                "type": "file",
+                "id": "1TV6RmBcmMw1CNEdbUfqiVYxv-C6sSE1x",
+                "mimeType": "application/pdf",
+                "size": "403779"
+              },
+              {
+                "name": "FB402_PC1_22-1.pdf",
+                "type": "file",
+                "id": "1KV9GkF1SEhabtkRpjazmm09RaYEiscWV",
+                "mimeType": "application/pdf",
+                "size": "121903"
+              },
+              {
+                "name": "FB402_PC1_25-1.pdf",
+                "type": "file",
+                "id": "1hzjh-6PQvAdy4E0nIpKq8uiYf8nV0axp",
+                "mimeType": "application/pdf",
+                "size": "133839"
+              },
+              {
+                "name": "FB402_PC1_24-2.pdf",
+                "type": "file",
+                "id": "1Xu-ifz23HIovmPBQLAhq0O0oROmgnpva",
+                "mimeType": "application/pdf",
+                "size": "37736"
+              },
+              {
+                "name": "FB402_PC1_20-1.pdf",
+                "type": "file",
+                "id": "1aC1BmPr8L7mEj9ewECyjRAbJe0GPGr0q",
+                "mimeType": "application/pdf",
+                "size": "271827"
+              },
+              {
+                "name": "FB402_PC1_23-2.jpg",
+                "type": "file",
+                "id": "19hsPPo7t9DruIGUOj_tp_jnkYKqwu_g9",
+                "mimeType": "image/jpeg",
+                "size": "325622"
+              },
+              {
+                "name": "FB402_PC1_20-2.jpg",
+                "type": "file",
+                "id": "1eLxZrNg3xtLuIKqaGLMF54uFhIDuXv79",
+                "mimeType": "image/jpeg",
+                "size": "145091"
               }
             ],
-            "total_files": 3
+            "total_files": 17
           },
           {
             "name": "PE",
@@ -341,21 +972,78 @@
             "id": "1oxq09ves1VSNrNs0A3cz-IiD6Q_8UPax",
             "children": [
               {
-                "name": "CN_ENTRADA_17-2.pdf",
+                "name": "FB402_PE_26-2.pdf",
                 "type": "file",
-                "id": "1wYB1de28FAOI7ZqZqeWDzS-0nNesILIU",
+                "id": "150zwybODWmTNwlJudfa-QcpVa1jA5t5b",
                 "mimeType": "application/pdf",
-                "size": "149437"
+                "size": "1720294"
               },
               {
-                "name": "CN_ENTRADA_18-2.pdf",
+                "name": "FB402_PE_23-1.pdf",
                 "type": "file",
-                "id": "1JNS7hFA5rGF2JYiFyx3xzFIyf7B1XUlL",
+                "id": "1VNWscYl5RBVWUOpflECHU8_PPdJ2OLh6",
                 "mimeType": "application/pdf",
-                "size": "147875"
+                "size": "291325"
+              },
+              {
+                "name": "FB402_PE_21-2.pdf",
+                "type": "file",
+                "id": "1-_X41Oqbei10XFL_Wwh7JWUmd6ulAYDm",
+                "mimeType": "application/pdf",
+                "size": "1964506"
+              },
+              {
+                "name": "FB402_PE_24-1.pdf",
+                "type": "file",
+                "id": "1sPpK5tSORfghwKAcU8p_9hsZnd2Th1fH",
+                "mimeType": "application/pdf",
+                "size": "1436544"
+              },
+              {
+                "name": "FB402_PE_25-1.pdf",
+                "type": "file",
+                "id": "1JSAu3TfNVod_wFelSIMq651izQTKFpHf",
+                "mimeType": "application/pdf",
+                "size": "1410836"
+              },
+              {
+                "name": "FB402_PE_23-2.pdf",
+                "type": "file",
+                "id": "1B7kRsNaoNQ15gvgRclsJh1LLZE6hkDeQ",
+                "mimeType": "application/pdf",
+                "size": "165373"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1GiJHI76-YbG4_Ph62V2wxtKRwPjMBj-a",
+                "children": [
+                  {
+                    "name": "CN_ENTRADA_17-2.pdf",
+                    "type": "file",
+                    "id": "1wYB1de28FAOI7ZqZqeWDzS-0nNesILIU",
+                    "mimeType": "application/pdf",
+                    "size": "149437"
+                  },
+                  {
+                    "name": "CN_ENTRADA_18-2.pdf",
+                    "type": "file",
+                    "id": "1JNS7hFA5rGF2JYiFyx3xzFIyf7B1XUlL",
+                    "mimeType": "application/pdf",
+                    "size": "147875"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "FB402_PE_26-1.pdf",
+                "type": "file",
+                "id": "1kLwkPS29FRJm228ij-Z3UASRa2HfW-wG",
+                "mimeType": "application/pdf",
+                "size": "1207248"
               }
             ],
-            "total_files": 2
+            "total_files": 9
           },
           {
             "name": "ES",
@@ -363,28 +1051,99 @@
             "id": "1mvYYF-Ga7gmDHgJTDa9P_i9E84f_Lqdv",
             "children": [
               {
-                "name": "CN_SUSTI_17-2.jpg",
+                "name": "FB402_ES_26-2.pdf",
                 "type": "file",
-                "id": "1MvdFHCVLlYa5jIu7kahwCw6roI2xUnXe",
-                "mimeType": "image/jpeg",
-                "size": "4335796"
-              },
-              {
-                "name": "CN_SUSTI_17-2_2.jpg",
-                "type": "file",
-                "id": "1aKRq4eRfPkj32um2ot_36ooD0yrsTHh4",
-                "mimeType": "image/jpeg",
-                "size": "3793021"
-              },
-              {
-                "name": "CN_SUSTI_18-1.pdf",
-                "type": "file",
-                "id": "1epgljaze__qrnSYaz73__NjhtJG_UatY",
+                "id": "13uWAVPDE6zuyRIrYY4xf4jIHfhAE3UpT",
                 "mimeType": "application/pdf",
-                "size": "244947"
+                "size": "2061236"
+              },
+              {
+                "name": "FB402_ES_21-2_Sol..pdf",
+                "type": "file",
+                "id": "1hZg0i1ofaG36YHWU5TewoPp66aCjhVUe",
+                "mimeType": "application/pdf",
+                "size": "320677"
+              },
+              {
+                "name": "FB402_ES_25-2.pdf",
+                "type": "file",
+                "id": "1ct1HIawkPQGnec6K5XdI61CV1MI33APl",
+                "mimeType": "application/pdf",
+                "size": "516852"
+              },
+              {
+                "name": "FB402_ES_24-2.jpg",
+                "type": "file",
+                "id": "1ZEgtK22WOLZWPzK6QCz9ZBqHoJGVk9Uf",
+                "mimeType": "image/jpeg",
+                "size": "240423"
+              },
+              {
+                "name": "FB402_ES_26-1_Sol..pdf",
+                "type": "file",
+                "id": "1-or4xk9yWk1yL6ZMg6rzwrPDRCF_-m0t",
+                "mimeType": "application/pdf",
+                "size": "552399"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1JrMjDTsm4abadTIKvciHW-EYdbQvQEPm",
+                "children": [
+                  {
+                    "name": "FB402_ES_19-1.jpg",
+                    "type": "file",
+                    "id": "1gh6L6c5KVjSxd80nNcBUJgYIrPG9ov8J",
+                    "mimeType": "image/jpeg",
+                    "size": "397903"
+                  },
+                  {
+                    "name": "CN_SUSTI_17-2.jpg",
+                    "type": "file",
+                    "id": "1MvdFHCVLlYa5jIu7kahwCw6roI2xUnXe",
+                    "mimeType": "image/jpeg",
+                    "size": "4335796"
+                  },
+                  {
+                    "name": "CN_SUSTI_17-2_2.jpg",
+                    "type": "file",
+                    "id": "1aKRq4eRfPkj32um2ot_36ooD0yrsTHh4",
+                    "mimeType": "image/jpeg",
+                    "size": "3793021"
+                  },
+                  {
+                    "name": "CN_SUSTI_18-1.pdf",
+                    "type": "file",
+                    "id": "1epgljaze__qrnSYaz73__NjhtJG_UatY",
+                    "mimeType": "application/pdf",
+                    "size": "244947"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "FB402_ES_20-2.jpg",
+                "type": "file",
+                "id": "19xvKU04aThvZQUyVa1-7ZIden6qqyuTk",
+                "mimeType": "image/jpeg",
+                "size": "192990"
+              },
+              {
+                "name": "FB402_ES_23-1.pdf",
+                "type": "file",
+                "id": "1wu-mSTve65-wne-siuF6hPfBiPEx0Qjb",
+                "mimeType": "application/pdf",
+                "size": "970556"
+              },
+              {
+                "name": "FB402_ES_24-1.pdf",
+                "type": "file",
+                "id": "1t2ijt4-1a41qnz9EMiIaNPHe7eVybVNw",
+                "mimeType": "application/pdf",
+                "size": "546695"
               }
             ],
-            "total_files": 3
+            "total_files": 12
           },
           {
             "name": "EF",
@@ -392,35 +1151,127 @@
             "id": "1y2Rfi5vHlrCzwYB_QxBBB97M8HvjrIJg",
             "children": [
               {
-                "name": "CN_FINAL_17-2.pdf",
+                "name": "FB402_EF_26-2_Sol..pdf",
                 "type": "file",
-                "id": "13Kb-rLXxI9zpv1koAT8ZZ-Q8Rz868KoC",
+                "id": "16N0mggutELZHCZShXZJepq767PZ_h_Kk",
                 "mimeType": "application/pdf",
-                "size": "179127"
+                "size": "699247"
               },
               {
-                "name": "CN_FINAL_18-2.pdf",
+                "name": "FB402_EF_21-2_Sol..pdf",
                 "type": "file",
-                "id": "1lDMHFc53BHeQ46siYmavFDYVEfM0ZL_l",
+                "id": "1mioCg32L4L9Xg1g2-weUuAjTCf8wDPQX",
                 "mimeType": "application/pdf",
-                "size": "191102"
+                "size": "302131"
               },
               {
-                "name": "CN_FINAL_18-1.pdf",
+                "name": "FB402_EF_26-2.jpeg",
                 "type": "file",
-                "id": "1hkZoElw517_vpHtuF_WqOEC28CcRHy4Q",
-                "mimeType": "application/pdf",
-                "size": "183010"
+                "id": "1JSWl1d50mOfI5enk_IM2mZRbnXLiD8GQ",
+                "mimeType": "image/jpeg",
+                "size": "8216242"
               },
               {
-                "name": "CN_EF.pdf",
+                "name": "FB402_EF_23-1.jpg",
                 "type": "file",
-                "id": "1gLScAR158bBTpU4eV8dMfT0TGdYo9747",
+                "id": "1Tv9lomeOpxjjeicg4OHmvSwdYKJa9on5",
+                "mimeType": "image/jpeg",
+                "size": "126380"
+              },
+              {
+                "name": "FB402_EF_25-2_Sol.pdf",
+                "type": "file",
+                "id": "1thsVFs5tDsmtohg1dI5Zr1qDl_KhqObL",
                 "mimeType": "application/pdf",
-                "size": "20289463"
+                "size": "560460"
+              },
+              {
+                "name": "FB402_EF_24-1_Sol.pdf",
+                "type": "file",
+                "id": "1lfjXS-_vPqUagXiu1GGZHYXF4lUL_GTs",
+                "mimeType": "application/pdf",
+                "size": "426695"
+              },
+              {
+                "name": "FB402_EF_26-1_Sol.pdf",
+                "type": "file",
+                "id": "1aBmZcYfeba51f4CS3hFtdlC1V_QQU4WO",
+                "mimeType": "application/pdf",
+                "size": "534791"
+              },
+              {
+                "name": "FB402_EF_23-2_Sol..pdf",
+                "type": "file",
+                "id": "14G1ZyzR5vtV0Uty4adSSc_xTf-A3ZEix",
+                "mimeType": "application/pdf",
+                "size": "3600939"
+              },
+              {
+                "name": "FB402_EF_20-2_Sol..pdf",
+                "type": "file",
+                "id": "1QCaDBLFKhI22gmHdg53DmpdfcZHpyivX",
+                "mimeType": "application/pdf",
+                "size": "436867"
+              },
+              {
+                "name": "FB402_EF_25-1_Sol..pdf",
+                "type": "file",
+                "id": "1G_zfV0fD8rvkfzJRskorcYdSLlvKtWz_",
+                "mimeType": "application/pdf",
+                "size": "2864751"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "1uqbc1Z8f_r3a8NzsUTmsN3id-XuNXo_r",
+                "children": [
+                  {
+                    "name": "CN_FINAL_17-1.pdf",
+                    "type": "file",
+                    "id": "1gLScAR158bBTpU4eV8dMfT0TGdYo9747",
+                    "mimeType": "application/pdf",
+                    "size": "20289463"
+                  },
+                  {
+                    "name": "CN_FINAL_17-2.pdf",
+                    "type": "file",
+                    "id": "13Kb-rLXxI9zpv1koAT8ZZ-Q8Rz868KoC",
+                    "mimeType": "application/pdf",
+                    "size": "179127"
+                  },
+                  {
+                    "name": "CN_FINAL_18-2.pdf",
+                    "type": "file",
+                    "id": "1lDMHFc53BHeQ46siYmavFDYVEfM0ZL_l",
+                    "mimeType": "application/pdf",
+                    "size": "191102"
+                  },
+                  {
+                    "name": "CN_FINAL_18-1.pdf",
+                    "type": "file",
+                    "id": "1hkZoElw517_vpHtuF_WqOEC28CcRHy4Q",
+                    "mimeType": "application/pdf",
+                    "size": "183010"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "FB402_EF_20-2.pdf",
+                "type": "file",
+                "id": "1BRHbdwYWGE27k0uBDkoMrzqg9KWBy_v7",
+                "mimeType": "application/pdf",
+                "size": "125024"
+              },
+              {
+                "name": "FB402_EF_24-2.jpg",
+                "type": "file",
+                "id": "1WRKcHeDiHGJI8KPn57iicKlgoBx7qokh",
+                "mimeType": "image/jpeg",
+                "size": "362314"
               }
             ],
-            "total_files": 4
+            "total_files": 16
           },
           {
             "name": "EP",
@@ -428,70 +1279,141 @@
             "id": "1MlvnOQzvcxAc-qQgABfjjB-A7phJiivQ",
             "children": [
               {
-                "name": "CN_PARCIAL_24-1.pdf",
+                "name": "FB402_EP_22-1_Sol..pdf",
                 "type": "file",
-                "id": "1iDUKNO8-vld7BhDDpXJSvG6TirGmrezj",
+                "id": "1x4tn_PXcsn0ab_b2hM5O9SGD-fk6zFj2",
                 "mimeType": "application/pdf",
-                "size": "6622986"
+                "size": "174498"
               },
               {
-                "name": "CN_PARCIAL_23-1.pdf",
-                "type": "file",
-                "id": "1S2DqqMmXRp3eLe2ZinKfZ5NXbI2AlJr0",
-                "mimeType": "application/pdf",
-                "size": "4541321"
-              },
-              {
-                "name": "CN_PARCIAL_22-2.pdf",
+                "name": "FB402_EP_22-2_Sol..pdf",
                 "type": "file",
                 "id": "1qQNBh_0xQLsEeQ48VZ-oXcj-z0RTpmf3",
                 "mimeType": "application/pdf",
                 "size": "2099397"
               },
               {
-                "name": "CN_PARCIAL_21-2.pdf",
+                "name": "FB402_EP_23-2_Sol..pdf",
+                "type": "file",
+                "id": "1v_XKoi2Co8WOhTFUG9I6dPWKOGDuaC4M",
+                "mimeType": "application/pdf",
+                "size": "885319"
+              },
+              {
+                "name": "FB402_EP_26-2.jpeg",
+                "type": "file",
+                "id": "1lGVpu9byK9R7HO6aIe96ZKlIpifRL2OU",
+                "mimeType": "image/jpeg",
+                "size": "258022"
+              },
+              {
+                "name": "FB402_EP_23-1_Sol..pdf",
+                "type": "file",
+                "id": "1S2DqqMmXRp3eLe2ZinKfZ5NXbI2AlJr0",
+                "mimeType": "application/pdf",
+                "size": "4541321"
+              },
+              {
+                "name": "FB402_EP_24-1_Sol..pdf",
+                "type": "file",
+                "id": "1iDUKNO8-vld7BhDDpXJSvG6TirGmrezj",
+                "mimeType": "application/pdf",
+                "size": "6622986"
+              },
+              {
+                "name": "FB402_EP_24-2_Sol..pdf",
+                "type": "file",
+                "id": "1_03yl5DRgdwuFKn7aALPEEGKiUjLX9Mu",
+                "mimeType": "application/pdf",
+                "size": "439037"
+              },
+              {
+                "name": "Planchas_Antiguas",
+                "type": "folder",
+                "id": "13HEEJamwusPphdo4tU_bglE7evgF6wLk",
+                "children": [
+                  {
+                    "name": "FB402_EP_19-2.jpg",
+                    "type": "file",
+                    "id": "1GUjIRbO1HSdx8PHYeLWOwJ2JkQJjncTU",
+                    "mimeType": "image/jpeg",
+                    "size": "433625"
+                  },
+                  {
+                    "name": "CN_PARCIAL_18-1_SOLUCIONARIO.pdf",
+                    "type": "file",
+                    "id": "1ounzs7r4fO9wUmTqjZkrhRMJTN81LMTh",
+                    "mimeType": "application/pdf",
+                    "size": "541704"
+                  },
+                  {
+                    "name": "CN_PARCIAL_18-2.pdf",
+                    "type": "file",
+                    "id": "1FKASTpR1v93ZPLSsOJFV1rxGfLMOZm0J",
+                    "mimeType": "application/pdf",
+                    "size": "199994"
+                  },
+                  {
+                    "name": "CN_PARCIAL_19-1.pdf",
+                    "type": "file",
+                    "id": "18RMFyHxhKyEHswEOsi2rXltDtfYZzVcJ",
+                    "mimeType": "application/pdf",
+                    "size": "213870"
+                  },
+                  {
+                    "name": "CN_PARCIAL_17-2.pdf",
+                    "type": "file",
+                    "id": "1aeJi1dcNMnTxnu16Dlcl_bUdBYJqchKc",
+                    "mimeType": "application/pdf",
+                    "size": "191711"
+                  },
+                  {
+                    "name": "CN_PARCIAL_18-2_RES.pdf",
+                    "type": "file",
+                    "id": "1lVU-HsVii1-GLXKQ2tBphjrHdvpTd46-",
+                    "mimeType": "application/pdf",
+                    "size": "4278487"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "FB402_EP_21-2.pdf",
                 "type": "file",
                 "id": "1uJzHMPxMFwbHB4CMlbmDuo7uMVSt9UhP",
                 "mimeType": "application/pdf",
                 "size": "9750563"
               },
               {
-                "name": "CN_PARCIAL_18-1_SOLUCIONARIO.pdf",
+                "name": "FB402_EP_25-2_Sol.pdf",
                 "type": "file",
-                "id": "1ounzs7r4fO9wUmTqjZkrhRMJTN81LMTh",
+                "id": "1p0Enralw7cqJZQ5346GjGNZ_JqCEe345",
                 "mimeType": "application/pdf",
-                "size": "541704"
+                "size": "521975"
               },
               {
-                "name": "CN_PARCIAL_18-2.pdf",
+                "name": "FB402_EP_21-1_Sol.pdf",
                 "type": "file",
-                "id": "1FKASTpR1v93ZPLSsOJFV1rxGfLMOZm0J",
+                "id": "1Lcl0xRgv-LItSNPazwxDvFpKeL4QGbGQ",
                 "mimeType": "application/pdf",
-                "size": "199994"
+                "size": "1915864"
               },
               {
-                "name": "CN_PARCIAL_19-1.pdf",
+                "name": "FB402_EP_20-1_Sol.pdf",
                 "type": "file",
-                "id": "18RMFyHxhKyEHswEOsi2rXltDtfYZzVcJ",
+                "id": "1MQ5NCUfeSTj0ABwxO9TYS1r_S-0A0mFS",
                 "mimeType": "application/pdf",
-                "size": "213870"
+                "size": "337993"
               },
               {
-                "name": "CN_PARCIAL_17-2.pdf",
+                "name": "FB402_EP_20-2_Sol.pdf",
                 "type": "file",
-                "id": "1aeJi1dcNMnTxnu16Dlcl_bUdBYJqchKc",
+                "id": "1o_gsXSjquYRDqFGvtmRMiy8Cs0c1zpdf",
                 "mimeType": "application/pdf",
-                "size": "191711"
-              },
-              {
-                "name": "CN_PARCIAL_18-2_RES.pdf",
-                "type": "file",
-                "id": "1lVU-HsVii1-GLXKQ2tBphjrHdvpTd46-",
-                "mimeType": "application/pdf",
-                "size": "4278487"
+                "size": "368506"
               }
             ],
-            "total_files": 9
+            "total_files": 18
           },
           {
             "name": "Prof._Sotomayor",
@@ -622,25 +1544,11 @@
               }
             ],
             "total_files": 14
-          },
-          {
-            "name": "PC04_Y_FINAL_calculo_numérico.pdf",
-            "type": "file",
-            "id": "1AhnPKXih5OpVQSOiznmmpKMowQmKbstm",
-            "mimeType": "application/pdf",
-            "size": "25513807"
           }
         ],
-        "total_files": 47
-      },
-      {
-        "name": "Apuntes_CN_(Hualla_25-1).pdf",
-        "type": "file",
-        "id": "1-vYaQGJQVIHmuSdSvb5WszQ8aQlz6JQ4",
-        "mimeType": "application/pdf",
-        "size": "108317615"
+        "total_files": 130
       }
     ],
-    "total_files": 72
+    "total_files": 188
   }
 }

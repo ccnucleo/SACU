@@ -2,12 +2,19 @@
   "course_id": "FB401",
   "course_name": "Física_2",
   "id": "1xIZyFar03zmySTQCGeR1RaYWcpoC9hxd",
-  "scanned_at": "2026-08-22T08:49:52.379943+00:00",
+  "scanned_at": "2027-01-01T04:05:40.568139+00:00",
   "tree": {
     "name": "Física_2",
     "type": "folder",
     "id": "1xIZyFar03zmySTQCGeR1RaYWcpoC9hxd",
     "children": [
+      {
+        "name": "FB401_Sílabo.pdf",
+        "type": "file",
+        "id": "16m58oOuGHDe84aKlnnwNZyI8BIVTVmsw",
+        "mimeType": "application/pdf",
+        "size": "250830"
+      },
       {
         "name": "Laboratorios",
         "type": "folder",
@@ -183,1330 +190,143 @@
         "id": "1I2xEAG3c_E0GTv532HWI7SqAPZ6QV0MF",
         "children": [
           {
-            "name": "Para_PCs",
+            "name": "PPTs",
             "type": "folder",
-            "id": "1ZSMLEEC6zjOCP9ghKrsUX_zCo7zJEfic",
+            "id": "1YV9GHsiZ23DjD0ACLVqFmMKlnKQAhylZ",
             "children": [
               {
-                "name": "Para_la_PC2",
+                "name": "Barto/Sovero",
                 "type": "folder",
-                "id": "1BzQlfuti_akvG8_AYQZuCjcML_w8La_T",
+                "id": "1u4QFCStpnhoF6C99RwWgBZRwlUkXDj5q",
                 "children": [
                   {
-                    "name": "Capacitores_IDroo.pdf",
+                    "name": "SESION_3_CAMPO_ELECTRICO_LEY_DE_GAUSS-2025-I.pdf",
                     "type": "file",
-                    "id": "1BWefCGeFvageV6XxmVwu8LedogW-wrWz",
-                    "mimeType": "application/pdf",
-                    "size": "1159711"
-                  },
-                  {
-                    "name": "POTENCIAL.pdf",
-                    "type": "file",
-                    "id": "12ZAZPuk9n5tBZa88JmrzYWdNyeRR-3Zp",
-                    "mimeType": "application/pdf",
-                    "size": "1448202"
-                  },
-                  {
-                    "name": "Potential_jam.pdf",
-                    "type": "file",
-                    "id": "1OLyv2gVGZidTtIguadnqgNqv1dtfJIi2",
-                    "mimeType": "application/pdf",
-                    "size": "1950488"
-                  },
-                  {
-                    "name": "Potencial_Electrico.pdf",
-                    "type": "file",
-                    "id": "1peIoQiLnGIk4xrHwvEOK3iKtzd9x1IFr",
-                    "mimeType": "application/pdf",
-                    "size": "1958226"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "Para_la_PC3",
-                "type": "folder",
-                "id": "1xWA0SW7LuY0Bis-TYDxxvWq3mpTz7zk4",
-                "children": [
-                  {
-                    "name": "Cargas_en_CM_21_2.docx",
-                    "type": "file",
-                    "id": "1bmADiIZxaUYlfg0RkQSN0D0cB_6-3hce",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "4111239"
-                  },
-                  {
-                    "name": "CARGA_Y_CORRIENTE_EN_CM.pdf",
-                    "type": "file",
-                    "id": "1voDdc2vh8zYMBw_zWEbV60gn9hMA1Y1F",
-                    "mimeType": "application/pdf",
-                    "size": "2394916"
-                  },
-                  {
-                    "name": "CARGAS_EN_CM.pdf",
-                    "type": "file",
-                    "id": "15PVrlMvpdj1kEsP2JVrqKwA06P5rptvf",
-                    "mimeType": "application/pdf",
-                    "size": "473136"
-                  },
-                  {
-                    "name": "CARGA_Y_CORRIENTE_EN_CM_23_1.pdf",
-                    "type": "file",
-                    "id": "1P3dtNtvft-mYk1-xGHTYwt0imAzioBla",
-                    "mimeType": "application/pdf",
-                    "size": "2430040"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "Para_la_PC1",
-                "type": "folder",
-                "id": "1ObhDLYpPtMzXwwWeFFd__kzjNAFO0ibz",
-                "children": [
-                  {
-                    "name": "Gauss.pdf",
-                    "type": "file",
-                    "id": "1gpt3VPCn9aRJ7SrKIuNi6KrCf8N-UvOF",
-                    "mimeType": "application/pdf",
-                    "size": "1082739"
-                  },
-                  {
-                    "name": "GAUSS_jam.pdf",
-                    "type": "file",
-                    "id": "1xrYMnrQnJgtCQGCgsSlmtMWG9VWofO36",
-                    "mimeType": "application/pdf",
-                    "size": "2907337"
-                  },
-                  {
-                    "name": "cargas_electricas_20_1.doc",
-                    "type": "file",
-                    "id": "1pDOfACUFf8jfjQNIgg1awe3-pWEfKehf",
-                    "mimeType": "application/msword",
-                    "size": "1475072"
-                  },
-                  {
-                    "name": "Gauss_1.pdf",
-                    "type": "file",
-                    "id": "1YysSN0wlpCBVWB1UCr5S8hPWpIcVkI_V",
-                    "mimeType": "application/pdf",
-                    "size": "553517"
-                  },
-                  {
-                    "name": "campo_electrico.pdf",
-                    "type": "file",
-                    "id": "1Zk77ZWMrXyL-_FcWbOMesjN-UNpDHSXq",
-                    "mimeType": "application/pdf",
-                    "size": "500865"
-                  }
-                ],
-                "total_files": 5
-              }
-            ],
-            "total_files": 13
-          },
-          {
-            "name": "Por_Semana",
-            "type": "folder",
-            "id": "1VXq1k6t7ntmemKHLbSeL5MQAPCF58L2K",
-            "children": [
-              {
-                "name": "SEMANA_4",
-                "type": "folder",
-                "id": "1ygb9Q2ZXsmyy_T6GoNlm4WFt_A_l2oqT",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "1O48x_0onfURJ6-xOBqKV2JLKkAZkq_c9",
-                    "children": [
-                      {
-                        "name": "ENLACES_DE_INTERES.docx",
-                        "type": "file",
-                        "id": "1Xl0gCfCWdQmxW62VnsKYiy70f7WPWK8i",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "12276"
-                      },
-                      {
-                        "name": "COMPLEMENTO_MATEMÁTICO_04.pdf",
-                        "type": "file",
-                        "id": "1W3P9dS3uXwU5u2mVBTaMtQiwD1w8VfFj",
-                        "mimeType": "application/pdf",
-                        "size": "1601227"
-                      },
-                      {
-                        "name": "Condensadores_y_dieléctricos_03.pdf",
-                        "type": "file",
-                        "id": "1XW_uxexi4yP0-jsunaQ_4VA4X8Mxsxjr",
-                        "mimeType": "application/pdf",
-                        "size": "1376004"
-                      }
-                    ],
-                    "total_files": 3
-                  },
-                  {
-                    "name": "SESION_IV_POTENCIAL_ELECTRICO-2025-I.pdf",
-                    "type": "file",
-                    "id": "1WedNFvHwfiiNKpPuxlMIFDKv-1ywHpbd",
-                    "mimeType": "application/pdf",
-                    "size": "2618018"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°04_FISICA_II-POTENCIAL_ELECTRICO.pdf",
-                    "type": "file",
-                    "id": "1GG77n2WFotWIdkwk_wrCALi_TWx7iowQ",
-                    "mimeType": "application/pdf",
-                    "size": "493821"
-                  },
-                  {
-                    "name": "SESION_IV_POTENCIAL_ELECTRICO.pdf",
-                    "type": "file",
-                    "id": "1SCDzKgOtoZMmCQy7LnOf6r6a97MEo-Tp",
-                    "mimeType": "application/pdf",
-                    "size": "1775611"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°04_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "10PT5Ay8XOQtQgPsEaVD_uDn_A5wP88Ii",
-                    "mimeType": "application/pdf",
-                    "size": "209506"
-                  },
-                  {
-                    "name": "curvas_equipotenciales_y_lineas_de_fuerzas.pdf",
-                    "type": "file",
-                    "id": "1u1-19UkFcLGFICz9t1BvgwU3wSM8ItBt",
-                    "mimeType": "application/pdf",
-                    "size": "8059095"
-                  },
-                  {
-                    "name": "tippensfisica7ediapositivas26a-131103214139-phpapp01.ppt",
-                    "type": "file",
-                    "id": "1pyVwkgSJoxvOIjs8yRQfzM-DV_MZmfGZ",
-                    "mimeType": "application/vnd.ms-powerpoint",
-                    "size": "1715200"
-                  },
-                  {
-                    "name": "Tippens_fisica_7e_diapositivas_25.pdf",
-                    "type": "file",
-                    "id": "1YFtQrNNgBS0S7pX_VmLjEx8LjGnLOIGf",
-                    "mimeType": "application/pdf",
-                    "size": "6197408"
-                  }
-                ],
-                "total_files": 10
-              },
-              {
-                "name": "SEMANA_9",
-                "type": "folder",
-                "id": "1DEWWxGygYMBi1URnAfFE7WL6-kOFPfFn",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "1dGc7Lu7pkVQi8Ifky_z4Z0L-iYF_qVWy",
-                    "children": [
-                      {
-                        "name": "Campo_magnético-en_la_materia_05.pdf",
-                        "type": "file",
-                        "id": "1vLNfsQFbguxBz4Tfxh3zD2NnHVUYVmQ0",
-                        "mimeType": "application/pdf",
-                        "size": "3476623"
-                      },
-                      {
-                        "name": "CARGAS_EN_CM.pdf",
-                        "type": "file",
-                        "id": "14pxAhF_TIptLmtmYKRIRpCcCzxH1kf7p",
-                        "mimeType": "application/pdf",
-                        "size": "473136"
-                      }
-                    ],
-                    "total_files": 2
-                  },
-                  {
-                    "name": "SESION_IX_FUENTES_DE_CAMPO_MAGNÉTICO-LEY_DE_AMPERE-2025-I.pdf",
-                    "type": "file",
-                    "id": "1V03IUe-ZZbChCtLL_84aYaneP5Kj91-a",
-                    "mimeType": "application/pdf",
-                    "size": "2069577"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°09_FISICA_II-FUENTES_DE_CM-LEY_DE_AMPERE.pdf",
-                    "type": "file",
-                    "id": "1P__67rMHxxmpX_OMt_b19scJI-axuJSa",
-                    "mimeType": "application/pdf",
-                    "size": "513315"
-                  },
-                  {
-                    "name": "MAGNETIC_FIELD.pdf",
-                    "type": "file",
-                    "id": "1yOSfS3oHAEmMBr35doJe3n3o2fN9pie8",
-                    "mimeType": "application/pdf",
-                    "size": "5564648"
-                  }
-                ],
-                "total_files": 5
-              },
-              {
-                "name": "SEMANA_6",
-                "type": "folder",
-                "id": "1ow6FqFGIlbNxI3UEPBFqT3xRoHHJZHCd",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "1wBhUYzeuA4jBFS-oRA7j5IOC9s32fqQ9",
-                    "children": [
-                      {
-                        "name": "LINKS.docx",
-                        "type": "file",
-                        "id": "1V1CBZUt4L7ndJxL0Zhix1DwPb4cWecIS",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "12830"
-                      },
-                      {
-                        "name": "campo_electrico_en_medio_dielectrico.pdf",
-                        "type": "file",
-                        "id": "1JAta-cKc5jH-WiR6MvSMlGmmyOA8OA61",
-                        "mimeType": "application/pdf",
-                        "size": "2913944"
-                      },
-                      {
-                        "name": "CORRIENTE_ELÉCTRICA_Y_CIRCUITO_RC..pdf",
-                        "type": "file",
-                        "id": "1R2Du-Z_FqMaYSb2pBr6Hfn_EEDk3PZAg",
-                        "mimeType": "application/pdf",
-                        "size": "2306609"
-                      },
-                      {
-                        "name": "idroo_capacitores.pdf",
-                        "type": "file",
-                        "id": "1fk42wHyAkYH_GrUImCVN-EMOf9G15dcO",
-                        "mimeType": "application/pdf",
-                        "size": "1013852"
-                      },
-                      {
-                        "name": "CAPACITORS.pdf",
-                        "type": "file",
-                        "id": "1qv5GXwiFv71e1qMxJx3CHjzXUjMg2eP8",
-                        "mimeType": "application/pdf",
-                        "size": "3281459"
-                      },
-                      {
-                        "name": "COMPLEMENTO_MATEMÁTICO_06.pdf",
-                        "type": "file",
-                        "id": "1421K8obLQO07sVLzhxweEc4UVSMkdV5-",
-                        "mimeType": "application/pdf",
-                        "size": "921156"
-                      },
-                      {
-                        "name": "Texto_de_lectura_..pdf",
-                        "type": "file",
-                        "id": "18nzAtkB5sRGbw6AMkQeuebCcUo4wPtm-",
-                        "mimeType": "application/pdf",
-                        "size": "781086"
-                      },
-                      {
-                        "name": "Corriente_eléctrica-circ-RC-04.pdf",
-                        "type": "file",
-                        "id": "159v1aFB2_9PA5Na6s7ivlDa5hV-IyPQu",
-                        "mimeType": "application/pdf",
-                        "size": "2412312"
-                      },
-                      {
-                        "name": "CORRIENTE_ELÉCTRICA_Y_CIRCUITO_RC..pptx",
-                        "type": "file",
-                        "id": "1fQmH-Vk3v7KeSG1F7J7ujQvvcMeVhV-Y",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "3845748"
-                      },
-                      {
-                        "name": "idroo_13_oct.pdf",
-                        "type": "file",
-                        "id": "1w1sm5pN3KWgPVXbDLCTdLVeQBE6R3Rgh",
-                        "mimeType": "application/pdf",
-                        "size": "925702"
-                      },
-                      {
-                        "name": "problemas_con_solución.pdf",
-                        "type": "file",
-                        "id": "1xLl1iaLJK1xgHKYBLeN732XzqjH4Y-T3",
-                        "mimeType": "application/pdf",
-                        "size": "454084"
-                      },
-                      {
-                        "name": "Labo_2_Salcedo_21_1.docx",
-                        "type": "file",
-                        "id": "1aEUtTdwkqWj06yVcTTJe9LjZUT95zhPZ",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "207251"
-                      },
-                      {
-                        "name": "PROBLEMAS_RESUELTOS.pdf",
-                        "type": "file",
-                        "id": "1EnR43g0t1YERimcvDBBY9vdEQxIrpMXp",
-                        "mimeType": "application/pdf",
-                        "size": "82279"
-                      },
-                      {
-                        "name": "idroo_intro_a_corriente.pdf",
-                        "type": "file",
-                        "id": "1SeQ-BVi6xfNJ15MzkQg_te0ZIO3P7Xuu",
-                        "mimeType": "application/pdf",
-                        "size": "603433"
-                      }
-                    ],
-                    "total_files": 14
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°06_FISICA_II-CIRCUITOS_DE_CD-CIRCUITOS_RC.pdf",
-                    "type": "file",
-                    "id": "1AV6Q3sUzXJ8j74uKkdi2X9WSK6HASpgr",
-                    "mimeType": "application/pdf",
-                    "size": "552272"
-                  },
-                  {
-                    "name": "SESION_VI_CORRIENTE,_CIRCUITOS_DE_CD,_CIRCUITOS-_RC-2025-I.pdf",
-                    "type": "file",
-                    "id": "1y4EuhRo58dSmQrlZX8Fr7JJRAw51yJxI",
-                    "mimeType": "application/pdf",
-                    "size": "4223937"
-                  },
-                  {
-                    "name": "Texto_de_consulta.pdf",
-                    "type": "file",
-                    "id": "1pPJMZD5ZfGr3U3rBz8cfnHxGnzpeu5VN",
-                    "mimeType": "application/pdf",
-                    "size": "15256590"
-                  },
-                  {
-                    "name": "SESION_VI_CORRIENTE,_RESISTENCIA_Y_FUERZA_ELECTROMOTRIZ.pdf",
-                    "type": "file",
-                    "id": "1ATNglk1KMNp9LddbRtRdRqjTQj3J0e4j",
-                    "mimeType": "application/pdf",
-                    "size": "2511922"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°06_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "1CoxeroB6Q7gYEt3FPn2Yssrx5-KmkafL",
-                    "mimeType": "application/pdf",
-                    "size": "152413"
-                  },
-                  {
-                    "name": "DC_CIRCUITS.pdf",
-                    "type": "file",
-                    "id": "1etujdVvd2yZ4ZQKiIh12LQOlhM6OUiXX",
-                    "mimeType": "application/pdf",
-                    "size": "1953789"
-                  }
-                ],
-                "total_files": 20
-              },
-              {
-                "name": "SEMANA_7",
-                "type": "folder",
-                "id": "1gzDHnlvFfGNo12G_-bEEE4MUdcsB1cxR",
-                "children": [
-                  {
-                    "name": "Antiguo_material",
-                    "type": "folder",
-                    "id": "1-R2g6-56rZjRr_9R1L3heYyntAUE-4Yh",
-                    "children": [
-                      {
-                        "name": "Words_unidos.pdf",
-                        "type": "file",
-                        "id": "1K38-M-raowcYSM7Wm7JHW79nEz5sEAKS",
-                        "mimeType": "application/pdf",
-                        "size": "6753675"
-                      },
-                      {
-                        "name": "COMPLEMENTO_MATEMÁTICO_07.pdf",
-                        "type": "file",
-                        "id": "1uWxujJ2pJCvonQvuyuBwTjuiXC88UJ6Q",
-                        "mimeType": "application/pdf",
-                        "size": "491597"
-                      },
-                      {
-                        "name": "CIRCUITO_DE_CORRIENTE_DIRECTA.pdf",
-                        "type": "file",
-                        "id": "1BrpGAvSTX6VvmV-FIocYKNJGHxPbZjpj",
-                        "mimeType": "application/pdf",
-                        "size": "5754611"
-                      },
-                      {
-                        "name": "idroo_clase_hasta_20_0ct.pdf",
-                        "type": "file",
-                        "id": "1qamav2v6HnR0odlbkhf8YfYy8EwN8FsX",
-                        "mimeType": "application/pdf",
-                        "size": "1564102"
-                      },
-                      {
-                        "name": "CIRCUITO_DE_CORRIENTE_DIRECTA.ppt",
-                        "type": "file",
-                        "id": "1WLawGrI_12tmM42SNEj25esnbe905GPr",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "6860288"
-                      },
-                      {
-                        "name": "LINKS.docx",
-                        "type": "file",
-                        "id": "1UufHsxOnPw7B7aGTY6L_lBxcOT9NxSv6",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "12416"
-                      },
-                      {
-                        "name": "SEMINARIO_03.pdf",
-                        "type": "file",
-                        "id": "10Naf7jOo73UsC3K76xV8yfbQRdlfyBeP",
-                        "mimeType": "application/pdf",
-                        "size": "1755713"
-                      },
-                      {
-                        "name": "PROBLEMAS_PROPUESTOS.pdf",
-                        "type": "file",
-                        "id": "1YLIxlGAAYoo9lDyaYh4afWpRbVfeMZsH",
-                        "mimeType": "application/pdf",
-                        "size": "81809"
-                      }
-                    ],
-                    "total_files": 8
-                  },
-                  {
-                    "name": "SESION_VII_CAMPO_Y_FUERZA_MAGNÉTICA_-2025-1.pdf",
-                    "type": "file",
-                    "id": "1rdlgVN6kvK9T9vDqdWTBtWVChonsj9pX",
-                    "mimeType": "application/pdf",
-                    "size": "3649160"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°07_FISICA_II-CAMPO_Y_FUERZA_MAGNETICA.pdf",
-                    "type": "file",
-                    "id": "1Xdrl6rPp0xj7ORT5UiKq8-UD_kS4_jw5",
-                    "mimeType": "application/pdf",
-                    "size": "577516"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°07_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "1nD-cGYPd0KTw9xhy3I27MpbCxIyrAYVt",
-                    "mimeType": "application/pdf",
-                    "size": "203950"
-                  },
-                  {
-                    "name": "Texto_de_lectura_.pdf",
-                    "type": "file",
-                    "id": "1s1vJXPS57QdzvaHi4rEnEAHdBB7Upzgg",
-                    "mimeType": "application/pdf",
-                    "size": "5668795"
-                  },
-                  {
-                    "name": "SESION_VII_CIRCUITOS_DE_CORRIENTE_DIRECTA.pdf",
-                    "type": "file",
-                    "id": "1xmygOLHl46TDb-RFilMqabfsnASm6k92",
-                    "mimeType": "application/pdf",
-                    "size": "2921989"
-                  },
-                  {
-                    "name": "Leyes_de_Kichoff.pdf",
-                    "type": "file",
-                    "id": "1cC4EUQhgPicuwNfXUEOd2id_Dw1imO1W",
-                    "mimeType": "application/pdf",
-                    "size": "325480"
-                  },
-                  {
-                    "name": "Jamboards_desde_Carga_Eléctrica_hasta_Circutos_Eléctricos.pdf",
-                    "type": "file",
-                    "id": "1-HJuFCWVMX1WCg83dJckdjsoTczsi9uS",
-                    "mimeType": "application/pdf",
-                    "size": "16373984"
-                  }
-                ],
-                "total_files": 15
-              },
-              {
-                "name": "SEMANA_8",
-                "type": "folder",
-                "id": "1KTF_IJEjeDPWTswjyGdwfykyMoYALIIn",
-                "children": [
-                  {
-                    "name": "TAREA_EXAMEN_PARCIAL_FISICA_II_-W-2021-II.pdf",
-                    "type": "file",
-                    "id": "1G9XkmpLugYN69h0YTf1q5Hn_zD6wOS_t",
-                    "mimeType": "application/pdf",
-                    "size": "257494"
-                  },
-                  {
-                    "name": "PARCIAL_2021-2.doc",
-                    "type": "file",
-                    "id": "1qbiUQZ0Bf8H8Tg6wUrmjya1EkfkamVeA",
-                    "mimeType": "application/msword",
-                    "size": "103424"
-                  }
-                ],
-                "total_files": 2
-              },
-              {
-                "name": "SEMANA_5",
-                "type": "folder",
-                "id": "1Fe6ovl_N1dUC5-7uiOL5SCX1E2I-VbfQ",
-                "children": [
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°05_FISICA_II-CAPACITORES_Y_DIELECTRICOS.pdf",
-                    "type": "file",
-                    "id": "1GchPBinzVVMJUM7VJFeSMcgJ2C7EkrOb",
-                    "mimeType": "application/pdf",
-                    "size": "675467"
-                  },
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "1C7PwBuvBU_Xm1iYU8l8GB8QUYtRlnJgT",
-                    "children": [
-                      {
-                        "name": "ENLACES_DE_INTERES.docx",
-                        "type": "file",
-                        "id": "1j7Jx0y2mSTOI4xoQD7IAg-ClNXGlOflS",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "12393"
-                      },
-                      {
-                        "name": "COMPLEMENTO_MATEMÁTICO_05.pdf",
-                        "type": "file",
-                        "id": "1bmaBjyXlYX3XBfWAr_Ua6loZpcBC7gfY",
-                        "mimeType": "application/pdf",
-                        "size": "1453998"
-                      },
-                      {
-                        "name": "CAMPO_ELÉCTRICO_EN_DIELÉCTRICOS..pptx",
-                        "type": "file",
-                        "id": "14okm3mxps33cUuqDOZAp-ZEUkF_HNcId",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "720829"
-                      },
-                      {
-                        "name": "clase_idroo_del_5_oct.pdf",
-                        "type": "file",
-                        "id": "1BaXxTNE513CvKaKvGIkYMzda9EYrrul8",
-                        "mimeType": "application/pdf",
-                        "size": "437364"
-                      },
-                      {
-                        "name": "clase_idroo_6_octubre.pdf",
-                        "type": "file",
-                        "id": "1_hbjMhS2rY_bzrKYf7-aD4K1JpHxtyFK",
-                        "mimeType": "application/pdf",
-                        "size": "876307"
-                      },
-                      {
-                        "name": "SEMINARIO_01_FB_401W_20-2..pdf",
-                        "type": "file",
-                        "id": "1jvHDTXR484YU1Spm7gJUjJGBkLCZN2GF",
-                        "mimeType": "application/pdf",
-                        "size": "1497528"
-                      }
-                    ],
-                    "total_files": 6
-                  },
-                  {
-                    "name": "SESION_V_CONDENSADORES_Y_DIELECTRICOS_(barto).pdf",
-                    "type": "file",
-                    "id": "1ZxaRpGcOTH_hpUebxf70YS869ubgB5BP",
-                    "mimeType": "application/pdf",
-                    "size": "2550911"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°05_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "13jg9OPNAeHUB81-bCo7VGsaeQl5WuEix",
-                    "mimeType": "application/pdf",
-                    "size": "234085"
-                  },
-                  {
-                    "name": "Dieléctricos.pdf",
-                    "type": "file",
-                    "id": "1sUUq-hONwROT7pB1Pew1sq2NQYuJmhdw",
-                    "mimeType": "application/pdf",
-                    "size": "14151509"
-                  },
-                  {
-                    "name": "Polarización.pdf",
-                    "type": "file",
-                    "id": "1H_8BhGOYGMhbnqNDGrZPrV6qdEvLv2eD",
-                    "mimeType": "application/pdf",
-                    "size": "203258"
-                  },
-                  {
-                    "name": "Potential.pdf",
-                    "type": "file",
-                    "id": "18nlOPejZ2YH8foGB0z0t6aQKzznaqOcC",
-                    "mimeType": "application/pdf",
-                    "size": "1930020"
-                  },
-                  {
-                    "name": "CAPACITORS.pdf",
-                    "type": "file",
-                    "id": "1abNvb30LrNFC9YBgvvBaU8JiI1H7A4q4",
-                    "mimeType": "application/pdf",
-                    "size": "3300289"
-                  },
-                  {
-                    "name": "TAREA_N°02_FISICA_II_-2021-II.pdf",
-                    "type": "file",
-                    "id": "1twHDakl_cVruHkdnx7M4qFOWB-IELIIH",
-                    "mimeType": "application/pdf",
-                    "size": "121569"
-                  }
-                ],
-                "total_files": 14
-              },
-              {
-                "name": "SEMANA_11",
-                "type": "folder",
-                "id": "1z35k-MI54KNVGsSwMH_c2uURz217nfH2",
-                "children": [
-                  {
-                    "name": "SESION_XI_INDUCTANCIA-OSCILACIONES_ELECTROMAGNETICAS-2025-I.pdf",
-                    "type": "file",
-                    "id": "1MBXlwNy2i-AJna8hVptqBTsJffk7VWfl",
-                    "mimeType": "application/pdf",
-                    "size": "1829649"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°11_FISICA_II-INDUCTANCIA-OSCILACIONES_ELECTROMAGNETICAS.pdf",
-                    "type": "file",
-                    "id": "1I1bho-UgB4w-rnh2lg8B-_gwxOHyl492",
-                    "mimeType": "application/pdf",
-                    "size": "500252"
-                  },
-                  {
-                    "name": "FARADAY_HENRY.pdf",
-                    "type": "file",
-                    "id": "1ZBkJkb4AvhsSq5RPfIgQSPlHSKJUTKuN",
-                    "mimeType": "application/pdf",
-                    "size": "3588168"
-                  },
-                  {
-                    "name": "Induccion_Magnética_08.pdf",
-                    "type": "file",
-                    "id": "11ZWYy4NJDymwp8Kj1hBl-HCIVIcsW5jM",
-                    "mimeType": "application/pdf",
-                    "size": "2864092"
-                  },
-                  {
-                    "name": "Idroo_de_BIOT_SAVART.pdf",
-                    "type": "file",
-                    "id": "1LEGR77dLCkU1orcDkJJxqPMwpcNq-joi",
-                    "mimeType": "application/pdf",
-                    "size": "544881"
-                  },
-                  {
-                    "name": "IDROO_INDUCCION_ELECTROMAGNETICA.pdf",
-                    "type": "file",
-                    "id": "1S3veXRQzks5pHKsdN4CDjP-tyD1Q15d5",
-                    "mimeType": "application/pdf",
-                    "size": "468738"
-                  }
-                ],
-                "total_files": 6
-              },
-              {
-                "name": "SEMANA_3",
-                "type": "folder",
-                "id": "1Tyn_fDtYn5x1BSy22vYUflMIZoVUGwfm",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "1p1bMCn08wXbj3FbGFgr5HKFEvFeDlW4I",
-                    "children": [
-                      {
-                        "name": "CE.pdf",
-                        "type": "file",
-                        "id": "17Ib9Kq6sHl0vyfe70eEuUIe57N0q2BZr",
-                        "mimeType": "application/pdf",
-                        "size": "2664799"
-                      },
-                      {
-                        "name": "CB_312_W_S3_17_II.pdf",
-                        "type": "file",
-                        "id": "181qpnHFV9GFg6Qe_xi-S4qrNBY40QCE9",
-                        "mimeType": "application/pdf",
-                        "size": "983211"
-                      },
-                      {
-                        "name": "COMPLEMENTO_MATEMÁTICO_03.pdf",
-                        "type": "file",
-                        "id": "12XplFZg1NwJ0JfAcWEUqKIKJ0S9hoiza",
-                        "mimeType": "application/pdf",
-                        "size": "1058027"
-                      },
-                      {
-                        "name": "ENLACES_DE_INTERÉS.docx",
-                        "type": "file",
-                        "id": "16-uYQoI3YQEb_nVHkmoys6zt9b2HZnbi",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                        "size": "12387"
-                      },
-                      {
-                        "name": "Potencial_eléctrico-02.ppt",
-                        "type": "file",
-                        "id": "1-nHUaNdY5PFbEyUJpCeKLVRGRcFpyTem",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "3125760"
-                      },
-                      {
-                        "name": "PROBLEMAS_PROPUESTOS.pdf",
-                        "type": "file",
-                        "id": "16UjwVTdgKB3e7M-02R0cyZGSO3a2T8im",
-                        "mimeType": "application/pdf",
-                        "size": "151845"
-                      },
-                      {
-                        "name": "4.0_Potencial_eléctrico.pdf",
-                        "type": "file",
-                        "id": "1b5CURvY-HozhxLQpl4G3TVxasWO_JiTV",
-                        "mimeType": "application/pdf",
-                        "size": "206440"
-                      }
-                    ],
-                    "total_files": 7
-                  },
-                  {
-                    "name": "SESION_III_CAMPO_ELECTRICO_LEY_DE_GAUSS-2025-I.pdf",
-                    "type": "file",
-                    "id": "1ydRNcg6TTsWkK_-4MnIzPr7ctoE-yEV3",
+                    "id": "1xY9S67w3oBna7JJZMOpcAU0ZxKB5D6R0",
                     "mimeType": "application/pdf",
                     "size": "2064291"
                   },
                   {
-                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II_-CAMPO_ELECTRICO.pdf",
+                    "name": "SESION_2_CAMPO_ELECTRICO_Y_FUERZA_ELECTRICA_-2025-I.pdf",
                     "type": "file",
-                    "id": "18jXFnmI2J6d0jD4C2GvjgsEW2TvP7iyy",
-                    "mimeType": "application/pdf",
-                    "size": "664108"
-                  },
-                  {
-                    "name": "GAUSS_20_2.pdf",
-                    "type": "file",
-                    "id": "1a-SIoUZw2lFI0c5foGvTgkDEXb9wdxCN",
-                    "mimeType": "application/pdf",
-                    "size": "2933088"
-                  },
-                  {
-                    "name": "SESION_III_LEY_DE_GAUSS-convertido.pdf",
-                    "type": "file",
-                    "id": "1C4XOzpttRk_Tg3atAkmSeapS01I72QW-",
-                    "mimeType": "application/pdf",
-                    "size": "1407207"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°03_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "1NsOgOc0-ZYwiU3Jh6SLUe7IKCuflkxHc",
-                    "mimeType": "application/pdf",
-                    "size": "232526"
-                  },
-                  {
-                    "name": "SEM_01_-_03.pdf",
-                    "type": "file",
-                    "id": "1ZW4MgrcZarKSuIP2WS9yptYkYoCknOPA",
-                    "mimeType": "application/pdf",
-                    "size": "2346502"
-                  }
-                ],
-                "total_files": 13
-              },
-              {
-                "name": "SEMANA_16",
-                "type": "folder",
-                "id": "1-8LX46Ec1jw3tHSyLXRkcDSTBmiLjt0V",
-                "children": [],
-                "total_files": 0
-              },
-              {
-                "name": "SEMANA_12",
-                "type": "folder",
-                "id": "1ZMwyT7E5zoKpvdIwUVifgjDz65KwMcg_",
-                "children": [
-                  {
-                    "name": "SESION_XII_CIRCUITOS_DE_CORRIENTE_ALTERNA-2025-I.pdf",
-                    "type": "file",
-                    "id": "1KfV-v0MvdncNaP-h0K61pOHSstl1uFsF",
-                    "mimeType": "application/pdf",
-                    "size": "1730571"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°12_FISICA_II-CORRIENTE_ALTERNA.pdf",
-                    "type": "file",
-                    "id": "1xM4KQ-CDZu3ieaPhZRRsfpx7QUmwAbQm",
-                    "mimeType": "application/pdf",
-                    "size": "466158"
-                  },
-                  {
-                    "name": "Induc._Magn._circuito_RL_09.ppt",
-                    "type": "file",
-                    "id": "1rh6zjzixfDO4IvtBHZDQfaaucM9b9JoC",
-                    "mimeType": "application/vnd.ms-powerpoint",
-                    "size": "2263040"
-                  },
-                  {
-                    "name": "IDROO_INDUCTANCIA.pdf",
-                    "type": "file",
-                    "id": "1pVnTv4ZB76p5WWmT8f-vS_vc8nmCNK8q",
-                    "mimeType": "application/pdf",
-                    "size": "306019"
-                  },
-                  {
-                    "name": "INDUCTANCE.pdf",
-                    "type": "file",
-                    "id": "1vV4G2aUpwi7agZas2-5VzvIBqRBhmxp7",
-                    "mimeType": "application/pdf",
-                    "size": "2935484"
-                  },
-                  {
-                    "name": "Ejercicios-Resueltos-Faraday.pdf",
-                    "type": "file",
-                    "id": "1LWCU8MnkltnjOzXGAL8V1NVoeikFeiAC",
-                    "mimeType": "application/pdf",
-                    "size": "801613"
-                  },
-                  {
-                    "name": "Corriente-alterna-10.ppt",
-                    "type": "file",
-                    "id": "1t4e1BZ1lPnZltNQJm_2sAjZJ8ODCuqHl",
-                    "mimeType": "application/vnd.ms-powerpoint",
-                    "size": "1088512"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "SEMANA_13",
-                "type": "folder",
-                "id": "1MtRPdLNsVoCMvLTQ8EnmyRl8Qa9cbqAQ",
-                "children": [
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°13_FISICA_II-_CIRCUITOS_RLC_EN_SERIE_Y_EN_PARALELO.pdf",
-                    "type": "file",
-                    "id": "1iVmbpTz6z8zr9PGAfaaHkdL7yajSh_p5",
-                    "mimeType": "application/pdf",
-                    "size": "707717"
-                  },
-                  {
-                    "name": "SESION_XIII_CIRCUITOS_DE_CORRIENTE_ALTERNA_-RLC-2025-I.pdf",
-                    "type": "file",
-                    "id": "1i3RZ7ds9n9QSDDqv4wOPGc8Vso49N_BO",
-                    "mimeType": "application/pdf",
-                    "size": "1635995"
-                  },
-                  {
-                    "name": "IDROOO_CA.pdf",
-                    "type": "file",
-                    "id": "1OZUu9bP6z8Sps4Od3aXQ3g_63kmwdUQP",
-                    "mimeType": "application/pdf",
-                    "size": "718915"
-                  },
-                  {
-                    "name": "Alterning_Current.pdf",
-                    "type": "file",
-                    "id": "1n4OJd4CsiI54rqVoE6xrn8XuNzABE0Lv",
-                    "mimeType": "application/pdf",
-                    "size": "5059786"
-                  }
-                ],
-                "total_files": 4
-              },
-              {
-                "name": "SEMANA_2",
-                "type": "folder",
-                "id": "1xYtWUdEO6Lg4q7EhfWXXyoEVQgUwAAWd",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "15mhL0QaaHLDSO80vx4wEsIUCSgIFRpwh",
-                    "children": [
-                      {
-                        "name": "LECTURA_DE_REPASO.pdf",
-                        "type": "file",
-                        "id": "1kZAWDIARy9hZcqtT_X7jVx5QhIHIiPaf",
-                        "mimeType": "application/pdf",
-                        "size": "648432"
-                      },
-                      {
-                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS2.pdf",
-                        "type": "file",
-                        "id": "1p48n0cUCBxHHDD6iLctn2JfDxdFs9EGU",
-                        "mimeType": "application/pdf",
-                        "size": "139785"
-                      },
-                      {
-                        "name": "ELECTROSTÁTICA_(CONTINUACIÓN).pdf",
-                        "type": "file",
-                        "id": "1F719DtPbgj4cUYputD1iwzeFCIihikk5",
-                        "mimeType": "application/pdf",
-                        "size": "1758009"
-                      },
-                      {
-                        "name": "EJERCICIOS_DE_REFORZAMIENTO.pdf",
-                        "type": "file",
-                        "id": "1u-VRqJA-LJP0ZbSAzpik6S29y5nxGaQP",
-                        "mimeType": "application/pdf",
-                        "size": "151832"
-                      },
-                      {
-                        "name": "CAMPO_ELECTRICO.pdf",
-                        "type": "file",
-                        "id": "12UgvWbeEKDMh7bvl9feWNiU6QDGugr67",
-                        "mimeType": "application/pdf",
-                        "size": "517682"
-                      },
-                      {
-                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS1.pdf",
-                        "type": "file",
-                        "id": "1n_YYTYrIXW1zjU9FqoMAnIq8y4ap_xGY",
-                        "mimeType": "application/pdf",
-                        "size": "616545"
-                      },
-                      {
-                        "name": "LABORATORIO_Nº_01.pptx",
-                        "type": "file",
-                        "id": "1NP9YdeE4ptrzlhrZTgEshqBFDISI5DJQ",
-                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                        "size": "2262549"
-                      },
-                      {
-                        "name": "CB_312_W_S2_18_I.pdf",
-                        "type": "file",
-                        "id": "1wqx0SNz-Vh9xqv39ttH7nMa8tSnjSk20",
-                        "mimeType": "application/pdf",
-                        "size": "1505242"
-                      },
-                      {
-                        "name": "ELECTROSTÁTICA_(CONTINUACIÓN).ppt",
-                        "type": "file",
-                        "id": "1I_uwqZieaeM6FtsO96GHSh2i-IP2gmpO",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "3384320"
-                      },
-                      {
-                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS3.pdf",
-                        "type": "file",
-                        "id": "1wZNHNeESFeiNiQMB3WEc6rgVRfDKYV4_",
-                        "mimeType": "application/pdf",
-                        "size": "182015"
-                      }
-                    ],
-                    "total_files": 10
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II_-CAMPO_ELECTRICO.pdf",
-                    "type": "file",
-                    "id": "1E0bDx5_Dzod-qIDbBsuwrtHDtAsbNhW-",
-                    "mimeType": "application/pdf",
-                    "size": "664108"
-                  },
-                  {
-                    "name": "SESION_II_CAMPO_ELECTRICO_Y_FUERZA_ELECTRICA_-2025-I.pdf",
-                    "type": "file",
-                    "id": "1xEHg49jnW8RtOwvypBeflQgCdNke9_yf",
+                    "id": "1TBE7qHQQPRfo8_QSuvoeLiTWtQVhQxHo",
                     "mimeType": "application/pdf",
                     "size": "2229347"
                   },
                   {
-                    "name": "PROBLEMAS_PROPUESTOS.pdf",
+                    "name": "SESION_1_CARGA_Y_LEY_DE_COLUOMB_2025-I.pdf",
                     "type": "file",
-                    "id": "1ucYcgzEQ0VW_nTggb8Kk0gcrV46frCHf",
-                    "mimeType": "application/pdf",
-                    "size": "151845"
-                  },
-                  {
-                    "name": "SESION_II_CAMPO_ELECTRICO_.pdf",
-                    "type": "file",
-                    "id": "1CrWRKz7oqwcSXZKbvxfUqn4S2tYPMr_r",
-                    "mimeType": "application/pdf",
-                    "size": "1823502"
-                  },
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II.pdf",
-                    "type": "file",
-                    "id": "1pXQOJcxfmLDFiTEpfsV4U6GX3g9LeJ-J",
-                    "mimeType": "application/pdf",
-                    "size": "211868"
-                  },
-                  {
-                    "name": "SEM_01_-_03.pdf",
-                    "type": "file",
-                    "id": "16EfrDIprmiLWDb12vmEpjvQhQNPVC8ws",
-                    "mimeType": "application/pdf",
-                    "size": "2346502"
-                  }
-                ],
-                "total_files": 16
-              },
-              {
-                "name": "SEMANA_14",
-                "type": "folder",
-                "id": "1XfPuEF6YOopMQJK7FYsV60rd2nQDUqcX",
-                "children": [
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°14_FISICA_II-ECUACIONES_DE_MAXWELL-OEM.pdf",
-                    "type": "file",
-                    "id": "1tP-AQfoi9_hyXMth62IoG-4qfoTySojI",
-                    "mimeType": "application/pdf",
-                    "size": "486017"
-                  },
-                  {
-                    "name": "SESION_XIV_ECUACIONES_DE_MAXWELL_Y_OEM-2025-I.pdf",
-                    "type": "file",
-                    "id": "1LyP9egT2dmrMqk5B0MM_7P8DDz7RkSrK",
-                    "mimeType": "application/pdf",
-                    "size": "2154933"
-                  },
-                  {
-                    "name": "PROPIEDADES_MAGNETICAS_DE_LA_MATERIA.pptx",
-                    "type": "file",
-                    "id": "1I0l4GhVmNVR-hscCskkZN6M0Z-m9YSFY",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                    "size": "5895549"
-                  },
-                  {
-                    "name": "IDROO_OEM.pdf",
-                    "type": "file",
-                    "id": "1fDiYc5l1bU0-h_q1YumSAb6bykIlMNb-",
-                    "mimeType": "application/pdf",
-                    "size": "380177"
-                  },
-                  {
-                    "name": "IDROOO_CA.pdf",
-                    "type": "file",
-                    "id": "1GVC3jcd7IID5V6qcLs_zINhenOqmCFHu",
-                    "mimeType": "application/pdf",
-                    "size": "718915"
-                  },
-                  {
-                    "name": "OEM_MAXWELL.pdf",
-                    "type": "file",
-                    "id": "1XQ3DxCr9foB0qZUIxI67htJ-y3JTCvW8",
-                    "mimeType": "application/pdf",
-                    "size": "4773834"
-                  },
-                  {
-                    "name": "Alterning_Current.pdf",
-                    "type": "file",
-                    "id": "1jvlCiEFhwCWipJBaw_QktKOKEaVuAp9f",
-                    "mimeType": "application/pdf",
-                    "size": "5059786"
-                  }
-                ],
-                "total_files": 7
-              },
-              {
-                "name": "SEMANA_1",
-                "type": "folder",
-                "id": "1w5gvnVG6DN5w_KNQQA7IcaChd8hwv1nN",
-                "children": [
-                  {
-                    "name": "Material_antiguo",
-                    "type": "folder",
-                    "id": "11SyluRB2ZPQ65dd26tA8KaTJWkpK7QIB",
-                    "children": [
-                      {
-                        "name": "FB_401_FISICA_II_IS_2_(Syllabus_de_un_profesor_antiguo).pdf",
-                        "type": "file",
-                        "id": "17bJUcaYxyf7SryjANS1UcT0uoJnVrCFH",
-                        "mimeType": "application/pdf",
-                        "size": "417640"
-                      },
-                      {
-                        "name": "PRACT.DOMICILIARIA_FB-401W.pdf",
-                        "type": "file",
-                        "id": "1Y7V9EWy-YIJmCv9oew6rjHNuL99byI0Q",
-                        "mimeType": "application/pdf",
-                        "size": "60374"
-                      },
-                      {
-                        "name": "Fuerzas_electricas_01.ppt",
-                        "type": "file",
-                        "id": "1XqugUKrngEEbGiqFcf75hPCinUiHKHiv",
-                        "mimeType": "application/vnd.ms-powerpoint",
-                        "size": "3643392"
-                      },
-                      {
-                        "name": "FB_401_W_S1_18_I.pdf",
-                        "type": "file",
-                        "id": "15Ox4Gx9seQ_lnKp7F6TXnQpjPT1BAW1m",
-                        "mimeType": "application/pdf",
-                        "size": "1917232"
-                      },
-                      {
-                        "name": "Experimentos_caseros_(descubriendo_la_ley_de_Coulomb).pdf",
-                        "type": "file",
-                        "id": "1U1JQh5Sajk8I3o4_oJ-evRuby5sU4q2r",
-                        "mimeType": "application/pdf",
-                        "size": "281921"
-                      },
-                      {
-                        "name": "espacios-vectoriales.pdf",
-                        "type": "file",
-                        "id": "1zR_sqOVfHzTvjZiAlmKufRTRfWXd7kzX",
-                        "mimeType": "application/pdf",
-                        "size": "25848642"
-                      },
-                      {
-                        "name": "1_CARGA_Y_MATERIA.pdf",
-                        "type": "file",
-                        "id": "1KcRV21JBYcwBuCVszVCoi06amoP3YHCQ",
-                        "mimeType": "application/pdf",
-                        "size": "363882"
-                      },
-                      {
-                        "name": "FUNDAMENTOS_DE_CALCULO_VECTORIAL.pdf",
-                        "type": "file",
-                        "id": "1CIhyE3e_7bGj2YSNnM0Em_0JPkbut46g",
-                        "mimeType": "application/pdf",
-                        "size": "299634"
-                      }
-                    ],
-                    "total_files": 8
-                  },
-                  {
-                    "name": "SESION_I_CARGA_Y_LEY_DE_COLUOMB_2025-I.pdf",
-                    "type": "file",
-                    "id": "1XSjuxFSaAZKzRHwWj8r7cA2DBUotznXU",
+                    "id": "1Z_2zAlAJvoQLbTICxlVu6JCzTSVyYFuj",
                     "mimeType": "application/pdf",
                     "size": "2129239"
                   },
                   {
-                    "name": "PRACTICA_DIRIGIDA_N°01_FISICA_II_-_FUERZA_ELECTRICA-LEY_DE_COULOMB.pdf",
+                    "name": "SESION_4_POTENCIAL_ELECTRICO-2025-I.pdf",
                     "type": "file",
-                    "id": "12vOoQDqkUjlcOXFvrzTcWwB-90fpnJIZ",
+                    "id": "1jQ2KehQ6lhz0WOM-p7MqdqI2KNuQ5scf",
                     "mimeType": "application/pdf",
-                    "size": "458174"
+                    "size": "2618018"
                   },
                   {
-                    "name": "SEM_01_-_03.pdf",
+                    "name": "SESION_9_FUENTES_DE_CAMPO_MAGNÉTICO-LEY_DE_AMPERE-2025-I.pdf",
                     "type": "file",
-                    "id": "1_y8xkvlb5iLwIuEcMt0_fWO4d7v_ADYC",
+                    "id": "14Bs3QF-_YCZTegZIDvlGjv1dX6RVyAzE",
                     "mimeType": "application/pdf",
-                    "size": "2346502"
+                    "size": "2069577"
                   },
                   {
-                    "name": "PRACTICA_DIRIGIDA_N°01_FISICA_II.pdf",
+                    "name": "SESION_5_CONDENSADORES_Y_DIELECTRICOS_(barto).pdf",
                     "type": "file",
-                    "id": "1E6Z0Il1ULwrIoe_wjYkpzA3AeO96lOee",
+                    "id": "1NMEpYRCOVCkpInrQL2KRnbRO-cHaSMNM",
                     "mimeType": "application/pdf",
-                    "size": "244650"
+                    "size": "2550911"
                   },
                   {
-                    "name": "SESION_I_CARGA_Y_LEY_DE_COULOMB.pdf",
+                    "name": "SESION_6_CORRIENTE,_CIRCUITOS_DE_CD,_CIRCUITOS-_RC-2025-I.pdf",
                     "type": "file",
-                    "id": "1Ag7aMBvkC6VCYcMtw0QMeGzPby4IKZz6",
+                    "id": "1Pi7bUoNtU8-HcpCI-D62eHQ6kNFfvand",
                     "mimeType": "application/pdf",
-                    "size": "1910379"
+                    "size": "4223937"
                   },
                   {
-                    "name": "tema-0-calculo-vectorial.pdf",
+                    "name": "SESION_7_CAMPO_Y_FUERZA_MAGNÉTICA_-2025-1.pdf",
                     "type": "file",
-                    "id": "15BkFa3uXc5fZs6mC6SJa5a5rjcLYp_sD",
+                    "id": "1uzY9JrmPlfYctepjRSFbIwe65mAvJi-H",
                     "mimeType": "application/pdf",
-                    "size": "311715"
+                    "size": "3649160"
+                  },
+                  {
+                    "name": "SESION_10_INDUCCION_ELECTROMAGNETICA-LEY_DE_FARADAY-2025-I.pdf",
+                    "type": "file",
+                    "id": "1kzKpIDWrw-SMZ2Ilgskj0rP3gpudMEsq",
+                    "mimeType": "application/pdf",
+                    "size": "2178703"
+                  },
+                  {
+                    "name": "SESION_11_INDUCTANCIA-OSCILACIONES_ELECTROMAGNETICAS-2025-I.pdf",
+                    "type": "file",
+                    "id": "17kQUL58uaL_SSgveIqr3MVJpO3WjGlyF",
+                    "mimeType": "application/pdf",
+                    "size": "1829649"
+                  },
+                  {
+                    "name": "SESION_12_CIRCUITOS_DE_CORRIENTE_ALTERNA-2025-I.pdf",
+                    "type": "file",
+                    "id": "1J2sZVFsNF0SqSjXxWwgBAVDHlMzuj-6d",
+                    "mimeType": "application/pdf",
+                    "size": "1730571"
+                  },
+                  {
+                    "name": "SESION_13_CIRCUITOS_DE_CORRIENTE_ALTERNA_-RLC-2025-I.pdf",
+                    "type": "file",
+                    "id": "1IaRPJnLCuVLjsd6709qlwmZsu6l1CNz6",
+                    "mimeType": "application/pdf",
+                    "size": "1635995"
+                  },
+                  {
+                    "name": "SESION_14_ECUACIONES_DE_MAXWELL_Y_OEM-2025-I.pdf",
+                    "type": "file",
+                    "id": "1JNaaU5C8Kj3o5a_4ywaw5j2i9yNRDSbu",
+                    "mimeType": "application/pdf",
+                    "size": "2154933"
+                  },
+                  {
+                    "name": "SESION_15_ENERGÍA_TRANSPORTADA_POR_OEM-2025-I.pdf",
+                    "type": "file",
+                    "id": "1uWzY36245k0IpGKn3zZU-jIu8pJQVILe",
+                    "mimeType": "application/pdf",
+                    "size": "1675579"
                   }
                 ],
                 "total_files": 14
               },
               {
-                "name": "SEMANA_10",
+                "name": "Romero",
                 "type": "folder",
-                "id": "1CM0oxTWduiUlWSPVnrF2EcxwMku2OxMo",
+                "id": "13zMNdKD2SHabOxguIOMiEEExUomhqKK0",
                 "children": [
                   {
-                    "name": "SESION_X_INDUCCION_ELECTROMAGNETICA-LEY_DE_FARADAY-2025-I.pdf",
+                    "name": "Potencial_Eléctrico",
                     "type": "file",
-                    "id": "1ohbBC5QLXKuAiDM4njMmbA5dB9R5IIss",
+                    "id": "15dvzoN5VgydAlTJ-4T_si4r0_p8u1Wnx",
                     "mimeType": "application/pdf",
-                    "size": "2178703"
+                    "size": "2265385"
                   },
                   {
-                    "name": "PRACTICA_DIRIGIDA_N°10_FISICA_II-_INDUCCION_ELECTROMAGNETICA-LEY_DE_FARADAY.pdf",
+                    "name": "Aplicacion_Ley_de_Gauss",
                     "type": "file",
-                    "id": "1w75ixoQF3etfYG5sV0iU65Y1cMkMDM8s",
+                    "id": "1pe1HH31lg0Vu2IFghbWDLMrkFO-w3VEo",
                     "mimeType": "application/pdf",
-                    "size": "546847"
-                  },
-                  {
-                    "name": "LEY_DE_FARADAY.pdf",
-                    "type": "file",
-                    "id": "1aDBR56ejl8gpunUyua6mER4HVt9PTjOB",
-                    "mimeType": "application/pdf",
-                    "size": "2348227"
-                  },
-                  {
-                    "name": "Source_of_Magnetic_Field.pdf",
-                    "type": "file",
-                    "id": "1K8Kqi2Gd6XMx0qjoyFWvL7mII0mjo-2Z",
-                    "mimeType": "application/pdf",
-                    "size": "4388402"
-                  },
-                  {
-                    "name": "AMPERE.pdf",
-                    "type": "file",
-                    "id": "14-ZeFCrae9kqjvSkC-a_GqpC3fLYXdgL",
-                    "mimeType": "application/pdf",
-                    "size": "1884269"
-                  },
-                  {
-                    "name": "ley_de_Ampere.pdf",
-                    "type": "file",
-                    "id": "1dfjixnLyamxN6KLW1gcjgd0mvMaxAAsX",
-                    "mimeType": "application/pdf",
-                    "size": "481056"
+                    "size": "2369536"
                   }
                 ],
-                "total_files": 6
-              },
-              {
-                "name": "SEMANA_15",
-                "type": "folder",
-                "id": "1HWnbaTu9rp3Zh6JBnAfhqgoLCgG4Mzkp",
-                "children": [
-                  {
-                    "name": "PRACTICA_DIRIGIDA_N°15_FISICA_II-ENERGIA_DE_OEM.pdf",
-                    "type": "file",
-                    "id": "1aXR1sOwV3P6leYDvGTaRXVq-kAn3EuRx",
-                    "mimeType": "application/pdf",
-                    "size": "555938"
-                  },
-                  {
-                    "name": "SESION_XV_ENERGÍA_TRANSPORTADA_POR_OEM-2025-I.pdf",
-                    "type": "file",
-                    "id": "1biw2QGVKnyeQeGjaVeveMlGYiMplj0z5",
-                    "mimeType": "application/pdf",
-                    "size": "1675579"
-                  },
-                  {
-                    "name": "OEM.pdf",
-                    "type": "file",
-                    "id": "1QU59o9zTJxumlkuoVgcUrikcGsOQHUsX",
-                    "mimeType": "application/pdf",
-                    "size": "1691857"
-                  },
-                  {
-                    "name": "MAGNETIC_MATERIALS.pdf",
-                    "type": "file",
-                    "id": "1ikDMtJR-mm9zluvOHCOcIJSkQ95P74X7",
-                    "mimeType": "application/pdf",
-                    "size": "3866548"
-                  }
-                ],
-                "total_files": 4
+                "total_files": 2
               }
             ],
-            "total_files": 143
+            "total_files": 16
           },
           {
-            "name": "MATERIAL_EXTRA",
+            "name": "Adicionales",
             "type": "folder",
             "id": "1ktIBIFCo9YTFAxRVSlhfIPy-qPTc3MpL",
             "children": [
@@ -4289,6 +3109,129 @@
                 "total_files": 342
               },
               {
+                "name": "Para_PCs",
+                "type": "folder",
+                "id": "1ZSMLEEC6zjOCP9ghKrsUX_zCo7zJEfic",
+                "children": [
+                  {
+                    "name": "Para_la_PC2",
+                    "type": "folder",
+                    "id": "1BzQlfuti_akvG8_AYQZuCjcML_w8La_T",
+                    "children": [
+                      {
+                        "name": "Capacitores_IDroo.pdf",
+                        "type": "file",
+                        "id": "1BWefCGeFvageV6XxmVwu8LedogW-wrWz",
+                        "mimeType": "application/pdf",
+                        "size": "1159711"
+                      },
+                      {
+                        "name": "POTENCIAL.pdf",
+                        "type": "file",
+                        "id": "12ZAZPuk9n5tBZa88JmrzYWdNyeRR-3Zp",
+                        "mimeType": "application/pdf",
+                        "size": "1448202"
+                      },
+                      {
+                        "name": "Potential_jam.pdf",
+                        "type": "file",
+                        "id": "1OLyv2gVGZidTtIguadnqgNqv1dtfJIi2",
+                        "mimeType": "application/pdf",
+                        "size": "1950488"
+                      },
+                      {
+                        "name": "Potencial_Electrico.pdf",
+                        "type": "file",
+                        "id": "1peIoQiLnGIk4xrHwvEOK3iKtzd9x1IFr",
+                        "mimeType": "application/pdf",
+                        "size": "1958226"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Para_la_PC3",
+                    "type": "folder",
+                    "id": "1xWA0SW7LuY0Bis-TYDxxvWq3mpTz7zk4",
+                    "children": [
+                      {
+                        "name": "Cargas_en_CM_21_2.docx",
+                        "type": "file",
+                        "id": "1bmADiIZxaUYlfg0RkQSN0D0cB_6-3hce",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "4111239"
+                      },
+                      {
+                        "name": "CARGA_Y_CORRIENTE_EN_CM.pdf",
+                        "type": "file",
+                        "id": "1voDdc2vh8zYMBw_zWEbV60gn9hMA1Y1F",
+                        "mimeType": "application/pdf",
+                        "size": "2394916"
+                      },
+                      {
+                        "name": "CARGAS_EN_CM.pdf",
+                        "type": "file",
+                        "id": "15PVrlMvpdj1kEsP2JVrqKwA06P5rptvf",
+                        "mimeType": "application/pdf",
+                        "size": "473136"
+                      },
+                      {
+                        "name": "CARGA_Y_CORRIENTE_EN_CM_23_1.pdf",
+                        "type": "file",
+                        "id": "1P3dtNtvft-mYk1-xGHTYwt0imAzioBla",
+                        "mimeType": "application/pdf",
+                        "size": "2430040"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Para_la_PC1",
+                    "type": "folder",
+                    "id": "1ObhDLYpPtMzXwwWeFFd__kzjNAFO0ibz",
+                    "children": [
+                      {
+                        "name": "Gauss.pdf",
+                        "type": "file",
+                        "id": "1gpt3VPCn9aRJ7SrKIuNi6KrCf8N-UvOF",
+                        "mimeType": "application/pdf",
+                        "size": "1082739"
+                      },
+                      {
+                        "name": "GAUSS_jam.pdf",
+                        "type": "file",
+                        "id": "1xrYMnrQnJgtCQGCgsSlmtMWG9VWofO36",
+                        "mimeType": "application/pdf",
+                        "size": "2907337"
+                      },
+                      {
+                        "name": "cargas_electricas_20_1.doc",
+                        "type": "file",
+                        "id": "1pDOfACUFf8jfjQNIgg1awe3-pWEfKehf",
+                        "mimeType": "application/msword",
+                        "size": "1475072"
+                      },
+                      {
+                        "name": "Gauss_1.pdf",
+                        "type": "file",
+                        "id": "1YysSN0wlpCBVWB1UCr5S8hPWpIcVkI_V",
+                        "mimeType": "application/pdf",
+                        "size": "553517"
+                      },
+                      {
+                        "name": "campo_electrico.pdf",
+                        "type": "file",
+                        "id": "1Zk77ZWMrXyL-_FcWbOMesjN-UNpDHSXq",
+                        "mimeType": "application/pdf",
+                        "size": "500865"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 13
+              },
+              {
                 "name": "Salcedo_n.n",
                 "type": "folder",
                 "id": "12p00fAz8jWc9Sg83UuEz_10EKzwGQ3p3",
@@ -4510,7 +3453,1305 @@
                 "total_files": 3
               }
             ],
-            "total_files": 369
+            "total_files": 382
+          },
+          {
+            "name": "Por_Semana",
+            "type": "folder",
+            "id": "1VXq1k6t7ntmemKHLbSeL5MQAPCF58L2K",
+            "children": [
+              {
+                "name": "SEMANA_4",
+                "type": "folder",
+                "id": "1ygb9Q2ZXsmyy_T6GoNlm4WFt_A_l2oqT",
+                "children": [
+                  {
+                    "name": "cap20_-_Potencial_Electrico.pdf",
+                    "type": "file",
+                    "id": "15kh8M-l42d34fJHTTRzCKYENSnIDa4V2",
+                    "mimeType": "application/pdf",
+                    "size": "5399360"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "1O48x_0onfURJ6-xOBqKV2JLKkAZkq_c9",
+                    "children": [
+                      {
+                        "name": "ENLACES_DE_INTERES.docx",
+                        "type": "file",
+                        "id": "1Xl0gCfCWdQmxW62VnsKYiy70f7WPWK8i",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12276"
+                      },
+                      {
+                        "name": "COMPLEMENTO_MATEMÁTICO_04.pdf",
+                        "type": "file",
+                        "id": "1W3P9dS3uXwU5u2mVBTaMtQiwD1w8VfFj",
+                        "mimeType": "application/pdf",
+                        "size": "1601227"
+                      },
+                      {
+                        "name": "Condensadores_y_dieléctricos_03.pdf",
+                        "type": "file",
+                        "id": "1XW_uxexi4yP0-jsunaQ_4VA4X8Mxsxjr",
+                        "mimeType": "application/pdf",
+                        "size": "1376004"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "SESION_IV_POTENCIAL_ELECTRICO-2025-I.pdf",
+                    "type": "file",
+                    "id": "1WedNFvHwfiiNKpPuxlMIFDKv-1ywHpbd",
+                    "mimeType": "application/pdf",
+                    "size": "2618018"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°04_FISICA_II-POTENCIAL_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "1GG77n2WFotWIdkwk_wrCALi_TWx7iowQ",
+                    "mimeType": "application/pdf",
+                    "size": "493821"
+                  },
+                  {
+                    "name": "SESION_IV_POTENCIAL_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "1SCDzKgOtoZMmCQy7LnOf6r6a97MEo-Tp",
+                    "mimeType": "application/pdf",
+                    "size": "1775611"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°04_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "10PT5Ay8XOQtQgPsEaVD_uDn_A5wP88Ii",
+                    "mimeType": "application/pdf",
+                    "size": "209506"
+                  },
+                  {
+                    "name": "curvas_equipotenciales_y_lineas_de_fuerzas.pdf",
+                    "type": "file",
+                    "id": "1u1-19UkFcLGFICz9t1BvgwU3wSM8ItBt",
+                    "mimeType": "application/pdf",
+                    "size": "8059095"
+                  },
+                  {
+                    "name": "tippensfisica7ediapositivas26a-131103214139-phpapp01.ppt",
+                    "type": "file",
+                    "id": "1pyVwkgSJoxvOIjs8yRQfzM-DV_MZmfGZ",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1715200"
+                  },
+                  {
+                    "name": "Tippens_fisica_7e_diapositivas_25.pdf",
+                    "type": "file",
+                    "id": "1YFtQrNNgBS0S7pX_VmLjEx8LjGnLOIGf",
+                    "mimeType": "application/pdf",
+                    "size": "6197408"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "SEMANA_9",
+                "type": "folder",
+                "id": "1DEWWxGygYMBi1URnAfFE7WL6-kOFPfFn",
+                "children": [
+                  {
+                    "name": "cap25_-_Fuentes_de_Campo_Magnetico.pdf",
+                    "type": "file",
+                    "id": "1JlC9iYPxBsbpqTOVu0hIhBgy5Pk7t6Ks",
+                    "mimeType": "application/pdf",
+                    "size": "4835884"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "1dGc7Lu7pkVQi8Ifky_z4Z0L-iYF_qVWy",
+                    "children": [
+                      {
+                        "name": "Campo_magnético-en_la_materia_05.pdf",
+                        "type": "file",
+                        "id": "1vLNfsQFbguxBz4Tfxh3zD2NnHVUYVmQ0",
+                        "mimeType": "application/pdf",
+                        "size": "3476623"
+                      },
+                      {
+                        "name": "CARGAS_EN_CM.pdf",
+                        "type": "file",
+                        "id": "14pxAhF_TIptLmtmYKRIRpCcCzxH1kf7p",
+                        "mimeType": "application/pdf",
+                        "size": "473136"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "SESION_IX_FUENTES_DE_CAMPO_MAGNÉTICO-LEY_DE_AMPERE-2025-I.pdf",
+                    "type": "file",
+                    "id": "1V03IUe-ZZbChCtLL_84aYaneP5Kj91-a",
+                    "mimeType": "application/pdf",
+                    "size": "2069577"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°09_FISICA_II-FUENTES_DE_CM-LEY_DE_AMPERE.pdf",
+                    "type": "file",
+                    "id": "1P__67rMHxxmpX_OMt_b19scJI-axuJSa",
+                    "mimeType": "application/pdf",
+                    "size": "513315"
+                  },
+                  {
+                    "name": "MAGNETIC_FIELD.pdf",
+                    "type": "file",
+                    "id": "1yOSfS3oHAEmMBr35doJe3n3o2fN9pie8",
+                    "mimeType": "application/pdf",
+                    "size": "5564648"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "SEMANA_6",
+                "type": "folder",
+                "id": "1ow6FqFGIlbNxI3UEPBFqT3xRoHHJZHCd",
+                "children": [
+                  {
+                    "name": "cap23_-_Circuitos_Electricos.pdf",
+                    "type": "file",
+                    "id": "1MYve30ne3KxeZr8uPQWwuw10wDb52Ske",
+                    "mimeType": "application/pdf",
+                    "size": "5668795"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "1wBhUYzeuA4jBFS-oRA7j5IOC9s32fqQ9",
+                    "children": [
+                      {
+                        "name": "LINKS.docx",
+                        "type": "file",
+                        "id": "1V1CBZUt4L7ndJxL0Zhix1DwPb4cWecIS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12830"
+                      },
+                      {
+                        "name": "campo_electrico_en_medio_dielectrico.pdf",
+                        "type": "file",
+                        "id": "1JAta-cKc5jH-WiR6MvSMlGmmyOA8OA61",
+                        "mimeType": "application/pdf",
+                        "size": "2913944"
+                      },
+                      {
+                        "name": "CORRIENTE_ELÉCTRICA_Y_CIRCUITO_RC..pdf",
+                        "type": "file",
+                        "id": "1R2Du-Z_FqMaYSb2pBr6Hfn_EEDk3PZAg",
+                        "mimeType": "application/pdf",
+                        "size": "2306609"
+                      },
+                      {
+                        "name": "idroo_capacitores.pdf",
+                        "type": "file",
+                        "id": "1fk42wHyAkYH_GrUImCVN-EMOf9G15dcO",
+                        "mimeType": "application/pdf",
+                        "size": "1013852"
+                      },
+                      {
+                        "name": "CAPACITORS.pdf",
+                        "type": "file",
+                        "id": "1qv5GXwiFv71e1qMxJx3CHjzXUjMg2eP8",
+                        "mimeType": "application/pdf",
+                        "size": "3281459"
+                      },
+                      {
+                        "name": "COMPLEMENTO_MATEMÁTICO_06.pdf",
+                        "type": "file",
+                        "id": "1421K8obLQO07sVLzhxweEc4UVSMkdV5-",
+                        "mimeType": "application/pdf",
+                        "size": "921156"
+                      },
+                      {
+                        "name": "Texto_de_lectura_..pdf",
+                        "type": "file",
+                        "id": "18nzAtkB5sRGbw6AMkQeuebCcUo4wPtm-",
+                        "mimeType": "application/pdf",
+                        "size": "781086"
+                      },
+                      {
+                        "name": "Corriente_eléctrica-circ-RC-04.pdf",
+                        "type": "file",
+                        "id": "159v1aFB2_9PA5Na6s7ivlDa5hV-IyPQu",
+                        "mimeType": "application/pdf",
+                        "size": "2412312"
+                      },
+                      {
+                        "name": "CORRIENTE_ELÉCTRICA_Y_CIRCUITO_RC..pptx",
+                        "type": "file",
+                        "id": "1fQmH-Vk3v7KeSG1F7J7ujQvvcMeVhV-Y",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "3845748"
+                      },
+                      {
+                        "name": "idroo_13_oct.pdf",
+                        "type": "file",
+                        "id": "1w1sm5pN3KWgPVXbDLCTdLVeQBE6R3Rgh",
+                        "mimeType": "application/pdf",
+                        "size": "925702"
+                      },
+                      {
+                        "name": "problemas_con_solución.pdf",
+                        "type": "file",
+                        "id": "1xLl1iaLJK1xgHKYBLeN732XzqjH4Y-T3",
+                        "mimeType": "application/pdf",
+                        "size": "454084"
+                      },
+                      {
+                        "name": "Labo_2_Salcedo_21_1.docx",
+                        "type": "file",
+                        "id": "1aEUtTdwkqWj06yVcTTJe9LjZUT95zhPZ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "207251"
+                      },
+                      {
+                        "name": "PROBLEMAS_RESUELTOS.pdf",
+                        "type": "file",
+                        "id": "1EnR43g0t1YERimcvDBBY9vdEQxIrpMXp",
+                        "mimeType": "application/pdf",
+                        "size": "82279"
+                      },
+                      {
+                        "name": "idroo_intro_a_corriente.pdf",
+                        "type": "file",
+                        "id": "1SeQ-BVi6xfNJ15MzkQg_te0ZIO3P7Xuu",
+                        "mimeType": "application/pdf",
+                        "size": "603433"
+                      }
+                    ],
+                    "total_files": 14
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°06_FISICA_II-CIRCUITOS_DE_CD-CIRCUITOS_RC.pdf",
+                    "type": "file",
+                    "id": "1AV6Q3sUzXJ8j74uKkdi2X9WSK6HASpgr",
+                    "mimeType": "application/pdf",
+                    "size": "552272"
+                  },
+                  {
+                    "name": "SESION_VI_CORRIENTE,_CIRCUITOS_DE_CD,_CIRCUITOS-_RC-2025-I.pdf",
+                    "type": "file",
+                    "id": "1y4EuhRo58dSmQrlZX8Fr7JJRAw51yJxI",
+                    "mimeType": "application/pdf",
+                    "size": "4223937"
+                  },
+                  {
+                    "name": "Texto_de_consulta.pdf",
+                    "type": "file",
+                    "id": "1pPJMZD5ZfGr3U3rBz8cfnHxGnzpeu5VN",
+                    "mimeType": "application/pdf",
+                    "size": "15256590"
+                  },
+                  {
+                    "name": "SESION_VI_CORRIENTE,_RESISTENCIA_Y_FUERZA_ELECTROMOTRIZ.pdf",
+                    "type": "file",
+                    "id": "1ATNglk1KMNp9LddbRtRdRqjTQj3J0e4j",
+                    "mimeType": "application/pdf",
+                    "size": "2511922"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°06_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "1CoxeroB6Q7gYEt3FPn2Yssrx5-KmkafL",
+                    "mimeType": "application/pdf",
+                    "size": "152413"
+                  },
+                  {
+                    "name": "DC_CIRCUITS.pdf",
+                    "type": "file",
+                    "id": "1etujdVvd2yZ4ZQKiIh12LQOlhM6OUiXX",
+                    "mimeType": "application/pdf",
+                    "size": "1953789"
+                  }
+                ],
+                "total_files": 21
+              },
+              {
+                "name": "SEMANA_7",
+                "type": "folder",
+                "id": "1gzDHnlvFfGNo12G_-bEEE4MUdcsB1cxR",
+                "children": [
+                  {
+                    "name": "FISICA_3_HUGO_MEDINA-PUCP.pdf",
+                    "type": "file",
+                    "id": "1-k0Hvvrw5pDo24T5eJeCyf0bP5XVULuN",
+                    "mimeType": "application/pdf",
+                    "size": "4771388"
+                  },
+                  {
+                    "name": "cap24_-_Campo_Magnetico.pdf",
+                    "type": "file",
+                    "id": "1rIyccArnhrWz-POM-7RUnhd1VAVzwR5c",
+                    "mimeType": "application/pdf",
+                    "size": "5217003"
+                  },
+                  {
+                    "name": "Antiguo_material",
+                    "type": "folder",
+                    "id": "1-R2g6-56rZjRr_9R1L3heYyntAUE-4Yh",
+                    "children": [
+                      {
+                        "name": "Words_unidos.pdf",
+                        "type": "file",
+                        "id": "1K38-M-raowcYSM7Wm7JHW79nEz5sEAKS",
+                        "mimeType": "application/pdf",
+                        "size": "6753675"
+                      },
+                      {
+                        "name": "COMPLEMENTO_MATEMÁTICO_07.pdf",
+                        "type": "file",
+                        "id": "1uWxujJ2pJCvonQvuyuBwTjuiXC88UJ6Q",
+                        "mimeType": "application/pdf",
+                        "size": "491597"
+                      },
+                      {
+                        "name": "CIRCUITO_DE_CORRIENTE_DIRECTA.pdf",
+                        "type": "file",
+                        "id": "1BrpGAvSTX6VvmV-FIocYKNJGHxPbZjpj",
+                        "mimeType": "application/pdf",
+                        "size": "5754611"
+                      },
+                      {
+                        "name": "idroo_clase_hasta_20_0ct.pdf",
+                        "type": "file",
+                        "id": "1qamav2v6HnR0odlbkhf8YfYy8EwN8FsX",
+                        "mimeType": "application/pdf",
+                        "size": "1564102"
+                      },
+                      {
+                        "name": "CIRCUITO_DE_CORRIENTE_DIRECTA.ppt",
+                        "type": "file",
+                        "id": "1WLawGrI_12tmM42SNEj25esnbe905GPr",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "6860288"
+                      },
+                      {
+                        "name": "LINKS.docx",
+                        "type": "file",
+                        "id": "1UufHsxOnPw7B7aGTY6L_lBxcOT9NxSv6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12416"
+                      },
+                      {
+                        "name": "SEMINARIO_03.pdf",
+                        "type": "file",
+                        "id": "10Naf7jOo73UsC3K76xV8yfbQRdlfyBeP",
+                        "mimeType": "application/pdf",
+                        "size": "1755713"
+                      },
+                      {
+                        "name": "PROBLEMAS_PROPUESTOS.pdf",
+                        "type": "file",
+                        "id": "1YLIxlGAAYoo9lDyaYh4afWpRbVfeMZsH",
+                        "mimeType": "application/pdf",
+                        "size": "81809"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "SESION_VII_CAMPO_Y_FUERZA_MAGNÉTICA_-2025-1.pdf",
+                    "type": "file",
+                    "id": "1rdlgVN6kvK9T9vDqdWTBtWVChonsj9pX",
+                    "mimeType": "application/pdf",
+                    "size": "3649160"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°07_FISICA_II-CAMPO_Y_FUERZA_MAGNETICA.pdf",
+                    "type": "file",
+                    "id": "1Xdrl6rPp0xj7ORT5UiKq8-UD_kS4_jw5",
+                    "mimeType": "application/pdf",
+                    "size": "577516"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°07_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "1nD-cGYPd0KTw9xhy3I27MpbCxIyrAYVt",
+                    "mimeType": "application/pdf",
+                    "size": "203950"
+                  },
+                  {
+                    "name": "Texto_de_lectura_.pdf",
+                    "type": "file",
+                    "id": "1s1vJXPS57QdzvaHi4rEnEAHdBB7Upzgg",
+                    "mimeType": "application/pdf",
+                    "size": "5668795"
+                  },
+                  {
+                    "name": "SESION_VII_CIRCUITOS_DE_CORRIENTE_DIRECTA.pdf",
+                    "type": "file",
+                    "id": "1xmygOLHl46TDb-RFilMqabfsnASm6k92",
+                    "mimeType": "application/pdf",
+                    "size": "2921989"
+                  },
+                  {
+                    "name": "Leyes_de_Kichoff.pdf",
+                    "type": "file",
+                    "id": "1cC4EUQhgPicuwNfXUEOd2id_Dw1imO1W",
+                    "mimeType": "application/pdf",
+                    "size": "325480"
+                  },
+                  {
+                    "name": "Jamboards_desde_Carga_Eléctrica_hasta_Circutos_Eléctricos.pdf",
+                    "type": "file",
+                    "id": "1-HJuFCWVMX1WCg83dJckdjsoTczsi9uS",
+                    "mimeType": "application/pdf",
+                    "size": "16373984"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "SEMANA_8",
+                "type": "folder",
+                "id": "1KTF_IJEjeDPWTswjyGdwfykyMoYALIIn",
+                "children": [
+                  {
+                    "name": "TAREA_EXAMEN_PARCIAL_FISICA_II_-W-2021-II.pdf",
+                    "type": "file",
+                    "id": "1G9XkmpLugYN69h0YTf1q5Hn_zD6wOS_t",
+                    "mimeType": "application/pdf",
+                    "size": "257494"
+                  },
+                  {
+                    "name": "PARCIAL_2021-2.doc",
+                    "type": "file",
+                    "id": "1qbiUQZ0Bf8H8Tg6wUrmjya1EkfkamVeA",
+                    "mimeType": "application/msword",
+                    "size": "103424"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SEMANA_5",
+                "type": "folder",
+                "id": "1Fe6ovl_N1dUC5-7uiOL5SCX1E2I-VbfQ",
+                "children": [
+                  {
+                    "name": "cap21_-_Capacitores.pdf",
+                    "type": "file",
+                    "id": "1pv2-aXnsIj1wRFeb-hNZXKHUukAxbJhC",
+                    "mimeType": "application/pdf",
+                    "size": "4288125"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°05_FISICA_II-CAPACITORES_Y_DIELECTRICOS.pdf",
+                    "type": "file",
+                    "id": "1GchPBinzVVMJUM7VJFeSMcgJ2C7EkrOb",
+                    "mimeType": "application/pdf",
+                    "size": "675467"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "1C7PwBuvBU_Xm1iYU8l8GB8QUYtRlnJgT",
+                    "children": [
+                      {
+                        "name": "ENLACES_DE_INTERES.docx",
+                        "type": "file",
+                        "id": "1j7Jx0y2mSTOI4xoQD7IAg-ClNXGlOflS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12393"
+                      },
+                      {
+                        "name": "COMPLEMENTO_MATEMÁTICO_05.pdf",
+                        "type": "file",
+                        "id": "1bmaBjyXlYX3XBfWAr_Ua6loZpcBC7gfY",
+                        "mimeType": "application/pdf",
+                        "size": "1453998"
+                      },
+                      {
+                        "name": "CAMPO_ELÉCTRICO_EN_DIELÉCTRICOS..pptx",
+                        "type": "file",
+                        "id": "14okm3mxps33cUuqDOZAp-ZEUkF_HNcId",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "720829"
+                      },
+                      {
+                        "name": "clase_idroo_del_5_oct.pdf",
+                        "type": "file",
+                        "id": "1BaXxTNE513CvKaKvGIkYMzda9EYrrul8",
+                        "mimeType": "application/pdf",
+                        "size": "437364"
+                      },
+                      {
+                        "name": "clase_idroo_6_octubre.pdf",
+                        "type": "file",
+                        "id": "1_hbjMhS2rY_bzrKYf7-aD4K1JpHxtyFK",
+                        "mimeType": "application/pdf",
+                        "size": "876307"
+                      },
+                      {
+                        "name": "SEMINARIO_01_FB_401W_20-2..pdf",
+                        "type": "file",
+                        "id": "1jvHDTXR484YU1Spm7gJUjJGBkLCZN2GF",
+                        "mimeType": "application/pdf",
+                        "size": "1497528"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "SESION_V_CONDENSADORES_Y_DIELECTRICOS_(barto).pdf",
+                    "type": "file",
+                    "id": "1ZxaRpGcOTH_hpUebxf70YS869ubgB5BP",
+                    "mimeType": "application/pdf",
+                    "size": "2550911"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°05_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "13jg9OPNAeHUB81-bCo7VGsaeQl5WuEix",
+                    "mimeType": "application/pdf",
+                    "size": "234085"
+                  },
+                  {
+                    "name": "Dieléctricos.pdf",
+                    "type": "file",
+                    "id": "1sUUq-hONwROT7pB1Pew1sq2NQYuJmhdw",
+                    "mimeType": "application/pdf",
+                    "size": "14151509"
+                  },
+                  {
+                    "name": "Polarización.pdf",
+                    "type": "file",
+                    "id": "1H_8BhGOYGMhbnqNDGrZPrV6qdEvLv2eD",
+                    "mimeType": "application/pdf",
+                    "size": "203258"
+                  },
+                  {
+                    "name": "Potential.pdf",
+                    "type": "file",
+                    "id": "18nlOPejZ2YH8foGB0z0t6aQKzznaqOcC",
+                    "mimeType": "application/pdf",
+                    "size": "1930020"
+                  },
+                  {
+                    "name": "CAPACITORS.pdf",
+                    "type": "file",
+                    "id": "1abNvb30LrNFC9YBgvvBaU8JiI1H7A4q4",
+                    "mimeType": "application/pdf",
+                    "size": "3300289"
+                  },
+                  {
+                    "name": "TAREA_N°02_FISICA_II_-2021-II.pdf",
+                    "type": "file",
+                    "id": "1twHDakl_cVruHkdnx7M4qFOWB-IELIIH",
+                    "mimeType": "application/pdf",
+                    "size": "121569"
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "SEMANA_11",
+                "type": "folder",
+                "id": "1z35k-MI54KNVGsSwMH_c2uURz217nfH2",
+                "children": [
+                  {
+                    "name": "cap26_-_Induccion_Magnetica.pdf",
+                    "type": "file",
+                    "id": "1FSGeulrBZ1iVReIyhgBLna2EjIZewrnC",
+                    "mimeType": "application/pdf",
+                    "size": "6485356"
+                  },
+                  {
+                    "name": "SESION_XI_INDUCTANCIA-OSCILACIONES_ELECTROMAGNETICAS-2025-I.pdf",
+                    "type": "file",
+                    "id": "1MBXlwNy2i-AJna8hVptqBTsJffk7VWfl",
+                    "mimeType": "application/pdf",
+                    "size": "1829649"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°11_FISICA_II-INDUCTANCIA-OSCILACIONES_ELECTROMAGNETICAS.pdf",
+                    "type": "file",
+                    "id": "1I1bho-UgB4w-rnh2lg8B-_gwxOHyl492",
+                    "mimeType": "application/pdf",
+                    "size": "500252"
+                  },
+                  {
+                    "name": "FARADAY_HENRY.pdf",
+                    "type": "file",
+                    "id": "1ZBkJkb4AvhsSq5RPfIgQSPlHSKJUTKuN",
+                    "mimeType": "application/pdf",
+                    "size": "3588168"
+                  },
+                  {
+                    "name": "Induccion_Magnética_08.pdf",
+                    "type": "file",
+                    "id": "11ZWYy4NJDymwp8Kj1hBl-HCIVIcsW5jM",
+                    "mimeType": "application/pdf",
+                    "size": "2864092"
+                  },
+                  {
+                    "name": "Idroo_de_BIOT_SAVART.pdf",
+                    "type": "file",
+                    "id": "1LEGR77dLCkU1orcDkJJxqPMwpcNq-joi",
+                    "mimeType": "application/pdf",
+                    "size": "544881"
+                  },
+                  {
+                    "name": "IDROO_INDUCCION_ELECTROMAGNETICA.pdf",
+                    "type": "file",
+                    "id": "1S3veXRQzks5pHKsdN4CDjP-tyD1Q15d5",
+                    "mimeType": "application/pdf",
+                    "size": "468738"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "SEMANA_3",
+                "type": "folder",
+                "id": "1Tyn_fDtYn5x1BSy22vYUflMIZoVUGwfm",
+                "children": [
+                  {
+                    "name": "cap19_-_Campo_Electrico_I.pdf",
+                    "type": "file",
+                    "id": "1jm88kRt89oVQ57kPOotJHrBJ8lAm6e5t",
+                    "mimeType": "application/pdf",
+                    "size": "4784605"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "1p1bMCn08wXbj3FbGFgr5HKFEvFeDlW4I",
+                    "children": [
+                      {
+                        "name": "CE.pdf",
+                        "type": "file",
+                        "id": "17Ib9Kq6sHl0vyfe70eEuUIe57N0q2BZr",
+                        "mimeType": "application/pdf",
+                        "size": "2664799"
+                      },
+                      {
+                        "name": "CB_312_W_S3_17_II.pdf",
+                        "type": "file",
+                        "id": "181qpnHFV9GFg6Qe_xi-S4qrNBY40QCE9",
+                        "mimeType": "application/pdf",
+                        "size": "983211"
+                      },
+                      {
+                        "name": "COMPLEMENTO_MATEMÁTICO_03.pdf",
+                        "type": "file",
+                        "id": "12XplFZg1NwJ0JfAcWEUqKIKJ0S9hoiza",
+                        "mimeType": "application/pdf",
+                        "size": "1058027"
+                      },
+                      {
+                        "name": "ENLACES_DE_INTERÉS.docx",
+                        "type": "file",
+                        "id": "16-uYQoI3YQEb_nVHkmoys6zt9b2HZnbi",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "12387"
+                      },
+                      {
+                        "name": "Potencial_eléctrico-02.ppt",
+                        "type": "file",
+                        "id": "1-nHUaNdY5PFbEyUJpCeKLVRGRcFpyTem",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "3125760"
+                      },
+                      {
+                        "name": "PROBLEMAS_PROPUESTOS.pdf",
+                        "type": "file",
+                        "id": "16UjwVTdgKB3e7M-02R0cyZGSO3a2T8im",
+                        "mimeType": "application/pdf",
+                        "size": "151845"
+                      },
+                      {
+                        "name": "4.0_Potencial_eléctrico.pdf",
+                        "type": "file",
+                        "id": "1b5CURvY-HozhxLQpl4G3TVxasWO_JiTV",
+                        "mimeType": "application/pdf",
+                        "size": "206440"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "SESION_III_CAMPO_ELECTRICO_LEY_DE_GAUSS-2025-I.pdf",
+                    "type": "file",
+                    "id": "1ydRNcg6TTsWkK_-4MnIzPr7ctoE-yEV3",
+                    "mimeType": "application/pdf",
+                    "size": "2064291"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II_-CAMPO_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "18jXFnmI2J6d0jD4C2GvjgsEW2TvP7iyy",
+                    "mimeType": "application/pdf",
+                    "size": "664108"
+                  },
+                  {
+                    "name": "GAUSS_20_2.pdf",
+                    "type": "file",
+                    "id": "1a-SIoUZw2lFI0c5foGvTgkDEXb9wdxCN",
+                    "mimeType": "application/pdf",
+                    "size": "2933088"
+                  },
+                  {
+                    "name": "SESION_III_LEY_DE_GAUSS-convertido.pdf",
+                    "type": "file",
+                    "id": "1C4XOzpttRk_Tg3atAkmSeapS01I72QW-",
+                    "mimeType": "application/pdf",
+                    "size": "1407207"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°03_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "1NsOgOc0-ZYwiU3Jh6SLUe7IKCuflkxHc",
+                    "mimeType": "application/pdf",
+                    "size": "232526"
+                  },
+                  {
+                    "name": "SEM_01_-_03.pdf",
+                    "type": "file",
+                    "id": "1ZW4MgrcZarKSuIP2WS9yptYkYoCknOPA",
+                    "mimeType": "application/pdf",
+                    "size": "2346502"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "SEMANA_12",
+                "type": "folder",
+                "id": "1ZMwyT7E5zoKpvdIwUVifgjDz65KwMcg_",
+                "children": [
+                  {
+                    "name": "cap26_-_Induccion_Magnetica.pdf",
+                    "type": "file",
+                    "id": "1amwags5KiQYblfnLPGbsWUMfNmNQvL9j",
+                    "mimeType": "application/pdf",
+                    "size": "6485356"
+                  },
+                  {
+                    "name": "SESION_XII_CIRCUITOS_DE_CORRIENTE_ALTERNA-2025-I.pdf",
+                    "type": "file",
+                    "id": "1KfV-v0MvdncNaP-h0K61pOHSstl1uFsF",
+                    "mimeType": "application/pdf",
+                    "size": "1730571"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°12_FISICA_II-CORRIENTE_ALTERNA.pdf",
+                    "type": "file",
+                    "id": "1xM4KQ-CDZu3ieaPhZRRsfpx7QUmwAbQm",
+                    "mimeType": "application/pdf",
+                    "size": "466158"
+                  },
+                  {
+                    "name": "Induc._Magn._circuito_RL_09.ppt",
+                    "type": "file",
+                    "id": "1rh6zjzixfDO4IvtBHZDQfaaucM9b9JoC",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "2263040"
+                  },
+                  {
+                    "name": "IDROO_INDUCTANCIA.pdf",
+                    "type": "file",
+                    "id": "1pVnTv4ZB76p5WWmT8f-vS_vc8nmCNK8q",
+                    "mimeType": "application/pdf",
+                    "size": "306019"
+                  },
+                  {
+                    "name": "INDUCTANCE.pdf",
+                    "type": "file",
+                    "id": "1vV4G2aUpwi7agZas2-5VzvIBqRBhmxp7",
+                    "mimeType": "application/pdf",
+                    "size": "2935484"
+                  },
+                  {
+                    "name": "Ejercicios-Resueltos-Faraday.pdf",
+                    "type": "file",
+                    "id": "1LWCU8MnkltnjOzXGAL8V1NVoeikFeiAC",
+                    "mimeType": "application/pdf",
+                    "size": "801613"
+                  },
+                  {
+                    "name": "Corriente-alterna-10.ppt",
+                    "type": "file",
+                    "id": "1t4e1BZ1lPnZltNQJm_2sAjZJ8ODCuqHl",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "1088512"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "SEMANA_13",
+                "type": "folder",
+                "id": "1MtRPdLNsVoCMvLTQ8EnmyRl8Qa9cbqAQ",
+                "children": [
+                  {
+                    "name": "cap28_-_Corriente_Alterna_(1).pdf",
+                    "type": "file",
+                    "id": "14tyTiIGF5XbgfVhuXb-MRw9MsrCPFZIO",
+                    "mimeType": "application/pdf",
+                    "size": "7803255"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°13_FISICA_II-_CIRCUITOS_RLC_EN_SERIE_Y_EN_PARALELO.pdf",
+                    "type": "file",
+                    "id": "1iVmbpTz6z8zr9PGAfaaHkdL7yajSh_p5",
+                    "mimeType": "application/pdf",
+                    "size": "707717"
+                  },
+                  {
+                    "name": "SESION_XIII_CIRCUITOS_DE_CORRIENTE_ALTERNA_-RLC-2025-I.pdf",
+                    "type": "file",
+                    "id": "1i3RZ7ds9n9QSDDqv4wOPGc8Vso49N_BO",
+                    "mimeType": "application/pdf",
+                    "size": "1635995"
+                  },
+                  {
+                    "name": "IDROOO_CA.pdf",
+                    "type": "file",
+                    "id": "1OZUu9bP6z8Sps4Od3aXQ3g_63kmwdUQP",
+                    "mimeType": "application/pdf",
+                    "size": "718915"
+                  },
+                  {
+                    "name": "Alterning_Current.pdf",
+                    "type": "file",
+                    "id": "1n4OJd4CsiI54rqVoE6xrn8XuNzABE0Lv",
+                    "mimeType": "application/pdf",
+                    "size": "5059786"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "SEMANA_2",
+                "type": "folder",
+                "id": "1xYtWUdEO6Lg4q7EhfWXXyoEVQgUwAAWd",
+                "children": [
+                  {
+                    "name": "cap19_-_Campo_Electrico_I.pdf",
+                    "type": "file",
+                    "id": "10jBKmpoVfg2A6Zhjn2U5Y5WtKNrfNswN",
+                    "mimeType": "application/pdf",
+                    "size": "4784605"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "15mhL0QaaHLDSO80vx4wEsIUCSgIFRpwh",
+                    "children": [
+                      {
+                        "name": "LECTURA_DE_REPASO.pdf",
+                        "type": "file",
+                        "id": "1kZAWDIARy9hZcqtT_X7jVx5QhIHIiPaf",
+                        "mimeType": "application/pdf",
+                        "size": "648432"
+                      },
+                      {
+                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS2.pdf",
+                        "type": "file",
+                        "id": "1p48n0cUCBxHHDD6iLctn2JfDxdFs9EGU",
+                        "mimeType": "application/pdf",
+                        "size": "139785"
+                      },
+                      {
+                        "name": "ELECTROSTÁTICA_(CONTINUACIÓN).pdf",
+                        "type": "file",
+                        "id": "1F719DtPbgj4cUYputD1iwzeFCIihikk5",
+                        "mimeType": "application/pdf",
+                        "size": "1758009"
+                      },
+                      {
+                        "name": "EJERCICIOS_DE_REFORZAMIENTO.pdf",
+                        "type": "file",
+                        "id": "1u-VRqJA-LJP0ZbSAzpik6S29y5nxGaQP",
+                        "mimeType": "application/pdf",
+                        "size": "151832"
+                      },
+                      {
+                        "name": "CAMPO_ELECTRICO.pdf",
+                        "type": "file",
+                        "id": "12UgvWbeEKDMh7bvl9feWNiU6QDGugr67",
+                        "mimeType": "application/pdf",
+                        "size": "517682"
+                      },
+                      {
+                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS1.pdf",
+                        "type": "file",
+                        "id": "1n_YYTYrIXW1zjU9FqoMAnIq8y4ap_xGY",
+                        "mimeType": "application/pdf",
+                        "size": "616545"
+                      },
+                      {
+                        "name": "LABORATORIO_Nº_01.pptx",
+                        "type": "file",
+                        "id": "1NP9YdeE4ptrzlhrZTgEshqBFDISI5DJQ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2262549"
+                      },
+                      {
+                        "name": "CB_312_W_S2_18_I.pdf",
+                        "type": "file",
+                        "id": "1wqx0SNz-Vh9xqv39ttH7nMa8tSnjSk20",
+                        "mimeType": "application/pdf",
+                        "size": "1505242"
+                      },
+                      {
+                        "name": "ELECTROSTÁTICA_(CONTINUACIÓN).ppt",
+                        "type": "file",
+                        "id": "1I_uwqZieaeM6FtsO96GHSh2i-IP2gmpO",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "3384320"
+                      },
+                      {
+                        "name": "2_CAMPO_ELECTRICO_Y_LEY_DE_GAUS3.pdf",
+                        "type": "file",
+                        "id": "1wZNHNeESFeiNiQMB3WEc6rgVRfDKYV4_",
+                        "mimeType": "application/pdf",
+                        "size": "182015"
+                      }
+                    ],
+                    "total_files": 10
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II_-CAMPO_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "1E0bDx5_Dzod-qIDbBsuwrtHDtAsbNhW-",
+                    "mimeType": "application/pdf",
+                    "size": "664108"
+                  },
+                  {
+                    "name": "SESION_II_CAMPO_ELECTRICO_Y_FUERZA_ELECTRICA_-2025-I.pdf",
+                    "type": "file",
+                    "id": "1xEHg49jnW8RtOwvypBeflQgCdNke9_yf",
+                    "mimeType": "application/pdf",
+                    "size": "2229347"
+                  },
+                  {
+                    "name": "PROBLEMAS_PROPUESTOS.pdf",
+                    "type": "file",
+                    "id": "1ucYcgzEQ0VW_nTggb8Kk0gcrV46frCHf",
+                    "mimeType": "application/pdf",
+                    "size": "151845"
+                  },
+                  {
+                    "name": "SESION_II_CAMPO_ELECTRICO_.pdf",
+                    "type": "file",
+                    "id": "1CrWRKz7oqwcSXZKbvxfUqn4S2tYPMr_r",
+                    "mimeType": "application/pdf",
+                    "size": "1823502"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "1pXQOJcxfmLDFiTEpfsV4U6GX3g9LeJ-J",
+                    "mimeType": "application/pdf",
+                    "size": "211868"
+                  },
+                  {
+                    "name": "SEM_01_-_03.pdf",
+                    "type": "file",
+                    "id": "16EfrDIprmiLWDb12vmEpjvQhQNPVC8ws",
+                    "mimeType": "application/pdf",
+                    "size": "2346502"
+                  }
+                ],
+                "total_files": 17
+              },
+              {
+                "name": "SEMANA_14",
+                "type": "folder",
+                "id": "1XfPuEF6YOopMQJK7FYsV60rd2nQDUqcX",
+                "children": [
+                  {
+                    "name": "cap28_-_Corriente_Alterna_(1).pdf",
+                    "type": "file",
+                    "id": "1L6PKn4ROfzrqT7rNWHtT9zw38xOwbQsP",
+                    "mimeType": "application/pdf",
+                    "size": "7803255"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°14_FISICA_II-ECUACIONES_DE_MAXWELL-OEM.pdf",
+                    "type": "file",
+                    "id": "1tP-AQfoi9_hyXMth62IoG-4qfoTySojI",
+                    "mimeType": "application/pdf",
+                    "size": "486017"
+                  },
+                  {
+                    "name": "SESION_XIV_ECUACIONES_DE_MAXWELL_Y_OEM-2025-I.pdf",
+                    "type": "file",
+                    "id": "1LyP9egT2dmrMqk5B0MM_7P8DDz7RkSrK",
+                    "mimeType": "application/pdf",
+                    "size": "2154933"
+                  },
+                  {
+                    "name": "PROPIEDADES_MAGNETICAS_DE_LA_MATERIA.pptx",
+                    "type": "file",
+                    "id": "1I0l4GhVmNVR-hscCskkZN6M0Z-m9YSFY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "5895549"
+                  },
+                  {
+                    "name": "IDROO_OEM.pdf",
+                    "type": "file",
+                    "id": "1fDiYc5l1bU0-h_q1YumSAb6bykIlMNb-",
+                    "mimeType": "application/pdf",
+                    "size": "380177"
+                  },
+                  {
+                    "name": "IDROOO_CA.pdf",
+                    "type": "file",
+                    "id": "1GVC3jcd7IID5V6qcLs_zINhenOqmCFHu",
+                    "mimeType": "application/pdf",
+                    "size": "718915"
+                  },
+                  {
+                    "name": "OEM_MAXWELL.pdf",
+                    "type": "file",
+                    "id": "1XQ3DxCr9foB0qZUIxI67htJ-y3JTCvW8",
+                    "mimeType": "application/pdf",
+                    "size": "4773834"
+                  },
+                  {
+                    "name": "Alterning_Current.pdf",
+                    "type": "file",
+                    "id": "1jvlCiEFhwCWipJBaw_QktKOKEaVuAp9f",
+                    "mimeType": "application/pdf",
+                    "size": "5059786"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "SEMANA_1",
+                "type": "folder",
+                "id": "1w5gvnVG6DN5w_KNQQA7IcaChd8hwv1nN",
+                "children": [
+                  {
+                    "name": "cap18_-_Campo_Electrico_I.pdf",
+                    "type": "file",
+                    "id": "1kJf0uklKQqs9JV-t1yMD50BNl9RSRlCv",
+                    "mimeType": "application/pdf",
+                    "size": "4282752"
+                  },
+                  {
+                    "name": "Material_antiguo",
+                    "type": "folder",
+                    "id": "11SyluRB2ZPQ65dd26tA8KaTJWkpK7QIB",
+                    "children": [
+                      {
+                        "name": "FB_401_FISICA_II_IS_2_(Syllabus_de_un_profesor_antiguo).pdf",
+                        "type": "file",
+                        "id": "17bJUcaYxyf7SryjANS1UcT0uoJnVrCFH",
+                        "mimeType": "application/pdf",
+                        "size": "417640"
+                      },
+                      {
+                        "name": "PRACT.DOMICILIARIA_FB-401W.pdf",
+                        "type": "file",
+                        "id": "1Y7V9EWy-YIJmCv9oew6rjHNuL99byI0Q",
+                        "mimeType": "application/pdf",
+                        "size": "60374"
+                      },
+                      {
+                        "name": "Fuerzas_electricas_01.ppt",
+                        "type": "file",
+                        "id": "1XqugUKrngEEbGiqFcf75hPCinUiHKHiv",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "3643392"
+                      },
+                      {
+                        "name": "FB_401_W_S1_18_I.pdf",
+                        "type": "file",
+                        "id": "15Ox4Gx9seQ_lnKp7F6TXnQpjPT1BAW1m",
+                        "mimeType": "application/pdf",
+                        "size": "1917232"
+                      },
+                      {
+                        "name": "Experimentos_caseros_(descubriendo_la_ley_de_Coulomb).pdf",
+                        "type": "file",
+                        "id": "1U1JQh5Sajk8I3o4_oJ-evRuby5sU4q2r",
+                        "mimeType": "application/pdf",
+                        "size": "281921"
+                      },
+                      {
+                        "name": "espacios-vectoriales.pdf",
+                        "type": "file",
+                        "id": "1zR_sqOVfHzTvjZiAlmKufRTRfWXd7kzX",
+                        "mimeType": "application/pdf",
+                        "size": "25848642"
+                      },
+                      {
+                        "name": "1_CARGA_Y_MATERIA.pdf",
+                        "type": "file",
+                        "id": "1KcRV21JBYcwBuCVszVCoi06amoP3YHCQ",
+                        "mimeType": "application/pdf",
+                        "size": "363882"
+                      },
+                      {
+                        "name": "FUNDAMENTOS_DE_CALCULO_VECTORIAL.pdf",
+                        "type": "file",
+                        "id": "1CIhyE3e_7bGj2YSNnM0Em_0JPkbut46g",
+                        "mimeType": "application/pdf",
+                        "size": "299634"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "SESION_I_CARGA_Y_LEY_DE_COLUOMB_2025-I.pdf",
+                    "type": "file",
+                    "id": "1XSjuxFSaAZKzRHwWj8r7cA2DBUotznXU",
+                    "mimeType": "application/pdf",
+                    "size": "2129239"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°01_FISICA_II_-_FUERZA_ELECTRICA-LEY_DE_COULOMB.pdf",
+                    "type": "file",
+                    "id": "12vOoQDqkUjlcOXFvrzTcWwB-90fpnJIZ",
+                    "mimeType": "application/pdf",
+                    "size": "458174"
+                  },
+                  {
+                    "name": "SEM_01_-_03.pdf",
+                    "type": "file",
+                    "id": "1_y8xkvlb5iLwIuEcMt0_fWO4d7v_ADYC",
+                    "mimeType": "application/pdf",
+                    "size": "2346502"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°01_FISICA_II.pdf",
+                    "type": "file",
+                    "id": "1E6Z0Il1ULwrIoe_wjYkpzA3AeO96lOee",
+                    "mimeType": "application/pdf",
+                    "size": "244650"
+                  },
+                  {
+                    "name": "SESION_I_CARGA_Y_LEY_DE_COULOMB.pdf",
+                    "type": "file",
+                    "id": "1Ag7aMBvkC6VCYcMtw0QMeGzPby4IKZz6",
+                    "mimeType": "application/pdf",
+                    "size": "1910379"
+                  },
+                  {
+                    "name": "tema-0-calculo-vectorial.pdf",
+                    "type": "file",
+                    "id": "15BkFa3uXc5fZs6mC6SJa5a5rjcLYp_sD",
+                    "mimeType": "application/pdf",
+                    "size": "311715"
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "SEMANA_10",
+                "type": "folder",
+                "id": "1CM0oxTWduiUlWSPVnrF2EcxwMku2OxMo",
+                "children": [
+                  {
+                    "name": "cap26_-_Induccion_Magnetica.pdf",
+                    "type": "file",
+                    "id": "1gE9CtX9nO5csToVYciHmx9QOQ0CWDuAI",
+                    "mimeType": "application/pdf",
+                    "size": "6485356"
+                  },
+                  {
+                    "name": "SESION_X_INDUCCION_ELECTROMAGNETICA-LEY_DE_FARADAY-2025-I.pdf",
+                    "type": "file",
+                    "id": "1ohbBC5QLXKuAiDM4njMmbA5dB9R5IIss",
+                    "mimeType": "application/pdf",
+                    "size": "2178703"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°10_FISICA_II-_INDUCCION_ELECTROMAGNETICA-LEY_DE_FARADAY.pdf",
+                    "type": "file",
+                    "id": "1w75ixoQF3etfYG5sV0iU65Y1cMkMDM8s",
+                    "mimeType": "application/pdf",
+                    "size": "546847"
+                  },
+                  {
+                    "name": "LEY_DE_FARADAY.pdf",
+                    "type": "file",
+                    "id": "1aDBR56ejl8gpunUyua6mER4HVt9PTjOB",
+                    "mimeType": "application/pdf",
+                    "size": "2348227"
+                  },
+                  {
+                    "name": "Source_of_Magnetic_Field.pdf",
+                    "type": "file",
+                    "id": "1K8Kqi2Gd6XMx0qjoyFWvL7mII0mjo-2Z",
+                    "mimeType": "application/pdf",
+                    "size": "4388402"
+                  },
+                  {
+                    "name": "AMPERE.pdf",
+                    "type": "file",
+                    "id": "14-ZeFCrae9kqjvSkC-a_GqpC3fLYXdgL",
+                    "mimeType": "application/pdf",
+                    "size": "1884269"
+                  },
+                  {
+                    "name": "ley_de_Ampere.pdf",
+                    "type": "file",
+                    "id": "1dfjixnLyamxN6KLW1gcjgd0mvMaxAAsX",
+                    "mimeType": "application/pdf",
+                    "size": "481056"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "SEMANA_15",
+                "type": "folder",
+                "id": "1HWnbaTu9rp3Zh6JBnAfhqgoLCgG4Mzkp",
+                "children": [
+                  {
+                    "name": "cap29_-_Maxwell_(1).pdf",
+                    "type": "file",
+                    "id": "1o7Qn-AhyJFgfaS5q2S3DA_mpYOe6e5b6",
+                    "mimeType": "application/pdf",
+                    "size": "5096667"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°15_FISICA_II-ENERGIA_DE_OEM.pdf",
+                    "type": "file",
+                    "id": "1aXR1sOwV3P6leYDvGTaRXVq-kAn3EuRx",
+                    "mimeType": "application/pdf",
+                    "size": "555938"
+                  },
+                  {
+                    "name": "SESION_XV_ENERGÍA_TRANSPORTADA_POR_OEM-2025-I.pdf",
+                    "type": "file",
+                    "id": "1biw2QGVKnyeQeGjaVeveMlGYiMplj0z5",
+                    "mimeType": "application/pdf",
+                    "size": "1675579"
+                  },
+                  {
+                    "name": "OEM.pdf",
+                    "type": "file",
+                    "id": "1QU59o9zTJxumlkuoVgcUrikcGsOQHUsX",
+                    "mimeType": "application/pdf",
+                    "size": "1691857"
+                  },
+                  {
+                    "name": "MAGNETIC_MATERIALS.pdf",
+                    "type": "file",
+                    "id": "1ikDMtJR-mm9zluvOHCOcIJSkQ95P74X7",
+                    "mimeType": "application/pdf",
+                    "size": "3866548"
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 158
           },
           {
             "name": "Cuadernos",
@@ -4518,7 +4759,7 @@
             "id": "1qNKoCAykgE2XVq_MAvUk4WCt104z1Ys0",
             "children": [
               {
-                "name": "Cuaderno_Física_2_(Barto).pdf",
+                "name": "Cuaderno_Física_2_-_Barto_(By_Kishi).pdf",
                 "type": "file",
                 "id": "1VO7HcoaF-6QkJ2B-WLy3AANO5thrc615",
                 "mimeType": "application/pdf",
@@ -4549,7 +4790,7 @@
             "total_files": 4
           }
         ],
-        "total_files": 529
+        "total_files": 560
       },
       {
         "name": "Planchas",
@@ -4557,10 +4798,32 @@
         "id": "1HCn9mU7bpnAa-PjJtoWD8G8brApN_0qY",
         "children": [
           {
-            "name": "Adicional",
+            "name": "Prof._Zegarra_(retirado)",
+            "type": "folder",
+            "id": "1GIr_CQSMpAo0rXylyjM3e5ufca7P_fWb",
+            "children": [
+              {
+                "name": "FB401_PE_25-1_Zegarra.pdf",
+                "type": "file",
+                "id": "1sKFagr3tFDuUcXcgkpoiiEcGizQtAt0R",
+                "mimeType": "application/pdf",
+                "size": "187391"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Dirigidas",
             "type": "folder",
             "id": "1M0Djys0a57hcBGy-0bZstifJjlkO24gl",
             "children": [
+              {
+                "name": "F_II_1.pdf",
+                "type": "file",
+                "id": "1W8_67oQAnEbsxEcszW-Ewlyga6LGuyIp",
+                "mimeType": "application/pdf",
+                "size": "3734820"
+              },
               {
                 "name": "FB401_PC1_Desc._Solucionario.pdf",
                 "type": "file",
@@ -4597,14 +4860,198 @@
                 "size": "1402745"
               }
             ],
-            "total_files": 5
+            "total_files": 6
           },
           {
-            "name": "F_II_1.pdf",
-            "type": "file",
-            "id": "1W8_67oQAnEbsxEcszW-Ewlyga6LGuyIp",
-            "mimeType": "application/pdf",
-            "size": "3734820"
+            "name": "ABPs_(Barto)",
+            "type": "folder",
+            "id": "1DDyfEVGzATsYbX8zpVf3Y8NHkVKHf8td",
+            "children": [
+              {
+                "name": "ABP_26-2",
+                "type": "folder",
+                "id": "1HmDVgKiS8izx4gEppnjjy1G1gRVmn4-L",
+                "children": [
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°04_FISICA_II-POTENCIAL_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "1Cv048n0ujKMVp4rl4A54O9vMcqPR3go4",
+                    "mimeType": "application/pdf",
+                    "size": "493821"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°03_FISICA_II-CAMPO_ELÉCTRICO-LEY_DE_GAUSS.pdf",
+                    "type": "file",
+                    "id": "10rQeHikxcFPm2tJpULmvcIGG9rbfJv7B",
+                    "mimeType": "application/pdf",
+                    "size": "579118"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°02_FISICA_II_-CAMPO_ELECTRICO.pdf",
+                    "type": "file",
+                    "id": "1_2Z5Ec88muFAO5Ukg_QtYyNc-jtukyrP",
+                    "mimeType": "application/pdf",
+                    "size": "664108"
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_N°01_FISICA_II_-_FUERZA_ELECTRICA-LEY_DE_COULOMB.pdf",
+                    "type": "file",
+                    "id": "1uB2hYFMs1FKDRe3JYj4OEGSBfLamnxcO",
+                    "mimeType": "application/pdf",
+                    "size": "458174"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Tarea_EP_21-II_(Barto)",
+                "type": "file",
+                "id": "1RbV9flhpvoHPbPVO_GyZZ8PWPaDnmNbr",
+                "mimeType": "application/pdf",
+                "size": "257494"
+              },
+              {
+                "name": "ABP_#14_(Ecuaciones_de_Maxwell_y_OEM)",
+                "type": "file",
+                "id": "1om9kgc_ShE3D6bJW9QKLV2FGaAZaGQJY",
+                "mimeType": "application/pdf",
+                "size": "486017"
+              },
+              {
+                "name": "ABP_#13_(Circuitos_RLC_en_Serie_y_en_Paralelo)",
+                "type": "file",
+                "id": "1ML9mhKjJ3Pvc6zgMzaHveIjznYZ2JpWU",
+                "mimeType": "application/pdf",
+                "size": "707717"
+              },
+              {
+                "name": "ABP_#11_(Inductancia_y_Oscilaciones_Electromagnéticas)",
+                "type": "file",
+                "id": "1fUE7hwSjE7Rctb13nPpF56-il0aItBkp",
+                "mimeType": "application/pdf",
+                "size": "500252"
+              },
+              {
+                "name": "ABP_#12_(Corriente_Alterna)",
+                "type": "file",
+                "id": "18yAopEOqmiCLXJiZKtMcR-CbpaVlOhsF",
+                "mimeType": "application/pdf",
+                "size": "466158"
+              },
+              {
+                "name": "ABP_#15_(Energía_de_OEM)",
+                "type": "file",
+                "id": "1YqIRkhC9al_OUHTTuaBJUHSfPmGx64Mt",
+                "mimeType": "application/pdf",
+                "size": "555938"
+              },
+              {
+                "name": "ABP_#10_(Inducción_Electromagnética_y_Ley_de_Faraday)",
+                "type": "file",
+                "id": "1olD2Tz_D9Ftdq7PF_BFeZNDbQCi4FRB7",
+                "mimeType": "application/pdf",
+                "size": "546847"
+              },
+              {
+                "name": "PD3_(Ley_de_Gauss)",
+                "type": "file",
+                "id": "113udrb_dcgQGUeKn5OPvxPYWdn7dzWzi",
+                "mimeType": "application/pdf",
+                "size": "232526"
+              },
+              {
+                "name": "ABP_#2_(Campo_Eléctrico)",
+                "type": "file",
+                "id": "1GCelwGs-sHmVy1junSqbP1Uf3SRv9HCd",
+                "mimeType": "application/pdf",
+                "size": "664108"
+              },
+              {
+                "name": "PD2_(Campo_Eléctrico)",
+                "type": "file",
+                "id": "14QDk4qjGpBqer0Qxy0dO0NFM0wYrI7VB",
+                "mimeType": "application/pdf",
+                "size": "211868"
+              },
+              {
+                "name": "ABP_#1_(Fuerza_Eléctrica_y_Ley_de_Coulumb)",
+                "type": "file",
+                "id": "1A9LAC9BmJbjCIYB9SnW5P9Y8e1lxMZFA",
+                "mimeType": "application/pdf",
+                "size": "458174"
+              },
+              {
+                "name": "PD1_(Fuerza_Eléctrica_y_Ley_de_Coulumb)",
+                "type": "file",
+                "id": "1TO7-LmCGbYH5hgf8vchyQmHJRkJJQMTy",
+                "mimeType": "application/pdf",
+                "size": "244650"
+              },
+              {
+                "name": "ABP_#9_(Fuentes_de_CM_y_Ley_de_Ampere)",
+                "type": "file",
+                "id": "1yTttw__vAU06ZPsXfh_PU-qq6R3AObLi",
+                "mimeType": "application/pdf",
+                "size": "513315"
+              },
+              {
+                "name": "ABP_#7_(Campo_y_Fuerza_Magnética)",
+                "type": "file",
+                "id": "1sCJ60h_rDftLfY4y8SdBb_0YbA8GUMr0",
+                "mimeType": "application/pdf",
+                "size": "577516"
+              },
+              {
+                "name": "PD7_(Campo_y_Fuerza_Magnética)",
+                "type": "file",
+                "id": "1wNKxdm-6rWijA9J_SOpN5zb5haS8Kvl_",
+                "mimeType": "application/pdf",
+                "size": "203950"
+              },
+              {
+                "name": "PD6_(Circuitos_CD_y_RC)",
+                "type": "file",
+                "id": "1b5RsgCIeE6w4lc4hZlmcI97FcboCRc-P",
+                "mimeType": "application/pdf",
+                "size": "152413"
+              },
+              {
+                "name": "ABP_#6_(Circuitos_CD_y_RC)",
+                "type": "file",
+                "id": "1v04qVhoX--a3XHDFTt9S8Q2MpuKGz_nN",
+                "mimeType": "application/pdf",
+                "size": "552272"
+              },
+              {
+                "name": "PD5_(Capacitores_y_Dieléctricos)",
+                "type": "file",
+                "id": "1dOGWtfAF6vYT7biZzxHrEO3yI-0PDKMX",
+                "mimeType": "application/pdf",
+                "size": "234085"
+              },
+              {
+                "name": "ABP_#5_(Capacitores_y_Dieléctricos)",
+                "type": "file",
+                "id": "1uWhqWI246GWfFnYw_MvCrYJSMqUiL1VJ",
+                "mimeType": "application/pdf",
+                "size": "675467"
+              },
+              {
+                "name": "ABP_#4_(Potencial_Eléctrico)",
+                "type": "file",
+                "id": "1PyN1oC3uIHL2siOmjWY-0v-CIotFuX24",
+                "mimeType": "application/pdf",
+                "size": "493821"
+              },
+              {
+                "name": "PD4_(Potencial_Eléctrico)",
+                "type": "file",
+                "id": "1Pf1_REh_u3cY0PXVVjcMLoXshM5ISH8Y",
+                "mimeType": "application/pdf",
+                "size": "209506"
+              }
+            ],
+            "total_files": 25
           },
           {
             "name": "Prof._Romero",
@@ -4612,56 +5059,272 @@
             "id": "1v5Ebya5U2X4ooC0C-XeUdqSgPN7AQkAX",
             "children": [
               {
-                "name": "FB401_PC2_26-1_Romero.jpeg",
+                "name": "Sobre_las_PCs.md",
                 "type": "file",
-                "id": "1Nxi7QJJ1zcU-KXK01vaHBm063-b8prpT",
-                "mimeType": "image/jpeg",
-                "size": "188196"
+                "id": "1nDb6OtKON014ZetAbcKhZYFQctvLAYnV",
+                "mimeType": "text/markdown",
+                "size": "222"
               },
               {
-                "name": "FB401_PC1_26-1_Romero.jpeg",
-                "type": "file",
-                "id": "1k4ug0uMi5NgR3ti7Xyclb_VoiSoS_Ups",
-                "mimeType": "image/jpeg",
-                "size": "187911"
+                "name": "PC5",
+                "type": "folder",
+                "id": "1DiM0GBK6wfSKXvB5Ceg6HdFKviJb7g4D",
+                "children": [
+                  {
+                    "name": "FB401_PC5_26-2_Romero.jpg",
+                    "type": "file",
+                    "id": "1NcHRTTRcb-by8PRz342jsPcE4et5tEim",
+                    "mimeType": "image/jpeg",
+                    "size": "308677"
+                  },
+                  {
+                    "name": "FB401_PC5_23-1_Romero.pdf",
+                    "type": "file",
+                    "id": "1Dqr4d6ozm-ENXE9YyUnZh_hw1FcS_ymm",
+                    "mimeType": "application/pdf",
+                    "size": "649019"
+                  },
+                  {
+                    "name": "FB401_PC5_24-1_Romero.jpg",
+                    "type": "file",
+                    "id": "1zlwY8QWENzxoeG0A2XYJhdl_hlPP-WAL",
+                    "mimeType": "image/jpeg",
+                    "size": "376696"
+                  },
+                  {
+                    "name": "FB401_PC5_26-1_Romero.jpeg",
+                    "type": "file",
+                    "id": "1XNzYQ_laBzvX6Fx9BPwW5eKPrnrK0mcp",
+                    "mimeType": "image/jpeg",
+                    "size": "207500"
+                  }
+                ],
+                "total_files": 4
               },
               {
-                "name": "FB401_PC5_26-1_Romero.jpeg",
-                "type": "file",
-                "id": "1XNzYQ_laBzvX6Fx9BPwW5eKPrnrK0mcp",
-                "mimeType": "image/jpeg",
-                "size": "207500"
+                "name": "PC4",
+                "type": "folder",
+                "id": "1iSeEoOnDzUTWgcxGbr7f7VU_k2yxay3K",
+                "children": [
+                  {
+                    "name": "FB401_PC4_26-2_Romero",
+                    "type": "file",
+                    "id": "1X36cRy9lNkC_Ry67I-GPerHOfWsF1yI6",
+                    "mimeType": "image/jpeg",
+                    "size": "254662"
+                  },
+                  {
+                    "name": "FB401_PC4_26-1_Romero.pdf",
+                    "type": "file",
+                    "id": "1tXzv-wygS_maUi69OSQGrfTgqymGBCM7",
+                    "mimeType": "application/pdf",
+                    "size": "768869"
+                  }
+                ],
+                "total_files": 2
               },
               {
-                "name": "FB401_PC3_26-1_Romero.jpeg",
-                "type": "file",
-                "id": "12NmI8JHIy_ZTMLiolLUBFoQbzVxRdTD_",
-                "mimeType": "image/jpeg",
-                "size": "256922"
+                "name": "PC3",
+                "type": "folder",
+                "id": "1vezW-9ffcy9p6XEsj6yjmFaEEa7SR4iZ",
+                "children": [
+                  {
+                    "name": "FB401_PC3_26-2_Romero.pdf",
+                    "type": "file",
+                    "id": "1zjg992Wq3ubg6C9stshqLE0BPUQ3J3O3",
+                    "mimeType": "application/pdf",
+                    "size": "1071203"
+                  },
+                  {
+                    "name": "FB401_PC3_23-1_Romero.pdf",
+                    "type": "file",
+                    "id": "1EKGIBpwRtdoAbKa0eu69JLX6dSDAbH2n",
+                    "mimeType": "application/pdf",
+                    "size": "591558"
+                  },
+                  {
+                    "name": "FB401_PC3_23-2_Romero.pdf",
+                    "type": "file",
+                    "id": "1LFFyENPGB9dn6jvr-EdSmr9ZV7O6ZELK",
+                    "mimeType": "application/pdf",
+                    "size": "120114"
+                  },
+                  {
+                    "name": "FB401_PC3_24-1_Romero.pdf",
+                    "type": "file",
+                    "id": "1PefkkXthwCuWmUaYsELsEGK_aJr_UVTX",
+                    "mimeType": "application/pdf",
+                    "size": "333178"
+                  },
+                  {
+                    "name": "FB401_PC3_26-1_Romero.jpeg",
+                    "type": "file",
+                    "id": "12NmI8JHIy_ZTMLiolLUBFoQbzVxRdTD_",
+                    "mimeType": "image/jpeg",
+                    "size": "256922"
+                  }
+                ],
+                "total_files": 5
               },
               {
-                "name": "FB401_PC4_26-1_Romero.pdf",
-                "type": "file",
-                "id": "1tXzv-wygS_maUi69OSQGrfTgqymGBCM7",
-                "mimeType": "application/pdf",
-                "size": "768869"
+                "name": "PC2",
+                "type": "folder",
+                "id": "1Hm3rDOZ8zbnGlqF9qkkByrOi80CKIu0k",
+                "children": [
+                  {
+                    "name": "FB401_PC2_26-2_Romero.pdf",
+                    "type": "file",
+                    "id": "1Xh0JyYrhLQUOKBI_OOCnuJlS_pp2jWN2",
+                    "mimeType": "application/pdf",
+                    "size": "404784"
+                  },
+                  {
+                    "name": "FB401_PC2_23-1_Romero.jpg",
+                    "type": "file",
+                    "id": "1yI-7Y7JLA2d1-WAFV__3DQi1nCWvqcan",
+                    "mimeType": "image/jpeg",
+                    "size": "195233"
+                  },
+                  {
+                    "name": "FB401_PC2_23-2_Romero.jpg",
+                    "type": "file",
+                    "id": "1MergS2isL7TeC4i_KhJUCqfNA83EdUhw",
+                    "mimeType": "image/jpeg",
+                    "size": "177608"
+                  },
+                  {
+                    "name": "FB401_PC2_24-1_Romero.pdf",
+                    "type": "file",
+                    "id": "1DEhRF7D02HEEHnE_7nbHamXnhXQ14AXq",
+                    "mimeType": "application/pdf",
+                    "size": "333357"
+                  },
+                  {
+                    "name": "FB401_PC2_26-1_Romero.jpeg",
+                    "type": "file",
+                    "id": "1Nxi7QJJ1zcU-KXK01vaHBm063-b8prpT",
+                    "mimeType": "image/jpeg",
+                    "size": "188196"
+                  },
+                  {
+                    "name": "FB401_PC2_23-2_Romero_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1VRkoiVH2HcEU79Sb9CQPH2ZklK_hjdz5",
+                    "mimeType": "application/pdf",
+                    "size": "676222"
+                  }
+                ],
+                "total_files": 6
               },
               {
-                "name": "FB401_PC1_23-2_Romero_Solucionario.pdf",
-                "type": "file",
-                "id": "1dgdcZsjKhX4F5Ya08yTql0DgIXlZdVfV",
-                "mimeType": "application/pdf",
-                "size": "558123"
+                "name": "PC1",
+                "type": "folder",
+                "id": "1P_i1dygFlTiojwH5ztQ-jYICs9ek0zBF",
+                "children": [
+                  {
+                    "name": "FB401_PC1_26-2_Romero",
+                    "type": "file",
+                    "id": "1-w9Pn-gf20iRbtknPckZECubESFsbE_X",
+                    "mimeType": "image/jpeg",
+                    "size": "147265"
+                  },
+                  {
+                    "name": "FB401_PC1_23-1_Romero.jpg",
+                    "type": "file",
+                    "id": "1OBjKf6rzabnHGCDJLqPHkdLwvrlv6l38",
+                    "mimeType": "image/jpeg",
+                    "size": "159835"
+                  },
+                  {
+                    "name": "FB401_PC1_25-2_Romero.pdf",
+                    "type": "file",
+                    "id": "18eNbOIQJLhMW0p_EguRHJw5BrwhpKUBu",
+                    "mimeType": "application/pdf",
+                    "size": "384573"
+                  },
+                  {
+                    "name": "FB401_PC1_23-2_Romero.pdf",
+                    "type": "file",
+                    "id": "1MN6a3tQuXB5oyY00dqwqgvVfIgBNvh6V",
+                    "mimeType": "application/pdf",
+                    "size": "185480"
+                  },
+                  {
+                    "name": "FB401_PC1_24-1_Romero.jpg",
+                    "type": "file",
+                    "id": "1gtBve208kMd08USFl2uzJ1H5f8psxjkW",
+                    "mimeType": "image/jpeg",
+                    "size": "450504"
+                  },
+                  {
+                    "name": "FB401_PC1_26-1_Romero.jpeg",
+                    "type": "file",
+                    "id": "1k4ug0uMi5NgR3ti7Xyclb_VoiSoS_Ups",
+                    "mimeType": "image/jpeg",
+                    "size": "187911"
+                  },
+                  {
+                    "name": "FB401_PC1_23-2_Romero_Solucionario.pdf",
+                    "type": "file",
+                    "id": "1dgdcZsjKhX4F5Ya08yTql0DgIXlZdVfV",
+                    "mimeType": "application/pdf",
+                    "size": "558123"
+                  }
+                ],
+                "total_files": 7
               },
               {
-                "name": "FB401_PC2_23-2_Romero_Solucionario.pdf",
-                "type": "file",
-                "id": "1VRkoiVH2HcEU79Sb9CQPH2ZklK_hjdz5",
-                "mimeType": "application/pdf",
-                "size": "676222"
+                "name": "PE",
+                "type": "folder",
+                "id": "1D3qii95nvZEJapNV9WCFJdx9fTC6Q8Mx",
+                "children": [
+                  {
+                    "name": "FB401_PE_26-2_Romero",
+                    "type": "file",
+                    "id": "1UkUXBJQbugAMuCCEUlvto-D2bzeO61g0",
+                    "mimeType": "image/jpeg",
+                    "size": "114919"
+                  },
+                  {
+                    "name": "FB401_PE_26-1_Sol..pdf",
+                    "type": "file",
+                    "id": "1NuV2WxWUtiPdj0-euDiYb8ODicJVb0j3",
+                    "mimeType": "application/pdf",
+                    "size": "2307069"
+                  },
+                  {
+                    "name": "FB401_PE_25-2_Romero",
+                    "type": "file",
+                    "id": "1DskoLvdcjWeqB_frrFTvkr7nDlG5aUyg",
+                    "mimeType": "image/jpeg",
+                    "size": "114478"
+                  },
+                  {
+                    "name": "FB401_PE_23-2_Romero",
+                    "type": "file",
+                    "id": "1zrq58y2W1B-3r21ed5N4han99cVvmB5D",
+                    "mimeType": "image/jpeg",
+                    "size": "97345"
+                  },
+                  {
+                    "name": "FB401_PE_23-1_Romero.jpg",
+                    "type": "file",
+                    "id": "10wbhK-2Kb91JPSmvJ--Ge4yi1JiYImRj",
+                    "mimeType": "image/jpeg",
+                    "size": "156220"
+                  },
+                  {
+                    "name": "FB401_PE_24-1_Romero.jpg",
+                    "type": "file",
+                    "id": "1pd_dyHUG-625K1Gjj1BY_rJgGGbepOdU",
+                    "mimeType": "image/jpeg",
+                    "size": "277770"
+                  }
+                ],
+                "total_files": 6
               }
             ],
-            "total_files": 7
+            "total_files": 31
           },
           {
             "name": "Prof._Cañote",
@@ -4673,6 +5336,13 @@
                 "type": "folder",
                 "id": "1XnJ1b5CZI8bDHn5T6ZdoWwPFVZgb9Cjf",
                 "children": [
+                  {
+                    "name": "FB401_PC5_25-1_Cañote.jpg",
+                    "type": "file",
+                    "id": "1-FTGoJMwI-Xpti-cjNbnBe7drngnpv08",
+                    "mimeType": "image/jpeg",
+                    "size": "179136"
+                  },
                   {
                     "name": "FB401_PC5_23-2_Cañote.jpg",
                     "type": "file",
@@ -4695,13 +5365,27 @@
                     "size": "286551"
                   }
                 ],
-                "total_files": 3
+                "total_files": 4
               },
               {
                 "name": "PC4",
                 "type": "folder",
                 "id": "1jiKh0GocROE2Ep8NEW7nqaW8Cc2FtyhS",
                 "children": [
+                  {
+                    "name": "FB401_PC4_21-1_Cañote.pdf",
+                    "type": "file",
+                    "id": "12dyDC-cT2By2TfKdHl70jFcGLVBaCkUP",
+                    "mimeType": "application/pdf",
+                    "size": "81900"
+                  },
+                  {
+                    "name": "FB401_PC4_24-1_Cañote.pdf",
+                    "type": "file",
+                    "id": "1Box_074MHDXZEBvfojFzHwhELC8A2EsB",
+                    "mimeType": "application/pdf",
+                    "size": "119566"
+                  },
                   {
                     "name": "FB401_PC4_23-1_Cañote.pdf",
                     "type": "file",
@@ -4724,13 +5408,27 @@
                     "size": "134316"
                   }
                 ],
-                "total_files": 3
+                "total_files": 5
               },
               {
                 "name": "PC2",
                 "type": "folder",
                 "id": "1dVWpWMlO-uY_aRMkwuxuWRYIimVMmTfj",
                 "children": [
+                  {
+                    "name": "FB401_PC2_24-1_Cañote.jpg",
+                    "type": "file",
+                    "id": "1TLICNknwfyvUPZqmWSEgSdTXCwe30DgO",
+                    "mimeType": "image/jpeg",
+                    "size": "286331"
+                  },
+                  {
+                    "name": "FB401_PC2_20-2_Cañote",
+                    "type": "file",
+                    "id": "1wR4o45qkI1-bmZ37_JqjNNjcBGMAvA6J",
+                    "mimeType": "application/pdf",
+                    "size": "81072"
+                  },
                   {
                     "name": "FB401_PC2_22-2_Cañote.jpg",
                     "type": "file",
@@ -4746,13 +5444,62 @@
                     "size": "153122"
                   }
                 ],
-                "total_files": 2
+                "total_files": 4
               },
               {
                 "name": "PC1",
                 "type": "folder",
                 "id": "1PSZ4uyWk_-K2Tv8xpl_uMVTN6WOvYJKI",
                 "children": [
+                  {
+                    "name": "FV401_PC1_26-2_-_Cañote",
+                    "type": "file",
+                    "id": "19qda7pEbmE3tOdEHfu93ijm0S86XNW7B",
+                    "mimeType": "image/jpeg",
+                    "size": "1059183"
+                  },
+                  {
+                    "name": "FB401_PC1_25-1_Cañote.jpg",
+                    "type": "file",
+                    "id": "1Y5KD489QKOPK7ermCHaK7t3sQL-j0pp5",
+                    "mimeType": "image/jpeg",
+                    "size": "219490"
+                  },
+                  {
+                    "name": "FB401_PC1_26-1_Cañote.pdf",
+                    "type": "file",
+                    "id": "1ym7VwrOV5GvOjwicqBLXoHGluWELqU8D",
+                    "mimeType": "application/pdf",
+                    "size": "151858"
+                  },
+                  {
+                    "name": "FB401_PC1_21-2_Cañote.pdf",
+                    "type": "file",
+                    "id": "16UW8mfagB0M87GxXr5aCC_VLnRLIXeU1",
+                    "mimeType": "application/pdf",
+                    "size": "96958"
+                  },
+                  {
+                    "name": "FB401_PC1_21-1_Cañote.pdf",
+                    "type": "file",
+                    "id": "16FJ7-xhJVhT0TwCbNfy1VKstmbbXtRWu",
+                    "mimeType": "application/pdf",
+                    "size": "120176"
+                  },
+                  {
+                    "name": "FB401_PC1_24-2_Cañote.jpg",
+                    "type": "file",
+                    "id": "1UlD7WprLWi3MviKp87Vjr5w-rIGbFT4k",
+                    "mimeType": "image/jpeg",
+                    "size": "190062"
+                  },
+                  {
+                    "name": "FB401_PC1_24-1_Cañote.jpg",
+                    "type": "file",
+                    "id": "1DsIUTFC4-sOI7bObWQLMGGKrxB0d1Tk9",
+                    "mimeType": "image/jpeg",
+                    "size": "63741"
+                  },
                   {
                     "name": "FB401_PC1_22-2_Cañote.pdf",
                     "type": "file",
@@ -4789,13 +5536,27 @@
                     "size": "176595"
                   }
                 ],
-                "total_files": 5
+                "total_files": 12
               },
               {
                 "name": "PE",
                 "type": "folder",
                 "id": "1GO6dGr6ctEbLf7_1jRB68zz1iaIbllhP",
                 "children": [
+                  {
+                    "name": "FB401_PE_21-2_Cañote",
+                    "type": "file",
+                    "id": "1-TyVaHp6xPn1XsHcLmForafUT_rrS-LB",
+                    "mimeType": "application/pdf",
+                    "size": "178178"
+                  },
+                  {
+                    "name": "FB401_PE_22-2_Cañote.jpg",
+                    "type": "file",
+                    "id": "1af45BH4J-Ycap_GELYCUFUu_0j1WC1hw",
+                    "mimeType": "image/jpeg",
+                    "size": "53542"
+                  },
                   {
                     "name": "FB401_PE_20-2_Cañote.pdf",
                     "type": "file",
@@ -4811,25 +5572,10 @@
                     "size": "187911"
                   }
                 ],
-                "total_files": 2
+                "total_files": 4
               }
             ],
-            "total_files": 15
-          },
-          {
-            "name": "Prof._Zegarra",
-            "type": "folder",
-            "id": "1GIr_CQSMpAo0rXylyjM3e5ufca7P_fWb",
-            "children": [
-              {
-                "name": "FB401_PE_25-1_Zegarra.pdf",
-                "type": "file",
-                "id": "1sKFagr3tFDuUcXcgkpoiiEcGizQtAt0R",
-                "mimeType": "application/pdf",
-                "size": "187391"
-              }
-            ],
-            "total_files": 1
+            "total_files": 29
           },
           {
             "name": "Prof._Salcedo",
@@ -4837,10 +5583,67 @@
             "id": "1LAZSq1o1mc9nw7YgVOu-b9p8cZqX_3FM",
             "children": [
               {
+                "name": "PE",
+                "type": "folder",
+                "id": "1rzRhMtUYidz929lZd7cmJTvfAN5ef1Oz",
+                "children": [
+                  {
+                    "name": "FB401_PE_21-1_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1WaJ8vWm8YOELe6kwl2kYMvZw5oHqtFCt",
+                    "mimeType": "application/pdf",
+                    "size": "232589"
+                  },
+                  {
+                    "name": "FB401_PE_23-1_Salcedo.jpg",
+                    "type": "file",
+                    "id": "18GqYcE04jcwvXW7AJmbtj58-bVcSLv8r",
+                    "mimeType": "image/jpeg",
+                    "size": "96022"
+                  },
+                  {
+                    "name": "FB401_PE_25-1_Salcedo.jpg",
+                    "type": "file",
+                    "id": "1ydjasRGYP9cpY7FG9ghnRYmptIL9jU6k",
+                    "mimeType": "image/jpeg",
+                    "size": "199873"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
                 "name": "PC5",
                 "type": "folder",
                 "id": "1nVpMZ__IfJsEDuXa-MMDceIZwT-gQbrM",
                 "children": [
+                  {
+                    "name": "FB401_PC5_21-2_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1Asse31Yex3ZeGj22v2q2eMTk1CUCvxd3",
+                    "mimeType": "application/pdf",
+                    "size": "226365"
+                  },
+                  {
+                    "name": "FB401_PC5_23-2_Salcedo.pdf",
+                    "type": "file",
+                    "id": "13ON8Oo9GWeuhYb8vT93wz6sFZE0d896l",
+                    "mimeType": "application/pdf",
+                    "size": "131089"
+                  },
+                  {
+                    "name": "FB401_PC5_25-1_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1XCdo8YcTLQs87LhiF6101wvOTnSmobnY",
+                    "mimeType": "application/pdf",
+                    "size": "168031"
+                  },
+                  {
+                    "name": "FB401_PC5_23-1_Salcedo",
+                    "type": "file",
+                    "id": "1VJ109LJX9FsAmaK04RTyAutsPOW-mWx4",
+                    "mimeType": "application/pdf",
+                    "size": "1284700"
+                  },
                   {
                     "name": "FB401_PC5_26-1_Salcedo.jpeg",
                     "type": "file",
@@ -4849,13 +5652,48 @@
                     "size": "133862"
                   }
                 ],
-                "total_files": 1
+                "total_files": 5
               },
               {
                 "name": "PC4",
                 "type": "folder",
                 "id": "1pQYvmFuXoZHpkpoNSQpLZZQXfSfpkLbF",
                 "children": [
+                  {
+                    "name": "FB401_PC4_23-2_Salcedo",
+                    "type": "file",
+                    "id": "1sZ6166LXf3sF2HG7q0hrvzBMdjSopWyt",
+                    "mimeType": "application/pdf",
+                    "size": "549716"
+                  },
+                  {
+                    "name": "FB401_PC4_25-1_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1CovFVyBSSC3JehmXfV25dZ_CWzdHCT3D",
+                    "mimeType": "application/pdf",
+                    "size": "245954"
+                  },
+                  {
+                    "name": "FB401_PC4_20-2_Salcedo",
+                    "type": "file",
+                    "id": "1gwzbLXEFwdxfHnPornva3dO_A6zVYjWM",
+                    "mimeType": "application/pdf",
+                    "size": "256808"
+                  },
+                  {
+                    "name": "FB401_PC4_23-1_Salcedo",
+                    "type": "file",
+                    "id": "1dFATgwOE1LHKZh98woOS454t-xXxqCFf",
+                    "mimeType": "application/pdf",
+                    "size": "227667"
+                  },
+                  {
+                    "name": "FB401_PC4_21-2_Salcedo_Solucionario",
+                    "type": "file",
+                    "id": "1YGIUXk6NHOFkqv9bhkxLExycpgiDs-Ws",
+                    "mimeType": "application/pdf",
+                    "size": "1205685"
+                  },
                   {
                     "name": "FB401_PC4_26-1_Salcedo.jpeg",
                     "type": "file",
@@ -4864,13 +5702,48 @@
                     "size": "85097"
                   }
                 ],
-                "total_files": 1
+                "total_files": 6
               },
               {
                 "name": "PC3",
                 "type": "folder",
                 "id": "17ZTseCXOrmzGlzKOIZATg6SBozLM1eza",
                 "children": [
+                  {
+                    "name": "FB401_PC3_23-2_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1tFftboTuYAxtYgUZ9hUhVfa-QNWWO7sV",
+                    "mimeType": "application/pdf",
+                    "size": "79167"
+                  },
+                  {
+                    "name": "FB401_PC3_20-2_Salcedo_Solucionario",
+                    "type": "file",
+                    "id": "1r4MANEs_OiU9Z36sgDq5PkfFb_p2Gb0M",
+                    "mimeType": "application/pdf",
+                    "size": "2895096"
+                  },
+                  {
+                    "name": "FB401_PC3_21-1_Salcedo_Sol..pdf",
+                    "type": "file",
+                    "id": "17N-4lcyU-QFq5H56Byr1EFOP4if2OIBo",
+                    "mimeType": "application/pdf",
+                    "size": "854185"
+                  },
+                  {
+                    "name": "FB401_PC3_22-1_Salcedo_Sol..pdf",
+                    "type": "file",
+                    "id": "1-PkJMow_4AUWzV_fP39lb_Mw5Xf1RaQy",
+                    "mimeType": "application/pdf",
+                    "size": "557969"
+                  },
+                  {
+                    "name": "FB401_PC3_25-1_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1oeyS_EXBBl9FOj-g7akZVPWup5bRuSSY",
+                    "mimeType": "application/pdf",
+                    "size": "217008"
+                  },
                   {
                     "name": "FB401_PC3_20-3_Salcedo_Solucionario.pdf",
                     "type": "file",
@@ -4891,29 +5764,36 @@
                     "id": "1H16UXsrS3gRuUfKL2r1aQlqld0kvkm0N",
                     "mimeType": "application/pdf",
                     "size": "942897"
-                  },
-                  {
-                    "name": "FB401_PC3_22-1_Salcedo_Sol._1.pdf",
-                    "type": "file",
-                    "id": "17N-4lcyU-QFq5H56Byr1EFOP4if2OIBo",
-                    "mimeType": "application/pdf",
-                    "size": "854185"
-                  },
-                  {
-                    "name": "FB401_PC3_22-1_Salcedo_Sol._2.pdf",
-                    "type": "file",
-                    "id": "1-PkJMow_4AUWzV_fP39lb_Mw5Xf1RaQy",
-                    "mimeType": "application/pdf",
-                    "size": "557969"
                   }
                 ],
-                "total_files": 5
+                "total_files": 8
               },
               {
                 "name": "PC2",
                 "type": "folder",
                 "id": "19oJduRz6plaqR7olDM8Serl7NRddE713",
                 "children": [
+                  {
+                    "name": "FB401_PC2_24-1_Salcedo.jpg",
+                    "type": "file",
+                    "id": "1qx9Sv6ny16MiJyJYhOEuPB2k807lS7dO",
+                    "mimeType": "image/jpeg",
+                    "size": "58843"
+                  },
+                  {
+                    "name": "FB401_PC2_23-2_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1jxeFzhep5uXmTOE6rg6yGt8Cs0h_Mw1g",
+                    "mimeType": "application/pdf",
+                    "size": "100301"
+                  },
+                  {
+                    "name": "FB401_PC2_23-1_Salcedo",
+                    "type": "file",
+                    "id": "1gjt3Aqb2D7me4VCaQcuH7zkMS2PewhC9",
+                    "mimeType": "application/pdf",
+                    "size": "739213"
+                  },
                   {
                     "name": "FB401_PC2_22-1_Salcedo_Solucionario.pdf",
                     "type": "file",
@@ -4936,13 +5816,41 @@
                     "size": "388889"
                   }
                 ],
-                "total_files": 3
+                "total_files": 6
               },
               {
                 "name": "PC1",
                 "type": "folder",
                 "id": "1qMdrfcD1Ec_Y7qK_Fs12YAs7Cm_8kZHq",
                 "children": [
+                  {
+                    "name": "FB401_PC1_24-1_Salcedo.jpg",
+                    "type": "file",
+                    "id": "19xuIHpTEdmA44tGe_fAs2qDDTKH_4tLq",
+                    "mimeType": "image/jpeg",
+                    "size": "187220"
+                  },
+                  {
+                    "name": "FB401_PC1_23-2_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1MyhjJVgcrsFQ72tjHttP9BoPwcIIkCb2",
+                    "mimeType": "application/pdf",
+                    "size": "131899"
+                  },
+                  {
+                    "name": "FB401_PC1_25-1_Salcedo.pdf",
+                    "type": "file",
+                    "id": "1SJT106Nib7B0CiA3A5Ygp4n_Edt4A2Re",
+                    "mimeType": "application/pdf",
+                    "size": "215341"
+                  },
+                  {
+                    "name": "FB401_PC1_22-3_Salcedo",
+                    "type": "file",
+                    "id": "1c__ZrhSay46sDOEwwLElEHV--aEtkWhn",
+                    "mimeType": "application/pdf",
+                    "size": "88393"
+                  },
                   {
                     "name": "FB401_PC1_20-2_Salcedo_Solucionario.pdf",
                     "type": "file",
@@ -4986,10 +5894,10 @@
                     "size": "390335"
                   }
                 ],
-                "total_files": 6
+                "total_files": 10
               }
             ],
-            "total_files": 16
+            "total_files": 38
           },
           {
             "name": "ES",
@@ -4997,24 +5905,94 @@
             "id": "10SUchoupfcv6tgdQPpCjrEIXPlwiKCrM",
             "children": [
               {
-                "name": "FB401_ES_26-1",
+                "name": "FB401_ES_26-2.pdf",
                 "type": "file",
-                "id": "1ZsZPWF9zfRciuUMzn_DrjT6suqoOzJn_",
+                "id": "1DPJJEBvsk6yuVMFHUL9IfdnWVFKh7gcx",
                 "mimeType": "application/pdf",
-                "size": "296650"
+                "size": "1174373"
               },
               {
-                "name": "FB401_ES_26-1_Solucionario",
+                "name": "FB401_ES_26-2_Solucionario.pdf",
+                "type": "file",
+                "id": "1yxyrj2HpwDmVoa4xN6c6fdkYzmSdlUm9",
+                "mimeType": "application/pdf",
+                "size": "687170"
+              },
+              {
+                "name": "FB401_ES_25-2_Solucionario.pdf",
+                "type": "file",
+                "id": "1VW9pDC091dsXSY58Ht_JQvB1iz63n316",
+                "mimeType": "application/pdf",
+                "size": "983142"
+              },
+              {
+                "name": "FB401_ES_24-1_Solucionario.pdf",
+                "type": "file",
+                "id": "1MV6MP6vS8MmUZY-XF0TI-L8wdpuZU5OI",
+                "mimeType": "application/pdf",
+                "size": "300230"
+              },
+              {
+                "name": "FB401_ES_21-1_Solucionario.pdf",
+                "type": "file",
+                "id": "1rgL1QboSKuJycFnDmvGgkfTJNHmRAolg",
+                "mimeType": "application/pdf",
+                "size": "418718"
+              },
+              {
+                "name": "FB401_ES_26-1_Solucionario.pdf",
                 "type": "file",
                 "id": "1lyyG0RnIoVP0fwwQF_QyQ_vxPOETb75y",
                 "mimeType": "application/pdf",
                 "size": "1425368"
               },
               {
-                "name": "Planchas_Antiguas_(pre_2020)",
+                "name": "FB401_ES_26-1.pdf",
+                "type": "file",
+                "id": "1ZsZPWF9zfRciuUMzn_DrjT6suqoOzJn_",
+                "mimeType": "application/pdf",
+                "size": "296650"
+              },
+              {
+                "name": "FB401_ES_25-1.pdf",
+                "type": "file",
+                "id": "1Rd6NYG8huDOxJ4scT_DxBC3CKzOMSnEN",
+                "mimeType": "application/pdf",
+                "size": "343102"
+              },
+              {
+                "name": "FB401_ES_23-1_Solucionario.pdf",
+                "type": "file",
+                "id": "1Uj_UrTYb_B4pfxWuswCff7fk6K5TdXO6",
+                "mimeType": "application/pdf",
+                "size": "604126"
+              },
+              {
+                "name": "FB401_ES_22-2.pdf",
+                "type": "file",
+                "id": "1Oyf7QOfka63bnKP3wsM1Fe6P__whpU1j",
+                "mimeType": "application/pdf",
+                "size": "242630"
+              },
+              {
+                "name": "FB401_ES_23-2.pdf",
+                "type": "file",
+                "id": "1wq2O1jAIvI77lD-_3QuUK2-Qdit6jkKR",
+                "mimeType": "application/pdf",
+                "size": "358770"
+              },
+              {
+                "name": "Planchas_Antiguas",
                 "type": "folder",
                 "id": "1vdUfpjI79axr49yy7j97l3y3OwA3VBxW",
                 "children": [
+                  {
+                    "name": "FB401_ES_19-2.pdf",
+                    "type": "file",
+                    "id": "1y0mqjLNXeoEPa8mGCX2Epr26b4deddRn",
+                    "mimeType": "application/pdf",
+                    "size": "549673"
+                  },
                   {
                     "name": "F2_SUSTI_18-1_W_SOLUCIONARIO.pdf",
                     "type": "file",
@@ -5065,7 +6043,7 @@
                     "size": "2893381"
                   }
                 ],
-                "total_files": 7
+                "total_files": 8
               },
               {
                 "name": "FB401_ES_21-2_Solucionario.pdf",
@@ -5089,7 +6067,7 @@
                 "size": "790751"
               }
             ],
-            "total_files": 12
+            "total_files": 22
           },
           {
             "name": "EF",
@@ -5097,11 +6075,32 @@
             "id": "1Kc5TNZzrszTct_et8He-Pid_v5g6mJna",
             "children": [
               {
-                "name": "FB401_EF_26-1_Solucionario",
+                "name": "FB401_EF_26-2_Solucionario.pdf",
+                "type": "file",
+                "id": "1juI5g2QM8SvjSc08pEoNY_0DQDoWVSHt",
+                "mimeType": "application/pdf",
+                "size": "1147269"
+              },
+              {
+                "name": "FB401_EF_26-2.pdf",
+                "type": "file",
+                "id": "1j3tOd5TEpA8ssXSyU0Id9pYFZrK2tCVw",
+                "mimeType": "application/pdf",
+                "size": "358625"
+              },
+              {
+                "name": "FB401_EF_26-1_Solucionario.pdf",
                 "type": "file",
                 "id": "1mUGD8WOBZnDk6B3ROP1ivBQb31IQCT5f",
                 "mimeType": "application/pdf",
                 "size": "892571"
+              },
+              {
+                "name": "FB401_EF_21-2.pdf",
+                "type": "file",
+                "id": "1W9ZE7Y-3Qq7nFi_NcO3Lzr_3k5OtiWvx",
+                "mimeType": "application/pdf",
+                "size": "155796"
               },
               {
                 "name": "FB401_EF_26-1.pdf",
@@ -5109,13 +6108,6 @@
                 "id": "14A-OwiJp_pUxKTLqIT7Qk4fvNRFf2w2U",
                 "mimeType": "application/pdf",
                 "size": "304972"
-              },
-              {
-                "name": "FB401_EF_21-2_ENUNCIADO.pdf",
-                "type": "file",
-                "id": "1W9ZE7Y-3Qq7nFi_NcO3Lzr_3k5OtiWvx",
-                "mimeType": "application/pdf",
-                "size": "155796"
               },
               {
                 "name": "FB401_EF_25-2.pdf",
@@ -5266,13 +6258,6 @@
                 "size": "1722130"
               },
               {
-                "name": "FB401_EF_21-2.pdf",
-                "type": "file",
-                "id": "1kkAztZ7TfQREgSYXg-zmQoW8NyGqH8Rp",
-                "mimeType": "application/pdf",
-                "size": "970662"
-              },
-              {
                 "name": "FB401_EF_21-1.pdf",
                 "type": "file",
                 "id": "13HgVm6XFdCfz292nEHu6CAnUglHqj_rT",
@@ -5301,13 +6286,6 @@
                 "size": "845963"
               },
               {
-                "name": "EFB401_EF_21-2_Solucionario.pdf",
-                "type": "file",
-                "id": "1rFKiwVspWDg8Ad-qyaEUzMhT0JTWVVt7",
-                "mimeType": "application/pdf",
-                "size": "835976"
-              },
-              {
                 "name": "FB401_EF_20-1_Solucionario.pdf",
                 "type": "file",
                 "id": "1mmLvY10OWKcXlnHC6BrS-zP3WMsYmya1",
@@ -5329,6 +6307,41 @@
             "type": "folder",
             "id": "1092rU1l_l-gh3l1qHFw53DaB0GJiOfIy",
             "children": [
+              {
+                "name": "FB401_EP_26-2_Solucionario.pdf",
+                "type": "file",
+                "id": "1A7yWXrFg8pFj4N9OGG4D3P633-1MemTJ",
+                "mimeType": "application/pdf",
+                "size": "1474107"
+              },
+              {
+                "name": "FB401_EP_25-1_Sol.pdf",
+                "type": "file",
+                "id": "1eMxFgQt4P4GSJ2bhdU4hvdD7AIq7yjG6",
+                "mimeType": "application/pdf",
+                "size": "1220169"
+              },
+              {
+                "name": "FB401_EP_25-2_Sol.pdf",
+                "type": "file",
+                "id": "1tzWrIPNq_TCdUgkv-9ecJn1CvLEuj7-N",
+                "mimeType": "application/pdf",
+                "size": "1220101"
+              },
+              {
+                "name": "FB401_EP_20-2_Quizziz.pdf",
+                "type": "file",
+                "id": "15cXrJZEjkgNoOdnOGgtvIw9ZmwPOBRaP",
+                "mimeType": "application/pdf",
+                "size": "174827"
+              },
+              {
+                "name": "FB401_EP_22-2_Solucionario.pdf",
+                "type": "file",
+                "id": "1J_nrQln_pIPVvu3ZQ6NG3gvtUvBMg7F8",
+                "mimeType": "application/pdf",
+                "size": "739512"
+              },
               {
                 "name": "FB401_EP_24-1_Solucionario.pdf",
                 "type": "file",
@@ -5377,13 +6390,6 @@
                 "id": "1klRA43BbAFIx4AQOZlFSP259vswCWT1L",
                 "mimeType": "application/pdf",
                 "size": "434587"
-              },
-              {
-                "name": "QUIZZIZ_FB401_EP_20-2.pdf",
-                "type": "file",
-                "id": "15cXrJZEjkgNoOdnOGgtvIw9ZmwPOBRaP",
-                "mimeType": "application/pdf",
-                "size": "174827"
               },
               {
                 "name": "Planchas_Antiguas_(pre_2020)",
@@ -5513,7 +6519,7 @@
                 "size": "355349"
               }
             ],
-            "total_files": 25
+            "total_files": 29
           },
           {
             "name": "Prof._Bartolomé",
@@ -5521,7 +6527,22 @@
             "id": "1Pio0SIF55qSwdCe9OXyfTQA81571v5F0",
             "children": [
               {
-                "name": "CUADERNO_FISICA2_BARTO.pdf",
+                "name": "TEST",
+                "type": "folder",
+                "id": "18zcpxi6NH-cXFhkoV5hnCwYdCpkxiCbH",
+                "children": [
+                  {
+                    "name": "TEST_5.jpeg",
+                    "type": "file",
+                    "id": "1yfZdojbKS6fVp-0fhEe1bg-q1BNSv64Z",
+                    "mimeType": "image/jpeg",
+                    "size": "70490"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Cuaderno_Física_2_-_Barto_(By_Kishi)",
                 "type": "file",
                 "id": "1d-6a-O4utEH2tZqheLZXql-K4CeMBOtx",
                 "mimeType": "application/pdf",
@@ -5532,6 +6553,13 @@
                 "type": "folder",
                 "id": "1_UbMPEUV_MyVLb7pcbWTXe1cweZvLX7v",
                 "children": [
+                  {
+                    "name": "PE_26-2",
+                    "type": "file",
+                    "id": "15bdqVBSz6AebtTHABFKBMxIkCx_90d37",
+                    "mimeType": "application/pdf",
+                    "size": "2092236"
+                  },
                   {
                     "name": "PE_22-2.pdf",
                     "type": "file",
@@ -5561,13 +6589,27 @@
                     "size": "377381"
                   }
                 ],
-                "total_files": 4
+                "total_files": 5
               },
               {
                 "name": "PC5",
                 "type": "folder",
                 "id": "1ZBI_gh-0yoqYTq0HtF6gtPDVN93PcoNP",
                 "children": [
+                  {
+                    "name": "FB401_PC5_26-2_Bartolomé_A.pdf",
+                    "type": "file",
+                    "id": "1yTjU5XtQezfCJGfNqlbwZcKS_W7GdvfS",
+                    "mimeType": "application/pdf",
+                    "size": "2296958"
+                  },
+                  {
+                    "name": "FB401_PC5_26-2_Bartolomé_Y.pdf",
+                    "type": "file",
+                    "id": "1TF6g8LWvfWEWuGzxs8kKseXPZegT-dYh",
+                    "mimeType": "application/pdf",
+                    "size": "567545"
+                  },
                   {
                     "name": "FB401_PC5_26-1_Bartolomé_A.pdf",
                     "type": "file",
@@ -5590,7 +6632,7 @@
                     "size": "416915"
                   }
                 ],
-                "total_files": 3
+                "total_files": 5
               },
               {
                 "name": "PC4",
@@ -5598,18 +6640,46 @@
                 "id": "1GhALWubQdgA1Qp5St-o8SqOzCgSSPleZ",
                 "children": [
                   {
-                    "name": "SOLUCIÓN_CUARTA_PRACTICA_CALIFICADA_FISICA_II(A)-2026-I.pdf",
+                    "name": "FB401_PC4_25-2_Bartolomé_.pdf",
                     "type": "file",
-                    "id": "1YXuXr8toLMn0LfkgC7gbVwkf0N_EG2Dw",
+                    "id": "1KSJyCefaRgWLl7c-sA_bC4SifVK44Frq",
                     "mimeType": "application/pdf",
-                    "size": "384032"
+                    "size": "139664"
                   },
                   {
-                    "name": "FB401_PC4_21-2_Bartolomé_W_SOLUCIONARIO.pdf",
+                    "name": "FB401_PC4_26-2_Bartolomé_A.pdf",
+                    "type": "file",
+                    "id": "1kowRQOgV7FsxYJSS5qaOJAw8uraiUWUz",
+                    "mimeType": "application/pdf",
+                    "size": "1630019"
+                  },
+                  {
+                    "name": "FB401_PC4_26-2_Bartolomé_Y",
+                    "type": "file",
+                    "id": "1LlQcGSWjHiJT7rS0stIN2kIwIR_0tuYj",
+                    "mimeType": "application/pdf",
+                    "size": "1416833"
+                  },
+                  {
+                    "name": "FB401_PC4_22-2_Bartolomé_W_Sol..pdf",
+                    "type": "file",
+                    "id": "1nbDIUl-vh5CbaD0r4hB7HlpwiUTgOF5D",
+                    "mimeType": "application/pdf",
+                    "size": "232811"
+                  },
+                  {
+                    "name": "FB401_PC4_21-2_Bartolomé_W_Sol..pdf",
                     "type": "file",
                     "id": "1qs1z2MOD6el2IleXDTy2PcJjXqxSbNmX",
                     "mimeType": "application/pdf",
                     "size": "319525"
+                  },
+                  {
+                    "name": "FB401_PC4_26-1_Bartolomé_A_Sol.",
+                    "type": "file",
+                    "id": "1YXuXr8toLMn0LfkgC7gbVwkf0N_EG2Dw",
+                    "mimeType": "application/pdf",
+                    "size": "384032"
                   },
                   {
                     "name": "FB401_PC4_21-2_Bartolomé_W.pdf",
@@ -5640,7 +6710,7 @@
                     "size": "214494"
                   }
                 ],
-                "total_files": 6
+                "total_files": 10
               },
               {
                 "name": "PC3",
@@ -5648,7 +6718,49 @@
                 "id": "1T8XefJlyirjwsDOFIRhK4dZWPHh8rKjg",
                 "children": [
                   {
-                    "name": "SOLUCIÓN_TERCERA_PRACTICA_CALIFICADA_FISICA_II(A)-2026-I.pdf",
+                    "name": "FB401_PC3_26-2_Bartolomé_Y.pdf",
+                    "type": "file",
+                    "id": "1Hb610uyUGV8nTnkS5rePLyQ9Drfh-AJJ",
+                    "mimeType": "application/pdf",
+                    "size": "1053719"
+                  },
+                  {
+                    "name": "FB401_PC3_26-2_Bartolomé_A.pdf",
+                    "type": "file",
+                    "id": "1PLsFlfeXJ64jMvkOMfLnOj6iQH7zQJhZ",
+                    "mimeType": "application/pdf",
+                    "size": "674875"
+                  },
+                  {
+                    "name": "FB401_PC3_22-2_Bartolomé_W_Sol..pdf",
+                    "type": "file",
+                    "id": "13Isip6P1bq_mMdM8w97oMSNCv0i9rntk",
+                    "mimeType": "application/pdf",
+                    "size": "352381"
+                  },
+                  {
+                    "name": "FB401_PC3_22-1_Bartolomé_W_Sol..pdf",
+                    "type": "file",
+                    "id": "1aiaa_zRKGqR0T9zlOw9EIOKMjTJRX64k",
+                    "mimeType": "application/pdf",
+                    "size": "252498"
+                  },
+                  {
+                    "name": "FB401_PC3_25-1_Bartolomé_A.pdf",
+                    "type": "file",
+                    "id": "1uibGLK9BuvzgA7z3cXUg2iByS9deRF1X",
+                    "mimeType": "application/pdf",
+                    "size": "66471"
+                  },
+                  {
+                    "name": "FB401_PC3_22-2_Bartolomé_W.pdf",
+                    "type": "file",
+                    "id": "1Jf2xU7RcjVcM9vsLnB6VB3eeoR73uMB5",
+                    "mimeType": "application/pdf",
+                    "size": "197009"
+                  },
+                  {
+                    "name": "FB401_PC3_26-1_Bartolomé_A_Sol.",
                     "type": "file",
                     "id": "10uqbBoSwq2SmbtSMPPOgB6cUg2-zKjPw",
                     "mimeType": "application/pdf",
@@ -5662,41 +6774,34 @@
                     "size": "206466"
                   },
                   {
-                    "name": "FB401_PC3_22-1_Bartolomé_W_SOLUCIONARIO.pdf",
-                    "type": "file",
-                    "id": "1aiaa_zRKGqR0T9zlOw9EIOKMjTJRX64k",
-                    "mimeType": "application/pdf",
-                    "size": "252498"
-                  },
-                  {
-                    "name": "FB401_PC3_22-2_Bartolomé_W.pdf",
-                    "type": "file",
-                    "id": "1_bnaqVeZgU_NYS_TJGb7oB5MQhG87MoT",
-                    "mimeType": "application/pdf",
-                    "size": "216053"
-                  },
-                  {
                     "name": "FB401_PC3_22-1_Bartolomé_W.pdf",
                     "type": "file",
                     "id": "1IgnTA7lusAzRVhJVLzO1KZYtVJSvJxue",
                     "mimeType": "application/pdf",
                     "size": "171576"
-                  },
-                  {
-                    "name": "FB401_PC3_25-1_Bartolomé_A.pdf",
-                    "type": "file",
-                    "id": "1Hyt-CnqArFNLPpmgATO6IU1TU-i9vQIB",
-                    "mimeType": "application/pdf",
-                    "size": "212511"
                   }
                 ],
-                "total_files": 6
+                "total_files": 9
               },
               {
                 "name": "PC2",
                 "type": "folder",
                 "id": "1v4pmDl2kOedPi8ZSae93hWGpWwVQv37k",
                 "children": [
+                  {
+                    "name": "FB401_PC2_26-2_Bartolomé_A",
+                    "type": "file",
+                    "id": "117KImj2eL7cQaTbuT0gUBqEuP-xlTjd1",
+                    "mimeType": "application/pdf",
+                    "size": "1103422"
+                  },
+                  {
+                    "name": "FB401_PC2_26-1_Bartolomé_A_Sol.",
+                    "type": "file",
+                    "id": "1EQLK3oHQPncNKeJmjco-aVQXUsFIiX3e",
+                    "mimeType": "application/pdf",
+                    "size": "539229"
+                  },
                   {
                     "name": "FB401_PC2_22-2_Bartolomé_W.pdf",
                     "type": "file",
@@ -5747,13 +6852,6 @@
                     "size": "185737"
                   },
                   {
-                    "name": "SOLUCIÓN_SEGUNDA_PRACTICA_CALIFICADA_FISICA_II(A)-2026-I.pdf",
-                    "type": "file",
-                    "id": "1EQLK3oHQPncNKeJmjco-aVQXUsFIiX3e",
-                    "mimeType": "application/pdf",
-                    "size": "539229"
-                  },
-                  {
                     "name": "FB401_PC2_26-1_Bartolomé_A.pdf",
                     "type": "file",
                     "id": "1KBR50bxIwY3zInImQmtqA3cWBIkB_-I6",
@@ -5761,7 +6859,7 @@
                     "size": "203916"
                   }
                 ],
-                "total_files": 9
+                "total_files": 10
               },
               {
                 "name": "PC1",
@@ -5769,7 +6867,28 @@
                 "id": "1Hj93-nX-ZGGdwAW2lgXEgTio39KJFYEk",
                 "children": [
                   {
-                    "name": "FB401_PC1_24-1_Bartolomé_Y_Solucionario.pdf",
+                    "name": "FB401_PC1_21-2_Bartolomé_W.pdf",
+                    "type": "file",
+                    "id": "1osypEBmni6dEl6YsKC3uhJsQroMe5Wzp",
+                    "mimeType": "application/pdf",
+                    "size": "249825"
+                  },
+                  {
+                    "name": "FB401_PC1_26-2_Bartolomé_Y.pdf",
+                    "type": "file",
+                    "id": "1k24x_oMi7HdPqdySoqtkAlsxZtNkhAhr",
+                    "mimeType": "application/pdf",
+                    "size": "942923"
+                  },
+                  {
+                    "name": "FB401_PC1_26-2_Bartolomé_A.pdf",
+                    "type": "file",
+                    "id": "1zBkUidXGxepzUwgkFa1vxF_8fgTtXrsm",
+                    "mimeType": "application/pdf",
+                    "size": "1531274"
+                  },
+                  {
+                    "name": "FB401_PC1_24-1_Bartolomé_Y_Sol..pdf",
                     "type": "file",
                     "id": "1bPfZbvogf_YwycdEyJfLAC1-9D50H-Id",
                     "mimeType": "application/pdf",
@@ -5825,13 +6944,13 @@
                     "size": "259348"
                   }
                 ],
-                "total_files": 8
+                "total_files": 11
               }
             ],
-            "total_files": 37
+            "total_files": 52
           }
         ],
-        "total_files": 150
+        "total_files": 264
       },
       {
         "name": "Libros",
@@ -6294,15 +7413,8 @@
           }
         ],
         "total_files": 58
-      },
-      {
-        "name": "Sílabo.pdf",
-        "type": "file",
-        "id": "16m58oOuGHDe84aKlnnwNZyI8BIVTVmsw",
-        "mimeType": "application/pdf",
-        "size": "250830"
       }
     ],
-    "total_files": 761
+    "total_files": 906
   }
 }

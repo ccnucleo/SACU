@@ -2,12 +2,178 @@
   "course_id": "SW403",
   "course_name": "Lenguajes_de_Programación_II_(Orientado_a_Objetos)",
   "id": "1zVGZI6tXyQX9LolxMxBBfTlqwXp7ZKtK",
-  "scanned_at": "2026-08-22T08:44:11.720615+00:00",
+  "scanned_at": "2027-01-01T03:59:30.675527+00:00",
   "tree": {
     "name": "Lenguajes_de_Programación_II_(Orientado_a_Objetos)",
     "type": "folder",
     "id": "1zVGZI6tXyQX9LolxMxBBfTlqwXp7ZKtK",
-    "children": [],
-    "total_files": 0
+    "children": [
+      {
+        "name": "Planchas",
+        "type": "folder",
+        "id": "13IOR5DPe_GtDOmT0t3rdFsCfN4x8jf6u",
+        "children": [
+          {
+            "name": "EF",
+            "type": "folder",
+            "id": "1UnfNZxeGc325Xq4FMF3eyADU1YBhhP-O",
+            "children": [
+              {
+                "name": "SW403_EF_26-2_SOL.pdf",
+                "type": "file",
+                "id": "19uXLvK_EYXojysjYozbdARsrSS-bKFDd",
+                "mimeType": "application/pdf",
+                "size": "111279"
+              },
+              {
+                "name": "SW403_EF_26-1.pdf",
+                "type": "file",
+                "id": "1xX71CeoQ75GPKN5RQ_P1nbAQC2hGdHKb",
+                "mimeType": "application/pdf",
+                "size": "281166"
+              },
+              {
+                "name": "SW403_EF_26-2.pdf",
+                "type": "file",
+                "id": "1uoW-laztIgGddG966-thJqrPPN6O2S4k",
+                "mimeType": "application/pdf",
+                "size": "125258"
+              },
+              {
+                "name": "SW403_EF_25-2",
+                "type": "file",
+                "id": "15S6ngYgKnAWvldidXQMexACw04HZmS1-",
+                "mimeType": "application/pdf",
+                "size": "245175"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "EP",
+            "type": "folder",
+            "id": "1Z7R_tDphRVGhakfvYRaj2T2PVqMF-ynG",
+            "children": [
+              {
+                "name": "SW403_EP_26-2_SOL.pdf",
+                "type": "file",
+                "id": "1f78QSJ-PHggpRntWjtQ4tU0UYn81vrrL",
+                "mimeType": "application/pdf",
+                "size": "389966"
+              },
+              {
+                "name": "SW403_EP_26-2.pdf",
+                "type": "file",
+                "id": "142kFDyzvbWsF0Aw7UkMjIILSe-a3QsWG",
+                "mimeType": "application/pdf",
+                "size": "349584"
+              },
+              {
+                "name": "SW403_EP_26-1.pdf",
+                "type": "file",
+                "id": "1LwPT4Rjf2Hj3nz7netUMvqC0dkLe9BcQ",
+                "mimeType": "application/pdf",
+                "size": "475501"
+              },
+              {
+                "name": "SW403_EP_25-2",
+                "type": "file",
+                "id": "1Rg-pE17fVyqSwpha_7pS88-O4rvl18f3",
+                "mimeType": "application/pdf",
+                "size": "224979"
+              }
+            ],
+            "total_files": 4
+          }
+        ],
+        "total_files": 8
+      },
+      {
+        "name": "Teoria",
+        "type": "folder",
+        "id": "1Mjvwb_DCn2AH-YR_5GeRZUQCsEvgFyD1",
+        "children": [
+          {
+            "name": "Tema22_-_Integración_de_Programación_Orientada_a_Objetos_con_Bases_de_Datos_(ORM).docx",
+            "type": "file",
+            "id": "1QIcEBkfn0ZG8bjDpOhFHOQ66qZBKAwyu",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "38489"
+          },
+          {
+            "name": "Tema20_-_Manejo_de_Excepciones_y_Gestión_de_Errores.docx",
+            "type": "file",
+            "id": "1crf3URV1zh97TWURkZOjxPNMivdPtI4m",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "30335"
+          },
+          {
+            "name": "Tema17_-_Refactorización_de_Código_y_Técnicas_de_Optimización.docx",
+            "type": "file",
+            "id": "18TIOVHBnJT3lKgegIjU5mrxv94RLImKP",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "37767"
+          },
+          {
+            "name": "Tema16_-_Buenas_Practicas.docx",
+            "type": "file",
+            "id": "1JJqFQmVGHZJ3ssDzcpc_MrbQcPsRoTgy",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "37745"
+          },
+          {
+            "name": "Tema13_-_Principios_SOLID.docx",
+            "type": "file",
+            "id": "17ccnBhcMPC1noo6JFjGDnNw4IEwhTI-b",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "29583"
+          },
+          {
+            "name": "Tema12_-_Herencia_y_Polimorfismo_en_profundidad.docx",
+            "type": "file",
+            "id": "15Ra1QAv5lvldpVrpUweForCdHhsaEv1Q",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "37977"
+          },
+          {
+            "name": "Tema10_-_Patrones_Singleton,_Factory.docx",
+            "type": "file",
+            "id": "1LSkZUSlAwqe26kjYpZpHziB-loaPe8Tc",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "38726"
+          },
+          {
+            "name": "Tema08_–_Manejo_de_Excepciones_y_Errores.docx",
+            "type": "file",
+            "id": "1h2xncZ23spVBoF8LoTBhqendQ98G2j4T",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "38858"
+          },
+          {
+            "name": "Tema05_-_Abstraccion_e_Interfaces.docx",
+            "type": "file",
+            "id": "1070ZR6xWo-yMwLJpzmkIz6bMDmGaJ1Ur",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "30566"
+          },
+          {
+            "name": "Tema01_-_Introducción.docx",
+            "type": "file",
+            "id": "1MgmWVXrP1PiyEKEeIgBRCmxkwUrRv_Qw",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "29812"
+          },
+          {
+            "name": "Tema04_-_Herencia_y_Polimorfismo.docx",
+            "type": "file",
+            "id": "1dIL5SraTmcuShgpKKkTPwe5hXBbefRht",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": "32036"
+          }
+        ],
+        "total_files": 11
+      }
+    ],
+    "total_files": 19
   }
 }

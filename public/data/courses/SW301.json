@@ -2,21 +2,14 @@
   "course_id": "SW301",
   "course_name": "Arquitectura_de_Computadoras_I",
   "id": "1fZUP3f6cCjo6EKJgkeW5MMK4aD51dE9t",
-  "scanned_at": "2026-08-22T08:44:44.554038+00:00",
+  "scanned_at": "2027-01-01T04:00:15.059046+00:00",
   "tree": {
     "name": "Arquitectura_de_Computadoras_I",
     "type": "folder",
     "id": "1fZUP3f6cCjo6EKJgkeW5MMK4aD51dE9t",
     "children": [
       {
-        "name": "Observaciones",
-        "type": "file",
-        "id": "1TG0wHkURSjI-h3NbiEnxiGhlGfMHZpiApqOL9-b0mtc",
-        "mimeType": "application/vnd.google-apps.document",
-        "size": "1024"
-      },
-      {
-        "name": "Practica",
+        "name": "Exámenes",
         "type": "folder",
         "id": "1D8qfHbpBdc9fu622fyf7O9rt3dEcypkD",
         "children": [
@@ -118,27 +111,48 @@
                 "id": "12koTyR3IknmhHyqIlYOGLgHWk-l0zv1m",
                 "children": [
                   {
-                    "name": "SOLUCION_DE_EF_2026.docx",
+                    "name": "EF_26-2.pdf",
                     "type": "file",
-                    "id": "1t-ba3S_7plFymuDccZe7dBF9Vz-pnfzF",
-                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    "size": "757230"
+                    "id": "1Wx6aN9xvP7xySxnR9OWvCCqG8UDcFtav",
+                    "mimeType": "application/pdf",
+                    "size": "455607"
                   },
                   {
-                    "name": "EF_25-I.pdf",
+                    "name": "EF_26-1.pdf",
+                    "type": "file",
+                    "id": "1fwwAAj81N9Um1EVw7h9kKn6-qJ7zyer6",
+                    "mimeType": "application/pdf",
+                    "size": "156460"
+                  },
+                  {
+                    "name": "EF_26-1_Sol.pdf",
+                    "type": "file",
+                    "id": "1ED6kCnPFerike3zQLpknHPM7n5v83uM5",
+                    "mimeType": "application/pdf",
+                    "size": "408522"
+                  },
+                  {
+                    "name": "EF_25-1.pdf",
                     "type": "file",
                     "id": "18iOJrveVyY2KdT1kO-eUqflaSfNKk4Vu",
                     "mimeType": "application/pdf",
                     "size": "2081632"
                   }
                 ],
-                "total_files": 2
+                "total_files": 4
               },
               {
                 "name": "EP",
                 "type": "folder",
                 "id": "1qPvVzOoahTeIqGxslBifbv137Blpjqt7",
                 "children": [
+                  {
+                    "name": "EP_26-2.pdf",
+                    "type": "file",
+                    "id": "1kbZmdcYZ3GjBYqKHWZV84_kHz6ytcwCu",
+                    "mimeType": "application/pdf",
+                    "size": "162109"
+                  },
                   {
                     "name": "EP_26-1_Sol",
                     "type": "file",
@@ -175,7 +189,7 @@
                     "size": "1196725"
                   }
                 ],
-                "total_files": 5
+                "total_files": 6
               },
               {
                 "name": "PC2",
@@ -243,7 +257,7 @@
                 "total_files": 5
               }
             ],
-            "total_files": 15
+            "total_files": 18
           },
           {
             "name": "Problemas",
@@ -275,7 +289,14 @@
             "total_files": 3
           }
         ],
-        "total_files": 26
+        "total_files": 29
+      },
+      {
+        "name": "Observaciones",
+        "type": "file",
+        "id": "1TG0wHkURSjI-h3NbiEnxiGhlGfMHZpiApqOL9-b0mtc",
+        "mimeType": "application/vnd.google-apps.document",
+        "size": "1024"
       },
       {
         "name": "Teoría",
@@ -414,6 +435,6 @@
         "size": "281875"
       }
     ],
-    "total_files": 43
+    "total_files": 46
   }
 }
