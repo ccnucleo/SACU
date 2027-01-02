@@ -1,0 +1,73 @@
+{
+  "course_id": "EC612",
+  "course_name": "Tecnología_del_Concreto_I",
+  "id": "1tmHyRR3ytCz91ukK3FeQC9Fuq4Og39kQ",
+  "scanned_at": "2026-12-26T08:03:32.994Z",
+  "tree": {
+    "name": "Tecnología_del_Concreto_I",
+    "type": "folder",
+    "id": "1tmHyRR3ytCz91ukK3FeQC9Fuq4Og39kQ",
+    "children": [
+      {
+        "name": "Tecnología_del_Concreto_I",
+        "type": "folder",
+        "id": "1hW83x0s5DEWmg9oOIvrUeuDG_nuzTM1V",
+        "children": [
+          {
+            "name": "Villegas",
+            "type": "folder",
+            "id": "1XpnxRl7Ve5Sq68_utOCLhvbpFgUENRoT",
+            "children": [
+              {
+                "name": "22-1_SOLUCIONARIO_EXAMEN_PARCIAL_EC_612_H.pdf",
+                "type": "file",
+                "id": "1_daUKnvrcsNoOOQAu_m9GpCDrVQjk8C6",
+                "mimeType": "application/pdf",
+                "size": "555653"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_22-1_EC_612_H.pdf",
+                "type": "file",
+                "id": "1-tejz7Zajo5okh0UpL-2RX_dxLkRamY9",
+                "mimeType": "application/pdf",
+                "size": "448117"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Ana_Torre",
+            "type": "folder",
+            "id": "1Z2miWCeUewvZFzImchoXRruE3-ogrxZw",
+            "children": [
+              {
+                "name": "EF.pdf",
+                "type": "file",
+                "id": "1ZH3nXxKfu7QLatKYdY4vbtrwuCr_PBt5",
+                "mimeType": "application/pdf",
+                "size": "283039"
+              },
+              {
+                "name": "EP_SOL",
+                "type": "file",
+                "id": "1GiCowQLDvlt8K8QDVXXEUhffhJsK-0hGvu2gkYGR5EY",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "560711"
+              },
+              {
+                "name": "EP",
+                "type": "file",
+                "id": "1wASNZXcKxBiJdUb_W9oYBj-SpW__plT4UDqlh47ierY",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "398524"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

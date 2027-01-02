@@ -1,0 +1,50 @@
+{
+  "course_id": "BFI01",
+  "course_name": "Física_I",
+  "id": "1pFLUlrn8OQR9HMqmN4S_64z5mybHR3UC",
+  "scanned_at": "2026-12-26T08:03:56.038Z",
+  "tree": {
+    "name": "Física_I",
+    "type": "folder",
+    "id": "1pFLUlrn8OQR9HMqmN4S_64z5mybHR3UC",
+    "children": [
+      {
+        "name": "FISICA_I",
+        "type": "folder",
+        "id": "1HzINF7UWP5fZ4FVScTsp_3E0MjGcR7Gl",
+        "children": [
+          {
+            "name": "PC_2.pdf",
+            "type": "file",
+            "id": "1p6Tj36gJm-RDUeSJOUfW89hY76yDnBWt",
+            "mimeType": "application/pdf",
+            "size": "688467"
+          },
+          {
+            "name": "PC_4.pdf",
+            "type": "file",
+            "id": "1m_ar_q5mmagb3JtRcnnu074Z-ptv0MQ4",
+            "mimeType": "application/pdf",
+            "size": "125868"
+          },
+          {
+            "name": "PC_3.pdf",
+            "type": "file",
+            "id": "1jx3rc1gnquJLb0HyVv1wjbjR7jmUvFwW",
+            "mimeType": "application/pdf",
+            "size": "351634"
+          },
+          {
+            "name": "PC_1.pdf",
+            "type": "file",
+            "id": "1FV5UYJcSsyIjVJhXpwMUmKRHJ1NnrGGo",
+            "mimeType": "application/pdf",
+            "size": "246090"
+          }
+        ],
+        "total_files": 4
+      }
+    ],
+    "total_files": 4
+  }
+}

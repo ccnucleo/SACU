@@ -1,0 +1,116 @@
+{
+  "course_id": "FSE82",
+  "course_name": "Investigación_de_Mercados",
+  "id": "1dBG_2WDxkZyarR9pjyIacG4N0a6mwDEe",
+  "scanned_at": "2026-12-26T08:07:27.395Z",
+  "tree": {
+    "name": "Investigación_de_Mercados",
+    "type": "folder",
+    "id": "1dBG_2WDxkZyarR9pjyIacG4N0a6mwDEe",
+    "children": [
+      {
+        "name": "INVESTIGACIÓN_DE_MERCADOS",
+        "type": "folder",
+        "id": "107xKar0DBcw-aBlUunIfswNOlsvu2LbA",
+        "children": [
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1uweOZdSWtkUtg21zfHZ80QynYs8gHtej",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_DE_INVESTIGACIÓN_ESTADISTICA_DE_MERCADOS.docx",
+                "type": "file",
+                "id": "1cG2jvRsv-q3ryyxxY30dgiuAIyLljxb9",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "309408"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1r9Dqv54CiWBLXE6yFBMTPWxIDeID87_P",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1KbjNCv91b9EPxnvJwGlblONuHKNoq5nH",
+            "children": [
+              {
+                "name": "Análisis_Discriminante.pdf",
+                "type": "file",
+                "id": "15uHOmsU7hhbgjj4G3_2dkes6_Pt5dWbD",
+                "mimeType": "application/pdf",
+                "size": "1440326"
+              },
+              {
+                "name": "Cap_IV_Inv_1.pdf",
+                "type": "file",
+                "id": "1Ic0_7blKQyVj_hPa0PqMRJEN92xpFNSe",
+                "mimeType": "application/pdf",
+                "size": "545482"
+              },
+              {
+                "name": "Cap_III_Inv.pdf",
+                "type": "file",
+                "id": "1rUndLtaAOKqtgbht6xq0blcz78qtgvQa",
+                "mimeType": "application/pdf",
+                "size": "449301"
+              },
+              {
+                "name": "Practica_Dirigida_3.pdf",
+                "type": "file",
+                "id": "11NGzs6qDtsK589awFmrWEz97pIrhuYAY",
+                "mimeType": "application/pdf",
+                "size": "640140"
+              },
+              {
+                "name": "Practica_D_2.pdf",
+                "type": "file",
+                "id": "1_-HRkP52IgydlrKRcxtACGS1M6xhHn13",
+                "mimeType": "application/pdf",
+                "size": "576894"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1fhTaZPmlAcUsq_Giby2DNUvUsznB18YJ",
+            "children": [
+              {
+                "name": "Practica_Calificada_2.pdf",
+                "type": "file",
+                "id": "1keep0PRFcJjgGLcn3eIRfbUhz1_51AbH",
+                "mimeType": "application/pdf",
+                "size": "643066"
+              },
+              {
+                "name": "Practica_Calificada_3.pdf",
+                "type": "file",
+                "id": "18hCPqvZiQz9LRn100nrvBRqZ78xsZKTR",
+                "mimeType": "application/pdf",
+                "size": "649318"
+              },
+              {
+                "name": "Primera_Practica.pdf",
+                "type": "file",
+                "id": "1ta8tPzpNS2ptpEzhigxLvDYcz0By-knU",
+                "mimeType": "application/pdf",
+                "size": "641042"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 9
+      }
+    ],
+    "total_files": 9
+  }
+}

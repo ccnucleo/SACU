@@ -1,0 +1,58 @@
+{
+  "course_id": "BMA03",
+  "course_name": "Álgebra_Lineal",
+  "id": "17W5T11_OyyLFNDMm9fFgYIr4_hRSdPYp",
+  "scanned_at": "2026-12-26T08:03:50.494Z",
+  "tree": {
+    "name": "Álgebra_Lineal",
+    "type": "folder",
+    "id": "17W5T11_OyyLFNDMm9fFgYIr4_hRSdPYp",
+    "children": [
+      {
+        "name": "ÁLGEBRA_LINEAL",
+        "type": "folder",
+        "id": "1b2pSer0SXc2zWu7fgsuPFMsPdQoDLEsa",
+        "children": [
+          {
+            "name": "LIBROS",
+            "type": "folder",
+            "id": "1SCzCjCJb5wScUdm2pFGxR7Db1HG8EvL6",
+            "children": [
+              {
+                "name": "Solucionario_Prácticas_y_Examenes_de_A._Lineal",
+                "type": "file",
+                "id": "1ZLxcBLZYeLClKHVX9WGj2B8zyFsO_0cGZYWnEHEdcno",
+                "mimeType": "application/vnd.google-apps.document",
+                "size": "275847"
+              },
+              {
+                "name": "13-algrebra-lineal-para-estudiantes-de-ing-y-ciencias-juan-carlos.pdf",
+                "type": "file",
+                "id": "1hGETxNYcmYm85EdJnLaVBcKBoUBHX2Iy",
+                "mimeType": "application/pdf",
+                "size": "13744854"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "TALLERES",
+            "type": "folder",
+            "id": "1ehXnRpmpbpJ_-GQvXn5PkpmgGQ4QklW9",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PRÁCTICAS",
+            "type": "folder",
+            "id": "1f8StY_7o2Il4W4xv2CTFufIdNT1lraA3",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

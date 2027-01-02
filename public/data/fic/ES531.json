@@ -1,0 +1,123 @@
+{
+  "course_id": "ES531",
+  "course_name": "Resistencia_de_Materiales_I",
+  "id": "1coRYGUD5djSXs622PA1nLRDaKgthrxsA",
+  "scanned_at": "2026-12-26T08:03:32.255Z",
+  "tree": {
+    "name": "Resistencia_de_Materiales_I",
+    "type": "folder",
+    "id": "1coRYGUD5djSXs622PA1nLRDaKgthrxsA",
+    "children": [
+      {
+        "name": "Resistencia_de_Materiales",
+        "type": "folder",
+        "id": "1VQ8rYHOs3YX1eP38qh7mnEoufE197YMb",
+        "children": [
+          {
+            "name": "Gamio",
+            "type": "folder",
+            "id": "1GnCf3BC5DX_utNL48nNYqEvB7C0GmP0p",
+            "children": [
+              {
+                "name": "SOLUCIONARIO_EXAMEN_SUSTITUTORIO_ES531-H_2022-1.pdf",
+                "type": "file",
+                "id": "1sDz6xZ-YT__oZvcMeVnNk6i5Sj49SFUF",
+                "mimeType": "application/pdf",
+                "size": "1486637"
+              },
+              {
+                "name": "EXAMEN_SUSTITUTORIO.pdf",
+                "type": "file",
+                "id": "1TuFN8mh45CGtLwvfMonWcjTqqUMr08No",
+                "mimeType": "application/pdf",
+                "size": "579713"
+              },
+              {
+                "name": "SOLUCIONARIO_EXAMEN_FINAL_ES531-H_2022-1.pdf",
+                "type": "file",
+                "id": "1-RQAKT4iBf47pdrmQIgIVYF910e5v72f",
+                "mimeType": "application/pdf",
+                "size": "387544"
+              },
+              {
+                "name": "EXAMEN_FINAL_ES531-H_2022-1.pdf",
+                "type": "file",
+                "id": "1NIkMN3GROU_QEMB8KLPoBU1Ora9NKz85",
+                "mimeType": "application/pdf",
+                "size": "116534"
+              },
+              {
+                "name": "EXAMEN_PARCIAL_ES531-H_2022-1.pdf",
+                "type": "file",
+                "id": "1tcg7dJVffDvO_8c-YfJdewq2fXQ6TvQZ",
+                "mimeType": "application/pdf",
+                "size": "143988"
+              },
+              {
+                "name": "SOLUCIONARIO_EXAMEN_PARCIAL_ES531-H_2022-1.pdf",
+                "type": "file",
+                "id": "1lPbYG3V3ITLeEa0fHfkkoivZ6cvi41H7",
+                "mimeType": "application/pdf",
+                "size": "520731"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Gallardo",
+            "type": "folder",
+            "id": "1DdjSWuBsNmpNFhy3mOOCyLRLbpPO6o-O",
+            "children": [
+              {
+                "name": "Sol_EF_2022.1.pdf",
+                "type": "file",
+                "id": "1baA37ZTn3VjqiqGQ9kup3CrzDP0US30x",
+                "mimeType": "application/pdf",
+                "size": "334685"
+              },
+              {
+                "name": "EXFINAL_2022.1.pdf",
+                "type": "file",
+                "id": "1M64ReSjCEeEr4iXI9-Ts2GQAbssZizTC",
+                "mimeType": "application/pdf",
+                "size": "166228"
+              },
+              {
+                "name": "Sol_EP_2022.1.pdf",
+                "type": "file",
+                "id": "1MKm0DUP29ueJC4gV_6JcLi5ptChcLg4T",
+                "mimeType": "application/pdf",
+                "size": "1290245"
+              },
+              {
+                "name": "EXPARCIAL_2022.1.pdf",
+                "type": "file",
+                "id": "1OO4q2uJazodHlyYMQAWKrJ3JOnMOaak0",
+                "mimeType": "application/pdf",
+                "size": "218289"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Euscátigue",
+            "type": "folder",
+            "id": "12b78WPVl95OtdUSCEk4IYmxAAkm4U6WM",
+            "children": [
+              {
+                "name": "EP_SOL.pdf",
+                "type": "file",
+                "id": "1cN5V4yoHr_aIjhPO3qbu36H719mQKVCW",
+                "mimeType": "application/pdf",
+                "size": "529541"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 11
+      }
+    ],
+    "total_files": 11
+  }
+}

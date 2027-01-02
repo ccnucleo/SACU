@@ -1,0 +1,81 @@
+{
+  "course_id": "EC611",
+  "course_name": "Tecnología_de_los_Materiales",
+  "id": "1x4cQmRr5dIRKYKWoCoxPyUE0JREiTxdT",
+  "scanned_at": "2026-12-26T08:03:37.116Z",
+  "tree": {
+    "name": "Tecnología_de_los_Materiales",
+    "type": "folder",
+    "id": "1x4cQmRr5dIRKYKWoCoxPyUE0JREiTxdT",
+    "children": [
+      {
+        "name": "TECNOLOGIA_DE_LOS_MATERIALES",
+        "type": "folder",
+        "id": "1P6VB3vdgJWvGWE1aPzwa0j7WHr2fl-Qe",
+        "children": [
+          {
+            "name": "VILLEGAS",
+            "type": "folder",
+            "id": "1a_2UAsMH8iKdw66Fiwf2DIcgV0JHWHkg",
+            "children": [
+              {
+                "name": "EXAMENES",
+                "type": "folder",
+                "id": "1G2g_oZlR5faunPpsz8c0qyZPkp5s4Zs-",
+                "children": [
+                  {
+                    "name": "SOLUCIONARIO_-_EXAMEN_FINAL_EC_611_G_-_TECNOLOGÍA_DE_LOS_MATERIALES_(01.08.2022).pdf",
+                    "type": "file",
+                    "id": "1OLmNUbMkhQQoUm26tVGgQgFtmOarPqg5",
+                    "mimeType": "application/pdf",
+                    "size": "729045"
+                  },
+                  {
+                    "name": "SOLUCIONRIO_-_EXAMEN_PARCIAL_EC_611_G_-_TECNOLOGÍA_DE_LOS_MATERIALES_(02.06.2022).pdf",
+                    "type": "file",
+                    "id": "1zrQFbh0Rk4M_NWFfSdeDWuPs4xDWzHtz",
+                    "mimeType": "application/pdf",
+                    "size": "673578"
+                  },
+                  {
+                    "name": "EXAMEN_FINAL_EC_611_G_-_TECNOLOGÍA_DE_LOS_MATERIALES_(01.08.2022)(1).pdf",
+                    "type": "file",
+                    "id": "190ox261-oghiB8rzhzH6kskG_K5wsIcm",
+                    "mimeType": "application/pdf",
+                    "size": "262596"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PRACTICAS",
+                "type": "folder",
+                "id": "1Oqxxt8AjWe-kTfGAzeaMeZpHSzA9eJI-",
+                "children": [
+                  {
+                    "name": "PC3(2).pdf",
+                    "type": "file",
+                    "id": "1pb-klQN27I3Sa-sVRX4X2z265aaDqZKG",
+                    "mimeType": "application/pdf",
+                    "size": "178794"
+                  },
+                  {
+                    "name": "EC_611_I_PRIMERA_PRACTICA_CALIFICADA_-_TECNOLOGÍA_MATERIALES_(12.05.2021)(2).pdf",
+                    "type": "file",
+                    "id": "1MvRDP9i3bLnV4v0u6Pre8KpOiBM8C23K",
+                    "mimeType": "application/pdf",
+                    "size": "138880"
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 5
+          }
+        ],
+        "total_files": 5
+      }
+    ],
+    "total_files": 5
+  }
+}

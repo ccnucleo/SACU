@@ -1,0 +1,36 @@
+{
+  "course_id": "CB411",
+  "course_name": "Matemática_IV",
+  "id": "1U8ai6OoKskGqurF7CcCT4GGYrZFcoksZ",
+  "scanned_at": "2026-12-26T08:03:33.298Z",
+  "tree": {
+    "name": "Matemática_IV",
+    "type": "folder",
+    "id": "1U8ai6OoKskGqurF7CcCT4GGYrZFcoksZ",
+    "children": [
+      {
+        "name": "Matematica_4",
+        "type": "folder",
+        "id": "125R0uJrPrqcjcUDg8Xr3c6cifbOQ_hR2",
+        "children": [
+          {
+            "name": "EF-S_CB411-G-I-J_2022-1_(3).pdf",
+            "type": "file",
+            "id": "1gQPdu1avhdTzIxNErwRcerV1f2HgCq5T",
+            "mimeType": "application/pdf",
+            "size": "596590"
+          },
+          {
+            "name": "Solucionario_EP.pdf",
+            "type": "file",
+            "id": "1ShLT83I_HFqNFDob2DwL-dmUuMafSV9K",
+            "mimeType": "application/pdf",
+            "size": "518992"
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

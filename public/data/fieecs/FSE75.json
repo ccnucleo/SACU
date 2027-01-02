@@ -1,0 +1,269 @@
+{
+  "course_id": "FSE75",
+  "course_name": "Control_Estadístico_de_la_Calidad",
+  "id": "1jZUuAQjYseot2z1BURKolHlepWMCIEGi",
+  "scanned_at": "2026-12-26T08:07:29.447Z",
+  "tree": {
+    "name": "Control_Estadístico_de_la_Calidad",
+    "type": "folder",
+    "id": "1jZUuAQjYseot2z1BURKolHlepWMCIEGi",
+    "children": [
+      {
+        "name": "CONTROL_ESTADÍSTICO_DE_LA_CALIDAD",
+        "type": "folder",
+        "id": "1baWnL1mDcMvuULr64azDvkRU53SEQVFE",
+        "children": [
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "16KqiUimgnTCVSVvkV2RRYuO14nGisGvi",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_CEC.doc",
+                "type": "file",
+                "id": "1dRDHyHzpTEQGqAGuln9KNp6XzHkZIWnH",
+                "mimeType": "application/msword",
+                "size": "203264"
+              },
+              {
+                "name": "Parcial_(19-2).doc",
+                "type": "file",
+                "id": "11UETTSYJ3A3RB_zGH3xXey2JrEyv9oIu",
+                "mimeType": "application/msword",
+                "size": "169984"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1WkkA0GPVAUoXoDvBtXZtkSNmvaUETlxB",
+            "children": [
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1S-zD47Xh9AeWxE8Zx5SreGmLvHjQSz4h",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Dirigidas",
+                "type": "folder",
+                "id": "1nfh3Vf1-98fkkOZcatsDtrHZJXkECFiO",
+                "children": [
+                  {
+                    "name": "DIRIGIDA_1_CAMERO.xlsx",
+                    "type": "file",
+                    "id": "1Q98_bmCrSHZFUAXUnfVr364UQxx02SMl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "9062"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Clases",
+                "type": "folder",
+                "id": "1sHcgIcy1IxRIiCl5RzanP5-6_GcVSsPa",
+                "children": [
+                  {
+                    "name": "clase_01",
+                    "type": "folder",
+                    "id": "1Jo4TvdEQcHDoqTZ6r1LGz53N1bpTTar9",
+                    "children": [
+                      {
+                        "name": "~$INSPECCION_POR_MUESTREO.ppt",
+                        "type": "file",
+                        "id": "136kt_Gc-3mVEDY8PU5VXWwLJEymBCxad",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "165"
+                      },
+                      {
+                        "name": "T2_CEP_-_CONCEPTO.exe",
+                        "type": "file",
+                        "id": "1c_jUWOfscbl4jj2rhpB3sPkhaRa-GByC",
+                        "mimeType": "application/x-dosexec",
+                        "size": "2730229"
+                      },
+                      {
+                        "name": "T1_EVOLUCION_DE_LA_CALIDAD.exe",
+                        "type": "file",
+                        "id": "1bLIUzcbwBqR1hh7BfYUWJQ0nNkN28u2u",
+                        "mimeType": "application/x-dosexec",
+                        "size": "5671768"
+                      },
+                      {
+                        "name": "INSPECCION_POR_MUESTREO.ppt",
+                        "type": "file",
+                        "id": "18WSAzAR_YoUlqu36Nh4L7KlNxL2sfl8A",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "11027456"
+                      },
+                      {
+                        "name": "calidad_total_-_Cap_1.pdf",
+                        "type": "file",
+                        "id": "1P76DYNuuAAtm8Fmhp6Ze7HZdVXheySaf",
+                        "mimeType": "application/pdf",
+                        "size": "108497"
+                      },
+                      {
+                        "name": "CONTROL_ESTADÍSTICO_DE_PROCESOS.ppt",
+                        "type": "file",
+                        "id": "1TeePy9P4d4HFxtzhMAbsMO9vQcGaCn8J",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "6195712"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "CEC",
+                    "type": "folder",
+                    "id": "1slTrlPmq4hKsc_N-kBLLrda9_rhJGjpo",
+                    "children": [
+                      {
+                        "name": "2PC_CEC.doc",
+                        "type": "file",
+                        "id": "1V1usbcNwCxZe7p4hYFqM7u3TsE10fSxw",
+                        "mimeType": "application/msword",
+                        "size": "203776"
+                      },
+                      {
+                        "name": "~$LLER_Nº_1.doc",
+                        "type": "file",
+                        "id": "1_EfoK7j_GlNepkpFwyve4Y-zRX-4sb3f",
+                        "mimeType": "application/msword",
+                        "size": "162"
+                      },
+                      {
+                        "name": "TALLER_Nº_1.doc",
+                        "type": "file",
+                        "id": "1N6DHzdj6HuHfFgfurWbVC4memOu7rWEu",
+                        "mimeType": "application/msword",
+                        "size": "32768"
+                      },
+                      {
+                        "name": "TALLER_Nº_2.doc",
+                        "type": "file",
+                        "id": "1FSFMHTQM8cA7oEvbgbN7yho21o0Mbk_R",
+                        "mimeType": "application/msword",
+                        "size": "27136"
+                      },
+                      {
+                        "name": "TALLER_Nº_3.doc",
+                        "type": "file",
+                        "id": "1d_NiFw76rSdX-7ytX40yUFgas2qDYrPL",
+                        "mimeType": "application/msword",
+                        "size": "28160"
+                      },
+                      {
+                        "name": "ISO_3951_1_2005.pdf",
+                        "type": "file",
+                        "id": "1sAlFbHkqCwCoAFQXV7cxTMwVZzDjYPBf",
+                        "mimeType": "application/pdf",
+                        "size": "4362511"
+                      },
+                      {
+                        "name": "NTP_ISO_2859-1_2013_Planes_de_muestreo_clasificados_por_LCA.pdf",
+                        "type": "file",
+                        "id": "1JBgi6fNzN2C8Uosj1X11NJT6igJT__EM",
+                        "mimeType": "application/pdf",
+                        "size": "7570546"
+                      },
+                      {
+                        "name": "NTP_ISO_2859-2_Planes_de_muestreo_clasificados_por_CL.pdf",
+                        "type": "file",
+                        "id": "1IpOdqMvV2m7B4YHkb3zejbS6N0ROfveO",
+                        "mimeType": "application/pdf",
+                        "size": "1224133"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "CEC_S2",
+                    "type": "folder",
+                    "id": "1CyS0as3hYCyTaC-0z1_4yOCekyO8-SLX",
+                    "children": [
+                      {
+                        "name": "T22_PROBABILIDAD_ACEPTAR_LOTE.exe",
+                        "type": "file",
+                        "id": "1om6Xg1fEPhdwQUxh3uaKgqmvhEihQj0B",
+                        "mimeType": "application/x-dosexec",
+                        "size": "8076929"
+                      },
+                      {
+                        "name": "T21_MUESTREO_INTRODUCCION.exe",
+                        "type": "file",
+                        "id": "1MaF27gBPHEiB5U2KezYCLPc4ZDlKgKAW",
+                        "mimeType": "application/x-dosexec",
+                        "size": "9952729"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "CEC_S3",
+                    "type": "folder",
+                    "id": "1vBZAGxG0ZoVcwcrguvDUJCNPRzmyYTEQ",
+                    "children": [
+                      {
+                        "name": "T33_ALFA_Y_BETA_EN_MUESTREO.exe",
+                        "type": "file",
+                        "id": "1Mjc2xr76i5V9cCCjNopzPBp7Ls_fNhCW",
+                        "mimeType": "application/x-dosexec",
+                        "size": "4355745"
+                      },
+                      {
+                        "name": "T32_RIESGOS_DE_MUESTREO.exe",
+                        "type": "file",
+                        "id": "1j4e4AjUCt4m5BtlJUegayANTbV4xCOqk",
+                        "mimeType": "application/x-dosexec",
+                        "size": "3530988"
+                      },
+                      {
+                        "name": "T31_PROB_ACEPTAR_EL_LOTE.exe",
+                        "type": "file",
+                        "id": "1-ZYGRxZbwsai6Sm1YbWiShLaV-gHKnAp",
+                        "mimeType": "application/x-dosexec",
+                        "size": "4833772"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 19
+              }
+            ],
+            "total_files": 20
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1UOlwDDXao5u0kdbv9tqzIlwO7c0Q8SHn",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1USvl9K0NLo2JDWFkU9baayv44VwWcZI5",
+            "children": [
+              {
+                "name": "2da_PC.(19-2)pdf",
+                "type": "file",
+                "id": "1z1KzgG_Ifo4n4dwwOa3p6nMRO58n15gW",
+                "mimeType": "application/pdf",
+                "size": "181520"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 23
+      }
+    ],
+    "total_files": 23
+  }
+}

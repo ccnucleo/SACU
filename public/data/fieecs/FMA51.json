@@ -1,0 +1,531 @@
+{
+  "course_id": "FMA51",
+  "course_name": "Métodos_Matemáticos_para_Ing._Económica",
+  "id": "1-dqgHClXZRD7caQXkxW2znk51HuU52DP",
+  "scanned_at": "2026-12-26T08:09:51.245Z",
+  "tree": {
+    "name": "Métodos_Matemáticos_para_Ing._Económica",
+    "type": "folder",
+    "id": "1-dqgHClXZRD7caQXkxW2znk51HuU52DP",
+    "children": [
+      {
+        "name": "Métodos_Matemáticos_para_Ing._Económica",
+        "type": "folder",
+        "id": "1CaZ2RiM9DQYECQJ02o4brd-MyORnGgKO",
+        "children": [
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1yHP850cjXFcGOtQY-Yb9x3BnVjJrWQOT",
+            "children": [
+              {
+                "name": "silabus.pdf",
+                "type": "file",
+                "id": "1YZ_wWtmPLt0ai6Wb3BVTdAKqRf8L-FCK",
+                "mimeType": "application/pdf",
+                "size": "218278"
+              },
+              {
+                "name": "SILABO-METODOS_MATEMATICOS.pdf",
+                "type": "file",
+                "id": "1nlOv4JUShTHFf26CBUhyBrcZF_g7hZ3z",
+                "mimeType": "application/pdf",
+                "size": "218278"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1VY4DnPlcVC2-oDNbv3GIPT95GAkak6rM",
+            "children": [
+              {
+                "name": "Prof._Alan_Ysique",
+                "type": "folder",
+                "id": "1MpawzArc-u8wwbMtQFuJMMeihfzFoE3J",
+                "children": [
+                  {
+                    "name": "CONTROL_OPTIMO_SECCION_K.pdf",
+                    "type": "file",
+                    "id": "1x-d9TZBIrMW4FQeRUuq_4XQ-Uxbt7XUP",
+                    "mimeType": "application/pdf",
+                    "size": "376588"
+                  },
+                  {
+                    "name": "MODELOS_DE_OPTIMIZACION_EN_TIEMPO_CONTINUO_L.pdf",
+                    "type": "file",
+                    "id": "1UNJpXaOB17IzkfAjhcsVOCBLDSupFD6Y",
+                    "mimeType": "application/pdf",
+                    "size": "352886"
+                  },
+                  {
+                    "name": "FUNCIONAL_OBJETIVO_DIFERENCIABLE_SECCION_L.pdf",
+                    "type": "file",
+                    "id": "1u59Qr7_K_jWZPO_Z6BrEwLGbVWPtQnlS",
+                    "mimeType": "application/pdf",
+                    "size": "369877"
+                  },
+                  {
+                    "name": "PROBLEMA_DEL_COSTO_MINIMO_DE_PRODUCCION.pdf",
+                    "type": "file",
+                    "id": "1A_Z1MLGQY4p2-8QikZDys8JzJRFJbqBb",
+                    "mimeType": "application/pdf",
+                    "size": "875978"
+                  },
+                  {
+                    "name": "PROBLEMA_DE_LA_FAMILIA_CONSUMIDORA_EN_3_MESES.pdf",
+                    "type": "file",
+                    "id": "1N954PtsePvGr8BgZYgSvChmSY04ahAp-",
+                    "mimeType": "application/pdf",
+                    "size": "420190"
+                  },
+                  {
+                    "name": "MODELO_MICROECONOMICO_(1).pdf",
+                    "type": "file",
+                    "id": "1RJCSnbbp62JtMkPaM69lu8_b1FllKcwX",
+                    "mimeType": "application/pdf",
+                    "size": "423040"
+                  },
+                  {
+                    "name": "PROBLEMA_DE_LA_FAMILIA.pdf",
+                    "type": "file",
+                    "id": "11w8rq-92OPSUdGbYoPkP3K8DSSt9G3tx",
+                    "mimeType": "application/pdf",
+                    "size": "685567"
+                  },
+                  {
+                    "name": "MODELO_MICROECONOMICO.pdf",
+                    "type": "file",
+                    "id": "1qU3nYr1B0b0hR6eynGZBH-FXoCgZV-uA",
+                    "mimeType": "application/pdf",
+                    "size": "423040"
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "Emilio_Cerdá_-_Optimización_dinámica.pdf",
+                "type": "file",
+                "id": "1hnxMYa1-tn28dTPdKxsUJjuzJqB9wzAk",
+                "mimeType": "application/pdf",
+                "size": "8502306"
+              },
+              {
+                "name": "PROGRAMACION_DINAMICA_DISCRETA_1.pptx",
+                "type": "file",
+                "id": "1AcbJy1QHaCsA2VcPygliYIESEjjYL_US",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "925898"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "13cNA2uzaOxFwidRhhzNNtPK8lAfqOIpd",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1KxzOdiFGdKNORn7u4SCahNExSMF_IehY",
+                "children": [
+                  {
+                    "name": "Prof_Alan_Ysique",
+                    "type": "folder",
+                    "id": "1RqtiJswu09n7C5gOS3f9dLvv2DA5kAEN",
+                    "children": [
+                      {
+                        "name": "CUARTA_PRACTICA_CALIFICADA_DE_METODOS_MATEMATICOS_PARA_INGENIERIA_ECONOMICA_L_.CICLO_2021-I.pdf",
+                        "type": "file",
+                        "id": "13QZ7D9TV0Z21CRRaC7S5E3DAUWiq_Sio",
+                        "mimeType": "application/pdf",
+                        "size": "250050"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "1uVlrGJ93tL9fgJNmFUoIjuioDYEgYD_I",
+                    "children": [
+                      {
+                        "name": "PC4_2020-2",
+                        "type": "file",
+                        "id": "1sYeT3VWB1jPAOF1gHt1et7vUFt2-IrXf",
+                        "mimeType": "application/pdf",
+                        "size": "239886"
+                      },
+                      {
+                        "name": "CUARTAS_PRACTICAS_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "13NCWY1hFSHV0AoqCLZ8BZug6MQHHhpY9",
+                        "mimeType": "application/pdf",
+                        "size": "1836242"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1Gx-cb1TrlSeebRT0f_Rv7h69GK7f4ieE",
+                "children": [
+                  {
+                    "name": "Prof._Alan_Ysique",
+                    "type": "folder",
+                    "id": "1YudjFOoi6DTIiGP7tlrPbArn-IKnliUL",
+                    "children": [
+                      {
+                        "name": "TERCERA_PRACTICA_CALIFICADA_DE_METODOS_MATEMATICOS_PARA_INGENIERIA_ECONOMICA_SECCION_L_CICLO_2021-I.pdf",
+                        "type": "file",
+                        "id": "1c1UG4Nz-TNvowwlF50haE51FYieIeGrl",
+                        "mimeType": "application/pdf",
+                        "size": "358771"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "1TbU2_E3_eMxwSZ5a3AMe3Nskbmxw2SPu",
+                    "children": [
+                      {
+                        "name": "3PC_2022-I.pdf",
+                        "type": "file",
+                        "id": "1X0AJFgrQ-f3OZN2zYglzV7gRp32EHpIv",
+                        "mimeType": "application/pdf",
+                        "size": "366568"
+                      },
+                      {
+                        "name": "3raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "158A6uv27sKMtvCVfC7NXs5ZKO7776Q2R",
+                        "mimeType": "application/pdf",
+                        "size": "38325"
+                      },
+                      {
+                        "name": "3ra_pc_2020-2.pdf",
+                        "type": "file",
+                        "id": "1CmDnrMEdwRCJCakuO6rj7BnNrcdndo5B",
+                        "mimeType": "application/pdf",
+                        "size": "373884"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "1x8UcQZQiPQcXuazsmTpmk5J4FAgREpDX",
+                        "mimeType": "application/pdf",
+                        "size": "3339805"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1f8kKFZdBMEulpL5VHoyAg9-9Ik86Xtb_",
+                "children": [
+                  {
+                    "name": "Prof._Alan_Ysique",
+                    "type": "folder",
+                    "id": "1JnAy6rmPACUp_uR-0lvNxBQkw-gVly9r",
+                    "children": [
+                      {
+                        "name": "SEGUNDA_PRACTICA_CALIFICADA_L_CICLO_2020-II.pdf",
+                        "type": "file",
+                        "id": "1cETlEyiGocoYZylqSL6J0Fw5x9Asjwf0",
+                        "mimeType": "application/pdf",
+                        "size": "31940"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "13f4_EFMyOlU52LSuaxgYaB0FNAoWsnQs",
+                    "children": [
+                      {
+                        "name": "2PC_2022-I.pdf",
+                        "type": "file",
+                        "id": "13lKaZ5x9RhUp2scIy-4EGvdoU1SgA4oR",
+                        "mimeType": "application/pdf",
+                        "size": "242746"
+                      },
+                      {
+                        "name": "2daPC_21-2.pdf",
+                        "type": "file",
+                        "id": "19FMD6bJbwDM_rEDCHTCqqn3u7ftDUNBn",
+                        "mimeType": "application/pdf",
+                        "size": "30114"
+                      },
+                      {
+                        "name": "PC2_2020-2.pdf",
+                        "type": "file",
+                        "id": "1afNuSkOLKsWf5yi8uQcBDZrRCb7Kg49y",
+                        "mimeType": "application/pdf",
+                        "size": "1835202"
+                      },
+                      {
+                        "name": "SEGUNDA_PRACTICACALIFICADA_(2).pdf",
+                        "type": "file",
+                        "id": "1BnW3V8v348zDXOl5ynzrcU13qX5Er5KR",
+                        "mimeType": "application/pdf",
+                        "size": "152267"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1UbvO60zUt3pxfy27Q_f8ECjIuAPBM7hI",
+                "children": [
+                  {
+                    "name": "Prof._Alan_Ysique",
+                    "type": "folder",
+                    "id": "1dI_TOUTZv9xb1SkhZUva5KPBMmFJUwIN",
+                    "children": [
+                      {
+                        "name": "PRIMERA_PRACTICA_CICLO_SECCION_L_2021-I.pdf",
+                        "type": "file",
+                        "id": "1h0V2G9pfD_IWxZx0VzqKOl1FQrpsN_7h",
+                        "mimeType": "application/pdf",
+                        "size": "148266"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "1eTqZQ29HAYcyTVi6CBFAesuFQFjaELrX",
+                    "children": [
+                      {
+                        "name": "1PC_22-1.pdf",
+                        "type": "file",
+                        "id": "1DQXu9z55Dcnxr4qTgoXtGP_kyMZ4qU9T",
+                        "mimeType": "application/pdf",
+                        "size": "29599"
+                      },
+                      {
+                        "name": "1raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1gv9tCNLCWsZEs74vxma00Qe0QgBFOja0",
+                        "mimeType": "application/pdf",
+                        "size": "146812"
+                      },
+                      {
+                        "name": "PC_2020-2.pdf",
+                        "type": "file",
+                        "id": "16Kn4aQrBKSwtk2Y6PNtmCzvILAmSmiBX",
+                        "mimeType": "application/pdf",
+                        "size": "33688"
+                      },
+                      {
+                        "name": "PRIMERAS_PRACTICAS_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "1uZ-5ynCl-Wg9bZNkPUXoRljSbtx8GWzF",
+                        "mimeType": "application/pdf",
+                        "size": "2798918"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 18
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1YBUkQnO2OERsLxDZB1X353YFJCHj67VW",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1rGk8YtEo4idlMiFLvitQNQgHhZo546In",
+                "children": [
+                  {
+                    "name": "Prof_Alan_Ysique",
+                    "type": "folder",
+                    "id": "1g6kKg5_VhCMdF6y3_Z1QfwLH8nIWnztj",
+                    "children": [
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_DE_METODOS_MATEMATICOS_PARA_INGENIERIA_ECONOMICA_L_CICLO_2021_-I.pdf",
+                        "type": "file",
+                        "id": "1qz4H5p9IpAUZ9D_HBHG_ZzUetLbc8y1t",
+                        "mimeType": "application/pdf",
+                        "size": "374408"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "1eHQTk-ELNqZs0Za18a-Zp2ipacYnUHdN",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "1YJ5FDUc8k6csuNTlSlIYqSib49S69vf8",
+                        "mimeType": "application/pdf",
+                        "size": "2764237"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1GUubh545h3Y8lPM4FK54vcAKwzXcW0-j",
+                "children": [
+                  {
+                    "name": "Prof_Alan_Ysique",
+                    "type": "folder",
+                    "id": "1BCJDmcph_c64v0Xstxw5tf4JQVnOrh4Y",
+                    "children": [
+                      {
+                        "name": "EXAMEN_PARCIAL_DE_MET._MAT._L_CICLO_2021-I.pdf",
+                        "type": "file",
+                        "id": "1oTMj-Tp7eBBppJPKS9yLOnjaKeZJ7O7o",
+                        "mimeType": "application/pdf",
+                        "size": "150885"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "1aglAVpQfL0DKbUOGCvy3kQvQkLp4r7o8",
+                    "children": [
+                      {
+                        "name": "Ex._Parcial_2022-I.pdf",
+                        "type": "file",
+                        "id": "1PY04YNykI7nOEsJ_rmdCndYDUd0yhtJM",
+                        "mimeType": "application/pdf",
+                        "size": "242081"
+                      },
+                      {
+                        "name": "EX._PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1yzJivJi0XnjAxGaicXGl_rvBu1NwfhkP",
+                        "mimeType": "application/pdf",
+                        "size": "149034"
+                      },
+                      {
+                        "name": "Parcial_2020-2",
+                        "type": "file",
+                        "id": "10iTM2vd2PSOteMCZFNwKJr11JMajTP9D",
+                        "mimeType": "application/pdf",
+                        "size": "147536"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "1B4omH0THo32azTfh0fwjs3NqDtgMj0Wr",
+                        "mimeType": "application/pdf",
+                        "size": "8956385"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1GKT_rQWTGQDexdjjttX76y-0zxtao75I",
+                "children": [
+                  {
+                    "name": "Prof._Contreras",
+                    "type": "folder",
+                    "id": "13RDpT1EBQnh9GsqAPZ949seVDO6IZXZp",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_2022-I.pdf",
+                        "type": "file",
+                        "id": "1HozTOpAWUp0v6xP0go1OrYWKb5Hodbuo",
+                        "mimeType": "application/pdf",
+                        "size": "257725"
+                      },
+                      {
+                        "name": "EX._FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1Jsk3JM3aQ_sgYqotgyR6sOGziImWqshY",
+                        "mimeType": "application/pdf",
+                        "size": "38645"
+                      },
+                      {
+                        "name": "EXAMEN_FINAL_DE_METODOS_MATEMATICOS_PARA_INGENIERIA_ECONOMICA_CICLO_2021_-I.pdf",
+                        "type": "file",
+                        "id": "16JWdbIqp3BEakPBqh4jX42hyCUuncMaI",
+                        "mimeType": "application/pdf",
+                        "size": "374781"
+                      },
+                      {
+                        "name": "Final_2020-2.pdf",
+                        "type": "file",
+                        "id": "1jM7cV9rJXUleWuN9BoP6u914y1fXGTZT",
+                        "mimeType": "application/pdf",
+                        "size": "370270"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_METODOS_MATEMATICOS_CONTRERAS.pdf",
+                        "type": "file",
+                        "id": "1da6zth76YUHEaVkP-qiQJsu7nFf26cnr",
+                        "mimeType": "application/pdf",
+                        "size": "4184906"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1hpW5oD55yZxud-709Eh9gCRWAz1-rgQS",
+            "children": [
+              {
+                "name": "Optimización_Dinámica_-_Cerda.pdf",
+                "type": "file",
+                "id": "1YZcISeCXJHI_BykYjhKtihxD5DKNVD62",
+                "mimeType": "application/pdf",
+                "size": "9449010"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 43
+      }
+    ],
+    "total_files": 43
+  }
+}

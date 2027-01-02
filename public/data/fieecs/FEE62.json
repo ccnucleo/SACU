@@ -1,0 +1,645 @@
+{
+  "course_id": "FEE62",
+  "course_name": "Economía_Internacional",
+  "id": "14fZ5KblJ7tCDCmyVh9wfxzsge0v77ha8",
+  "scanned_at": "2026-12-26T08:09:30.697Z",
+  "tree": {
+    "name": "Economía_Internacional",
+    "type": "folder",
+    "id": "14fZ5KblJ7tCDCmyVh9wfxzsge0v77ha8",
+    "children": [
+      {
+        "name": "Economía_Internacional",
+        "type": "folder",
+        "id": "1BuEgbgBhRQ4pwVJnh7QxIw4Yiygs9bw0",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1gebSNUnQJOjAw1GudbRc0L98yOOu2eaF",
+            "children": [
+              {
+                "name": "Prof_Landeo",
+                "type": "folder",
+                "id": "1-08l0uJO3GkG7vZa82ZeANyXi6gGR11D",
+                "children": [
+                  {
+                    "name": "MERCADO_MONETRIO_Y_TIPO_DE_CAMBIO.pptx",
+                    "type": "file",
+                    "id": "1r1_q9mhFBmeLURkptmTG9_NeSK2-Q0sL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "167058"
+                  },
+                  {
+                    "name": "MERCADO_DE_DIVISAS_Y_TIPO_DE_CAMBIO.pptx",
+                    "type": "file",
+                    "id": "160N1jXJI1ZUTyGugUa1cXm2kQvzpKN3h",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "148251"
+                  },
+                  {
+                    "name": "BALANZA_DE_PAGOS.pptx",
+                    "type": "file",
+                    "id": "15DFY_qWee4H9NCTge7VPJLu8lKRET6tC",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "47982"
+                  },
+                  {
+                    "name": "CUENTAS_NACIONALES_Y_BALANZA_DE_PAGOS.pptx",
+                    "type": "file",
+                    "id": "1AczEKnyf-g67JLEUeyzmnbry1fnkrNcU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "131165"
+                  },
+                  {
+                    "name": "ECONOMIAS_DE_ESCALA_Y_LOCALIZACION_DE_LA_PRODUCCION.pptx",
+                    "type": "file",
+                    "id": "1JWaXpo_b0MvRFhpF6zVcF7HdnR8KWshY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "107806"
+                  },
+                  {
+                    "name": "MODELO_ESTÁNDAR.pptx",
+                    "type": "file",
+                    "id": "17Lq-8XlflQih3Thx7zlS4QuyRLra6_HK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "205122"
+                  },
+                  {
+                    "name": "FACTORES_ESPECIFICOS_Y_DISTRIBUCION_DE_INGRESOS.pptx",
+                    "type": "file",
+                    "id": "1RJ-84ymr37VNS-bTxFJoqV4ZrrmkZIhf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "125938"
+                  },
+                  {
+                    "name": "EL_PROTECCIONISMO_EN_CUESTION.pptx",
+                    "type": "file",
+                    "id": "1FmuxZVE0e8V33-AH5vTFg4I3ZG8CXn9A",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "71190"
+                  },
+                  {
+                    "name": "CAPACIDAD_DE_PLANTA.pptx",
+                    "type": "file",
+                    "id": "1Mh1iTnMtVEcdGSjmah-GrnEKhojwid5x",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "190580"
+                  },
+                  {
+                    "name": "EL_ARANCEL_OPTIMO.pptx",
+                    "type": "file",
+                    "id": "12BEh0-VIc3gUMmu47z08i2anQv1SkXGL",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "107545"
+                  },
+                  {
+                    "name": "UNIONES_ADUANERAS.pptx",
+                    "type": "file",
+                    "id": "1MFzcQ80fwdScfXG0VwjYWyizlZfi9KUA",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "56083"
+                  },
+                  {
+                    "name": "SUBSIDIOS_A_LA_EXPORTACION.pptx",
+                    "type": "file",
+                    "id": "1gnespLE5S8kaXhNz5ECZFDSaU5AHK8Hs",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "48478"
+                  },
+                  {
+                    "name": "POLITICA_COMERCIAL_Cuota_de_Importación.pptx",
+                    "type": "file",
+                    "id": "1R_kcxU8F5ZMseO0kpG6M5fuHlnYIGQnl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "48304"
+                  },
+                  {
+                    "name": "POLITICA_COMERCIAL_LOS_ARANCELES.pptx",
+                    "type": "file",
+                    "id": "1INvvXcjjYgpkRl6wuFz5oK7u82Xe4iJi",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "51734"
+                  },
+                  {
+                    "name": "CI_Modelo_Báasico.pptx",
+                    "type": "file",
+                    "id": "1ll4tGrMNQGuqIm9JxRbt_6B-F-u_rj29",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "73965"
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "Prof._Humala",
+                "type": "folder",
+                "id": "1yz6W1SP8KwNv5I_loUf7uPgxEU6TBY0y",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Prof._Humala",
+                "type": "folder",
+                "id": "1HXBV7SnB2QXoM2ULNkrTYI7ViBD2s7nn",
+                "children": [
+                  {
+                    "name": "325643945-La-Contabilidad-Nacional-y-La-Balanza-de-Pagos.pdf",
+                    "type": "file",
+                    "id": "1a6ittUM_enYlylAiOZn_XnUwVZm2wa2h",
+                    "mimeType": "application/pdf",
+                    "size": "292585"
+                  },
+                  {
+                    "name": "disertación.docx",
+                    "type": "file",
+                    "id": "1_wg5XNT_sohrBqKkEn32O_Dwj1sC4jzU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14124"
+                  },
+                  {
+                    "name": "glob.pdf",
+                    "type": "file",
+                    "id": "1ajhP4NIdPl1V0ixyzaFd6FdFPFNfDvpC",
+                    "mimeType": "application/pdf",
+                    "size": "399296"
+                  },
+                  {
+                    "name": "GLOBALIZACION_O_IMPERIALISMO.pdf",
+                    "type": "file",
+                    "id": "11Yg5Tz1JDma3AxmvkS5M5RE8lqUzxdA-",
+                    "mimeType": "application/pdf",
+                    "size": "231028"
+                  },
+                  {
+                    "name": "Globalización_o_imperialismo.pptx",
+                    "type": "file",
+                    "id": "1Qf_lQGEMTHODIreZSQV4N7PB4hlYMYqV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "501635"
+                  },
+                  {
+                    "name": "GUNDER_FRANK_desarrollo_del_subdesarrollo.pdf",
+                    "type": "file",
+                    "id": "1zZ6TWAVZtK6lzsZ9dwSnkIOweO4Zmj9a",
+                    "mimeType": "application/pdf",
+                    "size": "790173"
+                  },
+                  {
+                    "name": "Imperialismo_contemporáneo.pdf",
+                    "type": "file",
+                    "id": "1ox0TdcU-L2HK9AZUSiAIkPMbucCd0KwV",
+                    "mimeType": "application/pdf",
+                    "size": "200808"
+                  },
+                  {
+                    "name": "infografia_REVOLUCIONES_pdf_(1).pdf",
+                    "type": "file",
+                    "id": "1tphSjA19NshrByZdW_yxSQTwdKFktL8h",
+                    "mimeType": "application/pdf",
+                    "size": "3887681"
+                  },
+                  {
+                    "name": "La_guerra_comercial_entre_los_Estados_Unidos_y_la_China_3.docx",
+                    "type": "file",
+                    "id": "1bFW8CydU8LyjsWdJNffAyeeD8x_Y_uwc",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "23458"
+                  },
+                  {
+                    "name": "LA_RIQUEZA_DE_LAS_NACIONES.docx",
+                    "type": "file",
+                    "id": "1K6ee187Ae1NAQdtIKI3IGMmMColy3jZ9",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "42570"
+                  },
+                  {
+                    "name": "lenin_imperialismo.pdf",
+                    "type": "file",
+                    "id": "1ANHd5O9fJq1nmZPsFuGzMqBsqYpgnsN0",
+                    "mimeType": "application/pdf",
+                    "size": "492622"
+                  },
+                  {
+                    "name": "Pandemia_y_crisis_económica2.pdf",
+                    "type": "file",
+                    "id": "1e6qQwM1bkncidsW90Z7f5egi1c19znPl",
+                    "mimeType": "application/pdf",
+                    "size": "2659868"
+                  },
+                  {
+                    "name": "Teoría_comercio_internacional.pdf",
+                    "type": "file",
+                    "id": "1vpW90M8T5bAZNp4y1Uc9HSL0TqeyPs9o",
+                    "mimeType": "application/pdf",
+                    "size": "33026058"
+                  },
+                  {
+                    "name": "Rin,posicióndecambioFEF.pdf",
+                    "type": "file",
+                    "id": "1TfEzzjk4zQk2CeUYpAh_f_uz1dAZfcFc",
+                    "mimeType": "application/pdf",
+                    "size": "314074"
+                  },
+                  {
+                    "name": "solucionario-de-economia-internacional-krugman.pdf",
+                    "type": "file",
+                    "id": "15Cv-sxW3bVdgUry0TlK2LTmBfBl4ON9M",
+                    "mimeType": "application/pdf",
+                    "size": "4357701"
+                  },
+                  {
+                    "name": "SmithResumendivtrab.pdf",
+                    "type": "file",
+                    "id": "14UmDBML7um9Kv2hDnAEjauLq9lDOF7Tm",
+                    "mimeType": "application/pdf",
+                    "size": "96639"
+                  }
+                ],
+                "total_files": 16
+              },
+              {
+                "name": "Prof._Vera",
+                "type": "folder",
+                "id": "1yNtGQQ1_7J7aNrAa5Gqi3HVLHOXbpG6m",
+                "children": [
+                  {
+                    "name": "Aranceles_y_otras_políticas_-_Cap._1",
+                    "type": "folder",
+                    "id": "1PWk1Tb3_k2EJzTFiFKuU5aG9JUb7cRQX",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Teoría_pura_del_comercio_internacional_-_Cap._2",
+                    "type": "folder",
+                    "id": "1KKgmqohjJlSE1L1hvsmzN9aKMImkxl-1",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Ejercicios_Economía_Internacional.pdf",
+                    "type": "file",
+                    "id": "1hJQOTsZRon6SdgtHLDr2r-tkfn-eXNE8",
+                    "mimeType": "application/pdf",
+                    "size": "619785"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 32
+          },
+          {
+            "name": "Práticas",
+            "type": "folder",
+            "id": "1KBGs80fIVUQA10VeS8rUDuvHR_ZcBH7d",
+            "children": [
+              {
+                "name": "Prof_Ulises_Humala",
+                "type": "folder",
+                "id": "1E5n6PJaR36wUTKkZMutyHQRSUiWVcp2y",
+                "children": [
+                  {
+                    "name": "Prácticas_Calificadas.pdf",
+                    "type": "file",
+                    "id": "1J8EPExAA0aO4pFnSNM-wA4mvAwoN9uGw",
+                    "mimeType": "application/pdf",
+                    "size": "195385"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "15mqBqZ31FuenbFQ1a5x65G4TnH1Bydpf",
+                "children": [
+                  {
+                    "name": "economiainternacionalkrugmanobstfeld-151011033346-lva1-app6892_(1)-91-121.pdf",
+                    "type": "file",
+                    "id": "1q9GcaMe1YokZzs_46pnHdpbnXHbjQhV0",
+                    "mimeType": "application/pdf",
+                    "size": "340237"
+                  },
+                  {
+                    "name": "CUARTAS_PRACTICAS_ECONOMIA_INTERNACIONAL_HUMALA.pdf",
+                    "type": "file",
+                    "id": "16IX_nJx55bfZFvLNnYYHuaVB1CXuLnhT",
+                    "mimeType": "application/pdf",
+                    "size": "106142"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Prueba_de_Entrada",
+                "type": "folder",
+                "id": "18gBszIWQdqQ1zH19Gf6Ax7Cz7T-geYeQ",
+                "children": [
+                  {
+                    "name": "Prof._Humala",
+                    "type": "folder",
+                    "id": "1gKKp6B0pn3kHJLyVkjupg5tLEfUAK5BF",
+                    "children": [
+                      {
+                        "name": "PRUEBA_DE_ENTRADA_HUMALA.docx",
+                        "type": "file",
+                        "id": "1CRMgry5h-NHy-eHUHfVv56eQUTLKxRUc",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "14899"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1bUeHGBpe8qfwC9-STAm83Sfma840nHPv",
+                "children": [
+                  {
+                    "name": "Prof._Humala",
+                    "type": "folder",
+                    "id": "1CURFVWY44kwWtKtnVneCGJyhS3C9OvxI",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_ECONOMIA_INTERNACIONAL_HUMALA.pdf",
+                        "type": "file",
+                        "id": "1HITbP9_U8r0LYxCwKtlIvBKbLpV_nyNL",
+                        "mimeType": "application/pdf",
+                        "size": "170089"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Vera",
+                    "type": "folder",
+                    "id": "11ZvhlxjLbXPn0EpvSetP_UDPKmNUz4-V",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_ECONOMIA_INTERNACIONAL_VERA.pdf",
+                        "type": "file",
+                        "id": "1AUU9weYp4OnYamYmbq64Po7T1e6kOXVH",
+                        "mimeType": "application/pdf",
+                        "size": "97820"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1pCYei6eLn_BBbGFnRYipbPWKPFnKEtk8",
+                "children": [
+                  {
+                    "name": "Prof._Vera",
+                    "type": "folder",
+                    "id": "14dvV2eloXxdAzdvT8Jit-82Yb06szN4E",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_ECONOMIA_INTERNACIONAL_VERA.pdf",
+                        "type": "file",
+                        "id": "19_uoe5O0nniqi_Q0QwN-yigrSJ96fyg2",
+                        "mimeType": "application/pdf",
+                        "size": "4910383"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1pZKBHIrG6yPQ2XW5I7H0_0164Dggv9_8",
+                "children": [
+                  {
+                    "name": "Prof._Vera",
+                    "type": "folder",
+                    "id": "1Woe9IqUPSyn9afvJu0JqtY2R9zzzrfq0",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_ECONOMIA_INTERNACIONAL_VERA.pdf",
+                        "type": "file",
+                        "id": "1A7vldNUujdiNspfvjgwbtRlQljAxAkch",
+                        "mimeType": "application/pdf",
+                        "size": "1730679"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1JLGhwfK5896_HgOASQgeOvOBLfpyuT1E",
+            "children": [
+              {
+                "name": "Examen_Sustitutorio",
+                "type": "folder",
+                "id": "1sfEuJLNXt3LxyvA1uHGiS7k_L9nVvatJ",
+                "children": [
+                  {
+                    "name": "Prof_Ulises_Humala",
+                    "type": "folder",
+                    "id": "13pFf1Gl1suU2dQVqMXyHImzfujFB9JO0",
+                    "children": [
+                      {
+                        "name": "Sustitutorio.PNG",
+                        "type": "file",
+                        "id": "1NsjWwSFEt04rUF_zw_siTMPb4sGvUl9G",
+                        "mimeType": "image/png",
+                        "size": "25144"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "UNI-ES-EI-_2021_I.doc",
+                    "type": "file",
+                    "id": "1M_hPtTIzCtG5jPKILNUqKsAOaexnTzTD",
+                    "mimeType": "application/msword",
+                    "size": "48128"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1Q1SE5pWtStQ5o4mmGvfIQfvZkuaBsUM_",
+                "children": [
+                  {
+                    "name": "Prof._Humala",
+                    "type": "folder",
+                    "id": "1b5-upqyOfKLljR01VmrsYQWKeWhoBYKh",
+                    "children": [
+                      {
+                        "name": "ExamenParcial2021-1.docx",
+                        "type": "file",
+                        "id": "19KWDV36_by10iOzfg4-KKCOVJzXPDzWm",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "14896"
+                      },
+                      {
+                        "name": "Pedro_Armero_Eco._Internacional.pdf",
+                        "type": "file",
+                        "id": "1ECJtQB0CN3OWjkyicqOO-BkUFHdG8CZ9",
+                        "mimeType": "application/pdf",
+                        "size": "1103783"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_ECONOMIA_INTERNACIONAL_HUMALA.pdf",
+                        "type": "file",
+                        "id": "1qsb59CBB30OVahBFbk9jipVeiMkHIj0y",
+                        "mimeType": "application/pdf",
+                        "size": "259093"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Landeo",
+                    "type": "folder",
+                    "id": "1X1fr6DRlDkFqIxKj569S2fEXvQKOaJe7",
+                    "children": [
+                      {
+                        "name": "UNI-EP-EI-_2021_I.doc",
+                        "type": "file",
+                        "id": "15ClCPNFKvPq1jMbN-4tg7Lkxb3fmL_3K",
+                        "mimeType": "application/msword",
+                        "size": "49664"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_ECONOMIA_INTERNACIONAL_LANDEO.pdf",
+                        "type": "file",
+                        "id": "1b_HTD7SGrYgs86xsRhq3tQOeY_LnD3Iw",
+                        "mimeType": "application/pdf",
+                        "size": "4839014"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1ixQTn7T-0L9etzgMyrJ-xC08N_K90KbT",
+                "children": [
+                  {
+                    "name": "Prof._Landeo",
+                    "type": "folder",
+                    "id": "12Efj0qbEA1mNNLKS0FQAa4IUwGMy5Fnv",
+                    "children": [
+                      {
+                        "name": "UNI-EF-EI-_2021_I_-_k.doc",
+                        "type": "file",
+                        "id": "1rDVwmX3Udfd-sQF9b8a4sO62-9Fq3BFB",
+                        "mimeType": "application/msword",
+                        "size": "45568"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_ECONOMIA_INTERNACIONAL_LANDEO.pdf",
+                        "type": "file",
+                        "id": "1SKVqSkx5wwhMW89TRBPkxdNCFqBr43Eq",
+                        "mimeType": "application/pdf",
+                        "size": "308464"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Humala",
+                    "type": "folder",
+                    "id": "1MXXBrOp10vmcBecZb9m457dTKZ8kC_sY",
+                    "children": [
+                      {
+                        "name": "Final.PNG",
+                        "type": "file",
+                        "id": "1ULdqkDoucMUzPZq_i_AwKZ0XxcMHpgrl",
+                        "mimeType": "image/png",
+                        "size": "32795"
+                      },
+                      {
+                        "name": "PEDRO_ARMERO_FINAL.pdf",
+                        "type": "file",
+                        "id": "1C1e6TzLbfVL6aXid2JIvypzw4BJ3qtyA",
+                        "mimeType": "application/pdf",
+                        "size": "611028"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_ECONOMIA_INTERNACIONAL_HUMALA.pdf",
+                        "type": "file",
+                        "id": "1cd3D2rojzhk0gW8UVuBd_tfxC-UvFZXT",
+                        "mimeType": "application/pdf",
+                        "size": "294242"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 5
+              }
+            ],
+            "total_files": 12
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1yJAJL3b354cv-WlLRGzLOrDVmegB-0Po",
+            "children": [
+              {
+                "name": "Prof._Humala",
+                "type": "folder",
+                "id": "1ATGnuplSzRPGiSLXIQ7ya8IrRl1I7HBS",
+                "children": [
+                  {
+                    "name": "SILABO.docx",
+                    "type": "file",
+                    "id": "1dm3UaWdBuQsbk8Y1Qt29srXJGbibrB4d",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "62357"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1hjgk2tA2QYpu-5sUsbMRVHGYaK5PITMP",
+            "children": [
+              {
+                "name": "Krugman-y-Obstfeld-2006-Economia-Internacional.pdf",
+                "type": "file",
+                "id": "1-BgdCxkQIIcb2HnILj1zi8WQoiYSQjq1",
+                "mimeType": "application/pdf",
+                "size": "5298186"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 54
+      }
+    ],
+    "total_files": 54
+  }
+}

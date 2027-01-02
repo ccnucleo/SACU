@@ -1,0 +1,1012 @@
+{
+  "course_id": "FSE62",
+  "course_name": "Análisis_de_Regresión",
+  "id": "1uyJ08JJS9VCB7do5HEgr9X7EfTvrKCKw",
+  "scanned_at": "2026-12-26T08:07:45.057Z",
+  "tree": {
+    "name": "Análisis_de_Regresión",
+    "type": "folder",
+    "id": "1uyJ08JJS9VCB7do5HEgr9X7EfTvrKCKw",
+    "children": [
+      {
+        "name": "ANALISIS_DE_REGRESION",
+        "type": "folder",
+        "id": "10lNz_C36Ky8SMATdX7fmz2mffkvMBpig",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1Pkz72hJ6CCz7PWc8qgNDwzN9741fMrLK",
+            "children": [
+              {
+                "name": "Sustitutorio_18-2",
+                "type": "file",
+                "id": "1RwdPdh8F8hHZKfHXYLpmYm9fHx4Q_T-3",
+                "mimeType": "image/jpeg",
+                "size": "95433"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "12UNMO0VWXUDD01E0uSafdKCj2Gx5QCDH",
+            "children": [
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1n8f45vPOPYwMYJSmiw7MA4wtMa9qDHf0",
+                "children": [
+                  {
+                    "name": "Introduction_to_Linear_Regression_Analysis_(_PDFDrive.com_).pdf",
+                    "type": "file",
+                    "id": "1OEkKOyRH_yspYRBl1K8S-jBefoyV5zuS",
+                    "mimeType": "application/pdf",
+                    "size": "4176922"
+                  },
+                  {
+                    "name": "Introducción_al_Análisis_de_Regresión_Lineal,_Tercera_Edición_[Montgomery,_Peck,_Vining].pdf",
+                    "type": "file",
+                    "id": "1eQWFTPx__Nd93RirzQ97Xnq_JW6HUw3W",
+                    "mimeType": "application/pdf",
+                    "size": "55596754"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "DIRIGIDAS",
+                "type": "folder",
+                "id": "1x0arIzzKWDqNeNPUB7RXo4yCy5lmwY13",
+                "children": [
+                  {
+                    "name": "1ra_Dirigida_19-2.pdf",
+                    "type": "file",
+                    "id": "1MqVhk5rrwzHu7kF4OJUevHCks2ggEL-e",
+                    "mimeType": "application/pdf",
+                    "size": "1102564"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Labos",
+                "type": "folder",
+                "id": "1hUz3d40mfjrzx_BTaAE-PKo7F8E_cLwZ",
+                "children": [
+                  {
+                    "name": "Regresión",
+                    "type": "folder",
+                    "id": "15Q9twtTc6dkLk2bgrriRgK-D1SKHv60i",
+                    "children": [
+                      {
+                        "name": "Laboratorio_8_(ModPolin_-_MLG)",
+                        "type": "folder",
+                        "id": "1z1vE8pb1h_UF4mgiiysrZWLVn0LJDVBF",
+                        "children": [
+                          {
+                            "name": "wrangling-webinar.pdf",
+                            "type": "file",
+                            "id": "1dRTgz5gh0s5OmbT8praK1y7Io019C3KQ",
+                            "mimeType": "application/pdf",
+                            "size": "2199277"
+                          },
+                          {
+                            "name": "3.png",
+                            "type": "file",
+                            "id": "1m5txLj5CRGsGmTq663r8kih495uA2okE",
+                            "mimeType": "image/png",
+                            "size": "228655"
+                          },
+                          {
+                            "name": "4.png",
+                            "type": "file",
+                            "id": "17vHUdMIbMF-V6vo7lu6nl1hgU1i-in-v",
+                            "mimeType": "image/png",
+                            "size": "142621"
+                          },
+                          {
+                            "name": "2.png",
+                            "type": "file",
+                            "id": "1ch8NXsfIUp8o8dStOttqq36SWwumvUxi",
+                            "mimeType": "image/png",
+                            "size": "280096"
+                          },
+                          {
+                            "name": "labo-12-mlg.pdf",
+                            "type": "file",
+                            "id": "13oja_u9QVVv7dPR-DS1nWtUrc3zZ8iMG",
+                            "mimeType": "application/pdf",
+                            "size": "407602"
+                          },
+                          {
+                            "name": "codigo}.txt",
+                            "type": "file",
+                            "id": "1YjHf947QozbY9N6pOEypdEDpm4UW9FuR",
+                            "mimeType": "text/plain",
+                            "size": "353"
+                          },
+                          {
+                            "name": "labo-10-modelos.pdf",
+                            "type": "file",
+                            "id": "1FbeY6xjGOJXf_QrwveLRTBIb1iHSYIpd",
+                            "mimeType": "application/pdf",
+                            "size": "109546"
+                          },
+                          {
+                            "name": "GLMtutorial.pdf",
+                            "type": "file",
+                            "id": "1bbpTSdSs2FJDPuS5x3On7b-cNe_k4TUG",
+                            "mimeType": "application/pdf",
+                            "size": "447645"
+                          },
+                          {
+                            "name": "data-wrangling-cheatsheet.pdf",
+                            "type": "file",
+                            "id": "19yknh6r16O1kzb1gF-blf9qJB_F-q4l3",
+                            "mimeType": "application/pdf",
+                            "size": "504140"
+                          },
+                          {
+                            "name": "Nuevo_documento_de_texto.txt",
+                            "type": "file",
+                            "id": "1029dh4VmyDpHgUE86jnvKOLtamAJHujU",
+                            "mimeType": "text/plain",
+                            "size": "333"
+                          },
+                          {
+                            "name": "1.png",
+                            "type": "file",
+                            "id": "1fcnBFQVRMLwazXqVA3oUzAg9g0iAGBUu",
+                            "mimeType": "image/png",
+                            "size": "326249"
+                          }
+                        ],
+                        "total_files": 11
+                      },
+                      {
+                        "name": "Laboratorio_6_(08-11-2017)",
+                        "type": "folder",
+                        "id": "1qhN0FrgMvaNJQS70kcUd_PWlH1umj62Q",
+                        "children": [
+                          {
+                            "name": "lab-_08_11-17.wf1",
+                            "type": "file",
+                            "id": "1dugfc55v3kTfrXRmiObF6i-IL8cxIOJ5",
+                            "mimeType": "application/octet-stream",
+                            "size": "46296"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "Laboratorio_7_(19-11-2017)_(Heteroc_-_Multico)",
+                        "type": "folder",
+                        "id": "1N11yO5q_W4PWA5tDlX85qfeOjm3e4cXv",
+                        "children": [
+                          {
+                            "name": "Bases",
+                            "type": "folder",
+                            "id": "1VSHLD2WfoczXW62QQBnbJSS9qFmzEBzY",
+                            "children": [
+                              {
+                                "name": "fibrosis.csv",
+                                "type": "file",
+                                "id": "1EiBsWoPyshxwD6a-XugnpCpM-_txBi2N",
+                                "mimeType": "text/csv",
+                                "size": "951"
+                              },
+                              {
+                                "name": "salud.csv",
+                                "type": "file",
+                                "id": "1Bi5w9cwrKK1QXgHTqyBsj3xDMCDuxqz7",
+                                "mimeType": "text/csv",
+                                "size": "1857"
+                              },
+                              {
+                                "name": "demanda.csv",
+                                "type": "file",
+                                "id": "11HV-WYhZoHTAOd_DgaRpUKWo-inXHhC7",
+                                "mimeType": "text/csv",
+                                "size": "505"
+                              },
+                              {
+                                "name": "data_domingo.xlsx",
+                                "type": "file",
+                                "id": "19ZlXDV3XbnGBMWFcZq2IBro3YXb0voP1",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "12127"
+                              },
+                              {
+                                "name": "data_para_variables_dummy_para_ejm_de_clase.sav",
+                                "type": "file",
+                                "id": "1Wa32RtpuskgsxIgKVMcgK1FhKOetdx5j",
+                                "mimeType": "application/octet-stream",
+                                "size": "1735"
+                              },
+                              {
+                                "name": "Datos_PenetraciónCategoría.xlsx",
+                                "type": "file",
+                                "id": "17lWE-Nl5wJJ9olifMCSOE9xPXNb9QTek",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "18532"
+                              },
+                              {
+                                "name": "datos.xlsx",
+                                "type": "file",
+                                "id": "1ujGqaC37IxTG1dHxAOi_Ra2YhM7e-iA2",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "8625"
+                              },
+                              {
+                                "name": "clase.sav",
+                                "type": "file",
+                                "id": "1Al2-0-5GlEt8Myzvr_V2Ygm4xabrZZe8",
+                                "mimeType": "application/octet-stream",
+                                "size": "1267"
+                              },
+                              {
+                                "name": "data_domingo.csv",
+                                "type": "file",
+                                "id": "1vgIrQzvR1lWeMSG5xUdSeYK23sseYqf6",
+                                "mimeType": "text/csv",
+                                "size": "2039"
+                              }
+                            ],
+                            "total_files": 9
+                          },
+                          {
+                            "name": "clase.exe",
+                            "type": "file",
+                            "id": "1jgnYmYj8aZHRU5ZeCQr0DxfJnLol_M71",
+                            "mimeType": "application/x-dosexec",
+                            "size": "16740441"
+                          },
+                          {
+                            "name": "labo-6-flexibilizacion.pdf",
+                            "type": "file",
+                            "id": "1qM6ba003EH_6dsaJ3eVvUCs-cwWHYKPe",
+                            "mimeType": "application/pdf",
+                            "size": "190170"
+                          },
+                          {
+                            "name": "labo-7-flexibilizacion.pdf",
+                            "type": "file",
+                            "id": "1vropRHqh0CWu2ZeKU1LFUk1XwriCnfET",
+                            "mimeType": "application/pdf",
+                            "size": "679610"
+                          }
+                        ],
+                        "total_files": 12
+                      },
+                      {
+                        "name": "Laboratorio_3",
+                        "type": "folder",
+                        "id": "1uAI4B5jz2vK9eRj8totBegYlZe26M6uR",
+                        "children": [
+                          {
+                            "name": "datos_(Problema_Tiempos_de_entrega).xlsx",
+                            "type": "file",
+                            "id": "1KecubZxUyiJJ5P968KrphNXwp4iqJOGN",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "8625"
+                          },
+                          {
+                            "name": "5.png",
+                            "type": "file",
+                            "id": "16tYGVQWU493pb8K-JOOrmuV7t-y7-G3K",
+                            "mimeType": "image/png",
+                            "size": "204713"
+                          },
+                          {
+                            "name": "3.png",
+                            "type": "file",
+                            "id": "1hoPiWM_Uzf_Qo_wTaoP5uR9qoITgk0TL",
+                            "mimeType": "image/png",
+                            "size": "180486"
+                          },
+                          {
+                            "name": "2.png",
+                            "type": "file",
+                            "id": "11Sf4DgMWThS4NWosMvzyRlXRs3WfDp-d",
+                            "mimeType": "image/png",
+                            "size": "183026"
+                          },
+                          {
+                            "name": "4.png",
+                            "type": "file",
+                            "id": "1HdBgwVMbCyHuFyiBMys0xuQ_KMmR5Dbj",
+                            "mimeType": "image/png",
+                            "size": "181981"
+                          },
+                          {
+                            "name": "1.png",
+                            "type": "file",
+                            "id": "1NdggfZRB5Wd4ODDI7D2wnp9bG5IoJAAu",
+                            "mimeType": "image/png",
+                            "size": "166183"
+                          }
+                        ],
+                        "total_files": 6
+                      },
+                      {
+                        "name": "Laboratorio_2",
+                        "type": "folder",
+                        "id": "1gZJBJMcVLd8N88QOosckG_PhzyzvqJcJ",
+                        "children": [
+                          {
+                            "name": "Regresion_lineal_multiple.pdf",
+                            "type": "file",
+                            "id": "1qT2YLbq1VDMEhG5OKHxsr4N06qA2vt9Q",
+                            "mimeType": "application/pdf",
+                            "size": "216606"
+                          },
+                          {
+                            "name": "fibrosis.csv",
+                            "type": "file",
+                            "id": "1Vr479r8xm_6Od5K3oO4aZM58tSZA5m43",
+                            "mimeType": "text/csv",
+                            "size": "951"
+                          },
+                          {
+                            "name": "ResultadoLaboratorio1.spv",
+                            "type": "file",
+                            "id": "1gquZyLcmPFMT9QUk3XWGYBS-57J-PQrV",
+                            "mimeType": "application/x-zip",
+                            "size": "38816"
+                          },
+                          {
+                            "name": "labo-1-regresion.pdf",
+                            "type": "file",
+                            "id": "125e0EJUhE428fcH2aFm-GXO1Jb0ebMDE",
+                            "mimeType": "application/pdf",
+                            "size": "187736"
+                          },
+                          {
+                            "name": "eficiencia.csv",
+                            "type": "file",
+                            "id": "1JrV0le50cGhPn4Qp933KzISa0Wp-sVW-",
+                            "mimeType": "text/csv",
+                            "size": "1416"
+                          },
+                          {
+                            "name": "demanda.csv",
+                            "type": "file",
+                            "id": "1XiTnvfPLz8xz9UQT61yO3g0g3MUC7mG5",
+                            "mimeType": "text/csv",
+                            "size": "505"
+                          },
+                          {
+                            "name": "demanda2.csv",
+                            "type": "file",
+                            "id": "1ZQa9wQpFvZC5moil_d2CyDgTOcVoRBVB",
+                            "mimeType": "text/csv",
+                            "size": "505"
+                          },
+                          {
+                            "name": "Demanda2.sav",
+                            "type": "file",
+                            "id": "1zmBoZzaAAb3B1wMg_vo0FvUXJYX4Lwtx",
+                            "mimeType": "application/octet-stream",
+                            "size": "1260"
+                          }
+                        ],
+                        "total_files": 8
+                      },
+                      {
+                        "name": "Laboratorio_1",
+                        "type": "folder",
+                        "id": "1WN9WaxAVBjGGSDELdMabQ6nfad9N--SA",
+                        "children": [
+                          {
+                            "name": ".Rproj.user",
+                            "type": "folder",
+                            "id": "1l67Gh5KW7p_jebTj0a1PGb7qJFlktgx-",
+                            "children": [
+                              {
+                                "name": "shared",
+                                "type": "folder",
+                                "id": "12lAwHoT9amMwg6Fg-1EiSu-px41aKLh9",
+                                "children": [
+                                  {
+                                    "name": "notebooks",
+                                    "type": "folder",
+                                    "id": "1r-pG7ur6aHIbvEoblDkpcbMU-DCSnEtb",
+                                    "children": [
+                                      {
+                                        "name": "paths",
+                                        "type": "file",
+                                        "id": "1jN_D0WAVhFz6-0lSeWK2J6zjj3YFR0uF",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "59"
+                                      }
+                                    ],
+                                    "total_files": 1
+                                  }
+                                ],
+                                "total_files": 1
+                              },
+                              {
+                                "name": "5E83255B",
+                                "type": "folder",
+                                "id": "1OTdAkY52ZBu2581tp6mAUZRzuWy7dDTh",
+                                "children": [
+                                  {
+                                    "name": "sdb",
+                                    "type": "folder",
+                                    "id": "1kXXEdVuuJtkOI0wL9rj-PZypFAs0MHqw",
+                                    "children": [
+                                      {
+                                        "name": "prop",
+                                        "type": "folder",
+                                        "id": "1UUFP_0Q83iPUmxSmurYAXIDNXFiXZS1n",
+                                        "children": [
+                                          {
+                                            "name": "INDEX",
+                                            "type": "file",
+                                            "id": "1y2lbIW9mPEQDr6yI-Xb0yBeYwcHyyonz",
+                                            "mimeType": "application/octet-stream",
+                                            "size": "42"
+                                          },
+                                          {
+                                            "name": "36E645C3",
+                                            "type": "file",
+                                            "id": "1F3fF_NduolIESz5JXsgg7LNEf6bM1_tL",
+                                            "mimeType": "application/octet-stream",
+                                            "size": "32"
+                                          }
+                                        ],
+                                        "total_files": 2
+                                      },
+                                      {
+                                        "name": "per",
+                                        "type": "folder",
+                                        "id": "1A-HQOG3AHekvgeZScHrKn_Cyl5OQxCRh",
+                                        "children": [
+                                          {
+                                            "name": "u",
+                                            "type": "folder",
+                                            "id": "102X38kglCuzQaLxWGlimDcLsSQb5vxaQ",
+                                            "children": [],
+                                            "total_files": 0
+                                          },
+                                          {
+                                            "name": "t",
+                                            "type": "folder",
+                                            "id": "10FFs7h1TcYhrkG26ieEKeL7m6-Jndb39",
+                                            "children": [
+                                              {
+                                                "name": "D3BB0689",
+                                                "type": "file",
+                                                "id": "18gCPQGAhgySd7gAb7kUSbpcvNVGcAKhf",
+                                                "mimeType": "application/octet-stream",
+                                                "size": "1624"
+                                              }
+                                            ],
+                                            "total_files": 1
+                                          }
+                                        ],
+                                        "total_files": 1
+                                      }
+                                    ],
+                                    "total_files": 3
+                                  },
+                                  {
+                                    "name": "profiles-cache",
+                                    "type": "folder",
+                                    "id": "1VEz8godsEa2f0Yu1b1IicIJeAwjuPOTN",
+                                    "children": [],
+                                    "total_files": 0
+                                  },
+                                  {
+                                    "name": "viewer-cache",
+                                    "type": "folder",
+                                    "id": "1VmEgFhyWlYrj2tHKGoqDSEFJnianldhY",
+                                    "children": [],
+                                    "total_files": 0
+                                  },
+                                  {
+                                    "name": "presentation",
+                                    "type": "folder",
+                                    "id": "1nm9s51uF7-TZdjCGzVtiPBGoWDIOkGKH",
+                                    "children": [],
+                                    "total_files": 0
+                                  },
+                                  {
+                                    "name": "pcs",
+                                    "type": "folder",
+                                    "id": "1y2vGpHCvH1MCJrwIwkujD9GI93_B0mkV",
+                                    "children": [
+                                      {
+                                        "name": "workbench-pane.pper",
+                                        "type": "file",
+                                        "id": "1TXfky-Gw1y0Note5fVC38OM4grpgBNFk",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "65"
+                                      },
+                                      {
+                                        "name": "windowlayoutstate.pper",
+                                        "type": "file",
+                                        "id": "1Ef1dJSmmczm6B4g1vY1U2l1K-2e_04DU",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "295"
+                                      },
+                                      {
+                                        "name": "source-pane.pper",
+                                        "type": "file",
+                                        "id": "1NERP07Zh7OpFgkU1pSexT8wzfawyBhMz",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "23"
+                                      },
+                                      {
+                                        "name": "files-pane.pper",
+                                        "type": "file",
+                                        "id": "1ut8joUwSF4-kHZiEo3DICc95SSl7Lo2P",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "143"
+                                      }
+                                    ],
+                                    "total_files": 4
+                                  },
+                                  {
+                                    "name": "ctx",
+                                    "type": "folder",
+                                    "id": "1FAcrVy8q4qPvN2ILpoSCjW3KSBGjw00_",
+                                    "children": [],
+                                    "total_files": 0
+                                  },
+                                  {
+                                    "name": "rmd-outputs",
+                                    "type": "file",
+                                    "id": "132z71Ya9DY3bN70cRfnzj-JEETtl50Ct",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "5"
+                                  },
+                                  {
+                                    "name": "session-persistent-state",
+                                    "type": "file",
+                                    "id": "1ErRdR0fkAmMd-1C5O5PId9HgE8uaNvQ4",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "30"
+                                  },
+                                  {
+                                    "name": "saved_source_markers",
+                                    "type": "file",
+                                    "id": "1YRTcYcHE28g7AymiTPoOpFu87N9V7jde",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "27"
+                                  }
+                                ],
+                                "total_files": 10
+                              }
+                            ],
+                            "total_files": 11
+                          },
+                          {
+                            "name": "ggplot2-cheatsheet.pdf",
+                            "type": "file",
+                            "id": "1EVtqtDhw41l0_tPr-PrMnKve3Mjb8S8w",
+                            "mimeType": "application/pdf",
+                            "size": "1231368"
+                          },
+                          {
+                            "name": "Laboratorio_0.Rproj",
+                            "type": "file",
+                            "id": "1jXpYWehwcg775AdSPGYyKTXvT3Dc34u-",
+                            "mimeType": "application/octet-stream",
+                            "size": "218"
+                          },
+                          {
+                            "name": ".Rhistory",
+                            "type": "file",
+                            "id": "1ubvDEkkDhkIi1mJYYT_2K9Cgq3TDsXYr",
+                            "mimeType": "application/octet-stream",
+                            "size": "1180"
+                          },
+                          {
+                            "name": "Prueba.csv",
+                            "type": "file",
+                            "id": "1Xd8JS-MDZRYPdSfH-nroworC-QLveryN",
+                            "mimeType": "text/csv",
+                            "size": "603"
+                          },
+                          {
+                            "name": "Grafico1.pdf",
+                            "type": "file",
+                            "id": "1pQJ7aU8XZblw5wLMfa9FWBcdGi0o8NUB",
+                            "mimeType": "application/pdf",
+                            "size": "14551"
+                          },
+                          {
+                            "name": "Clase0.R",
+                            "type": "file",
+                            "id": "1KEuA9apOg73jGDyjRwnIXDB4ZebP8GaA",
+                            "mimeType": "application/octet-stream",
+                            "size": "1056"
+                          },
+                          {
+                            "name": "Clase0.txt",
+                            "type": "file",
+                            "id": "1O39x0_TlfAAdrQAeaKl-CPdg9yHijoGy",
+                            "mimeType": "text/plain",
+                            "size": "1056"
+                          }
+                        ],
+                        "total_files": 18
+                      },
+                      {
+                        "name": "Laboratorio_4_(27-09-2017)_(Seleccion)",
+                        "type": "folder",
+                        "id": "1yPibDmEb_Kskho_tVgfFwv9I4DlpOWil",
+                        "children": [
+                          {
+                            "name": "Link_para_Estudiar.txt",
+                            "type": "file",
+                            "id": "1jzW2U8e2jVDBu3UfJounz09iMDbr_ugx",
+                            "mimeType": "text/plain",
+                            "size": "118"
+                          },
+                          {
+                            "name": "salud.csv",
+                            "type": "file",
+                            "id": "1jlnI41cEzsI973VUkONUBmlgLCZWo_mx",
+                            "mimeType": "text/csv",
+                            "size": "1857"
+                          },
+                          {
+                            "name": "labo-2-seleccion.pdf",
+                            "type": "file",
+                            "id": "16oqhqx6XzDS5fTNFoS00JbTeThL4tpgE",
+                            "mimeType": "application/pdf",
+                            "size": "295172"
+                          },
+                          {
+                            "name": "1.png",
+                            "type": "file",
+                            "id": "1T0GWSkAgGTxxUnyf8TOm1AQ69Pvoi2IF",
+                            "mimeType": "image/png",
+                            "size": "203349"
+                          }
+                        ],
+                        "total_files": 4
+                      },
+                      {
+                        "name": "Laboratorio_5_(Residu_-_Influencia_-_Normal)",
+                        "type": "folder",
+                        "id": "1GYXhpFJrxHY9ICIpTf2zsQc4F4CxOTKt",
+                        "children": [
+                          {
+                            "name": "clase_18-10-17",
+                            "type": "folder",
+                            "id": "1z2Sj46wTe8YHtoAf_J9yq7EoxBu0mkHe",
+                            "children": [
+                              {
+                                "name": "video.exe",
+                                "type": "file",
+                                "id": "1xxpC7zBPn9ZC7i00gnqsX0ZtVQm_uKYB",
+                                "mimeType": "application/x-dosexec",
+                                "size": "9277310"
+                              },
+                              {
+                                "name": "Estadistica_1000_h.pdf",
+                                "type": "file",
+                                "id": "1tuSUFUT0ea_4uYWyevChoinZddxJqpDY",
+                                "mimeType": "application/pdf",
+                                "size": "6982690"
+                              },
+                              {
+                                "name": "fibrosis2.csv",
+                                "type": "file",
+                                "id": "1isyDj8usqAXEPRpsCOs5U-LSY2_cuQvA",
+                                "mimeType": "text/csv",
+                                "size": "951"
+                              },
+                              {
+                                "name": "vswf.txt",
+                                "type": "file",
+                                "id": "1oqN9SX2dQLDdN50Gzyf2c6Rk8VpdpJ-k",
+                                "mimeType": "text/plain",
+                                "size": "671"
+                              },
+                              {
+                                "name": "labo5_normalidad.R",
+                                "type": "file",
+                                "id": "1Mu3uOO5zYzoyhSb27hD4hb68QnElmwbY",
+                                "mimeType": "application/octet-stream",
+                                "size": "1507"
+                              },
+                              {
+                                "name": "fibrosis.csv",
+                                "type": "file",
+                                "id": "1mV_OdGUFKJEfaJpBLt6Ldddffa5Ob2Q4",
+                                "mimeType": "text/csv",
+                                "size": "951"
+                              },
+                              {
+                                "name": ".Rhistory",
+                                "type": "file",
+                                "id": "1faOFcD7fPwACMUaxJX350M9QMEz2FfX6",
+                                "mimeType": "application/octet-stream",
+                                "size": "2641"
+                              },
+                              {
+                                "name": "clase.R",
+                                "type": "file",
+                                "id": "1h-upXrVUIFySOvg4X55f10WrV6zKOBhG",
+                                "mimeType": "application/octet-stream",
+                                "size": "450"
+                              },
+                              {
+                                "name": "Datos_PenetraciónCategoría.xlsx",
+                                "type": "file",
+                                "id": "1k0ethPkAXGlYsWZpyX_tnqCdr5odP7mq",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "18532"
+                              }
+                            ],
+                            "total_files": 9
+                          },
+                          {
+                            "name": "labo-3-adecuacion-diapo.pdf",
+                            "type": "file",
+                            "id": "135mskklRRXqLiCVPb3k6NBBi-lwRbcuH",
+                            "mimeType": "application/pdf",
+                            "size": "174663"
+                          },
+                          {
+                            "name": "labo-4-influencia-diapo.pdf",
+                            "type": "file",
+                            "id": "1RvUUp_csiZEEAqJgYHL0ltHZ5V_FWrPB",
+                            "mimeType": "application/pdf",
+                            "size": "153883"
+                          },
+                          {
+                            "name": "labo-5-normalidad_diapo.pdf",
+                            "type": "file",
+                            "id": "16gSZU9vsJkLSENd60FtB0ZWw7sXdSC_I",
+                            "mimeType": "application/pdf",
+                            "size": "153734"
+                          }
+                        ],
+                        "total_files": 12
+                      },
+                      {
+                        "name": "Laboratorio_1.RData",
+                        "type": "file",
+                        "id": "15pIIJwh8rzqeI7NTqdKgc_smSJVRd7Rb",
+                        "mimeType": "application/x-gzip",
+                        "size": "5532"
+                      }
+                    ],
+                    "total_files": 73
+                  },
+                  {
+                    "name": "Análisis_de_regresión_(Teoría_y_práctica).pdf",
+                    "type": "file",
+                    "id": "130cBt8kpDDLVv-Q_ldkb19KQJUL4O-eV",
+                    "mimeType": "application/pdf",
+                    "size": "1394583"
+                  }
+                ],
+                "total_files": 74
+              }
+            ],
+            "total_files": 77
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1xv2B18Rhqml0RmDBP5rfhGcirczjDYu_",
+            "children": [
+              {
+                "name": "Final_16-2",
+                "type": "file",
+                "id": "1OAygDHUSzjG-YS4epqVZIsZGAj7MyokO",
+                "mimeType": "image/jpeg",
+                "size": "114263"
+              },
+              {
+                "name": "Final_14-2",
+                "type": "file",
+                "id": "1SQ2BSJoeyEQ7kvU1o_hl1zZKG2NHF7Hv",
+                "mimeType": "image/jpeg",
+                "size": "103550"
+              },
+              {
+                "name": "Final_19-2.jpg",
+                "type": "file",
+                "id": "1uWzxKvV01fLuyXCj9NqaxT3DGRZSx0IB",
+                "mimeType": "image/jpeg",
+                "size": "1301617"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1VxgVqIGYGA0KC9gKaJbYCsZSs5Hmmbi0",
+            "children": [
+              {
+                "name": "EP_FSM61_2022_1_PARCIAL_(1).docx.pdf",
+                "type": "file",
+                "id": "1YIOHBokcMBN2ukO3ENQUPGenF7-ZOvrG",
+                "mimeType": "application/pdf",
+                "size": "102085"
+              },
+              {
+                "name": "Parcial_19-2.jpg",
+                "type": "file",
+                "id": "1r59kucJKxxw6caWiJKwBua1l50wOK4tS",
+                "mimeType": "image/jpeg",
+                "size": "1186755"
+              },
+              {
+                "name": "parcial",
+                "type": "folder",
+                "id": "1YWY7_4tKEKIijkINMbvcwCQ8075smPhL",
+                "children": [
+                  {
+                    "name": "Solucion",
+                    "type": "folder",
+                    "id": "15JuatzdzD8KH-uqPAc_KGm8IgVBs06DJ",
+                    "children": [
+                      {
+                        "name": "20191016_160632.jpg",
+                        "type": "file",
+                        "id": "1MoyCXgPUh6ClmmmLUBcHhdgueH4gJx76",
+                        "mimeType": "image/jpeg",
+                        "size": "5098590"
+                      },
+                      {
+                        "name": "20191016_160620.jpg",
+                        "type": "file",
+                        "id": "1_rWf7lazljNtewFbWmuZVaYtj633fMPs",
+                        "mimeType": "image/jpeg",
+                        "size": "5154555"
+                      },
+                      {
+                        "name": "20191016_160615.jpg",
+                        "type": "file",
+                        "id": "1whfSgrnbuy8-ADPysBDjp0RQBmCoup4K",
+                        "mimeType": "image/jpeg",
+                        "size": "4902700"
+                      },
+                      {
+                        "name": "20191016_160642.jpg",
+                        "type": "file",
+                        "id": "1948n1HXWpB0WiiZarqXioDKmNNYk4Xa3",
+                        "mimeType": "image/jpeg",
+                        "size": "4365418"
+                      },
+                      {
+                        "name": "20191016_160604.jpg",
+                        "type": "file",
+                        "id": "1IxSxUrKdgz1-lTcMIqFAlx4TQ4fuwqlR",
+                        "mimeType": "image/jpeg",
+                        "size": "4800083"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "parcial_2019I.xlsx",
+                    "type": "file",
+                    "id": "19SSHNhDPuWuvt0JC9dsFW2zsnLwGulG7",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "326248"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2019-10-09_at_8.02.47_AM.jpeg",
+                    "type": "file",
+                    "id": "1Lf_AIduG7z0Yifz0QRdipiWMTXXnoVJD",
+                    "mimeType": "image/jpeg",
+                    "size": "38540"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2019-10-09_at_8.02.22_AM.jpeg",
+                    "type": "file",
+                    "id": "1_ZEZQixO1sHQ45eJHBs9XGrXtKNZNFOy",
+                    "mimeType": "image/jpeg",
+                    "size": "44391"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2019-10-09_at_8.02.36_AM.jpeg",
+                    "type": "file",
+                    "id": "1qRqqHCW3J7p_OzI8g2FaQZ7O4873ui5W",
+                    "mimeType": "image/jpeg",
+                    "size": "51780"
+                  }
+                ],
+                "total_files": 9
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "178bhluuYYwn2nDA9TLanN3E7UmYBag2M",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1IkK8D33mMY-eiqXAXiXpJTDi7xplYjqB",
+                "children": [
+                  {
+                    "name": "2022_1_PC11.doc.pdf",
+                    "type": "file",
+                    "id": "10QZwnzlyj6Lz1tk-xpgIVyUJHzFcUEj_",
+                    "mimeType": "application/pdf",
+                    "size": "120760"
+                  },
+                  {
+                    "name": "PC2_FSM61_2022_1.doc.pdf",
+                    "type": "file",
+                    "id": "1QXma6ULAbXu2t_UN4ieX0kuV0GxfwSjJ",
+                    "mimeType": "application/pdf",
+                    "size": "86646"
+                  },
+                  {
+                    "name": "PC3_FSM61_2022_1.docx.pdf",
+                    "type": "file",
+                    "id": "1Ooba9y-h-f6f6gVyHJbHnJ_z7zEenbcj",
+                    "mimeType": "application/pdf",
+                    "size": "288773"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "3ra_PC_19-2.jpg",
+                "type": "file",
+                "id": "1tvxZIyfkRpDCsyeVmXM8kW51wqeLSkxp",
+                "mimeType": "image/jpeg",
+                "size": "1244831"
+              },
+              {
+                "name": "2da_PC_19-2.jpg",
+                "type": "file",
+                "id": "1d9iA8v2VG4uNc4wNH7d5MgjSSa3RRzRL",
+                "mimeType": "image/jpeg",
+                "size": "1204343"
+              },
+              {
+                "name": "1ra_PC_19-2.jpg",
+                "type": "file",
+                "id": "1DfkB97oouHuxdfRb6GGHWPwiKOFUe1li",
+                "mimeType": "image/jpeg",
+                "size": "1231298"
+              },
+              {
+                "name": "1ra_PC_17-2",
+                "type": "file",
+                "id": "1cGGIp8zFD9ow20ZVvIJA4MZ2_9A-PxU6",
+                "mimeType": "application/pdf",
+                "size": "8577654"
+              },
+              {
+                "name": "3ra_PC_19-1",
+                "type": "file",
+                "id": "15urI5RU7MfRI6lFEwL_zuI3D3ddfF84V",
+                "mimeType": "image/jpeg",
+                "size": "2010657"
+              },
+              {
+                "name": "1ra_PC_19-1",
+                "type": "file",
+                "id": "15syKQDSxSIuKNrm5jd0jbnzys_AXAvoz",
+                "mimeType": "image/jpeg",
+                "size": "2142126"
+              }
+            ],
+            "total_files": 9
+          }
+        ],
+        "total_files": 101
+      }
+    ],
+    "total_files": 101
+  }
+}

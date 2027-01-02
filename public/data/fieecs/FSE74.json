@@ -1,0 +1,797 @@
+{
+  "course_id": "FSE74",
+  "course_name": "Diseños_Experimentales",
+  "id": "1aIxk84DmjeLv2fUklwVJLO9BbKyvuBNL",
+  "scanned_at": "2026-12-26T08:07:33.458Z",
+  "tree": {
+    "name": "Diseños_Experimentales",
+    "type": "folder",
+    "id": "1aIxk84DmjeLv2fUklwVJLO9BbKyvuBNL",
+    "children": [
+      {
+        "name": "DISEÑOS_EXPERIMENTALES",
+        "type": "folder",
+        "id": "11lAyPGMYkGDpgmfYGJqAlTwJDjewB43B",
+        "children": [
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1Tax4cAuEzn1xIzhy4xASCcsAmFVvQyzv",
+            "children": [
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1cX-HVsBJhQC0BUWHSB9mMgHiYUSoeoom",
+                "children": [
+                  {
+                    "name": "Gutierrez_Pulido_-Analisis_y_Diseño_de_Experimentos.pdf",
+                    "type": "file",
+                    "id": "16yG1LtHfEeQ8xRgSmUgoZhcRXfkX7REf",
+                    "mimeType": "application/pdf",
+                    "size": "4002717"
+                  },
+                  {
+                    "name": "diseno-de-experimentos-montgomery.pdf",
+                    "type": "file",
+                    "id": "153W6okoSA61SLjp0e6eKCs2ztUMxJE50",
+                    "mimeType": "application/pdf",
+                    "size": "27685403"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Clases",
+                "type": "folder",
+                "id": "1j6iOp5qDkkIUkKS8DEz1EI8iGkNioS5j",
+                "children": [
+                  {
+                    "name": "clase_1",
+                    "type": "folder",
+                    "id": "14ZqaLpjOqZxjMVz0SPQprDpt3fJmS6KS",
+                    "children": [
+                      {
+                        "name": "CASOS_DE_ESTUDIO.pdf",
+                        "type": "file",
+                        "id": "1VvFmSOiuDVa0qzb0Dl-LXZdwlwhqkYkA",
+                        "mimeType": "application/pdf",
+                        "size": "2421827"
+                      },
+                      {
+                        "name": "SYL_DE_2019_1-1.doc",
+                        "type": "file",
+                        "id": "1iiXwxgMWcfCtfs1UA9YskXJbwrTj0YiC",
+                        "mimeType": "application/msword",
+                        "size": "147968"
+                      },
+                      {
+                        "name": "2k-jes_(1).ppt",
+                        "type": "file",
+                        "id": "1QN_-slFhUXS0e9vSgXPKGfZ7RmKkyTCy",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "348160"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "clase_9",
+                    "type": "folder",
+                    "id": "1yAavLBibD_BrFDEKZ-BA81DI1n-9mSrZ",
+                    "children": [
+                      {
+                        "name": "practica_dirigida",
+                        "type": "folder",
+                        "id": "1MGNFPZaUFLHnfZ50e7qE12eZH9WA49y2",
+                        "children": [
+                          {
+                            "name": "cASO_DE_APLICACION_PAPER2",
+                            "type": "folder",
+                            "id": "1gwGycY2-jt_m--0Kg3JpkNF94gkh-cAA",
+                            "children": [
+                              {
+                                "name": "Nahùn_Dominguez.docx",
+                                "type": "file",
+                                "id": "1NiEHMvM3JfVySSNIAUrzHoUdXy1mUaoQ",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "126765"
+                              },
+                              {
+                                "name": "Rojasetal.pdf",
+                                "type": "file",
+                                "id": "1jnPuOk7JVYM695JjbPogszSUEieEpV1a",
+                                "mimeType": "application/pdf",
+                                "size": "655212"
+                              },
+                              {
+                                "name": "1.xlsx",
+                                "type": "file",
+                                "id": "1yYMNDX9m7YTCVL1WpVe3hcaL48YLes9P",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "8438"
+                              }
+                            ],
+                            "total_files": 3
+                          },
+                          {
+                            "name": "mi_repaso",
+                            "type": "folder",
+                            "id": "1ah8E5mRhkLCiUlyThmqhg-p2nndGpQsB",
+                            "children": [
+                              {
+                                "name": "mi_repaso_supercie-respuesta_y_mezclas.docx",
+                                "type": "file",
+                                "id": "1PeLVhDIziS_p74oSfha19bh7RiPJ9q_f",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "1751854"
+                              },
+                              {
+                                "name": "mi_repaso(sr).xlsx",
+                                "type": "file",
+                                "id": "12Rl8sUFl_HUPPtlU9hFNb4vwMjU9sMxk",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "11078"
+                              }
+                            ],
+                            "total_files": 2
+                          },
+                          {
+                            "name": "Practica_dirigida_mezclas.pdf",
+                            "type": "file",
+                            "id": "1ETiSPBwHzaBzBMiCyN21Hrn8h2n-GsvF",
+                            "mimeType": "application/pdf",
+                            "size": "281255"
+                          },
+                          {
+                            "name": "dirigida.xlsx",
+                            "type": "file",
+                            "id": "1z3FxBhJEjwB36xixN9y1hm7UHMHrn802",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "10814"
+                          }
+                        ],
+                        "total_files": 7
+                      },
+                      {
+                        "name": "MEZCLAS",
+                        "type": "folder",
+                        "id": "1s8eKCfNR4s_4rYBRsA7z_MC-0HLBBb9g",
+                        "children": [
+                          {
+                            "name": "11_Mixture_Designs.pdf",
+                            "type": "file",
+                            "id": "1uhRIcLI32YDojLtdhwUUF1MgiPsXKC19",
+                            "mimeType": "application/pdf",
+                            "size": "1156409"
+                          },
+                          {
+                            "name": "WarrMix.MPJ",
+                            "type": "file",
+                            "id": "1evvmfU7-fBFhtGFQq6vlysqnl5xowqS4",
+                            "mimeType": "application/octet-stream",
+                            "size": "594944"
+                          },
+                          {
+                            "name": "deodoriz.MPJ",
+                            "type": "file",
+                            "id": "1BtUZQauxenqEQ7p5ijR7NPrGfunJhUsM",
+                            "mimeType": "application/octet-stream",
+                            "size": "87040"
+                          },
+                          {
+                            "name": "YarnMix.MTW",
+                            "type": "file",
+                            "id": "1yCsO21gYCUNszCeuxGMgeT0FB6T0hRDh",
+                            "mimeType": "application/octet-stream",
+                            "size": "30720"
+                          }
+                        ],
+                        "total_files": 4
+                      }
+                    ],
+                    "total_files": 11
+                  },
+                  {
+                    "name": "clase_7",
+                    "type": "folder",
+                    "id": "1rNQqNQkOjn_sxtQv07jWHL2NxfjZpAnB",
+                    "children": [
+                      {
+                        "name": "Resumen_del_video_MINI_3.docx",
+                        "type": "file",
+                        "id": "1Jjjl7e4XxqZdKGkOgu4CIm-q88cJ-uO9",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "603205"
+                      },
+                      {
+                        "name": "TEXTO_DISEÑOS_EXP_EN_PROCESAMIENTO_DE_METALURGICO-BARRICK-1.doc",
+                        "type": "file",
+                        "id": "1B-NUzXtEOPT7t8xBbRvfdLLpApsw2L0X",
+                        "mimeType": "application/msword",
+                        "size": "3624960"
+                      },
+                      {
+                        "name": "sas_3.wmv",
+                        "type": "file",
+                        "id": "1L5HfEPIt1ATGLciCGgKXW9jgyGRbecm9",
+                        "mimeType": "video/x-ms-wmv",
+                        "size": "4218387"
+                      },
+                      {
+                        "name": "sas_2.wmv",
+                        "type": "file",
+                        "id": "1765l3W14fajqkd5A-DrQiJxznaP1wxWA",
+                        "mimeType": "video/x-ms-wmv",
+                        "size": "2243065"
+                      },
+                      {
+                        "name": "sas_1.wmv",
+                        "type": "file",
+                        "id": "1QleZkiCyG6JxA7_-GPUhyvFGhyZT0GkC",
+                        "mimeType": "video/x-ms-wmv",
+                        "size": "18522045"
+                      },
+                      {
+                        "name": "MINI_3.wmv",
+                        "type": "file",
+                        "id": "195inCpMraFOKFp_R8tt_8aywwDzgrRHD",
+                        "mimeType": "video/x-ms-wmv",
+                        "size": "7033401"
+                      },
+                      {
+                        "name": "problema.xlsx",
+                        "type": "file",
+                        "id": "1Pw42jQNqXIjGcGRRdUAJdIkEYDQ3-L40",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "11905"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "clase_2",
+                    "type": "folder",
+                    "id": "1Nhl7ct4amAczZVKOaxRSB7VckWx3393c",
+                    "children": [
+                      {
+                        "name": "mi_repaso",
+                        "type": "folder",
+                        "id": "1BGJqILqlP0H-NFsvk5L7gHOOjlATUmnZ",
+                        "children": [
+                          {
+                            "name": "Repaso.docx",
+                            "type": "file",
+                            "id": "11FBuFAqs5SqUqiEs8pYTVw_lw-06gIP_",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "92975"
+                          }
+                        ],
+                        "total_files": 1
+                      },
+                      {
+                        "name": "mas_apuntes",
+                        "type": "folder",
+                        "id": "1-eT8NYRA9kIgtMi1YnyZvIiwQZ_wOCAS",
+                        "children": [
+                          {
+                            "name": "apuntes_todo",
+                            "type": "folder",
+                            "id": "1UDavYmKR7nDtbmp85J3qXvAivT5aRAWh",
+                            "children": [
+                              {
+                                "name": "TEXTO_DISEÑOS_EXP_EN_PROCESAMIENTO_DE_METALURGICO-BARRICK-1_(1).docx",
+                                "type": "file",
+                                "id": "1a8y077Iowl_pjoXasS_Z3YqjMEx2U9yI",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "3557843"
+                              },
+                              {
+                                "name": "apuntes_del_problema.docx",
+                                "type": "file",
+                                "id": "1gRRXSUPvgAojU-1JYguvHZblSapUDxgq",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "147563"
+                              },
+                              {
+                                "name": "proble1.xlsx",
+                                "type": "file",
+                                "id": "1TB48wN2f5_uHSlyDPnY5aGS8HSylhD2D",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "13700"
+                              },
+                              {
+                                "name": "tarea.xlsx",
+                                "type": "file",
+                                "id": "1neH7nahPfxaYVSPqmVYlyxzwZ9UtnxDT",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "76472"
+                              },
+                              {
+                                "name": "Laboratorio_1-_Gary_astorga.docx",
+                                "type": "file",
+                                "id": "1QWaHBvu0rYMuXyLx12YRuyntCGZ7qDyV",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "885419"
+                              },
+                              {
+                                "name": "EXPERIMEINTOS.xlsx",
+                                "type": "file",
+                                "id": "1Ozcs7WHzblWZZoZRRdqyP2LIne1AQfk_",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "13627"
+                              },
+                              {
+                                "name": "ejemplotodo.MPJ",
+                                "type": "file",
+                                "id": "1IhHj85y-WESyEuoVKbNlxC1icoO4GSKZ",
+                                "mimeType": "application/octet-stream",
+                                "size": "112058"
+                              }
+                            ],
+                            "total_files": 7
+                          }
+                        ],
+                        "total_files": 7
+                      },
+                      {
+                        "name": "7.Gràfico_de_perfiles.mp4",
+                        "type": "file",
+                        "id": "1HaHxtOMXEoaAPNXz6qGP5ZEiKP51yFo9",
+                        "mimeType": "video/mp4",
+                        "size": "1281421"
+                      },
+                      {
+                        "name": "1.Analisis_de_varianza-Con_Interacciòn.mp4",
+                        "type": "file",
+                        "id": "1Da1pGMzS3xoAAphvnoqOCEuIbw7cqTAM",
+                        "mimeType": "video/mp4",
+                        "size": "2861374"
+                      },
+                      {
+                        "name": "6.Gràfico_de_residuos_(4_en_1).mp4",
+                        "type": "file",
+                        "id": "1ClpMhzMlODTPoQ1aLpUw33s145AE2hWi",
+                        "mimeType": "video/mp4",
+                        "size": "1259616"
+                      },
+                      {
+                        "name": "3.Prueba_de_Tukey_con_interacciòn.mp4",
+                        "type": "file",
+                        "id": "1Vc4DGqvKnbT_IJ_6TGLidiHsdv6257YU",
+                        "mimeType": "video/mp4",
+                        "size": "1374805"
+                      },
+                      {
+                        "name": "5.Predecir_Vida_Media_(VM).mp4",
+                        "type": "file",
+                        "id": "1d0n01y_XoHDAECwae48ZdSMCXR0x5C2M",
+                        "mimeType": "video/mp4",
+                        "size": "2619868"
+                      },
+                      {
+                        "name": "Minitab_Ejemplo1.MPJ",
+                        "type": "file",
+                        "id": "1hOPkKH2VHoVpZvT6CxI_mo52ejnV0uFl",
+                        "mimeType": "application/octet-stream",
+                        "size": "165976"
+                      },
+                      {
+                        "name": "4.Optizando_la_Vida_media_(VM).mp4",
+                        "type": "file",
+                        "id": "1e_MltsxLl3GLTVQHD_p8_r2qH3OfJ9bg",
+                        "mimeType": "video/mp4",
+                        "size": "619050"
+                      },
+                      {
+                        "name": "2.Prueba_de_Tukey.mp4",
+                        "type": "file",
+                        "id": "1R0OMhvGlm294IBFzJEfxtgrNGrvxmu6r",
+                        "mimeType": "video/mp4",
+                        "size": "2079136"
+                      }
+                    ],
+                    "total_files": 16
+                  },
+                  {
+                    "name": "clase_10",
+                    "type": "folder",
+                    "id": "13nvN2K7NBDQc_tcFLuvx4NtYrUavvc9-",
+                    "children": [
+                      {
+                        "name": "Resumen_del_video.docx",
+                        "type": "file",
+                        "id": "1Oy6rH6PTrOgNXM3cf__T04_wKyKjxcWP",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "603205"
+                      },
+                      {
+                        "name": "Designar_Box-Behnken.docx",
+                        "type": "file",
+                        "id": "1uDePObV-zqpZb-VAPCgGDiCW8KSwHo-F",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "242244"
+                      },
+                      {
+                        "name": "Optimizacion_simultanea_para_la_mejora_c.pdf",
+                        "type": "file",
+                        "id": "1ZFkfANC9JHKJ4GyKCkFxkHhYzvuRu-oJ",
+                        "mimeType": "application/pdf",
+                        "size": "205070"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "clase_5",
+                    "type": "folder",
+                    "id": "1VECo_wd4ErGp_zSn80K19laGjBtSQKgy",
+                    "children": [
+                      {
+                        "name": "caso_03.docx",
+                        "type": "file",
+                        "id": "13rsvL-aaT_xkdOSDkZTvt2dAHHM-Rseo",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "141765"
+                      },
+                      {
+                        "name": "solucionario_Tercer_caso_.doc",
+                        "type": "file",
+                        "id": "1vu_U2omWkaH8a44GFUVEH133GkJ2NXa0",
+                        "mimeType": "application/msword",
+                        "size": "407552"
+                      },
+                      {
+                        "name": "caso_de_estudio_GP.xlsx",
+                        "type": "file",
+                        "id": "1AVFkLQKl1FuOJ_le94bCY4mC2JZ6AiyK",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "9236"
+                      },
+                      {
+                        "name": "problema.docx",
+                        "type": "file",
+                        "id": "1Rw3QtmTOScVwJN9Hc_xIEyfyFOTic51s",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "11423"
+                      },
+                      {
+                        "name": "~$rcer_caso_de_estudio.doc",
+                        "type": "file",
+                        "id": "1psjzFDTDSPlMJo0ORtvTeqZhluxdyrOO",
+                        "mimeType": "application/msword",
+                        "size": "162"
+                      },
+                      {
+                        "name": "~$oblema.docx",
+                        "type": "file",
+                        "id": "1n79rP5moC9C3YZgrL3MO2Grlr-7JPT6g",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "162"
+                      },
+                      {
+                        "name": "Tercer_caso_de_estudio.doc",
+                        "type": "file",
+                        "id": "1Myvr2DiUd0xpByGHH5ZgoO57haEKQ8Ii",
+                        "mimeType": "application/msword",
+                        "size": "40448"
+                      },
+                      {
+                        "name": "apuntes.txt",
+                        "type": "file",
+                        "id": "1gu8hzR2y7rxFLLQzkFw_0AxVGNei3zuS",
+                        "mimeType": "text/plain",
+                        "size": "365"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "clase_4",
+                    "type": "folder",
+                    "id": "1OOmW0lr09CkoyAb4tnBTAzc8_cuE_rc2",
+                    "children": [
+                      {
+                        "name": "Mi_repaso.docx",
+                        "type": "file",
+                        "id": "1Jyafv8DaCw7BXmhd0oBK0NLratGTQJQm",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "395241"
+                      },
+                      {
+                        "name": "~$REA_DISEÑOS_EXPERIMENTALES.doc",
+                        "type": "file",
+                        "id": "1v9-mrF_qIPker8uQ0x0GJvHBJtS_gJRx",
+                        "mimeType": "application/msword",
+                        "size": "162"
+                      },
+                      {
+                        "name": "TAREA_DISEÑOS_EXPERIMENTALES.doc",
+                        "type": "file",
+                        "id": "13lEpnLD8bPmCT2Q2ZLqvmbmIm9VJjsz6",
+                        "mimeType": "application/msword",
+                        "size": "429056"
+                      },
+                      {
+                        "name": "Informe_05_-_Lab_Metalurgico_-_Obtimizacion_de_Ayuda_Filtrante.doc",
+                        "type": "file",
+                        "id": "1Td8j8EIgF2zBF6oDwQQJaPvYrTVy-Yxt",
+                        "mimeType": "application/msword",
+                        "size": "637440"
+                      },
+                      {
+                        "name": "apuntes_clase4.txt",
+                        "type": "file",
+                        "id": "16BfIu7KMucc9Tnifs1trOqg5Ecg534MN",
+                        "mimeType": "text/plain",
+                        "size": "476"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "clase_8",
+                    "type": "folder",
+                    "id": "14f9kn2FMSU4nPus9ezPqq2PdE48ZUHsC",
+                    "children": [
+                      {
+                        "name": "SUPERFICIES_DE_RESPUESTA.xls",
+                        "type": "file",
+                        "id": "1u0L9iWXhrGQhyt3ySUtzb39hJtRv48qa",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "78336"
+                      },
+                      {
+                        "name": "SUPERFICIE_RESPUESTA.doc",
+                        "type": "file",
+                        "id": "1h_Pv_VQtsXU0tEwg8jvfJ8uoD1lBPvIa",
+                        "mimeType": "application/msword",
+                        "size": "203776"
+                      },
+                      {
+                        "name": "notas.txt",
+                        "type": "file",
+                        "id": "1dgTeCRB8YSjgsUVlu-iZKTiR0nHDJR8r",
+                        "mimeType": "text/plain",
+                        "size": "69"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "clase_6",
+                    "type": "folder",
+                    "id": "15sePlfg0ZP1FvkpMfMbl8wACGYSqAfRb",
+                    "children": [
+                      {
+                        "name": "mi_repaso",
+                        "type": "folder",
+                        "id": "1pO-mJ-62LMKGmZcYCig5S_yLhhUil85a",
+                        "children": [
+                          {
+                            "name": "mi_repaso",
+                            "type": "folder",
+                            "id": "1cEBs6sPum20cPBGrpgQTx0c3MdPdgnvw",
+                            "children": [
+                              {
+                                "name": "para_meche.docx",
+                                "type": "file",
+                                "id": "1jkgkgBl81ruJDXm2rG9nkBeFrzmrPjWy",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "1019908"
+                              },
+                              {
+                                "name": "mi_repaso_diseños_fraccionados.docx",
+                                "type": "file",
+                                "id": "12hXaTYhyP4D0u9Ie49a5T8fuKX6T_kZW",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                                "size": "1469540"
+                              },
+                              {
+                                "name": "problema_repaaso.xlsx",
+                                "type": "file",
+                                "id": "1iLrw1258jyd3yO6KHX8w7VVO5y3NLT9q",
+                                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                "size": "84363"
+                              }
+                            ],
+                            "total_files": 3
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "SAS.mp4",
+                        "type": "file",
+                        "id": "1imW37-nDOs2SXfuPqMcn26VxQbmxdOgO",
+                        "mimeType": "video/mp4",
+                        "size": "9114597"
+                      },
+                      {
+                        "name": "con_2_a_la_k-2.wmv",
+                        "type": "file",
+                        "id": "1JnjUTBTpNiRv4TN77LB3c5cuilMYHZuR",
+                        "mimeType": "video/x-ms-wmv",
+                        "size": "13956549"
+                      },
+                      {
+                        "name": "Book1.xlsx",
+                        "type": "file",
+                        "id": "1XiYqH92wjNuyuYV-jXJ4fHAU-AnFTQAT",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "13337"
+                      },
+                      {
+                        "name": "notas.txt",
+                        "type": "file",
+                        "id": "1vvqBuszngsksofUJ937MdvKLw7S6dnUz",
+                        "mimeType": "text/plain",
+                        "size": "242"
+                      },
+                      {
+                        "name": "apuntes.docx",
+                        "type": "file",
+                        "id": "1FH8DVTBw_owuNSt3uPA_o7XmlYG_tTNF",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "43333"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "clase_3",
+                    "type": "folder",
+                    "id": "16H-CeWEpdHGEsfNMBNIbt8HBwkgzZX7n",
+                    "children": [
+                      {
+                        "name": "EjemploDiseno2K_1_.xls",
+                        "type": "file",
+                        "id": "1p0-anCV0BTylMTlNre3jBSkSYR-upGzE",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "257536"
+                      },
+                      {
+                        "name": "Solucion_del_proble..docx",
+                        "type": "file",
+                        "id": "11IjZGqzTZALW_Fs6Y4VXMnTQ4OmotjKz",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "15699"
+                      },
+                      {
+                        "name": "apuntes.txt",
+                        "type": "file",
+                        "id": "1iPZ3QB3L0GeAoOc7izLBO9oiDjhVmFip",
+                        "mimeType": "text/plain",
+                        "size": "741"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 67
+              }
+            ],
+            "total_files": 69
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1-08Uaymv6Y1PkFzAG1lAO6ZNQNs3p6OO",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL_DOE_22-1.docx.pdf",
+                "type": "file",
+                "id": "13Mo0eXEF8BYT78XYJre7wTtHGqA2mzTF",
+                "mimeType": "application/pdf",
+                "size": "585122"
+              },
+              {
+                "name": "Final_(19-2).docx",
+                "type": "file",
+                "id": "1SmcgugorrQZNbtfbWxZ9OTQBWFHMQrT8",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "771800"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1H3MrzJMhEANz-XoO7BMM0soj_Hb1Kxwf",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_DOE_22-1.docx.pdf",
+                "type": "file",
+                "id": "1_qmbvgQkXPzcerJZGXwGfUAKcK6kLimb",
+                "mimeType": "application/pdf",
+                "size": "310324"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1kf5drhdHNRjBkkzwUh3zQ1-cEZYs3wbB",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1oQtHYxtU6g2F8r2ynozryWAWxpZdhZr4",
+                "children": [
+                  {
+                    "name": "PC4_DOE_22-1.docx.pdf",
+                    "type": "file",
+                    "id": "1ht9-oBsxJ4o0pNfDYsUhYADahjKgzgpN",
+                    "mimeType": "application/pdf",
+                    "size": "352397"
+                  },
+                  {
+                    "name": "3PC_DOE_22-1.docx.pdf",
+                    "type": "file",
+                    "id": "1r2T3P4xU_50SgRHFQFfLqVWuPPTvCKjk",
+                    "mimeType": "application/pdf",
+                    "size": "295962"
+                  },
+                  {
+                    "name": "PC_2_DOE_22-1.docx.pdf",
+                    "type": "file",
+                    "id": "1mTMoGXZ3GGVcb6vr43OfFVMhc2LMiKC4",
+                    "mimeType": "application/pdf",
+                    "size": "155094"
+                  },
+                  {
+                    "name": "1_PC_DOE_22-1docx.docx.pdf",
+                    "type": "file",
+                    "id": "1UyO-kaVbGqv9divl0-igUMnwQzKjj-8Q",
+                    "mimeType": "application/pdf",
+                    "size": "571758"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "2daPC_21-2.pdf",
+                "type": "file",
+                "id": "1uP0Lz317q96OV1Xj9FiZ9UswwA6sd-EX",
+                "mimeType": "application/pdf",
+                "size": "399420"
+              },
+              {
+                "name": "4raPC_21-2.pdf",
+                "type": "file",
+                "id": "1oR_hXQmJkca2Jat3214E3v2PUApd466R",
+                "mimeType": "application/pdf",
+                "size": "413609"
+              },
+              {
+                "name": "4ta_PC_(19-2).pdf",
+                "type": "file",
+                "id": "1_iEHA2S1EzgDHAgizQaDbCZCBJJRQREx",
+                "mimeType": "application/pdf",
+                "size": "575997"
+              },
+              {
+                "name": "3ra_PC_(19-2).pdf",
+                "type": "file",
+                "id": "1eM1mnh4R8uBnD7QhSw0S-AxGrcDpTtrM",
+                "mimeType": "application/pdf",
+                "size": "54536"
+              },
+              {
+                "name": "Prueba_de_entrada.pdf",
+                "type": "file",
+                "id": "1zUH2zxwTYHt9af5zXI6DkBnyPoiM_BXk",
+                "mimeType": "application/pdf",
+                "size": "206790"
+              }
+            ],
+            "total_files": 9
+          }
+        ],
+        "total_files": 81
+      }
+    ],
+    "total_files": 81
+  }
+}

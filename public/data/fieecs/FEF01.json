@@ -1,0 +1,1026 @@
+{
+  "course_id": "FEF01",
+  "course_name": "Banca_y_Finanzas",
+  "id": "1VxR7YjYYzDL7xhWtCL1gQwKNoNPfScnx",
+  "scanned_at": "2026-12-26T08:08:46.420Z",
+  "tree": {
+    "name": "Banca_y_Finanzas",
+    "type": "folder",
+    "id": "1VxR7YjYYzDL7xhWtCL1gQwKNoNPfScnx",
+    "children": [
+      {
+        "name": "Banca_y_Finanzas",
+        "type": "folder",
+        "id": "18Ci7DZidKODMUzK8BJvQU5JWrmrTFX57",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1YPaTBfsbBfYJwRpme3PWZMJRZ-ffjbmP",
+            "children": [
+              {
+                "name": "Antes_de_la_1era_PC",
+                "type": "folder",
+                "id": "1uVlAsM225-F80WFy7tBToMMYTnDnjVoT",
+                "children": [
+                  {
+                    "name": "Caso_2",
+                    "type": "folder",
+                    "id": "1qIw2q5XJkkr6_xO5I0e3ZZ8_CatG_qn1",
+                    "children": [
+                      {
+                        "name": "Anexos_para_llenar.xls",
+                        "type": "file",
+                        "id": "1vc72EBJCtlHMfDgAv7EPI75lab57Nd5T",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "60416"
+                      },
+                      {
+                        "name": "Balance.xlsx",
+                        "type": "file",
+                        "id": "16sE6M_LvjtGxWoKuGnr3Mrlx_eGxQUHd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "17234"
+                      },
+                      {
+                        "name": "Información_complementaria.xlsx",
+                        "type": "file",
+                        "id": "1ncul01Jr1mBnDvtMsdUN-_0mAfj-zkes",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "107309"
+                      },
+                      {
+                        "name": "Notas_Anexo_15B_RCL.docx",
+                        "type": "file",
+                        "id": "1OYB6929O6Ru4U2E00pocWJcPsTlYy6Fh",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "18268"
+                      },
+                      {
+                        "name": "Notas_metodológicas_A.16-Resumen.docx",
+                        "type": "file",
+                        "id": "1paMqMb4xyPd4HiFpcMKzQo2nZdCe9gap",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "23068"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "EEFF.XLS",
+                    "type": "file",
+                    "id": "1obdT1OG2A1Byaelswf8B_HQlT2KVLpie",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "140709"
+                  },
+                  {
+                    "name": "Indicadores.XLS",
+                    "type": "file",
+                    "id": "15J1b0ZUavDruOm56yYYWChl6CTL9XUPf",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "150677"
+                  },
+                  {
+                    "name": "R_liquidez",
+                    "type": "folder",
+                    "id": "1V8WzYJNeok4rYfI43lvuMaOD_-VfmseD",
+                    "children": [
+                      {
+                        "name": "MACO_SX",
+                        "type": "folder",
+                        "id": "1U1OurMPccsnsMPOLdqdUfySwT2LHNMnc",
+                        "children": [
+                          {
+                            "name": "._RFNE-2015_BIS.pdf",
+                            "type": "file",
+                            "id": "1yYQd9c_l-_SCTz0jsOMbMo73GKwsDNDw",
+                            "mimeType": "application/pdf",
+                            "size": "404"
+                          },
+                          {
+                            "name": "._RCL-BIS_2013.pdf",
+                            "type": "file",
+                            "id": "1GmskS9lzpk4JCqJTevIqYa-1EjQpr91C",
+                            "mimeType": "application/pdf",
+                            "size": "400"
+                          },
+                          {
+                            "name": "._Reglamento_R_Liquidez9075-2012.r.pdf",
+                            "type": "file",
+                            "id": "16U-6FldXyv8OAyqDwNPJOttJ97BhJOci",
+                            "mimeType": "application/pdf",
+                            "size": "466"
+                          }
+                        ],
+                        "total_files": 3
+                      },
+                      {
+                        "name": "1._ASBA_2010-_Gestión_y_supervisión_del_riesgo_de_liquidez.pdf",
+                        "type": "file",
+                        "id": "1TsAACAJgSkBvOmXZkHKsHSYNNbqLww5i",
+                        "mimeType": "application/pdf",
+                        "size": "1010586"
+                      },
+                      {
+                        "name": "Reglamento_R_Liquidez9075-2012.r.pdf",
+                        "type": "file",
+                        "id": "10saGPnPuytcHfDToDg9c3uLNmAMqZrY4",
+                        "mimeType": "application/pdf",
+                        "size": "465283"
+                      },
+                      {
+                        "name": "RFNE-2015_BIS.pdf",
+                        "type": "file",
+                        "id": "1I0vD1o9wqCuBgdXKjGYQ300qhJd7PxnA",
+                        "mimeType": "application/pdf",
+                        "size": "214563"
+                      },
+                      {
+                        "name": "2._BIS_2008_-_Principios_para_la_Adecuada_Gestión_y_Supervisión_del_Riesgo_de_Liquidez.pdf",
+                        "type": "file",
+                        "id": "1900bs6iyYJ1yjaYIVDkytGYLlISkpjBf",
+                        "mimeType": "application/pdf",
+                        "size": "174990"
+                      },
+                      {
+                        "name": "RCL-BIS_2013.pdf",
+                        "type": "file",
+                        "id": "1zg_dqpryPorF4esO1NAF-aTdFeKU7zQz",
+                        "mimeType": "application/pdf",
+                        "size": "384990"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "PPTs",
+                    "type": "folder",
+                    "id": "1XtMPE__BUaakAHofviyctzaolR4qZ9Fz",
+                    "children": [
+                      {
+                        "name": "2.pptx",
+                        "type": "file",
+                        "id": "1y6lcVX4OMqQJltmFzmMxYN1WjlLHXWqS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "345993"
+                      },
+                      {
+                        "name": "5.pptx",
+                        "type": "file",
+                        "id": "1SHw4bVKIazGuIDnQ7bFS3V2tUUZ2RXMS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1350286"
+                      },
+                      {
+                        "name": "1.pptx",
+                        "type": "file",
+                        "id": "1Pv54tutJo5WvoMdNkq_TI2x-we2SbvTk",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2251327"
+                      },
+                      {
+                        "name": "3.pptx",
+                        "type": "file",
+                        "id": "1t6F_TzFxxRHtN7jpIa6vsY5VLZjUt9fn",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "237058"
+                      },
+                      {
+                        "name": "4.pptx",
+                        "type": "file",
+                        "id": "1J5U8C78YesBo6Av9yHmN8jZ6LER4b4OC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "177846"
+                      }
+                    ],
+                    "total_files": 5
+                  },
+                  {
+                    "name": "Caso",
+                    "type": "folder",
+                    "id": "1UM9a3dZT_1cGx6ksRj45SkBYtWE37M7h",
+                    "children": [
+                      {
+                        "name": "CASO_1.docx",
+                        "type": "file",
+                        "id": "1MSjQq2Yi_EdiZt5kpkiLlNIcQ4Jlv3qO",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "27805"
+                      },
+                      {
+                        "name": "Anexo-CASO1.xlsx",
+                        "type": "file",
+                        "id": "1EP_UiJilvkPsYI7-KlpoVS7giapyvWJS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "21053"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Northern_Rock.pptx",
+                    "type": "file",
+                    "id": "11t2j5nYrefYROy_LwzahARbryTFoPFCk",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "930130"
+                  },
+                  {
+                    "name": "Northern_Rock.pdf",
+                    "type": "file",
+                    "id": "1CjElnWHKxJ1-8wewPalR12JAq1T3PWxg",
+                    "mimeType": "application/pdf",
+                    "size": "183475"
+                  }
+                ],
+                "total_files": 24
+              },
+              {
+                "name": "Antes_de_la_2da_PC",
+                "type": "folder",
+                "id": "1IpF5xBT_LHZdakIBYQ7Qk475RnQz3Tm7",
+                "children": [
+                  {
+                    "name": "Ppts",
+                    "type": "folder",
+                    "id": "1JNxAY5TE8noEOyjJWkA3kGga5Ci3m4Om",
+                    "children": [
+                      {
+                        "name": "9.pptx",
+                        "type": "file",
+                        "id": "1uGc-wECd5Br59HD0u0xUQQlQzDHP7uJd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "731497"
+                      },
+                      {
+                        "name": "8.pptx",
+                        "type": "file",
+                        "id": "1kNc2u1zOB5QNVjjs-78KWV6mXZTxzHrL",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "324623"
+                      },
+                      {
+                        "name": "6_act.pptx",
+                        "type": "file",
+                        "id": "1VkH2mp0a6HFpEA59XVAYYdlCkwYjIJMZ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "491592"
+                      },
+                      {
+                        "name": "5.ppt",
+                        "type": "file",
+                        "id": "1UP2UsOi3rYTcBpMynx_yjK7vaad6OMKQ",
+                        "mimeType": "application/vnd.ms-powerpoint",
+                        "size": "1350286"
+                      },
+                      {
+                        "name": "7.pptx",
+                        "type": "file",
+                        "id": "199EAWDYIHUYdsfrFbuPxwWL64yBQNwbc",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1927059"
+                      },
+                      {
+                        "name": "6.pptx",
+                        "type": "file",
+                        "id": "1gAwtmeyp1xgEt8NcrkTLVOkuI_h2wgFa",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "276193"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "Sol",
+                    "type": "folder",
+                    "id": "1C7tfrnFvRdVAGhhxJ-1T_VGLcZlgPBWu",
+                    "children": [
+                      {
+                        "name": "Notas_Anexo_15B_RCL.doc",
+                        "type": "file",
+                        "id": "1XlTBfINBwY68X-a_AiMn6X0sFOPpW81z",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "18268"
+                      },
+                      {
+                        "name": "Balance_General.xls",
+                        "type": "file",
+                        "id": "12EyNWxOM4xLwIOYr3SX71MuZuB3d04AS",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "17234"
+                      },
+                      {
+                        "name": "Notas_metodologicas_resumen.doc",
+                        "type": "file",
+                        "id": "1nGH1rRsyDs5JDYmi7tsUEApjmhbpU-_s",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "23068"
+                      },
+                      {
+                        "name": "Anexos_para_llenar.xls",
+                        "type": "file",
+                        "id": "12OrxhQMtLsrhzTfabxsluD0q2DafjYGr",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "60416"
+                      },
+                      {
+                        "name": "Información_complementaria_desarrollado.xlsx",
+                        "type": "file",
+                        "id": "1_ZXAhPVGSBR79CUwjr4JCQ7V8j3HjlVZ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "88640"
+                      },
+                      {
+                        "name": "Anexos_llenados.xls",
+                        "type": "file",
+                        "id": "1NzaAaQoeHYicahs5HJMh0ikNMKIZ0lTd",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "65024"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "R_._cambiario",
+                    "type": "folder",
+                    "id": "10VatjYwWdigVYSix3hCPrmjedji3q5yv",
+                    "children": [
+                      {
+                        "name": "VaR_Cambiario.xls",
+                        "type": "file",
+                        "id": "1kM0yOZzAkGLMHHGY250ScnOfn3Q92iCA",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "3986944"
+                      },
+                      {
+                        "name": "VaR_Cambios_paramétrico.xlsx",
+                        "type": "file",
+                        "id": "1nIAWENZ9BSohy0x0qKTHUdSO1_hW6bRw",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "563622"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Ratio_de_Liquidez",
+                    "type": "folder",
+                    "id": "14_W7x27q95Hg9NRKKgQ5NYSRFHPl1pY-",
+                    "children": [
+                      {
+                        "name": "Caso",
+                        "type": "folder",
+                        "id": "1dRTCXb16ZZk-_PQ-Kh8k2VtP9cZ4It1a",
+                        "children": [
+                          {
+                            "name": "Notas_Anexo_15B_RCL.docx",
+                            "type": "file",
+                            "id": "174sMV3TIqgzHpRMv2-9AKzO5KOLNVzKP",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "18268"
+                          },
+                          {
+                            "name": "Balance.xlsx",
+                            "type": "file",
+                            "id": "1hqtPXVzNJveJcMI_To-Oh0jIVGaNte-a",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "17234"
+                          },
+                          {
+                            "name": "Información_complementaria.xlsx",
+                            "type": "file",
+                            "id": "1mYx-QB5aracZP3VvSdNkIcrCkhFjXuCl",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                            "size": "55232"
+                          },
+                          {
+                            "name": "Anexos_para_llenar.xls",
+                            "type": "file",
+                            "id": "1Xns4V7wrZgb6CTGnuaSo6QLVIRlbW8_Y",
+                            "mimeType": "application/vnd.ms-excel",
+                            "size": "60416"
+                          },
+                          {
+                            "name": "Notas_metodológicas_A.16-Resumen.docx",
+                            "type": "file",
+                            "id": "1q8WfHSmYt4n3r8lxx85PvRq5Kd4t1Ww7",
+                            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            "size": "23068"
+                          }
+                        ],
+                        "total_files": 5
+                      },
+                      {
+                        "name": "1._ASBA_2010-_Gestión_y_supervisión_del_riesgo_de_liquidez.pdf",
+                        "type": "file",
+                        "id": "1d6a6Il9YxhUK_DVtpzQYEe28uA1Q4XXr",
+                        "mimeType": "application/pdf",
+                        "size": "1010586"
+                      },
+                      {
+                        "name": "4._BIS_2010_-_Basel_III_International_framework_for_liquidity_risk_measurement,_standards_and_monitoring.pdf",
+                        "type": "file",
+                        "id": "1x5ENGUcrSewkrJzmsJA7T26fhPrpkXGv",
+                        "mimeType": "application/pdf",
+                        "size": "359889"
+                      },
+                      {
+                        "name": "Northern_Rock.pdf",
+                        "type": "file",
+                        "id": "1VX7iEq7lZK8qqU26TKn62UcvepcPMpkY",
+                        "mimeType": "application/pdf",
+                        "size": "183475"
+                      },
+                      {
+                        "name": "R._Liquidez_R.9075-2012.r.pdf",
+                        "type": "file",
+                        "id": "1gq0eUs0kzjqECWsPG1Pj1_8q2MvqWHTg",
+                        "mimeType": "application/pdf",
+                        "size": "484152"
+                      },
+                      {
+                        "name": "RCL-BIS_2013.pdf",
+                        "type": "file",
+                        "id": "1jp8V3qFxiH6rhtjv4eGTYOJnzBdfojLO",
+                        "mimeType": "application/pdf",
+                        "size": "384990"
+                      },
+                      {
+                        "name": "3._BIS_2008_-_Liquidity_risk_Management_and_supervisory_challenges.pdf",
+                        "type": "file",
+                        "id": "1NlWytOnnpxr885BcDUyEbY81Zic2Sgeq",
+                        "mimeType": "application/pdf",
+                        "size": "88003"
+                      },
+                      {
+                        "name": "RFNE-2015_BIS.pdf",
+                        "type": "file",
+                        "id": "1tiMmrmeuves_9UTNrhjs5P6vjmhAnQCX",
+                        "mimeType": "application/pdf",
+                        "size": "214563"
+                      },
+                      {
+                        "name": "2._BIS_2008_-_Principios_para_la_Adecuada_Gestión_y_Supervisión_del_Riesgo_de_Liquidez.pdf",
+                        "type": "file",
+                        "id": "1x5V9V61e_mWntjO-bUjHlt1BNGk0y_Tg",
+                        "mimeType": "application/pdf",
+                        "size": "174990"
+                      }
+                    ],
+                    "total_files": 13
+                  },
+                  {
+                    "name": "hull.pdf",
+                    "type": "file",
+                    "id": "16j1VtN7ZeCAI6IEq2PUmlAI5S8XrifjA",
+                    "mimeType": "application/pdf",
+                    "size": "14408422"
+                  },
+                  {
+                    "name": "4._GER_VPR_ayuda.docx",
+                    "type": "file",
+                    "id": "1qJteoJQXz1ONkiRbgZcqCbmzytciVh9g",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "561815"
+                  },
+                  {
+                    "name": "GER_VPR--.xlsx",
+                    "type": "file",
+                    "id": "1lTWFVvXHIVd3nkDR6fGoCfTHFVBKOVtD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "34362"
+                  },
+                  {
+                    "name": "R_cambiario.pdf",
+                    "type": "file",
+                    "id": "1pGTseUxjEJ_QlJM9PdpPrQ_n1JMgYZCB",
+                    "mimeType": "application/pdf",
+                    "size": "287329"
+                  }
+                ],
+                "total_files": 31
+              },
+              {
+                "name": "Antes_de_la_3era_PC",
+                "type": "folder",
+                "id": "1Etx5IXKS_cEezWQKl5oh0SbOImd8SPqd",
+                "children": [
+                  {
+                    "name": "clase_07-11-19",
+                    "type": "folder",
+                    "id": "1D4QTcJPuKHmPxaikoJwyZ-HaCfnnlWx8",
+                    "children": [
+                      {
+                        "name": "Regulación_Macroprudencial.pptx",
+                        "type": "file",
+                        "id": "1q1hBMHz2FHEvJ2yAVR0fdlOd9VrAQSTY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1597346"
+                      },
+                      {
+                        "name": "Fintech.pptx",
+                        "type": "file",
+                        "id": "1Oyvio3ueoYKM6P5JdzKxfVAgy6eCdryk",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1160140"
+                      },
+                      {
+                        "name": "15.B_Inversión.pptx",
+                        "type": "file",
+                        "id": "1I2S1cHBaP-4YG3ofk5Bjdfuk5kqBYXKw",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "588386"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "clase_17-10-19",
+                    "type": "folder",
+                    "id": "1MLlOYtkRYUfkpkD6YEi3j-1Jo_tDlY6g",
+                    "children": [
+                      {
+                        "name": "10-vr.pptx",
+                        "type": "file",
+                        "id": "1z6Wzp8sbcKB_VHkM0oOsxUvuPbTHau0Z",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "462587"
+                      },
+                      {
+                        "name": "1°_clase-20191025T034755Z-001.zip",
+                        "type": "file",
+                        "id": "1yFzsMwYIS75TAbZrGKE2guVdRW7AXub_",
+                        "mimeType": "application/zip",
+                        "size": "48634046"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "clase_24-10-19",
+                    "type": "folder",
+                    "id": "1FrMARFzsgU_AntfH2OtC2JsK95lK5uHR",
+                    "children": [
+                      {
+                        "name": "ref-mayo-2017-recuadro-3.pdf",
+                        "type": "file",
+                        "id": "1cRXh9xHtW3dk-HoiMMqZ9r1cEzV_nUvx",
+                        "mimeType": "application/pdf",
+                        "size": "1324882"
+                      },
+                      {
+                        "name": "Ejercicio_cosechas_-.xlsx",
+                        "type": "file",
+                        "id": "1n5tZ7uK7_9FONS3MbnAYG3iIwNPodf2K",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "10474529"
+                      },
+                      {
+                        "name": "Ejercicio_cosechas_-_Solucion_FR.xlsx",
+                        "type": "file",
+                        "id": "1KMOME7V_dJzxtokO80BTeaGP4K_8au-8",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "10641933"
+                      },
+                      {
+                        "name": "15.B_Inversión.pptx",
+                        "type": "file",
+                        "id": "1VmCOGm4naGn9elGbfUiqGmMulPGPmmhV",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "588386"
+                      },
+                      {
+                        "name": "14.Capital.pptx",
+                        "type": "file",
+                        "id": "1239h7N2fdTKvddkeoMXgX42hV2BmmfCA",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "779632"
+                      },
+                      {
+                        "name": "13.Provisiones.pptx",
+                        "type": "file",
+                        "id": "1vFl8Qeo9sk2tyVl7AJdH_vAT10Uy2-wk",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "1123889"
+                      },
+                      {
+                        "name": "12._Scoring.pptx",
+                        "type": "file",
+                        "id": "123277VOnH6HQScFweG-LcgrH_TdkcdL5",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "142111"
+                      }
+                    ],
+                    "total_files": 7
+                  },
+                  {
+                    "name": "curso",
+                    "type": "folder",
+                    "id": "1xrwNXouKOq_em8kY7n3-UKycQ5WLv9RH",
+                    "children": [
+                      {
+                        "name": "Modulo_4a_Construccion_Scorings.pdf",
+                        "type": "file",
+                        "id": "1B78slLOlpL-9EMOCbxZzvGZ-EMhdL24p",
+                        "mimeType": "application/pdf",
+                        "size": "1647834"
+                      },
+                      {
+                        "name": "Modulo_7b_RAR.pdf",
+                        "type": "file",
+                        "id": "1MvWG-H1GFMZo2Cw2WVJoZmzc6c9KYQU2",
+                        "mimeType": "application/pdf",
+                        "size": "296144"
+                      },
+                      {
+                        "name": "Modulo_3_Calibracion_Ratings.pdf",
+                        "type": "file",
+                        "id": "15NLxw3ekh5getfiG8cQ5BMKKGIbUzcex",
+                        "mimeType": "application/pdf",
+                        "size": "551707"
+                      },
+                      {
+                        "name": "Modulo_5_LGD.pdf",
+                        "type": "file",
+                        "id": "1aO47oyWyj19DTudKlT17Ukr9XH6Jv3UN",
+                        "mimeType": "application/pdf",
+                        "size": "591614"
+                      },
+                      {
+                        "name": "Modulo_2_Construcción_Rating.pdf",
+                        "type": "file",
+                        "id": "1ZU77QWKconNiA579_eU7RebWk3Skhc7v",
+                        "mimeType": "application/pdf",
+                        "size": "795687"
+                      },
+                      {
+                        "name": "Modulo_1_Modelos_Estadisticos_de_Riesgo_de_Credito.pdf",
+                        "type": "file",
+                        "id": "1L81pHzNsfVzIOH-vZRf096pBYSn43lUQ",
+                        "mimeType": "application/pdf",
+                        "size": "2577818"
+                      },
+                      {
+                        "name": "Copia_de_3.b_Práctica_correlación_de_default.xls",
+                        "type": "file",
+                        "id": "1mvdZQwXozKmXXSRg399surNBew9h4h4w",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "95232"
+                      },
+                      {
+                        "name": "Copia_de_2.Ejercicio_RaR_economico.xls",
+                        "type": "file",
+                        "id": "1j6v3A_HsMtFC4wbPRCIDn3B3tyPqzHva",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "48640"
+                      },
+                      {
+                        "name": "Modulo_4b_Calibración_Scorings.pdf",
+                        "type": "file",
+                        "id": "1ttUn0lE4v3Y7ERHfyrfC76FUnlsxPGIA",
+                        "mimeType": "application/pdf",
+                        "size": "248136"
+                      },
+                      {
+                        "name": "Modulo_7a_Modelos_de_Capital_Económico.pdf",
+                        "type": "file",
+                        "id": "1oMgUQugq48dZwrOglBfdUrgjPxoj8rWN",
+                        "mimeType": "application/pdf",
+                        "size": "216113"
+                      },
+                      {
+                        "name": "Copia_de_2.Práctica_simulación_distribucion_crédito_cartera.xls",
+                        "type": "file",
+                        "id": "1_k7aoKTusvUztFN8JmpkYijmWwO8t-Fx",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "123392"
+                      },
+                      {
+                        "name": "Modulo_6_CCFs.pdf",
+                        "type": "file",
+                        "id": "1WWiOC3BiykhefnPcygiXMv0sZaLr4gfN",
+                        "mimeType": "application/pdf",
+                        "size": "87013"
+                      },
+                      {
+                        "name": "2.1.Trameados_y_Powerstat.xlsx",
+                        "type": "file",
+                        "id": "1jtJUWKNHVUUBH5ngSqF2zG3OjXQH0J3_",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "735990"
+                      },
+                      {
+                        "name": "Curso_SBS_LB_y_JLL_Consolidado.pdf",
+                        "type": "file",
+                        "id": "1NJUI4Qnh152pCXIwX6-Frtfd_8KpiVjS",
+                        "mimeType": "application/pdf",
+                        "size": "1811417"
+                      },
+                      {
+                        "name": "2.Práctica_simulación_distribucion_crédito.xls",
+                        "type": "file",
+                        "id": "1biQicqfNqvgIOwO1pxIPeRDtsCq5oK8O",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "629760"
+                      },
+                      {
+                        "name": "2.2.Modelización_y_Validación.xlsx",
+                        "type": "file",
+                        "id": "1oYIatpx_GK0izeo11dzqLzqPnWkS6MsC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "606420"
+                      },
+                      {
+                        "name": "3.a_Corr_de_default_vs_activos.xls",
+                        "type": "file",
+                        "id": "1lHuz1geEiQQ4VJJB62Y2myagyZWlc_Lt",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "65024"
+                      },
+                      {
+                        "name": "2.Ejercicio_RaR_economico.xls",
+                        "type": "file",
+                        "id": "1BIQtZ99mWVLPWmONnOL24BTuwaOIKcjV",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "35840"
+                      },
+                      {
+                        "name": "3.b_Práctica_correlación_de_default.xls",
+                        "type": "file",
+                        "id": "1KMWOuvWqQ-Z3kRAx_9Sr3ZtWP03AFVGO",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "235008"
+                      },
+                      {
+                        "name": "2.3.Ejemplo_Ajuste_a_Ciclo_y_Calibración_2013.xlsx",
+                        "type": "file",
+                        "id": "1VYZQU-SxIgJN2KIJJw-JpwI1U3PlPGaD",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "112110"
+                      },
+                      {
+                        "name": "2.Práctica_simulación_distribucion_crédito_cartera.xls",
+                        "type": "file",
+                        "id": "192o-2DTUx3NUJ0LBg3YFDpOqL2ohadmX",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "157696"
+                      },
+                      {
+                        "name": "1.Funciones_BIS_II.xls",
+                        "type": "file",
+                        "id": "1YY-jEUnAqjg0hDjQDcA5ak1HTM-WH6fY",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "254464"
+                      },
+                      {
+                        "name": "1.Ejercicio_RaR_regulatorio.xls",
+                        "type": "file",
+                        "id": "1B2F46WNZQlHEvk1sbXHvQJA_7Hf9rGXX",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "60416"
+                      }
+                    ],
+                    "total_files": 23
+                  }
+                ],
+                "total_files": 35
+              },
+              {
+                "name": "Antes_del_EP",
+                "type": "folder",
+                "id": "1gB0UVFzgLy-1Ooxdvm6XfBgvz_u_krX_",
+                "children": [
+                  {
+                    "name": "Lecturas",
+                    "type": "folder",
+                    "id": "1oYo1zPsIGR60ouyYKjK610Xj5HuEFiy2",
+                    "children": [
+                      {
+                        "name": "1.Learning_Management_System.pdf",
+                        "type": "file",
+                        "id": "1c_pBSNfcENSDEeXTvtzl-pN9aeN2-0nP",
+                        "mimeType": "application/pdf",
+                        "size": "86187"
+                      },
+                      {
+                        "name": "7._key_concepts.pdf",
+                        "type": "file",
+                        "id": "1xjJGHLJ2zs8iY-NVqkqb2K7KLRx46ut8",
+                        "mimeType": "application/pdf",
+                        "size": "193780"
+                      },
+                      {
+                        "name": "6.Insurance.pdf",
+                        "type": "file",
+                        "id": "1mb1Cabr35rQViX9P_9oPJ4H7PQtrZ8ll",
+                        "mimeType": "application/pdf",
+                        "size": "30541"
+                      },
+                      {
+                        "name": "5._Other_factors.pdf",
+                        "type": "file",
+                        "id": "1Nq4F3wk2PNiPCvfc3B1xwDlgwSvSoS2E",
+                        "mimeType": "application/pdf",
+                        "size": "108402"
+                      },
+                      {
+                        "name": "4._Liquidity.pdf",
+                        "type": "file",
+                        "id": "1WatnAAA9y22zZWAc8T--dPaaYZYeBD4j",
+                        "mimeType": "application/pdf",
+                        "size": "126450"
+                      },
+                      {
+                        "name": "3.pdf",
+                        "type": "file",
+                        "id": "1wj75KxXC7b38C_zP7ZnQy6nYqz-V4dRG",
+                        "mimeType": "application/pdf",
+                        "size": "81852"
+                      },
+                      {
+                        "name": "2.pdf",
+                        "type": "file",
+                        "id": "1MMKR0O1FCgJQtYGH5JrCixhIIATHzXgd",
+                        "mimeType": "application/pdf",
+                        "size": "105277"
+                      },
+                      {
+                        "name": "1.Learning_Management_System(1).pdf",
+                        "type": "file",
+                        "id": "1VNYN64zkkbBq7WH5qa73M7PgS__XGCEd",
+                        "mimeType": "application/pdf",
+                        "size": "86187"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "01_Ejemplo_VaR_-_V2.xlsx",
+                    "type": "file",
+                    "id": "1hjWxl4rFngeDbv_2QCPpeg7_GRGo1EPw",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "34708"
+                  },
+                  {
+                    "name": "9_modif.pptx",
+                    "type": "file",
+                    "id": "1EtZflm5j5PWQ9_MrgYdWu0xLBJlTNJ6W",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "5271044"
+                  },
+                  {
+                    "name": "01_Ejemplo_VaR.xlsx",
+                    "type": "file",
+                    "id": "1M4KJBi-O87z51DW2HLgwI-akRVEMmsrc",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "34530"
+                  }
+                ],
+                "total_files": 11
+              }
+            ],
+            "total_files": 101
+          },
+          {
+            "name": "Sílabo",
+            "type": "folder",
+            "id": "1VwzbMvcHzIlwAabfXbuEVNRSryqX6-WJ",
+            "children": [
+              {
+                "name": "Sillabo_BancayFinanzas_(1).docx",
+                "type": "file",
+                "id": "1dyvruhTCrarIyima5ZsgXF7GMuR0A0ni",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "69415"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1XBljAApRSNdaJnAJq74SVP4AxvHdWJc6",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1AyDncWGu0dl_C7HCnIxyk1NJ9sdBJShT",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "174JLl4HBAjx16izK80KDndW8TX__eGyU",
+                "children": [
+                  {
+                    "name": "Prof._Tinoco",
+                    "type": "folder",
+                    "id": "1GMcyK89kKRIY0MbGzF-5bxbjukMXILHs",
+                    "children": [
+                      {
+                        "name": "banca-pc3.pdf",
+                        "type": "file",
+                        "id": "1tgzR68Zi_O9Cxz_cVzx_HeUysUntvdv7",
+                        "mimeType": "application/pdf",
+                        "size": "1541007"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "10gh945jE6yQkjMJGRhdcs9WC3WabKdRW",
+                "children": [
+                  {
+                    "name": "Prof._Tinoco",
+                    "type": "folder",
+                    "id": "1LTC_EV9xT8U3oGYHgPb0ngLtp42FZT9b",
+                    "children": [
+                      {
+                        "name": "banca-pc2.pdf",
+                        "type": "file",
+                        "id": "1lwS9BNeIQ6cqssx0ek0-B4LDhTzKFNOG",
+                        "mimeType": "application/pdf",
+                        "size": "743587"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1likfPCU4X1e-h2HLN5JsUu5PwjzRHMKf",
+                "children": [
+                  {
+                    "name": "Prof._Tinoco",
+                    "type": "folder",
+                    "id": "1PMBWO0YGnKDiEeP-C-lG_AozI8m3YGcb",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_BANCA_FINANZAS_TINOCO.pdf",
+                        "type": "file",
+                        "id": "1cwJ5J8sURKUvUpPoywZhPJDKlgcCTxCo",
+                        "mimeType": "application/pdf",
+                        "size": "1204058"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_de_entrada.docx",
+                "type": "file",
+                "id": "1yEd1HMFCTBsmpV9jG_BgmP_gmUGNvXbn",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "35604"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1mIKwLm2mDlFOM97Rdh7B3ZWqGiWJw5Xd",
+            "children": [
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1jfL4MJChtToZAxgHOxTg8uGNiJiRw2ll",
+                "children": [
+                  {
+                    "name": "Prof._Tinoco",
+                    "type": "folder",
+                    "id": "1MnvmSLo-cQq9ZXZziRutvPsdONcZut4l",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_BANCA_FINANZAS_TINOCO.pdf",
+                        "type": "file",
+                        "id": "1w8faVdd7lD7dUvjr39ImdMIOPQT1sUYx",
+                        "mimeType": "application/pdf",
+                        "size": "848306"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 107
+      }
+    ],
+    "total_files": 107
+  }
+}

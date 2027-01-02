@@ -1,0 +1,658 @@
+{
+  "total_courses": 93,
+  "total_files": 6170,
+  "scanned_at": "2026-12-26T08:15:29.673Z",
+  "courses": [
+    {
+      "course_id": "BDT01",
+      "course_name": "Dibujo_Técnico",
+      "id": "1SKK5G6sfnnF5iaFtPcnVdVbqEUuKlRTG",
+      "scanned_at": "2026-12-26T08:08:25.447Z",
+      "total_files": 39
+    },
+    {
+      "course_id": "BEF01",
+      "course_name": "Ética_y_Filosofía_Política",
+      "id": "1xtR6hFt_s12nFAC8hh81jV8V17LCJ_nI",
+      "scanned_at": "2026-12-26T08:14:17.666Z",
+      "total_files": 46
+    },
+    {
+      "course_id": "BEG01",
+      "course_name": "Economía_General_I",
+      "id": "1ZMvfXUmgaIyrWdOA00X59lSEbDk9qVmi",
+      "scanned_at": "2026-12-26T08:14:08.644Z",
+      "total_files": 114
+    },
+    {
+      "course_id": "BFI01",
+      "course_name": "Física_I",
+      "id": "1G6YDzkNklwwV7X2v5zpz9kPLxq2r-VWb",
+      "scanned_at": "2026-12-26T08:14:53.454Z",
+      "total_files": 230
+    },
+    {
+      "course_id": "BIC01",
+      "course_name": "Introducción_a_la_Computación",
+      "id": "1mJbqN_s28EZlscHa_E-Dg4nfjh7hGo1d",
+      "scanned_at": "2026-12-26T08:14:31.478Z",
+      "total_files": 196
+    },
+    {
+      "course_id": "BMA01",
+      "course_name": "Cálculo_Diferencial",
+      "id": "1scksJCE7ydcQz5kHgTrzGsVULLYHldhz",
+      "scanned_at": "2026-12-26T08:15:29.660Z",
+      "total_files": 167
+    },
+    {
+      "course_id": "BMA02",
+      "course_name": "Cálculo_Integral",
+      "id": "1V49yDFP4DvTrVwSw1o5jZ23sUNTILu3i",
+      "scanned_at": "2026-12-26T08:15:14.524Z",
+      "total_files": 131
+    },
+    {
+      "course_id": "BMA03",
+      "course_name": "Álgebra_Lineal",
+      "id": "1CQxtYFz4SEEKiAnJW8y6Lh2ZjJKUypcb",
+      "scanned_at": "2026-12-26T08:15:00.765Z",
+      "total_files": 104
+    },
+    {
+      "course_id": "BMA09",
+      "course_name": "Métodos_Numéricos",
+      "id": "1VNUS6-bgz10XjrQButv1vcFmXz-MfzJe",
+      "scanned_at": "2026-12-26T08:11:48.451Z",
+      "total_files": 141
+    },
+    {
+      "course_id": "BQU01",
+      "course_name": "Química_I",
+      "id": "1Sz6qElAYegfXwBnecUphBDoYpqCLSe4Z",
+      "scanned_at": "2026-12-26T08:14:41.296Z",
+      "total_files": 105
+    },
+    {
+      "course_id": "BRC01",
+      "course_name": "Redacción_y_Comunicación",
+      "id": "1ds5sFy48sfcbvNpnE8h_4sRrg48s-7TQ",
+      "scanned_at": "2026-12-26T08:14:19.889Z",
+      "total_files": 50
+    },
+    {
+      "course_id": "BRN01",
+      "course_name": "Realidad_Nacional,_Constitución_y_Derechos_Humanos",
+      "id": "1xsGQeCtp3_MCcIl-S1hh_gHBG47wXAm0",
+      "scanned_at": "2026-12-26T08:14:13.945Z",
+      "total_files": 47
+    },
+    {
+      "course_id": "FEE01",
+      "course_name": "Economía_Ecológica",
+      "id": "1rv6ARMVkdgoHyGeDznBL1uU7NBGvTJfx",
+      "scanned_at": "2026-12-26T08:08:50.021Z",
+      "total_files": 26
+    },
+    {
+      "course_id": "FEE02",
+      "course_name": "Microeconomía_Avanzada",
+      "id": "19wzXfAzQVkXGEIM5FQmZTIZcv_v0h8oR",
+      "scanned_at": "2026-12-26T08:08:48.786Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "FEE03",
+      "course_name": "Teoría_de_Juegos",
+      "id": "1MmqVQb7j1dlIxZjHLxRqTjb0BmdDwZPs",
+      "scanned_at": "2026-12-26T08:08:48.525Z",
+      "total_files": 1
+    },
+    {
+      "course_id": "FEE04",
+      "course_name": "Economía_Urbana",
+      "id": "1esCbUyvr-GYOj5QWa6EPaPC5RuUZXGLp",
+      "scanned_at": "2026-12-26T08:08:48.121Z",
+      "total_files": 12
+    },
+    {
+      "course_id": "FEE21",
+      "course_name": "Economía_General_II",
+      "id": "1VAbLu-r9QQ2UAIqb4huzO7Q_v0hh_h4Y",
+      "scanned_at": "2026-12-26T08:11:19.459Z",
+      "total_files": 28
+    },
+    {
+      "course_id": "FEE31",
+      "course_name": "Microeconomía_I",
+      "id": "1N054DJLxaep8ZpUw1RElHE1Z8b6F7teH",
+      "scanned_at": "2026-12-26T08:10:58.762Z",
+      "total_files": 119
+    },
+    {
+      "course_id": "FEE32",
+      "course_name": "Macroeconomía_I",
+      "id": "1yJmuA9XZGUWkaXD1CH2QryCWtveAp3vy",
+      "scanned_at": "2026-12-26T08:10:52.429Z",
+      "total_files": 124
+    },
+    {
+      "course_id": "FEE41",
+      "course_name": "Microeconomía_II",
+      "id": "1WtIPx2deLuaWBN9pIFhfd7jBqYqfRPLy",
+      "scanned_at": "2026-12-26T08:10:26.009Z",
+      "total_files": 43
+    },
+    {
+      "course_id": "FEE42",
+      "course_name": "Macroeconomía_II",
+      "id": "1LskK62UmRA9iLX4CW0ZoFs4jpEEIzsoG",
+      "scanned_at": "2026-12-26T08:10:22.146Z",
+      "total_files": 215
+    },
+    {
+      "course_id": "FEE43",
+      "course_name": "Historia_del_Pensamiento_Económico",
+      "id": "1iK-PoTnL6azfYpft5LEa3Q9-tofU34IL",
+      "scanned_at": "2026-12-26T08:10:14.813Z",
+      "total_files": 81
+    },
+    {
+      "course_id": "FEE51",
+      "course_name": "Microeconomía_III",
+      "id": "1PhTxP7-HRYGrwVXkDCFRvSaFe0aEsOAy",
+      "scanned_at": "2026-12-26T08:09:59.748Z",
+      "total_files": 96
+    },
+    {
+      "course_id": "FEE52",
+      "course_name": "Economía_Monetaria",
+      "id": "1z19tY2Fk0o_Ai7O3GCqVZTbl8waFf4KA",
+      "scanned_at": "2026-12-26T08:09:55.737Z",
+      "total_files": 57
+    },
+    {
+      "course_id": "FEE61",
+      "course_name": "Macroeconomía_Dinámica",
+      "id": "1m6WE24tlC3jJdvJvrKBqXXHhDtm0laBs",
+      "scanned_at": "2026-12-26T08:09:35.409Z",
+      "total_files": 43
+    },
+    {
+      "course_id": "FEE62",
+      "course_name": "Economía_Internacional",
+      "id": "14fZ5KblJ7tCDCmyVh9wfxzsge0v77ha8",
+      "scanned_at": "2026-12-26T08:09:30.697Z",
+      "total_files": 54
+    },
+    {
+      "course_id": "FEE71",
+      "course_name": "Organización_Industrial_y_Regulación",
+      "id": "1UK-cFbvPQK_TB-97zHUZiZKVlYvUUzpG",
+      "scanned_at": "2026-12-26T08:09:16.696Z",
+      "total_files": 40
+    },
+    {
+      "course_id": "FEE81",
+      "course_name": "Economía_Pública",
+      "id": "1Ru9yk3ssjYVhvh8n_3jcoT8j9BBgRAfF",
+      "scanned_at": "2026-12-26T08:09:03.919Z",
+      "total_files": 42
+    },
+    {
+      "course_id": "FEE82",
+      "course_name": "Teoría_del_Desarrollo",
+      "id": "1blKg2uZ41mMj96LK6yecUIASO4gYuhOF",
+      "scanned_at": "2026-12-26T08:09:01.433Z",
+      "total_files": 41
+    },
+    {
+      "course_id": "FEE91",
+      "course_name": "Política_Económica",
+      "id": "1bvQWjayvhTjZRwp_DQGijubLyy1Kc96K",
+      "scanned_at": "2026-12-26T08:08:51.620Z",
+      "total_files": 1
+    },
+    {
+      "course_id": "FEF01",
+      "course_name": "Banca_y_Finanzas",
+      "id": "1VxR7YjYYzDL7xhWtCL1gQwKNoNPfScnx",
+      "scanned_at": "2026-12-26T08:08:46.420Z",
+      "total_files": 107
+    },
+    {
+      "course_id": "FEF02",
+      "course_name": "Mercado_de_Capitales",
+      "id": "1_uWDPf0yCEhE-xmKrSM3RdYW3R_0X3kU",
+      "scanned_at": "2026-12-26T08:08:41.570Z",
+      "total_files": 44
+    },
+    {
+      "course_id": "FEF03",
+      "course_name": "Planes_de_Negocios",
+      "id": "1bFBUv1iZaXmR99CWzN3nXmmSsK3MtzLc",
+      "scanned_at": "2026-12-26T08:08:37.973Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "FEF31",
+      "course_name": "Matemática_Financiera",
+      "id": "1uUlweu_5GEpYx-ZMincyMw059a_4_Zh2",
+      "scanned_at": "2026-12-26T08:11:59.027Z",
+      "total_files": 232
+    },
+    {
+      "course_id": "FEF32",
+      "course_name": "Contabilidad_y_Análisis_de_EE.FF",
+      "id": "1Cz4B_UeteTEPH-8rdsPc5EhlgO9uNOsi",
+      "scanned_at": "2026-12-26T08:10:45.665Z",
+      "total_files": 145
+    },
+    {
+      "course_id": "FEF41",
+      "course_name": "Costos_y_Presupuestos",
+      "id": "1r-JM3p2-WOncCiziX4Ll3Afqo5AQPDd6",
+      "scanned_at": "2026-12-26T08:10:09.320Z",
+      "total_files": 60
+    },
+    {
+      "course_id": "FEF51",
+      "course_name": "Finanzas_Corporativas_I",
+      "id": "1sx9CnhX7L0qJbL5pR1C3d3x7tUWE0P2M",
+      "scanned_at": "2026-12-26T08:09:47.429Z",
+      "total_files": 156
+    },
+    {
+      "course_id": "FEF61",
+      "course_name": "Finanzas_Corporativas_II",
+      "id": "1Y1Z3SliobGOq1nig70ZRQOfuSriMovFU",
+      "scanned_at": "2026-12-26T08:09:25.800Z",
+      "total_files": 89
+    },
+    {
+      "course_id": "FEF71",
+      "course_name": "Análisis_Actuarial",
+      "id": "1YpiarOWBisWWPG1ubdmvSLqx-u4Q_LSW",
+      "scanned_at": "2026-12-26T08:11:29.772Z",
+      "total_files": 114
+    },
+    {
+      "course_id": "FEF72",
+      "course_name": "Formulación_y_Evaluación_de_Proyectos",
+      "id": "19sitBBJ-le2gy2-1o2vu-iINZ3gUrBpY",
+      "scanned_at": "2026-12-26T08:11:33.493Z",
+      "total_files": 61
+    },
+    {
+      "course_id": "FEF73",
+      "course_name": "Fundamentos_de_Inversiones",
+      "id": "1T05jWBgdGjcfSwkHPWFNvIj2-6j7HNZS",
+      "scanned_at": "2026-12-26T08:09:12.510Z",
+      "total_files": 33
+    },
+    {
+      "course_id": "FEF81",
+      "course_name": "Evaluación_Privada_de_Proyectos",
+      "id": "1G3XXiLY8-V41K6-PSZG0w1zqeqmlLRhP",
+      "scanned_at": "2026-12-26T08:08:58.017Z",
+      "total_files": 57
+    },
+    {
+      "course_id": "FEF91",
+      "course_name": "Evaluación_Social_de_Proyectos",
+      "id": "1NA5soykgZfI-bIo7gSezdXu7eoiVbycA",
+      "scanned_at": "2026-12-26T08:11:23.509Z",
+      "total_files": 33
+    },
+    {
+      "course_id": "FGE01",
+      "course_name": "Taller_de_Tesis",
+      "id": "1fra5MN1ivlWXQy5GKyT_FumO9vxNyegN",
+      "scanned_at": "2026-12-26T08:08:50.965Z",
+      "total_files": 15
+    },
+    {
+      "course_id": "FGE02",
+      "course_name": "Teoría_General_de_Sistemas",
+      "id": "1JAH5p-IzJrNDo62IQN0oGjFqEVGnA1Af",
+      "scanned_at": "2026-12-26T08:08:35.743Z",
+      "total_files": 15
+    },
+    {
+      "course_id": "FGE03",
+      "course_name": "Teoría_de_las_Organizaciones",
+      "id": "1ttA7XqPAMPcrpTLMyj1-yEQwDY00mudi",
+      "scanned_at": "2026-12-26T08:08:33.452Z",
+      "total_files": 12
+    },
+    {
+      "course_id": "FGE21",
+      "course_name": "Sociología",
+      "id": "1z2laLn2_gEIzJjIXs1tDgniXO_xpc9a2",
+      "scanned_at": "2026-12-26T08:11:16.071Z",
+      "total_files": 33
+    },
+    {
+      "course_id": "FGE61",
+      "course_name": "Planeamiento_Estratégico",
+      "id": "1fnCmN-sQnKndsHrpdCg0OkPIpNVZQXFe",
+      "scanned_at": "2026-12-26T08:11:37.633Z",
+      "total_files": 77
+    },
+    {
+      "course_id": "FGE81",
+      "course_name": "Gerencia_de_Proyectos",
+      "id": "1Jdk3HIMI30uea-Ez7b0l3d0bl7CAqF_C",
+      "scanned_at": "2026-12-26T08:11:34.653Z",
+      "total_files": 41
+    },
+    {
+      "course_id": "FGE82",
+      "course_name": "Metodología_de_la_Investigación",
+      "id": "1lmak7WtVqVkYYvTNy3K-983mcUCuTa-T",
+      "scanned_at": "2026-12-26T08:08:54.710Z",
+      "total_files": 15
+    },
+    {
+      "course_id": "FGE91",
+      "course_name": "Proyecto_de_Fin_de_Carrera",
+      "id": "1Ekv1MOPl7_yAXm6Mpg80bqwvpN_dUju3",
+      "scanned_at": "2026-12-26T08:08:51.204Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "FMA31",
+      "course_name": "Matemática_III",
+      "id": "171pEg8ObTe-JXFBLJNEjQ_DQWChbgN2Z",
+      "scanned_at": "2026-12-26T08:11:06.693Z",
+      "total_files": 114
+    },
+    {
+      "course_id": "FMA32",
+      "course_name": "Cálculo_Avanzado_para_Ingeniería_I",
+      "id": "1v36s7qW4vazjY8vwPgHvGxR6wbANYuKp",
+      "scanned_at": "2026-12-26T08:08:22.998Z",
+      "total_files": 44
+    },
+    {
+      "course_id": "FMA41",
+      "course_name": "Matemática_IV",
+      "id": "1u1dOaDy0Vl1G15yQ2xgRLzQkgWuSOHCs",
+      "scanned_at": "2026-12-26T08:10:33.547Z",
+      "total_files": 129
+    },
+    {
+      "course_id": "FMA42",
+      "course_name": "Cálculo_Avanzado_para_Ingeniería_II",
+      "id": "1_Tym4SmH-gI9ZEMxaYunTmkh9SJzZuPq",
+      "scanned_at": "2026-12-26T08:08:14.602Z",
+      "total_files": 48
+    },
+    {
+      "course_id": "FMA43",
+      "course_name": "Álgebra_Matricial",
+      "id": "1GrrZGZJepznmy4XGX7yA-A4PC3qWTMzf",
+      "scanned_at": "2026-12-26T08:08:10.786Z",
+      "total_files": 37
+    },
+    {
+      "course_id": "FMA51",
+      "course_name": "Métodos_Matemáticos_para_Ing._Económica",
+      "id": "1-dqgHClXZRD7caQXkxW2znk51HuU52DP",
+      "scanned_at": "2026-12-26T08:09:51.245Z",
+      "total_files": 43
+    },
+    {
+      "course_id": "FSD01",
+      "course_name": "Informática_Aplicada_a_la_Ingeniería_Económica",
+      "id": "1Dog6EkORYhE2wN5GWFeBSx-6xGyllI7M",
+      "scanned_at": "2026-12-26T08:08:32.760Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "FSD02",
+      "course_name": "Sistemas_de_Información",
+      "id": "1UOAsoH-wUlsB-Hp5xlceTTHL0psKOTLh",
+      "scanned_at": "2026-12-26T08:08:30.681Z",
+      "total_files": 29
+    },
+    {
+      "course_id": "FSD21",
+      "course_name": "Desarrollo_de_Algoritmos",
+      "id": "1FbVNb_IY4sL3BMZZkgmrlidHynvQK7pG",
+      "scanned_at": "2026-12-26T08:08:24.307Z",
+      "total_files": 47
+    },
+    {
+      "course_id": "FSD31",
+      "course_name": "Lenguaje_de_Programación_Estadística",
+      "id": "1bechbQylO4rkfRWm3_D6OkkUTmW59p0M",
+      "scanned_at": "2026-12-26T08:08:17.228Z",
+      "total_files": 50
+    },
+    {
+      "course_id": "FSD41",
+      "course_name": "Técnicas_de_Muestreo",
+      "id": "13Jpmg07mcK0-fAb813YGgwiR2iPwU95D",
+      "scanned_at": "2026-12-26T08:08:04.603Z",
+      "total_files": 63
+    },
+    {
+      "course_id": "FSD42",
+      "course_name": "Ingeniería_de_Base_de_Datos",
+      "id": "1YDytLCoNyDd9jjYxuYvYeRHDMd5YhUla",
+      "scanned_at": "2026-12-26T08:08:02.657Z",
+      "total_files": 181
+    },
+    {
+      "course_id": "FSD61",
+      "course_name": "Diseño_y_Análisis_de_Sistemas",
+      "id": "1WEVvVYVqNv__A2_nHvF7TAzPjV0YbfoO",
+      "scanned_at": "2026-12-26T08:07:38.255Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "FSE01",
+      "course_name": "Minería_Estadística_de_Datos",
+      "id": "1cAH8_9Acbc9GeLsHuwNVoMB4vI5O0inQ",
+      "scanned_at": "2026-12-26T08:07:23.916Z",
+      "total_files": 80
+    },
+    {
+      "course_id": "FSE11",
+      "course_name": "Estadística_I",
+      "id": "1HBcb4TOBuBgtpSxY_zMesUNRaMOIYewz",
+      "scanned_at": "2026-12-26T08:08:29.616Z",
+      "total_files": 82
+    },
+    {
+      "course_id": "FSE21",
+      "course_name": "Estadística_II",
+      "id": "1BvRa-vECjXMrAIb7LAysXSIYN6JEF5EA",
+      "scanned_at": "2026-12-26T08:08:26.923Z",
+      "total_files": 27
+    },
+    {
+      "course_id": "FSE22",
+      "course_name": "Estadística_Aplicada_I",
+      "id": "1UF6eYb6Kh_u3xfXAM1ICp6NgtRpfZvY5",
+      "scanned_at": "2026-12-26T08:11:12.802Z",
+      "total_files": 72
+    },
+    {
+      "course_id": "FSE32",
+      "course_name": "Estadística_III",
+      "id": "13rxpkvb6vVGeEBnRT71NCC834uISCPMY",
+      "scanned_at": "2026-12-26T08:08:21.397Z",
+      "total_files": 10
+    },
+    {
+      "course_id": "FSE33",
+      "course_name": "Estadística_Aplicada_II",
+      "id": "1ODT8vPXEJiTIlHq_g3EzBVA8YgyA2MbN",
+      "scanned_at": "2026-12-26T08:10:37.213Z",
+      "total_files": 65
+    },
+    {
+      "course_id": "FSE42",
+      "course_name": "Estadística_Aplicada_III",
+      "id": "1ubeJ5A__Y7cPHJAZPa6LUtCN8C27OwXc",
+      "scanned_at": "2026-12-26T08:10:04.042Z",
+      "total_files": 44
+    },
+    {
+      "course_id": "FSE51",
+      "course_name": "Econometría_I",
+      "id": "1SGZCnSwE5UCSmevr0nOn2JVqwwqSHeG0",
+      "scanned_at": "2026-12-26T08:09:39.914Z",
+      "total_files": 81
+    },
+    {
+      "course_id": "FSE52",
+      "course_name": "Estadística_No_Paramétrica",
+      "id": "1Zgs-Pxf54N3TMFmYbNN7iVdF4uh2AC13",
+      "scanned_at": "2026-12-26T08:07:52.245Z",
+      "total_files": 65
+    },
+    {
+      "course_id": "FSE53",
+      "course_name": "Optimización_en_Ingeniería_Estadística",
+      "id": "1_LMIb2F9PZNNYVw6RE37shlW2YkpTupa",
+      "scanned_at": "2026-12-26T08:07:50.678Z",
+      "total_files": 205
+    },
+    {
+      "course_id": "FSE61",
+      "course_name": "Econometría_II",
+      "id": "17-wn7i3g2zpyQeT1WcS_Jgd0Hll0iayc",
+      "scanned_at": "2026-12-26T08:09:20.721Z",
+      "total_files": 21
+    },
+    {
+      "course_id": "FSE62",
+      "course_name": "Análisis_de_Regresión",
+      "id": "1uyJ08JJS9VCB7do5HEgr9X7EfTvrKCKw",
+      "scanned_at": "2026-12-26T08:07:45.057Z",
+      "total_files": 101
+    },
+    {
+      "course_id": "FSE63",
+      "course_name": "Demografía",
+      "id": "1pG3MIBKkw7N9jstODrUyACBrZS_gx-5e",
+      "scanned_at": "2026-12-26T08:07:39.838Z",
+      "total_files": 29
+    },
+    {
+      "course_id": "FSE71",
+      "course_name": "Análisis_de_Series_de_Tiempo",
+      "id": "1sptVA5erJFi-3A2pz7_Rudm6oNl-9NbZ",
+      "scanned_at": "2026-12-26T08:11:42.521Z",
+      "total_files": 87
+    },
+    {
+      "course_id": "FSE72",
+      "course_name": "Investigación_de_Operaciones",
+      "id": "1pCaxP-m402hHlGbntuuajPPDBtJ5EXiW",
+      "scanned_at": "2026-12-26T08:09:08.796Z",
+      "total_files": 52
+    },
+    {
+      "course_id": "FSE73",
+      "course_name": "Estadística_Multivariada",
+      "id": "1UyDy9DhwvSbl8kvBaWxmTleRZdTFCP8r",
+      "scanned_at": "2026-12-26T08:07:35.319Z",
+      "total_files": 79
+    },
+    {
+      "course_id": "FSE74",
+      "course_name": "Diseños_Experimentales",
+      "id": "1aIxk84DmjeLv2fUklwVJLO9BbKyvuBNL",
+      "scanned_at": "2026-12-26T08:07:33.458Z",
+      "total_files": 81
+    },
+    {
+      "course_id": "FSE75",
+      "course_name": "Control_Estadístico_de_la_Calidad",
+      "id": "1jZUuAQjYseot2z1BURKolHlepWMCIEGi",
+      "scanned_at": "2026-12-26T08:07:29.447Z",
+      "total_files": 23
+    },
+    {
+      "course_id": "FSE81",
+      "course_name": "Análisis_de_Datos_Categóricos",
+      "id": "16o0eTaljgf0FmpNvKioXaiZuHOhrlOMI",
+      "scanned_at": "2026-12-26T08:07:27.677Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "FSE82",
+      "course_name": "Investigación_de_Mercados",
+      "id": "1dBG_2WDxkZyarR9pjyIacG4N0a6mwDEe",
+      "scanned_at": "2026-12-26T08:07:27.395Z",
+      "total_files": 9
+    },
+    {
+      "course_id": "FSE83",
+      "course_name": "Investigación_Estadística",
+      "id": "18Qo4ilomXGd0xTLeORsibfv1F0ClS_gn",
+      "scanned_at": "2026-12-26T08:07:26.533Z",
+      "total_files": 1
+    },
+    {
+      "course_id": "FSE91",
+      "course_name": "Estadística_Espacial",
+      "id": "1d-ikUwbvBvLNMqQMH6-ZxSLzg1hqdEE7",
+      "scanned_at": "2026-12-26T08:11:21.388Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "FSE92",
+      "course_name": "Aprendizaje_Estadístico",
+      "id": "1VDPEq-hbgrUezWbo59t50JtlnAPxwtwE",
+      "scanned_at": "2026-12-26T08:07:25.661Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "FSE93",
+      "course_name": "Consultoría_Estadística",
+      "id": "1MlKklyCkyKRs6v6ES4J_MuIYA2SXFIEf",
+      "scanned_at": "2026-12-26T08:07:24.877Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "FST31",
+      "course_name": "Introducción_a_la_Probabilidad",
+      "id": "12qJFLVEOaJWm9emhVzUBdDUAQ4sIYtM7",
+      "scanned_at": "2026-12-26T08:08:19.563Z",
+      "total_files": 62
+    },
+    {
+      "course_id": "FST41",
+      "course_name": "Inferencia_Estadística",
+      "id": "1RSajxzx2Kpgk9OjikKvoAOBbqYDduKV8",
+      "scanned_at": "2026-12-26T08:08:07.689Z",
+      "total_files": 98
+    },
+    {
+      "course_id": "FST51",
+      "course_name": "Modelos_Lineales",
+      "id": "1aYBvxO-sqqg6JF5A6DpdfFqt-CWWPyhW",
+      "scanned_at": "2026-12-26T08:07:56.077Z",
+      "total_files": 167
+    },
+    {
+      "course_id": "FST61",
+      "course_name": "Procesos_Estocásticos",
+      "id": "16cQqAfC_xt7EqrghNPSPG99X5cyOgzS7",
+      "scanned_at": "2026-12-26T08:07:46.676Z",
+      "total_files": 35
+    },
+    {
+      "course_id": "FST71",
+      "course_name": "Estadística_Bayesiana",
+      "id": "1P_IjE6w5Q05wQk0WCMkmbwMVm0X7Jc-h",
+      "scanned_at": "2026-12-26T08:07:37.393Z",
+      "total_files": 57
+    }
+  ]
+}

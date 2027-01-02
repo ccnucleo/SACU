@@ -1,0 +1,1999 @@
+{
+  "course_id": "BFI01",
+  "course_name": "Física_I",
+  "id": "1G6YDzkNklwwV7X2v5zpz9kPLxq2r-VWb",
+  "scanned_at": "2026-12-26T08:14:53.454Z",
+  "tree": {
+    "name": "Física_I",
+    "type": "folder",
+    "id": "1G6YDzkNklwwV7X2v5zpz9kPLxq2r-VWb",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1D96rIjdTtn6ZPiXneEH6HDWQYDowhw6-",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1rlzene8gCXeXwZZ_GeTi2DPmj2hYc-CR",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "11PbRyj7dFHw43NgkTS3T85AvEhEOcdD8",
+                "children": [
+                  {
+                    "name": "Sílabo1.pdf",
+                    "type": "file",
+                    "id": "1jlWXpY3mWcmZ2WQZwNUuN1RiCiq41_DZ",
+                    "mimeType": "application/pdf",
+                    "size": "153600"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "SUSTITUTORIO",
+            "type": "folder",
+            "id": "1AcuVZ68XDQvmrmOpJmGyVrKUwxTxEJ4y",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1-jhunJL351GC_PINcT4Rpw82h1-BdNzs",
+                "children": [
+                  {
+                    "name": "Susti2021I.pdf",
+                    "type": "file",
+                    "id": "12AtXJJb4QqoGvyABizLyj5ufA4Yg4R3h",
+                    "mimeType": "application/pdf",
+                    "size": "254456"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "1j4jITiFV-o8mAOry_BuG9_4bvnQrfbyw",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "120CJkp209v5qAfgAeyXHXC9-VS2q3SEp",
+                "children": [
+                  {
+                    "name": "PROB-RES-HIDROSTATICA.pdf",
+                    "type": "file",
+                    "id": "10WkPoGSphUYQIdeWiAVjon5gQwdmtifm",
+                    "mimeType": "application/pdf",
+                    "size": "551954"
+                  },
+                  {
+                    "name": "PROB-HIDROSTATICA.pdf",
+                    "type": "file",
+                    "id": "1RpdwIpoabQ-hb4rrNNihICh1ulQnmE--",
+                    "mimeType": "application/pdf",
+                    "size": "608114"
+                  },
+                  {
+                    "name": "RESO-PROB_CHOQUE2020B.pdf",
+                    "type": "file",
+                    "id": "1M2x24NIjicdk5D2EEpnjC8z7pT1atBYn",
+                    "mimeType": "application/pdf",
+                    "size": "470069"
+                  },
+                  {
+                    "name": "PROBL-_RESUEL_SISTEMAS_DE_PARTICULAS.pdf",
+                    "type": "file",
+                    "id": "1PEqDm2qrf1gaZ1_F8ml2AVJv8WDB37r3",
+                    "mimeType": "application/pdf",
+                    "size": "555152"
+                  },
+                  {
+                    "name": "EJERC-SISTEM_PARTICULAS.pdf",
+                    "type": "file",
+                    "id": "1u37RI5NGeqvnecHAQT58p3RpATw_dyEr",
+                    "mimeType": "application/pdf",
+                    "size": "355810"
+                  },
+                  {
+                    "name": "EJERC-CHOQUE.pdf",
+                    "type": "file",
+                    "id": "1m_FrlCNvV8AffXHRwTNH7mHAteCPq9A4",
+                    "mimeType": "application/pdf",
+                    "size": "383530"
+                  },
+                  {
+                    "name": "RESOL-P.C.E.pdf",
+                    "type": "file",
+                    "id": "1qe4aAhTCpbnUsov5qsydcO8DbkO2_di2",
+                    "mimeType": "application/pdf",
+                    "size": "599809"
+                  },
+                  {
+                    "name": "EJER-CONSERV_ENERG.pdf",
+                    "type": "file",
+                    "id": "1hPr2-SNHL69KossD1vvzyMz-TKHdML7K",
+                    "mimeType": "application/pdf",
+                    "size": "376016"
+                  },
+                  {
+                    "name": "TEOR-CONSERVACION_ENRGIA_Y_POTENCIA.pdf",
+                    "type": "file",
+                    "id": "13bKLGkY_X5xM6uGtQoLFVPAwIcnUtYy4",
+                    "mimeType": "application/pdf",
+                    "size": "267136"
+                  },
+                  {
+                    "name": "LAB-MOV_PARABOLICO.pdf",
+                    "type": "file",
+                    "id": "1zzJu3XWi_3To4RVDI9epxS2P2meGStZ_",
+                    "mimeType": "application/pdf",
+                    "size": "120663"
+                  },
+                  {
+                    "name": "LAB-CAIDA_LIBRE.pdf",
+                    "type": "file",
+                    "id": "1T8QdD72dM0q0MHDx6FifgGBEM6Ia5Iga",
+                    "mimeType": "application/pdf",
+                    "size": "79070"
+                  },
+                  {
+                    "name": "RESOL-TRABAJO_ENERCIA.pdf",
+                    "type": "file",
+                    "id": "1XpX_AyMnvUMATgVX6QLSA2cdiDWUiBgj",
+                    "mimeType": "application/pdf",
+                    "size": "716409"
+                  },
+                  {
+                    "name": "EJER-TRABAJO_INERGIA.pdf",
+                    "type": "file",
+                    "id": "1QZvn4ydM5oiRWj5ojnNjCTBEiPQHAoku",
+                    "mimeType": "application/pdf",
+                    "size": "360768"
+                  },
+                  {
+                    "name": "RESOL-PROB_ESTATICA.pdf",
+                    "type": "file",
+                    "id": "1afroQZxlzf79BZYEXvzxleuBeeiudo8o",
+                    "mimeType": "application/pdf",
+                    "size": "672816"
+                  },
+                  {
+                    "name": "EJERC-ESTATICA.pdf",
+                    "type": "file",
+                    "id": "1WRmG4yjKWQNVyqj6lUEPfpMtTsNqpgYT",
+                    "mimeType": "application/pdf",
+                    "size": "304852"
+                  },
+                  {
+                    "name": "EJERC_PROPUEST-ESTATICA.pdf",
+                    "type": "file",
+                    "id": "1VJrH27jcvAlsW9Ek5AufTDAxb2-_G0ep",
+                    "mimeType": "application/pdf",
+                    "size": "304852"
+                  },
+                  {
+                    "name": "PROB-RESUL_ESTATICA.pdf",
+                    "type": "file",
+                    "id": "1o0um06AU6H1yQQ9iPk15GA3I1aYWHScp",
+                    "mimeType": "application/pdf",
+                    "size": "594413"
+                  },
+                  {
+                    "name": "PROB-RES-MOV_RELATIVO.pdf",
+                    "type": "file",
+                    "id": "1htkx1veD2I-vyvO0hQ7Uxjf73AoRQQi6",
+                    "mimeType": "application/pdf",
+                    "size": "1975703"
+                  },
+                  {
+                    "name": "EJERCICIOS-MOV_RELATIVO-UNI.pdf",
+                    "type": "file",
+                    "id": "1KwT3ROJmN_khBrvLJ7xJGPuN17UlSBKM",
+                    "mimeType": "application/pdf",
+                    "size": "695286"
+                  },
+                  {
+                    "name": "RES-PROB-CURVILINEO.pdf",
+                    "type": "file",
+                    "id": "1epbdHgvznFSJJwNETIJ8Kli6CBufOSih",
+                    "mimeType": "application/pdf",
+                    "size": "2138970"
+                  },
+                  {
+                    "name": "EJERCICIOS-MOV_CURVILINEO-UNI.pdf",
+                    "type": "file",
+                    "id": "1b_-pdBe8kcA58uqzr5KChbC58g02MF6R",
+                    "mimeType": "application/pdf",
+                    "size": "667151"
+                  },
+                  {
+                    "name": "LAB_CINEMAT-MRU-MRUV.pdf",
+                    "type": "file",
+                    "id": "1L7RSB6TFCJC_G56WNGGu-tP8zJhsKz81",
+                    "mimeType": "application/pdf",
+                    "size": "212790"
+                  },
+                  {
+                    "name": "LAB-ANALISIS_DE_GRAFICA.pdf",
+                    "type": "file",
+                    "id": "1EWZFnuYA_WHSNzHg4lEIHPm6o2h-G4Wx",
+                    "mimeType": "application/pdf",
+                    "size": "125161"
+                  },
+                  {
+                    "name": "PROB-RES-EC_DE_MOVIMIENTO.pdf",
+                    "type": "file",
+                    "id": "1tQN71Lth0WFE9wB7sh97WSTewrlwK1Jb",
+                    "mimeType": "application/pdf",
+                    "size": "2477019"
+                  },
+                  {
+                    "name": "FORMULAS_DERIVADAS_E_INTEGRAL.pdf",
+                    "type": "file",
+                    "id": "1y8h4OOtPb1UFkV25NIkv-jIX1KyUnc0H",
+                    "mimeType": "application/pdf",
+                    "size": "49857"
+                  },
+                  {
+                    "name": "EJERCICIOS-CINEMÁTICA-UNI.pdf",
+                    "type": "file",
+                    "id": "1Vu7xM2q_saIInOzgOwn5AAj-xcVJNJXP",
+                    "mimeType": "application/pdf",
+                    "size": "637880"
+                  },
+                  {
+                    "name": "PROB-Resuelt_vectores.pdf",
+                    "type": "file",
+                    "id": "1YHy5xrLfgQHgcnFEtGq4mC6bvEyBoiEA",
+                    "mimeType": "application/pdf",
+                    "size": "10436048"
+                  },
+                  {
+                    "name": "EJERCICIOS-VECTORES-UNI.pdf",
+                    "type": "file",
+                    "id": "1KmkKsBcwtz8BVLDnDJs04rpZYhebjvyZ",
+                    "mimeType": "application/pdf",
+                    "size": "800928"
+                  },
+                  {
+                    "name": "Ejerc_con_Pasco_Capstone.pdf",
+                    "type": "file",
+                    "id": "1LsX4G9vYfZgGCsTHbfhLYQu8ipvq-1-V",
+                    "mimeType": "application/pdf",
+                    "size": "568824"
+                  },
+                  {
+                    "name": "INF-LAB_2020.pdf",
+                    "type": "file",
+                    "id": "1eSPnMhk3RWByjnJZg2XQfjemiSFwLeKD",
+                    "mimeType": "application/pdf",
+                    "size": "783072"
+                  },
+                  {
+                    "name": "2021-05-28-Note-16-43.pdf",
+                    "type": "file",
+                    "id": "1Iu4Hc36K9pGvVv7LSvOagaahMUxzuhDw",
+                    "mimeType": "application/pdf",
+                    "size": "424928"
+                  },
+                  {
+                    "name": "2021-05-25-Note-17-10.pdf",
+                    "type": "file",
+                    "id": "1iIDkIWDp7m32R9nqHYFRx7tCM_gJSk7O",
+                    "mimeType": "application/pdf",
+                    "size": "896209"
+                  },
+                  {
+                    "name": "2021-05-21-Note-16-04.pdf",
+                    "type": "file",
+                    "id": "1RMGynxqULJGxlGoh1-BvfLOhJZowG7V7",
+                    "mimeType": "application/pdf",
+                    "size": "373794"
+                  },
+                  {
+                    "name": "2021-05-18-Note-16-58.pdf",
+                    "type": "file",
+                    "id": "1VJRAhThjTTrvg15Ky45yuk_eTauuH1nM",
+                    "mimeType": "application/pdf",
+                    "size": "490954"
+                  },
+                  {
+                    "name": "2021-05-14-Note-16-32.pdf",
+                    "type": "file",
+                    "id": "1AROSJTxliVyUmfvgK7KtSl15ogsOprGG",
+                    "mimeType": "application/pdf",
+                    "size": "408679"
+                  },
+                  {
+                    "name": "2021-05-11-Note-16-18.pdf",
+                    "type": "file",
+                    "id": "1b1Umau34ytW3V_IFiUt5KMt540j5VIGW",
+                    "mimeType": "application/pdf",
+                    "size": "477639"
+                  },
+                  {
+                    "name": "2021-05-07-Note-17-05.pdf",
+                    "type": "file",
+                    "id": "1FqU9neXxQgyijUS0L_GZEXd-9UpOam0_",
+                    "mimeType": "application/pdf",
+                    "size": "479011"
+                  },
+                  {
+                    "name": "2021-05-04-Note-15-08.pdf",
+                    "type": "file",
+                    "id": "1ybUA4wfj1RlWI54jdJJeuLDLhMMRIjub",
+                    "mimeType": "application/pdf",
+                    "size": "493149"
+                  },
+                  {
+                    "name": "2021-04-30-Note-16-53.pdf",
+                    "type": "file",
+                    "id": "1zJMIE4yLvKqZW9kb6x62ZvCLNnbYCI6-",
+                    "mimeType": "application/pdf",
+                    "size": "569596"
+                  },
+                  {
+                    "name": "2021-04-27-Note-16-31.pdf",
+                    "type": "file",
+                    "id": "11I4t8IiKXZz-vRqEHCLqeFOxGbI_klOX",
+                    "mimeType": "application/pdf",
+                    "size": "558438"
+                  },
+                  {
+                    "name": "2021-04-23-Note-17-06.pdf",
+                    "type": "file",
+                    "id": "1Is_MLoG2b6H3ZBGMhNKZKokK6VOGNXn9",
+                    "mimeType": "application/pdf",
+                    "size": "272855"
+                  },
+                  {
+                    "name": "2021-04-20-Note-16-10.pdf",
+                    "type": "file",
+                    "id": "126hOMMbw9vOb5CLJFnMvKspwpN4mn3Qz",
+                    "mimeType": "application/pdf",
+                    "size": "386090"
+                  },
+                  {
+                    "name": "2021-04-15-Note-16-03.pdf",
+                    "type": "file",
+                    "id": "1yWmx_YVPEVGtvjaPst27N6fy2UALCTjK",
+                    "mimeType": "application/pdf",
+                    "size": "485300"
+                  },
+                  {
+                    "name": "2021-04-12-Note-16-05.pdf",
+                    "type": "file",
+                    "id": "1w1tAWsgnz9eMFK7zCdNnkKP5o-nwDK34",
+                    "mimeType": "application/pdf",
+                    "size": "1445470"
+                  },
+                  {
+                    "name": "2021-06-08-Note-15-15.pdf",
+                    "type": "file",
+                    "id": "130hQ5HpKOFDbkFBpoIuTdA-MYlj4Nv0W",
+                    "mimeType": "application/pdf",
+                    "size": "1263713"
+                  },
+                  {
+                    "name": "2021-06-11-Note-14-23.pdf",
+                    "type": "file",
+                    "id": "1_3SJ0sSq6IYc_TWdCJeDJGpu9PT30DUL",
+                    "mimeType": "application/pdf",
+                    "size": "556186"
+                  },
+                  {
+                    "name": "2021-06-15-Note-16-07.pdf",
+                    "type": "file",
+                    "id": "15tRl_aJV8wQxd2yulwXmZNUT2kpDlD7X",
+                    "mimeType": "application/pdf",
+                    "size": "553164"
+                  },
+                  {
+                    "name": "2021-06-18-Note-14-07.pdf",
+                    "type": "file",
+                    "id": "1sWHzfN94o3rASGDGN3lFJ-qmYA6S0teZ",
+                    "mimeType": "application/pdf",
+                    "size": "595479"
+                  },
+                  {
+                    "name": "2021-06-22-Note-16-16.pdf",
+                    "type": "file",
+                    "id": "1FrzavWCl3pkhQCTWLlEuyG3RQ7N2J6au",
+                    "mimeType": "application/pdf",
+                    "size": "509871"
+                  },
+                  {
+                    "name": "2021-06-25-Note-16-18.pdf",
+                    "type": "file",
+                    "id": "1Npt6hTEaKEcrjqOzb6ifyXRoPXl1fy6v",
+                    "mimeType": "application/pdf",
+                    "size": "345688"
+                  },
+                  {
+                    "name": "pdf_2.pdf",
+                    "type": "file",
+                    "id": "1GB4j_iG86F7wbJbYPSSoOXEBvkp2N1W1",
+                    "mimeType": "application/pdf",
+                    "size": "278811"
+                  },
+                  {
+                    "name": "2021-07-06-Note-17-04.pdf",
+                    "type": "file",
+                    "id": "1AYVooKmvUucuqqDSipFDjKjb_mKRYFVC",
+                    "mimeType": "application/pdf",
+                    "size": "475492"
+                  },
+                  {
+                    "name": "2021-07-09-Note-16-18.pdf",
+                    "type": "file",
+                    "id": "1MXXFayLJGU1veu0xIfqOa3vVh7SrtnzI",
+                    "mimeType": "application/pdf",
+                    "size": "536621"
+                  },
+                  {
+                    "name": "2021-07-13-Note-16-18.pdf",
+                    "type": "file",
+                    "id": "1a4gG9Ea0x5BNq283R07STFg_rl1FS_bh",
+                    "mimeType": "application/pdf",
+                    "size": "959398"
+                  },
+                  {
+                    "name": "2021-07-16-Note-16-10.pdf",
+                    "type": "file",
+                    "id": "1vFk8znr0PRMg6X_upxI-y1VxGShcW-m2",
+                    "mimeType": "application/pdf",
+                    "size": "441634"
+                  },
+                  {
+                    "name": "2021-07-20-Note-15-16.pdf",
+                    "type": "file",
+                    "id": "10SWe2jJj3UHeUtua_MeeguU0WqQavply",
+                    "mimeType": "application/pdf",
+                    "size": "288926"
+                  },
+                  {
+                    "name": "2021-07-23-Note-16-26.pdf",
+                    "type": "file",
+                    "id": "1FmCpNhjfG6CG78S1T6oQxNqeO9x2hObl",
+                    "mimeType": "application/pdf",
+                    "size": "454958"
+                  },
+                  {
+                    "name": "pdf_1.pdf",
+                    "type": "file",
+                    "id": "11IRhdCG51ccMsAU8D12EsIDOgoeV-FCJ",
+                    "mimeType": "application/pdf",
+                    "size": "3937700"
+                  }
+                ],
+                "total_files": 58
+              },
+              {
+                "name": "Serway-septima-edicion-castellano.pdf",
+                "type": "file",
+                "id": "1XNI4litpKZIX4bCU6hX_JctXBjCGyuqV",
+                "mimeType": "application/pdf",
+                "size": "23350144"
+              }
+            ],
+            "total_files": 59
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1FF2RvRcqtRXifHjPhLIqBBF9jPKZAlEo",
+            "children": [
+              {
+                "name": "ExamenFinal2022-I.pdf",
+                "type": "file",
+                "id": "1IOll6QAfUCR2Gx7OEztyxwo7l-Fabe-O",
+                "mimeType": "application/pdf",
+                "size": "274622"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1b3QsLC6T2GLVoOzuZXrKiMm1XiQVp7KK",
+                "children": [
+                  {
+                    "name": "ExamenFinal2021I.pdf",
+                    "type": "file",
+                    "id": "1Q8HQW4Hr9ylfJIQppBub1dkoXFURzCHA",
+                    "mimeType": "application/pdf",
+                    "size": "255178"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Final_19-1.jpeg",
+                "type": "file",
+                "id": "1AqHf1xjcwkWW1eAwxz_fIHuIi6UGxEra",
+                "mimeType": "image/jpeg",
+                "size": "263616"
+              },
+              {
+                "name": "Final_20-1",
+                "type": "file",
+                "id": "1PMUo9p5bkBXTB8Vb74EZn9_ok_hE52uW",
+                "mimeType": "application/pdf",
+                "size": "197485"
+              },
+              {
+                "name": "Final_17-2.jpg",
+                "type": "file",
+                "id": "1yMnM3OSZOyZp1tkvn0nww6e9WXiU726d",
+                "mimeType": "image/jpeg",
+                "size": "1142520"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1F9TDsI96R8ywM63GvHSJrph0mO7dQRkA",
+            "children": [
+              {
+                "name": "Parcial_Física_22-1.pdf",
+                "type": "file",
+                "id": "1-XJ1GC07t_HMqSZeTOAYV2cU1LLHt3nf",
+                "mimeType": "application/pdf",
+                "size": "132852"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1CQkSRwK_gasZGuU8XPvTIocaYXpX7pCh",
+                "children": [
+                  {
+                    "name": "ParcialFIEECS2021I.pdf",
+                    "type": "file",
+                    "id": "1W66OSjcU5vKVXvutOor2wXaBDG4ArVZ8",
+                    "mimeType": "application/pdf",
+                    "size": "225279"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Parcial_20-1",
+                "type": "file",
+                "id": "1N_9rGw2c0RdyGfVxkAv1Q5M4Y3LdCyRZ",
+                "mimeType": "application/pdf",
+                "size": "221543"
+              },
+              {
+                "name": "Parcial_19-1.jpeg",
+                "type": "file",
+                "id": "1M1HOZBa6_OJJGbTzS53We4SAaAGMz6j3",
+                "mimeType": "image/jpeg",
+                "size": "205045"
+              },
+              {
+                "name": "Parcial_19-2",
+                "type": "file",
+                "id": "14Bnt6cJTNEWMyioF8TxZjWMBuZEa7Y-i",
+                "mimeType": "image/jpeg",
+                "size": "99756"
+              },
+              {
+                "name": "Parcial_17-2.jpg",
+                "type": "file",
+                "id": "1qaLkMq7VAKuky2yt8TUB-NJvcgY3E8hL",
+                "mimeType": "image/jpeg",
+                "size": "1179270"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1F7eyG72rMTk8ZVGSQ3cNpvz05_PokJUw",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1gKgddKYhsbuiLUHnUmwaLznc9TF8eJQ-",
+                "children": [
+                  {
+                    "name": "PC4_221.pdf",
+                    "type": "file",
+                    "id": "1cd6AERcVBxs-PmBbeVQ2cyzNn-c4Kpk8",
+                    "mimeType": "application/pdf",
+                    "size": "239861"
+                  },
+                  {
+                    "name": "P3-UNI-EST-2022.pdf",
+                    "type": "file",
+                    "id": "1fxdALIvvxFiVflWZBDhiHCzUVyNdErV8",
+                    "mimeType": "application/pdf",
+                    "size": "209180"
+                  },
+                  {
+                    "name": "1ra_PC_22-1_Física.pdf",
+                    "type": "file",
+                    "id": "1vfnWdQkSHVGKJjNaRnwURjZlIgGA3FMV",
+                    "mimeType": "application/pdf",
+                    "size": "112990"
+                  },
+                  {
+                    "name": "PC2_22-1_Física.pdf",
+                    "type": "file",
+                    "id": "1oQ5jBSBydvr8btMo-UbyEOJ-LMtSK7s7",
+                    "mimeType": "application/pdf",
+                    "size": "234474"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1hZuiWRH4FHbJQw4hAs-cGYWdpybyhT3U",
+                "children": [
+                  {
+                    "name": "P2-UNI-EST-_2021A.pdf",
+                    "type": "file",
+                    "id": "1OR4kKch6A-zsM8HKmDstSV0c_-P1kE-9",
+                    "mimeType": "application/pdf",
+                    "size": "691998"
+                  },
+                  {
+                    "name": "P4-UNI_2021.pdf",
+                    "type": "file",
+                    "id": "1J0Vyz6PKw-8K2XAkllDtV5e0RsQFJMBI",
+                    "mimeType": "application/pdf",
+                    "size": "794919"
+                  },
+                  {
+                    "name": "P3-ESTAD-UNI_2021.pdf",
+                    "type": "file",
+                    "id": "1x-RqdfPkYaAeKZdMkJovvQrcRR9V0ixi",
+                    "mimeType": "application/pdf",
+                    "size": "672625"
+                  },
+                  {
+                    "name": "1RA_PC-_ESTADIST_UNI-2021A.pdf",
+                    "type": "file",
+                    "id": "15PxZASyrWqQOot_rUipHC5IH-4q-zcp1",
+                    "mimeType": "application/pdf",
+                    "size": "817507"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "4ta_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1eayUZMTnIoIN7ffS3gF1fC7AYaJLGcfq",
+                "mimeType": "image/jpeg",
+                "size": "206430"
+              },
+              {
+                "name": "3ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1mVcvYZQrnTJnGpRwTiSzx-h1mMbXuECI",
+                "mimeType": "image/jpeg",
+                "size": "212188"
+              },
+              {
+                "name": "2da_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1sUYL8GVSX6nhdit4Ek1nVijMJe8t2zTP",
+                "mimeType": "image/jpeg",
+                "size": "210510"
+              },
+              {
+                "name": "1ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1Oy9deJm0CoxW8Ekkc2pvHXVohTiJYVsW",
+                "mimeType": "image/jpeg",
+                "size": "189158"
+              },
+              {
+                "name": "2da_PC_20-1",
+                "type": "file",
+                "id": "1v6FPinuC65thC8Vxz6m7ypFEvFMDp3Sx",
+                "mimeType": "application/pdf",
+                "size": "692796"
+              },
+              {
+                "name": "1ra_PC_20-1",
+                "type": "file",
+                "id": "1099YjscCBQm6L1Gyq_KwLAy4hstr_uSC",
+                "mimeType": "application/pdf",
+                "size": "713424"
+              },
+              {
+                "name": "4ta_PC_20-1",
+                "type": "file",
+                "id": "1UkGB6H48-LN1nD2PiQRYRs6KqA7qRZj9",
+                "mimeType": "application/pdf",
+                "size": "241545"
+              },
+              {
+                "name": "3ra_PC_20-1",
+                "type": "file",
+                "id": "1OUMnURGd3nTLbzGTmrqGWrY_dliuIsd7",
+                "mimeType": "application/pdf",
+                "size": "214284"
+              },
+              {
+                "name": "1ra_PC.pdf",
+                "type": "file",
+                "id": "1wArgW8i898PqDUBEvBnAGIDL5XSGu-nL",
+                "mimeType": "application/pdf",
+                "size": "345728"
+              },
+              {
+                "name": "Entrada_19-1.jpeg",
+                "type": "file",
+                "id": "1bpkR4Do5GP2kVQDCSns07z7oOdbmHpel",
+                "mimeType": "image/jpeg",
+                "size": "142090"
+              },
+              {
+                "name": "4ta_PC_19-2",
+                "type": "file",
+                "id": "127LuVZ9dHu8lAu92JOAVptQkunPDW0OI",
+                "mimeType": "image/jpeg",
+                "size": "88042"
+              },
+              {
+                "name": "3ra_PC_19-2",
+                "type": "file",
+                "id": "197vFW7Lde-HQfnOap8buZzKwUd-N0zFY",
+                "mimeType": "image/jpeg",
+                "size": "68182"
+              },
+              {
+                "name": "2da_PC_19-2",
+                "type": "file",
+                "id": "1vUX23dBiyhXpZ6V4NV2wP3fBFc8HvnAx",
+                "mimeType": "image/jpeg",
+                "size": "135953"
+              },
+              {
+                "name": "1ra_PC_19-2",
+                "type": "file",
+                "id": "1ZIgGmdTOBdrRHKuEYflS9NPenJ3ysWqF",
+                "mimeType": "image/jpeg",
+                "size": "112861"
+              },
+              {
+                "name": "4ta_Dirigida_17-2.pdf",
+                "type": "file",
+                "id": "18dihNxRE8bMgY_2_vyxazA9Y1sO8Z18o",
+                "mimeType": "application/pdf",
+                "size": "952434"
+              },
+              {
+                "name": "3ra_Dirigida_17-2.pdf",
+                "type": "file",
+                "id": "15VqEu13PyedJ6VcyTtH4R9XGNjatiAof",
+                "mimeType": "application/pdf",
+                "size": "773935"
+              },
+              {
+                "name": "Entrada_17-1.pdf",
+                "type": "file",
+                "id": "1UtwS-U-stro1spC7TkaqIx-5u7sCsLKt",
+                "mimeType": "application/pdf",
+                "size": "756685"
+              },
+              {
+                "name": "2da_PC_17-2.pdf",
+                "type": "file",
+                "id": "1wgNgIHicI6EKeYlzpe-UlqEpn58SFB0R",
+                "mimeType": "application/pdf",
+                "size": "744771"
+              },
+              {
+                "name": "1ra_PC_17-2_.pdf",
+                "type": "file",
+                "id": "1nj_LTc5ybJdHV7kmyabryc30ZpiZr_pK",
+                "mimeType": "application/pdf",
+                "size": "759610"
+              },
+              {
+                "name": "1ra_PC_17-1.pdf",
+                "type": "file",
+                "id": "1Kk9Zaf2aHMPc-34yRhI0-5IU9CnQvPAg",
+                "mimeType": "application/pdf",
+                "size": "891804"
+              },
+              {
+                "name": "3ra_PC_17-2.pdf",
+                "type": "file",
+                "id": "1fvnPSunQXSBpa_Lb8l0THrD7rckXbXiU",
+                "mimeType": "application/pdf",
+                "size": "834857"
+              }
+            ],
+            "total_files": 29
+          }
+        ],
+        "total_files": 101
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1n3ug9R8Aeoe5EtG_QZ4EmkAQNuZpsHlG",
+        "children": [
+          {
+            "name": "Silabo_FISICA_I-EPIEC2021A.pdf",
+            "type": "file",
+            "id": "1N23Gj_7XJEDxQ8ZELBC5nudB6UCTXTAo",
+            "mimeType": "application/pdf",
+            "size": "607006"
+          },
+          {
+            "name": "Ejemplos_de_Laboratorios",
+            "type": "folder",
+            "id": "14F0KzjjQN87A1nIfg7AuXBqL6V0ZXGN9",
+            "children": [
+              {
+                "name": "Quijada",
+                "type": "folder",
+                "id": "1tafHKwtwDnHvTEKSXUD-OeuoXnN3ryru",
+                "children": [
+                  {
+                    "name": "InformeN°3_Grupo1.pdf",
+                    "type": "file",
+                    "id": "1qd2Tj8ITgWg7i5W0bxZCDNu--Fl5LppU",
+                    "mimeType": "application/pdf",
+                    "size": "966469"
+                  },
+                  {
+                    "name": "Informe_FísicaN°2.pdf",
+                    "type": "file",
+                    "id": "16Oa6uTTIggiVcxEtzaKf9YFHsvX8op4z",
+                    "mimeType": "application/pdf",
+                    "size": "728978"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Altamiza",
+                "type": "folder",
+                "id": "1GTMKojhLoBXNi-DEppgKRh1mwmCeWFws",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1X9Fs84LWWFjShM8Sm1d4N7pHscRxjoxC",
+                    "children": [
+                      {
+                        "name": "LAB_3_GRUPO-03.pdf",
+                        "type": "file",
+                        "id": "1q72WS-K1IWLtKeonU6_aNRyWGRuPltm_",
+                        "mimeType": "application/pdf",
+                        "size": "6320696"
+                      },
+                      {
+                        "name": "Grupo_3_LAB_06_CAIDA_LIBRE_Y_MOV_PARABÓLICO.pdf",
+                        "type": "file",
+                        "id": "1xV7jsocpe45jMDRRduvI-r20zgjGyDmh",
+                        "mimeType": "application/pdf",
+                        "size": "3077421"
+                      },
+                      {
+                        "name": "Grupo05-Laboratorio_analisis_de_funciones.pdf",
+                        "type": "file",
+                        "id": "18knaSh5K_d6dyt3EjO0a6r842A2H96zz",
+                        "mimeType": "application/pdf",
+                        "size": "5198572"
+                      },
+                      {
+                        "name": "LAB_4_GRUPO-03.pdf",
+                        "type": "file",
+                        "id": "1jfA5bA8QGeToMFNTe9WuspO74JM9ro55",
+                        "mimeType": "application/pdf",
+                        "size": "1139654"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Laboratorio_de_Caida_Libre.pdf",
+                    "type": "file",
+                    "id": "1lEOaXTXJIQIOs-CbCkrurqr4Toh8U7rV",
+                    "mimeType": "application/pdf",
+                    "size": "1099308"
+                  },
+                  {
+                    "name": "Laboratorio_trabajo_y_potencia_ACTUALIZADO.pdf",
+                    "type": "file",
+                    "id": "1FxAQVAJ_Cozy7DkT0mBkjORw6I6zE6gA",
+                    "mimeType": "application/pdf",
+                    "size": "1175135"
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Material_Extra",
+            "type": "folder",
+            "id": "1b00TCl24t6NL1uc3fmknCqZhzX4ysfhS",
+            "children": [
+              {
+                "name": "T04.pdf",
+                "type": "file",
+                "id": "1-bZhaqL7CDaa-WU6D7NveyUW0ezTx52z",
+                "mimeType": "application/pdf",
+                "size": "1982899"
+              },
+              {
+                "name": "Fisica-Universitaria-Sears-Zemansky-12va-Edicion-Vol1.pdf",
+                "type": "file",
+                "id": "1hDxJpCPc_K07qoczd7ykQwcLyA1_K4lU",
+                "mimeType": "application/pdf",
+                "size": "34923849"
+              },
+              {
+                "name": "Medina_Fisica1_Cap7.pdf",
+                "type": "file",
+                "id": "1wXqOT0keB9K74HCUEHduYJI6EGNRrGPl",
+                "mimeType": "application/pdf",
+                "size": "1045175"
+              },
+              {
+                "name": "Medina_Fisica1_Cap6.pdf",
+                "type": "file",
+                "id": "1uLJOVqjMKEq0WlqPAzXdmvRrQYgO179b",
+                "mimeType": "application/pdf",
+                "size": "608534"
+              },
+              {
+                "name": "Medina_Fisica1_Cap5.pdf",
+                "type": "file",
+                "id": "1B8NUu0QlsgmKDuk91oLGdQ7j8M5w_V35",
+                "mimeType": "application/pdf",
+                "size": "448876"
+              },
+              {
+                "name": "Medina_Fisica1_Cap4.pdf",
+                "type": "file",
+                "id": "18rF2klu-oRfzNtSbNLC5zgghTwCE4xUF",
+                "mimeType": "application/pdf",
+                "size": "1069856"
+              },
+              {
+                "name": "Medina_Fisica1_Cap3.pdf",
+                "type": "file",
+                "id": "1tGwiLfqfzGiUs2LpJ8hfWRz2OlQ-VQXd",
+                "mimeType": "application/pdf",
+                "size": "624932"
+              },
+              {
+                "name": "Medina_Fisica1_Cap2.pdf",
+                "type": "file",
+                "id": "1gAyeaerARYKUV7DOMrqBP3BjUNFyZsXR",
+                "mimeType": "application/pdf",
+                "size": "465968"
+              },
+              {
+                "name": "Medina_Fisica1_Cap1.pdf",
+                "type": "file",
+                "id": "1iwC-BMStIV_s_4vEuwY70l9-fIQAwNR_",
+                "mimeType": "application/pdf",
+                "size": "205520"
+              },
+              {
+                "name": "Serway-septima-edicion-castellano.pdf",
+                "type": "file",
+                "id": "1JO0WNllUxUMN9oQe5ENkwHemD9X6KZ8K",
+                "mimeType": "application/pdf",
+                "size": "23350144"
+              }
+            ],
+            "total_files": 10
+          },
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "14khW5ZdpabbwtX4FmbjBESFWjSdn1j0S",
+            "children": [
+              {
+                "name": "Prof._Altamiza",
+                "type": "folder",
+                "id": "1cyLZr1Wn2wxNABAMknBdhP7NYz8CArK8",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "1ST267fqRcsd4905IwaXEXeRZi1GPfKOP",
+                    "children": [
+                      {
+                        "name": "TEOR-POTENCIA_-ONDAS_SONORAS.pdf",
+                        "type": "file",
+                        "id": "1TvLTOcmBxbZhnr1pH5yImwO35PCX_9UY",
+                        "mimeType": "application/pdf",
+                        "size": "897650"
+                      },
+                      {
+                        "name": "PROB-SONIDOS.pdf",
+                        "type": "file",
+                        "id": "1yQBtXAHWeYUnhphkc1KQW3xtxqkrXkEM",
+                        "mimeType": "application/pdf",
+                        "size": "933702"
+                      },
+                      {
+                        "name": "PROB-ONDAS.pdf",
+                        "type": "file",
+                        "id": "1wDAoav9du1PHmMkTKXuXInxVr3RB7Di4",
+                        "mimeType": "application/pdf",
+                        "size": "354967"
+                      },
+                      {
+                        "name": "TEOR-PENDULO-MOV_ONDULATORIO.pdf",
+                        "type": "file",
+                        "id": "1VcZ1nhLKA9cTinIwYkfyF4OC4aRz945t",
+                        "mimeType": "application/pdf",
+                        "size": "1053184"
+                      },
+                      {
+                        "name": "TEOR-ONDAS_ESTACIONARIAS.pdf",
+                        "type": "file",
+                        "id": "1BiyH60GkWpmgCJ7i3qYEqdQZTcRFSzK7",
+                        "mimeType": "application/pdf",
+                        "size": "1003763"
+                      },
+                      {
+                        "name": "PROB-HIDROSTATICA_(1).pdf",
+                        "type": "file",
+                        "id": "1I4DRcCgEAj6AtFv48im7aQsLIh86IYOw",
+                        "mimeType": "application/pdf",
+                        "size": "608114"
+                      },
+                      {
+                        "name": "PROB-RES-HIDROSTATICA.pdf",
+                        "type": "file",
+                        "id": "1H5gPJW7Ac4NLA770IzPGiDZDIJplAGr3",
+                        "mimeType": "application/pdf",
+                        "size": "551954"
+                      },
+                      {
+                        "name": "PROB-HIDROSTATICA.pdf",
+                        "type": "file",
+                        "id": "1hmrjk62mgQYvYTB5Htn6bz0OcVkR5pNw",
+                        "mimeType": "application/pdf",
+                        "size": "608114"
+                      },
+                      {
+                        "name": "TEOR-HIDROSTATICA.pdf",
+                        "type": "file",
+                        "id": "1FpDuQmChkg1DrkmrXQJ4t7bnxBPzb7Yx",
+                        "mimeType": "application/pdf",
+                        "size": "1082808"
+                      },
+                      {
+                        "name": "EJERC-SISTEM_PARTICULAS.pdf",
+                        "type": "file",
+                        "id": "1k3q0Z6cJcX2A9NlPU8GTdGA-6VDvNRlh",
+                        "mimeType": "application/pdf",
+                        "size": "355810"
+                      },
+                      {
+                        "name": "TEOR-ENERG_CINETICA_SIST_PARTIC.pdf",
+                        "type": "file",
+                        "id": "1SQZf0WWD4AxXL8bE7DIHGUlcQGqP6_s5",
+                        "mimeType": "application/pdf",
+                        "size": "726562"
+                      },
+                      {
+                        "name": "RESOL-P.C.E.pdf",
+                        "type": "file",
+                        "id": "102julEe15r08mVHBlHJebfo0RopLkBXv",
+                        "mimeType": "application/pdf",
+                        "size": "599809"
+                      },
+                      {
+                        "name": "EJER-CONSERV_ENERG.pdf",
+                        "type": "file",
+                        "id": "1bOaYRXo0Bh9skrouNH_GIZczyw6o0rlu",
+                        "mimeType": "application/pdf",
+                        "size": "376016"
+                      },
+                      {
+                        "name": "TEOR-SIST_PARTICULAS.pdf",
+                        "type": "file",
+                        "id": "1SokfcPeIjpGau0mAEMCpYXhgvmo_BCqF",
+                        "mimeType": "application/pdf",
+                        "size": "935840"
+                      },
+                      {
+                        "name": "TEOR-CHOQUE.pdf",
+                        "type": "file",
+                        "id": "12bYjRktKbeBaMtWoJ_zJKHR7uRgTxSED",
+                        "mimeType": "application/pdf",
+                        "size": "1333075"
+                      },
+                      {
+                        "name": "TEOR-PRINC_CONSERV_ENERGIA.pdf",
+                        "type": "file",
+                        "id": "1qXrxzCFRU5DAmtFh47poKhmpy27xqU4m",
+                        "mimeType": "application/pdf",
+                        "size": "1001694"
+                      },
+                      {
+                        "name": "RESOL-TRABAJO_ENERGIA.pdf",
+                        "type": "file",
+                        "id": "1s1kbPgKb2utzzfAtoV_jw3sZ6hzKGhc7",
+                        "mimeType": "application/pdf",
+                        "size": "1187155"
+                      },
+                      {
+                        "name": "CAIDA_LIBRE.pdf",
+                        "type": "file",
+                        "id": "16wehz93caDOwLKKhas7TBo575MdjyTGz",
+                        "mimeType": "application/pdf",
+                        "size": "79070"
+                      },
+                      {
+                        "name": "TEOR-TRABAJO_ENERGIA.pdf",
+                        "type": "file",
+                        "id": "1E7tIfkx6uWiC9IMUUCO8B-QRCl0vAf9J",
+                        "mimeType": "application/pdf",
+                        "size": "676763"
+                      },
+                      {
+                        "name": "EJER-TRABAJO_INERGIA.pdf",
+                        "type": "file",
+                        "id": "1ByFYic8eaYPSbIDJwpZW_7GK752ZNTWW",
+                        "mimeType": "application/pdf",
+                        "size": "360768"
+                      },
+                      {
+                        "name": "EJERC-DINAMICA_2.pdf",
+                        "type": "file",
+                        "id": "1YI6gUN_vCJBSzY87XRzlmzjSdSi1jlEx",
+                        "mimeType": "application/pdf",
+                        "size": "306053"
+                      },
+                      {
+                        "name": "EJERC-DINAMICA_1.pdf",
+                        "type": "file",
+                        "id": "1kEuG8AfUY3c6_BCv29ZLpewpg4s3Gncq",
+                        "mimeType": "application/pdf",
+                        "size": "311141"
+                      },
+                      {
+                        "name": "TEOR-FUERZA_DE_INERCIA.pdf",
+                        "type": "file",
+                        "id": "1E23u5aZ6WEot7OQ2trsWV_2KbhkQMC9Q",
+                        "mimeType": "application/pdf",
+                        "size": "787750"
+                      },
+                      {
+                        "name": "TEOR-DINAMICA.pdf",
+                        "type": "file",
+                        "id": "1YGXha_fqyYQ6jJww5KTNpeFeE64gR-cC",
+                        "mimeType": "application/pdf",
+                        "size": "949466"
+                      },
+                      {
+                        "name": "TEOR-ESTATICA.pdf",
+                        "type": "file",
+                        "id": "1X8-ngjOveg0uWCSdzXXQx-ITep2V2hlB",
+                        "mimeType": "application/pdf",
+                        "size": "870872"
+                      },
+                      {
+                        "name": "PROB-RES-MOV_RELATIVO.pdf",
+                        "type": "file",
+                        "id": "1Wd6yoWcsuru2flmDf0chgOi-Lpa1wWzW",
+                        "mimeType": "application/pdf",
+                        "size": "1975703"
+                      },
+                      {
+                        "name": "RES-PROB-CURVILINEO.pdf",
+                        "type": "file",
+                        "id": "1d_BSpd6w7zYkhfY3qDMKRGLrppOZ_sKp",
+                        "mimeType": "application/pdf",
+                        "size": "2138970"
+                      },
+                      {
+                        "name": "TEORIA-MOV_CIRCULAR.pdf",
+                        "type": "file",
+                        "id": "1R2Jdcfvh0IiWvLPSWVVVHV0kuEqkw0_w",
+                        "mimeType": "application/pdf",
+                        "size": "797489"
+                      },
+                      {
+                        "name": "EJERCICIOS-MOV_RELATIVO-UNI.pdf",
+                        "type": "file",
+                        "id": "1dOFHiYkFsGZcrEUZA1cn6NPjVrX8WUOy",
+                        "mimeType": "application/pdf",
+                        "size": "695286"
+                      },
+                      {
+                        "name": "EJERCICIOS-MOV_CURVILINEO-UNI.pdf",
+                        "type": "file",
+                        "id": "1gPiO64RmR3HJVNUGtLKVQOWJl4w1KKrG",
+                        "mimeType": "application/pdf",
+                        "size": "667151"
+                      },
+                      {
+                        "name": "EJERCICIOS-CINEMÁTICA-UNI.pdf",
+                        "type": "file",
+                        "id": "16WdbM4hmD56cypnE7RhjdQkiXj_Ful_n",
+                        "mimeType": "application/pdf",
+                        "size": "637880"
+                      },
+                      {
+                        "name": "Ec._Mov._Mru-Mruv.pdf",
+                        "type": "file",
+                        "id": "1WUGuWFV_MhPRWt6sSefA8ygH-AwqL188",
+                        "mimeType": "application/pdf",
+                        "size": "481780"
+                      },
+                      {
+                        "name": "TEORIA-MOV._VERTICAL_Y_PROYECTILES.pdf",
+                        "type": "file",
+                        "id": "1i2W5FucykMDiAZ6-nJRch4cB92SdF6Sf",
+                        "mimeType": "application/pdf",
+                        "size": "1040755"
+                      },
+                      {
+                        "name": "FORMULAS_DERIVADAS_E_INTEGRAL.pdf",
+                        "type": "file",
+                        "id": "1Z2z3PXXnoIK5-7ZxSpE7cku8oXShjw1q",
+                        "mimeType": "application/pdf",
+                        "size": "49857"
+                      },
+                      {
+                        "name": "CINEMATICA.pdf",
+                        "type": "file",
+                        "id": "1XmBUQ9n1UXKRMuaJG_he6u-aW3jMfnLh",
+                        "mimeType": "application/pdf",
+                        "size": "1045120"
+                      },
+                      {
+                        "name": "PROB-Resuelt_vectores.pdf",
+                        "type": "file",
+                        "id": "1abwvKVFzWVkAxeMaxHz00XBzppW0gJol",
+                        "mimeType": "application/pdf",
+                        "size": "10436048"
+                      },
+                      {
+                        "name": "EJERCICIOS-VECTORES-UNI.pdf",
+                        "type": "file",
+                        "id": "15QviS3Rok9fcOcIegA9ARKugIBbjqTI3",
+                        "mimeType": "application/pdf",
+                        "size": "800928"
+                      },
+                      {
+                        "name": "TEO-PRODUCTO_TRIPLE_VECTORES.pdf",
+                        "type": "file",
+                        "id": "1S4u-1eIfl_l3QJcQyF8UarHEKX3dSNaa",
+                        "mimeType": "application/pdf",
+                        "size": "330701"
+                      },
+                      {
+                        "name": "VECTORES_ESPACIO-2_UNI.pdf",
+                        "type": "file",
+                        "id": "1PWFkLYhgtXGcBAT5MB5sS0g3yUMVp5Kr",
+                        "mimeType": "application/pdf",
+                        "size": "1196165"
+                      },
+                      {
+                        "name": "VECTORES_PLANO-1_UNI.pdf",
+                        "type": "file",
+                        "id": "1hzn-_qflh-UblCT6UBf_3yTjGLVPhdEu",
+                        "mimeType": "application/pdf",
+                        "size": "2242390"
+                      },
+                      {
+                        "name": "EJERCICIOS-UNIDADS-UNI.pdf",
+                        "type": "file",
+                        "id": "1p5I0oYyN3JrDRL06mOOBX4SHyyGBpKi0",
+                        "mimeType": "application/pdf",
+                        "size": "484820"
+                      },
+                      {
+                        "name": "Notacion_Cientifica.pdf",
+                        "type": "file",
+                        "id": "1vqnt_J2WWgLdkitCZ2MKl_aVqt4EIqa3",
+                        "mimeType": "application/pdf",
+                        "size": "3189774"
+                      }
+                    ],
+                    "total_files": 42
+                  },
+                  {
+                    "name": "DESPUES_DEL_PARCIAL",
+                    "type": "folder",
+                    "id": "1ntWOXALcMr_TjZRgRoDmCW98j4xeMl7z",
+                    "children": [
+                      {
+                        "name": "EJER-TRABAJO_INERGIA_(1).pdf",
+                        "type": "file",
+                        "id": "1zV96u2Gvlq9e4wRQ0EL_gaMAPowPU5WD",
+                        "mimeType": "application/pdf",
+                        "size": "360768"
+                      },
+                      {
+                        "name": "RESOL-TRABAJO_ENERGIA_(2).pdf",
+                        "type": "file",
+                        "id": "1Cp9WWVWWWwkasNsslpIo03-KeTVLb8tU",
+                        "mimeType": "application/pdf",
+                        "size": "1187155"
+                      },
+                      {
+                        "name": "EJER-CONSERV_ENERG_(2).pdf",
+                        "type": "file",
+                        "id": "14-IGxViCi9kMgO3Hc-xO2ZaNAeAISz5e",
+                        "mimeType": "application/pdf",
+                        "size": "376016"
+                      },
+                      {
+                        "name": "EJERC-CHOQUE_(2).pdf",
+                        "type": "file",
+                        "id": "1p6ejfHvJKj6GFw8wFcOZvBFxodYoSaxT",
+                        "mimeType": "application/pdf",
+                        "size": "383530"
+                      },
+                      {
+                        "name": "IMPULSO-RESOL_CHOQUE_(2).pdf",
+                        "type": "file",
+                        "id": "1oVAOfye8lXcd410NOyeVP-WTqYNmlRcu",
+                        "mimeType": "application/pdf",
+                        "size": "472809"
+                      },
+                      {
+                        "name": "EJERC-SISTEM_PARTICULAS_(2).pdf",
+                        "type": "file",
+                        "id": "1JUS-uqSLq3VUl82FmL1xhH6ByKhh9Bgd",
+                        "mimeType": "application/pdf",
+                        "size": "355810"
+                      },
+                      {
+                        "name": "PROBL-_RESUEL_SISTEMAS_DE_PARTICULAS_(2).pdf",
+                        "type": "file",
+                        "id": "13uYvuTtKIqHI_3RCxn1_cCpm7egHLfn8",
+                        "mimeType": "application/pdf",
+                        "size": "555152"
+                      },
+                      {
+                        "name": "PROB-HIDROSTATICA_(2).pdf",
+                        "type": "file",
+                        "id": "1YX46_hMlOiJ6OF6PGqrembYEHvzkilsy",
+                        "mimeType": "application/pdf",
+                        "size": "1027037"
+                      },
+                      {
+                        "name": "PROB-RESUELT_HIDROSTATIC_(2).pdf",
+                        "type": "file",
+                        "id": "13u6nt3HGf9UEcksGTIgTNqvB2UvRD7rb",
+                        "mimeType": "application/pdf",
+                        "size": "488279"
+                      },
+                      {
+                        "name": "PROB-HIDRODINAMIC_(1).pdf",
+                        "type": "file",
+                        "id": "194r1pmXjMEWKeXzhWyVmJGOwgawF_b1N",
+                        "mimeType": "application/pdf",
+                        "size": "403602"
+                      },
+                      {
+                        "name": "PROB-OSCILACIONES_(1).pdf",
+                        "type": "file",
+                        "id": "1RkBthjBwKT3-lQ1aH-rnKgvtTjYkVTjw",
+                        "mimeType": "application/pdf",
+                        "size": "391664"
+                      },
+                      {
+                        "name": "PROB-RESUELTOS_HIRODIN-OSCILAC_(2).pdf",
+                        "type": "file",
+                        "id": "1j4JJuOrx3v1VXXQa0P3n4_LoYX6lZ7FJ",
+                        "mimeType": "application/pdf",
+                        "size": "809184"
+                      },
+                      {
+                        "name": "PROB-ONDAS_(1).pdf",
+                        "type": "file",
+                        "id": "1GL4UvnwQpVgqLc3DCw1biritIoPolTRD",
+                        "mimeType": "application/pdf",
+                        "size": "354967"
+                      },
+                      {
+                        "name": "PROB-SONIDOS_(1).pdf",
+                        "type": "file",
+                        "id": "1ovxs6bGwVygDKryoD0UTwJvo8E_atP5u",
+                        "mimeType": "application/pdf",
+                        "size": "933702"
+                      },
+                      {
+                        "name": "PROB-RESUELT-_SONIDOS_(1).pdf",
+                        "type": "file",
+                        "id": "1pUdbsKPvU52iuvYN-AoqeMjuHKuwtJTn",
+                        "mimeType": "application/pdf",
+                        "size": "2566124"
+                      },
+                      {
+                        "name": "PROB-TEMP-DILAT_(1).pdf",
+                        "type": "file",
+                        "id": "1e2N3znXqQPATw7Nzx1TOZHpKS18Yd26M",
+                        "mimeType": "application/pdf",
+                        "size": "1592538"
+                      },
+                      {
+                        "name": "PROB-TEORIA_CINETICA_(1).pdf",
+                        "type": "file",
+                        "id": "1nGTB-K2vhefPW12IV65G4whZCVBltHBW",
+                        "mimeType": "application/pdf",
+                        "size": "769460"
+                      },
+                      {
+                        "name": "PROB-RESUELT_(1).pdf",
+                        "type": "file",
+                        "id": "1XO8FMG6qY5--YD9wN3t2JYXedLgd3Lc0",
+                        "mimeType": "application/pdf",
+                        "size": "1582579"
+                      }
+                    ],
+                    "total_files": 18
+                  },
+                  {
+                    "name": "ANTES_DEL_PARCIAL",
+                    "type": "folder",
+                    "id": "18QMVJZ3JQNeepffHLwSbCqu_x4nU1go8",
+                    "children": [
+                      {
+                        "name": "EJERC-DINAMICA_1_(1).pdf",
+                        "type": "file",
+                        "id": "11G0gH7L1l5mhGgwNG7mM3IsF2VuEWEFd",
+                        "mimeType": "application/pdf",
+                        "size": "311141"
+                      },
+                      {
+                        "name": "EJERC-DINAMICA_2_(1).pdf",
+                        "type": "file",
+                        "id": "13ICF2KIsFoHehdjusNQZn3zn2-hSPbXA",
+                        "mimeType": "application/pdf",
+                        "size": "306053"
+                      },
+                      {
+                        "name": "PROB-RESUELT-ESTATICA_Y_DINAM_1-2.pdf",
+                        "type": "file",
+                        "id": "1i843g-FXtQNc4lRoEpOqXDTzXvnZpsit",
+                        "mimeType": "application/pdf",
+                        "size": "640379"
+                      },
+                      {
+                        "name": "RESOLUCION_DE_PROBLEMAS.pdf",
+                        "type": "file",
+                        "id": "15lki1G1uHXx58pwEUmKVXseul301NmCm",
+                        "mimeType": "application/pdf",
+                        "size": "446077"
+                      },
+                      {
+                        "name": "EJERCICIOS-VECTORES-UNI.pdf",
+                        "type": "file",
+                        "id": "1qqPDKYvjzr0utW8-jANu58sB5Hl5Mzw2",
+                        "mimeType": "application/pdf",
+                        "size": "800928"
+                      },
+                      {
+                        "name": "VECTORES-RESUELTOS.pdf",
+                        "type": "file",
+                        "id": "1ywr4Q_JcgEXbYyNtmK8NPbaiBwg7sA4t",
+                        "mimeType": "application/pdf",
+                        "size": "612155"
+                      },
+                      {
+                        "name": "FORMULAS_DERIVADAS_E_INTEGRAL_(1).pdf",
+                        "type": "file",
+                        "id": "1vPqorxwBDX9dnmFOOYn3Z4k5IuP7MK8O",
+                        "mimeType": "application/pdf",
+                        "size": "49857"
+                      },
+                      {
+                        "name": "EJERCICIOS-CINEMÁTICA-UNI_(2).pdf",
+                        "type": "file",
+                        "id": "1kQs48Z9O82v7AhZRE4UoZwDPTBJHzTQP",
+                        "mimeType": "application/pdf",
+                        "size": "637880"
+                      },
+                      {
+                        "name": "Soluc._Prob_de_Cinematica.pdf",
+                        "type": "file",
+                        "id": "1rWxR3tb61eb8CtOT02UDDwkBot7BMw91",
+                        "mimeType": "application/pdf",
+                        "size": "746362"
+                      },
+                      {
+                        "name": "EJERCICIOS-MOV_CURVILINEO-UNI.pdf",
+                        "type": "file",
+                        "id": "1-FO2-yIt5dfnjaOdSakJvn2eYUtpyRcx",
+                        "mimeType": "application/pdf",
+                        "size": "667151"
+                      },
+                      {
+                        "name": "PROB-RES-MOV._CURV.pdf",
+                        "type": "file",
+                        "id": "1mkEQXa8xR14WIM9xA9KN79SIyOk63qhb",
+                        "mimeType": "application/pdf",
+                        "size": "649804"
+                      },
+                      {
+                        "name": "EJERCICIOS-MOV_RELATIVO-UNI.pdf",
+                        "type": "file",
+                        "id": "1lNIcwf8hlDjqxMKsjxnHtiHND9U99gLz",
+                        "mimeType": "application/pdf",
+                        "size": "695286"
+                      },
+                      {
+                        "name": "PROB-RESUELT_-MOV_-RELATIVO.pdf",
+                        "type": "file",
+                        "id": "1MYNPdJJpVGFn3w-EhOCDvVQ2UOogHR8o",
+                        "mimeType": "application/pdf",
+                        "size": "453189"
+                      },
+                      {
+                        "name": "EJERC-ESTATICA_(1).pdf",
+                        "type": "file",
+                        "id": "1-jo31IKfli-tZHZVl0D1c-n12wSloR13",
+                        "mimeType": "application/pdf",
+                        "size": "304852"
+                      },
+                      {
+                        "name": "EJERC-ESTATICA_(2).pdf",
+                        "type": "file",
+                        "id": "1zhj5SC2BeIpKgfzLPLdHGj-7nKytD1Ue",
+                        "mimeType": "application/pdf",
+                        "size": "304852"
+                      }
+                    ],
+                    "total_files": 15
+                  }
+                ],
+                "total_files": 75
+              }
+            ],
+            "total_files": 75
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1Q0IhywJhy_dXgOaAn2oQORJo8LYx3kc-",
+            "children": [
+              {
+                "name": "Prueba_Entrada_UNI_2021A.pdf",
+                "type": "file",
+                "id": "19C9Vrq4k651FDRApoeGfC4d-pjLmR4dt",
+                "mimeType": "application/pdf",
+                "size": "788591"
+              },
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1Y095w1-a-nW_Mv5_lfPEwkjy-8nukGSz",
+                "children": [
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1Lzu1g5bhyL4NXwdMllGbwf7XRDOMLb6M",
+                    "children": [
+                      {
+                        "name": "XSUSTITUTORIO_21-2.pdf",
+                        "type": "file",
+                        "id": "19C0xxKl8dB2kMtPVj5HBlt5cDvof9Zy0",
+                        "mimeType": "application/pdf",
+                        "size": "218801"
+                      },
+                      {
+                        "name": "EXAMEN_SUSTITUTORIO_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1cfLBynVxtzUxBC4qKfarmQCHXM2S88HS",
+                        "mimeType": "application/pdf",
+                        "size": "1584272"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "13qgxkjoPC6c6z0fla5NAgselS3GTSnIF",
+                "children": [
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "1OwzGmx1CX1BGL1UKkHFlmX9eyVmsMe_E",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_FISICA_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1xM2qhFKID5Z1DziQ18NFInA6oZPM7OTd",
+                        "mimeType": "application/pdf",
+                        "size": "752626"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1uMBS74ajWPWg7iMhOcO7rCcv2jEZiAFz",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_22-1.pdf",
+                        "type": "file",
+                        "id": "18arH3ySwWYz8z3D16e_2B_Dp2IQThpPg",
+                        "mimeType": "application/pdf",
+                        "size": "231083"
+                      },
+                      {
+                        "name": "XFINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1fo_0pwki7Ch0y4dtls6tYNluqWvVPFHz",
+                        "mimeType": "application/pdf",
+                        "size": "227740"
+                      },
+                      {
+                        "name": "EXAMEN_FINAL-UNI_2021A.pdf",
+                        "type": "file",
+                        "id": "1LKdghi86trd8W-LgOb60Qvqj-FrsCRaR",
+                        "mimeType": "application/pdf",
+                        "size": "792477"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1a-wMfoau2pzxtaFA-0fiKnxvzbiyNCkZ",
+                        "mimeType": "application/pdf",
+                        "size": "6739254"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1h0-e_LPy3xnM_F84rPxzTseNB1ErJfVn",
+                "children": [
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "1ekVTLYcLSObVpnPVUQrBBCE3tzyP2may",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_FISICA_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1EWBknoByszgtGaJtR1SrEnZiKP7uuV8u",
+                        "mimeType": "application/pdf",
+                        "size": "533815"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1rUWHrVn7Se8MnSktWMHC4OB2802nroA9",
+                    "children": [
+                      {
+                        "name": "RPTA-EXAMEN_PARCIAL_22-1.pdf",
+                        "type": "file",
+                        "id": "19lwM7T-P8jS9J4PB66ZFqIqYGVQsQpm2",
+                        "mimeType": "application/pdf",
+                        "size": "2656824"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL_22-1.pdf",
+                        "type": "file",
+                        "id": "19vOSg18o_G3vcz7B8Wso6hOXuZ15M6IV",
+                        "mimeType": "application/pdf",
+                        "size": "251346"
+                      },
+                      {
+                        "name": "XPARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1PqrXwwHSlpgFQyj2URAfb-FMfHj_G2A0",
+                        "mimeType": "application/pdf",
+                        "size": "242960"
+                      },
+                      {
+                        "name": "EXAMEN_PARCIAL_UNI_2021A_(2).pdf",
+                        "type": "file",
+                        "id": "16J0Q3vLVTXV1roZIRjgIc8ALz0jWcHy8",
+                        "mimeType": "application/pdf",
+                        "size": "853679"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIAL_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1g3nxzCPT-NfqayCjPe27BvniTKdjnNg6",
+                        "mimeType": "application/pdf",
+                        "size": "2898574"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1QP6g5yIqlh7RSjtxw_iYs-jBj89SG5St",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "17aLsx8T-XKhnrnfeSIWUVVW6SMpsjADC",
+                "children": [
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "1TYyt-EMwLfSJNRlT040qe7JTow_T-Oti",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1On9BiG6Xnx4ya44HjQVFh82yclT3UhrY",
+                    "children": [
+                      {
+                        "name": "P4-UNI_2022-1",
+                        "type": "file",
+                        "id": "1ZtPEPxc-ZzFH2QDhtPdOVhDgw1QulB7N",
+                        "mimeType": "application/pdf",
+                        "size": "233020"
+                      },
+                      {
+                        "name": "4PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1ibTdXUTZTDDMLO0tioDb1_HoEFNPxmzr",
+                        "mimeType": "application/pdf",
+                        "size": "257162"
+                      },
+                      {
+                        "name": "P4-UNI_2021_(1).pdf",
+                        "type": "file",
+                        "id": "1EE0DJJV9XxCiJ2GJCNoNPhG2gfNnBUm0",
+                        "mimeType": "application/pdf",
+                        "size": "801403"
+                      },
+                      {
+                        "name": "CUARTAS_PCS_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1jNNABeazLEH1_vAaREMbFocBsaB-5HOb",
+                        "mimeType": "application/pdf",
+                        "size": "2944917"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1SdrH2CsI-aRawkT6x2e1R1F3fvzIstVy",
+                "children": [
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "11mdnZ1j6o8w8sTa9hG8K3Dh4HdjLL3v8",
+                    "children": [
+                      {
+                        "name": "Tercera_Práctica_Calificada_2021-2.docx.pdf",
+                        "type": "file",
+                        "id": "1PnS_BrLuQqhFH7NG0bu3OQjK-W4nHvO3",
+                        "mimeType": "application/pdf",
+                        "size": "129406"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_FISICA_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1JLU9PCv399wct1d58h36-jR9ihmxLYZX",
+                        "mimeType": "application/pdf",
+                        "size": "735618"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1UN1-fhNp0OuHdFqMiWQz92-5T0N03NRX",
+                    "children": [
+                      {
+                        "name": "P3-UNI_2022_(6).pdf",
+                        "type": "file",
+                        "id": "1XTaZGMhrWIu2zHJ4pwbGb2h0VgJVZN1W",
+                        "mimeType": "application/pdf",
+                        "size": "215929"
+                      },
+                      {
+                        "name": "3PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1AErd0pyVxI2gLaoIv4QkNumNQvAxfrI_",
+                        "mimeType": "application/pdf",
+                        "size": "215326"
+                      },
+                      {
+                        "name": "P3-UNI_2021_(2).pdf",
+                        "type": "file",
+                        "id": "1aRSmwy4FntCY_ynvn4oiX7TJAUlmVtBC",
+                        "mimeType": "application/pdf",
+                        "size": "754863"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1S4MDn_Nz4BihpZoylQX8qaD4b83n58qi",
+                        "mimeType": "application/pdf",
+                        "size": "1459178"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1udPBGq6IoqW9v0PpV9omrALT_f1VX7Bm",
+                "children": [
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "1fzHGHG-lG7qPH0gjRM4alQbu_dMHr4oy",
+                    "children": [
+                      {
+                        "name": "P2-UNI_2022A.pdf",
+                        "type": "file",
+                        "id": "1IEasH8PN1GcGg85ooCU7zr90yDlwU54s",
+                        "mimeType": "application/pdf",
+                        "size": "234530"
+                      },
+                      {
+                        "name": "2PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1QF8f1sclQai_2Dsn_kug0JZowut1VSso",
+                        "mimeType": "application/pdf",
+                        "size": "695583"
+                      },
+                      {
+                        "name": "P2-UNI_2021A_(1).pdf",
+                        "type": "file",
+                        "id": "1GQlf5TxsVZ7w3MQoO8JwrwXdJD_yhGKq",
+                        "mimeType": "application/pdf",
+                        "size": "675560"
+                      },
+                      {
+                        "name": "SEGUNDAS_PCS_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1SnF4iGFtnOsJ2OEh4XRlKzvva-3e1IzP",
+                        "mimeType": "application/pdf",
+                        "size": "2289572"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "11Xb1dTHRv0mN0o5jl5-WQndtOVcNe4tH",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PCS_FISICA_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "1VhxXvXjCP0O7QB9H4ZT6DXwaI9-_Rmj0",
+                        "mimeType": "application/pdf",
+                        "size": "502862"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1K8FLEIZD2KC2IXrDNo61mqdsKsqvCYxZ",
+                "children": [
+                  {
+                    "name": "Prof._Altamiza",
+                    "type": "folder",
+                    "id": "18AO797aMRKGXqXUGwQ42K-pVIw6MardT",
+                    "children": [
+                      {
+                        "name": "1RA_PC-UNI-2022A.pdf",
+                        "type": "file",
+                        "id": "1URkwYEGiSmSGi9qaMnhtQFVlwHUbfqBn",
+                        "mimeType": "application/pdf",
+                        "size": "253278"
+                      },
+                      {
+                        "name": "1PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1Zw6v6hRud627CVEO3kwoAntZMt__4ZzN",
+                        "mimeType": "application/pdf",
+                        "size": "817511"
+                      },
+                      {
+                        "name": "1RA_PC-UNI-2021A_(1).pdf",
+                        "type": "file",
+                        "id": "1nsOmwFb4ON5hE19tGgNlhJbAvN_DtrFI",
+                        "mimeType": "application/pdf",
+                        "size": "815714"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_FISICA_ALTAMIZA.pdf",
+                        "type": "file",
+                        "id": "1SLcVKtgNebFFQ01g6V4fBtr3-h3aptIt",
+                        "mimeType": "application/pdf",
+                        "size": "2377910"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Quijada",
+                    "type": "folder",
+                    "id": "159QQGgu4BxUySPrYKtDsId7qgy3GFGmU",
+                    "children": [
+                      {
+                        "name": "1PC_21-2.pdf",
+                        "type": "file",
+                        "id": "1_59IIAxbLHbdWHZQlyEv_AyDPByYU6xN",
+                        "mimeType": "application/pdf",
+                        "size": "330118"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_FISICA1_QUIJADA.pdf",
+                        "type": "file",
+                        "id": "18GHBRn9-IqKzkC77DggiVkT9y36bKIcT",
+                        "mimeType": "application/pdf",
+                        "size": "713483"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 6
+              }
+            ],
+            "total_files": 21
+          }
+        ],
+        "total_files": 129
+      }
+    ],
+    "total_files": 230
+  }
+}

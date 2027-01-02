@@ -1,0 +1,308 @@
+{
+  "course_id": "FSE63",
+  "course_name": "Demografía",
+  "id": "1pG3MIBKkw7N9jstODrUyACBrZS_gx-5e",
+  "scanned_at": "2026-12-26T08:07:39.838Z",
+  "tree": {
+    "name": "Demografía",
+    "type": "folder",
+    "id": "1pG3MIBKkw7N9jstODrUyACBrZS_gx-5e",
+    "children": [
+      {
+        "name": "DEMOGRAFIA",
+        "type": "folder",
+        "id": "1ps9yZ-PL_VuNgaeNhDm4T84OpDGadPiq",
+        "children": [
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1BNlT1hZQ4qwRwKCPxilON-azrVKWXVJa",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1Q5u6CfhXKHZfVd347mYCWbZkRh2nSsZ_",
+            "children": [],
+            "total_files": 0
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1hngCdNiAGBRZ08_vYyugkrBAwKLnYb0n",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1OduZBckrT3wlb9WD72pN_B3_VJ1Vfe5L",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1LRdWHs_n7BbvBcXV-DoqP4FgzPX-fgW1",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1JN-jaFcI8gc7eTIzdXWIeyQPIW4nEU8n",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "3era_PC_19-2",
+                "type": "file",
+                "id": "1U_ib6JH4byT81O-VsescnLXpCAwa1ujV",
+                "mimeType": "application/pdf",
+                "size": "92306"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1yucT29zWWXM7DW4S8et1BJwNT-dO6V3B",
+            "children": [
+              {
+                "name": "Lecturas",
+                "type": "folder",
+                "id": "1_P-O3kOdr-C_xrSfq-6QXjsc1n8CeVt2",
+                "children": [
+                  {
+                    "name": "Transición_demográfica_Aramburu.pdf",
+                    "type": "file",
+                    "id": "11iV9h2yluPU8CypSjgKJ_IsrOAqxFhVr",
+                    "mimeType": "application/pdf",
+                    "size": "2531044"
+                  },
+                  {
+                    "name": "DEM_uni_192_C02_Lec_2_Recopilación_datos.pdf",
+                    "type": "file",
+                    "id": "1epMV0_r3LZV8wftq1tT7-L63ObO_tSWj",
+                    "mimeType": "application/pdf",
+                    "size": "146388"
+                  },
+                  {
+                    "name": "DEM_uni_192_Lectura_1_EvolHistorica.pdf",
+                    "type": "file",
+                    "id": "1uvHcEM1zVf2vp7SbPlcALeH6LN00BpcL",
+                    "mimeType": "application/pdf",
+                    "size": "70853"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "CLASES",
+                "type": "folder",
+                "id": "1U0ITBbyFtBYW6JjdBUEZMmlU4gRDu1aM",
+                "children": [
+                  {
+                    "name": "DEM_CLASE_11_Transición_demográfica.pdf",
+                    "type": "file",
+                    "id": "1r5T_Srzee8wVv9VzAWHzs3vdpkGh5z4x",
+                    "mimeType": "application/pdf",
+                    "size": "361218"
+                  },
+                  {
+                    "name": "DEM_CLASE_10_Proyecciones.pdf",
+                    "type": "file",
+                    "id": "1MzGpfimRE0m6hZVMJdSr9jVWo-ymMi9V",
+                    "mimeType": "application/pdf",
+                    "size": "485301"
+                  },
+                  {
+                    "name": "DEM_CLASE_09_Tabla_de_mortalidad.pdf",
+                    "type": "file",
+                    "id": "1U9u5kjGueUhW22kslkFsky6FqH24eLiL",
+                    "mimeType": "application/pdf",
+                    "size": "273381"
+                  },
+                  {
+                    "name": "DEM_CLASE_08_Migración.pdf",
+                    "type": "file",
+                    "id": "1iiHElITGte8D9j1oqPkEuoN69D5jloOZ",
+                    "mimeType": "application/pdf",
+                    "size": "1040513"
+                  },
+                  {
+                    "name": "DEM_CLASE_07_Mortalidad.pdf",
+                    "type": "file",
+                    "id": "1JpB1TgqqpZdtE8lMLqq3bFbVOuljKohY",
+                    "mimeType": "application/pdf",
+                    "size": "1070162"
+                  },
+                  {
+                    "name": "DEM_CLASE_03_Estado_de_la_población.pdf",
+                    "type": "file",
+                    "id": "1tXAdkgRWa_iN4JH4yfIsqM63BP1Dt_pU",
+                    "mimeType": "application/pdf",
+                    "size": "88347"
+                  },
+                  {
+                    "name": "DEM_CLASE_02_Recopilación_de_datos.pdf",
+                    "type": "file",
+                    "id": "1ioz_HD9cQR-WL8iRH1j61oBK34mEnQnh",
+                    "mimeType": "application/pdf",
+                    "size": "71356"
+                  },
+                  {
+                    "name": "DEM_CLASE_04_Estado_de_la_población_3.pdf",
+                    "type": "file",
+                    "id": "1EcGr2IQf6k3_8Y6impVMHTziAqi1xRQi",
+                    "mimeType": "application/pdf",
+                    "size": "446854"
+                  },
+                  {
+                    "name": "DEM_CLASE_01_Conceptos.pdf",
+                    "type": "file",
+                    "id": "19hCzgIVyIEfao1tV0tYX0rbvb8IS8LHZ",
+                    "mimeType": "application/pdf",
+                    "size": "114295"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "repaso",
+                "type": "folder",
+                "id": "1q8nKkqiDjGJ7T8AZFE_30MvRgyjCNZeD",
+                "children": [
+                  {
+                    "name": "2007_incluido_0.xls",
+                    "type": "file",
+                    "id": "15DN842hNFM2gfG55QKD4TF-0KR06DgNZ",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "15707"
+                  },
+                  {
+                    "name": "Proyecciones_2025.xlsx",
+                    "type": "file",
+                    "id": "1wM9sSY5fTU8ks0MUEh6j6u9cHTAK2CNG",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "21132"
+                  },
+                  {
+                    "name": "2017.xlsx",
+                    "type": "file",
+                    "id": "1nyRdQhLGL-Uy5H0lgWz0r-WU5hsWk4Z0",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "9170"
+                  },
+                  {
+                    "name": "2007_ajuste.slk",
+                    "type": "file",
+                    "id": "1scWh5FCsQZxfQuqojN8t-dNOb3l3nY9N",
+                    "mimeType": "application/octet-stream",
+                    "size": "16155"
+                  },
+                  {
+                    "name": "2017_incluido_0.xlsx",
+                    "type": "file",
+                    "id": "11mxJfHc2IffZUY3xlMFq-0DAdPZiLCLi",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "13734"
+                  },
+                  {
+                    "name": "2017_ajuste.xlsx",
+                    "type": "file",
+                    "id": "1s2h675lHtd5SIsaWBbjkloxsi8TH_3iY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "14236"
+                  },
+                  {
+                    "name": "2007.xls",
+                    "type": "file",
+                    "id": "171cUgwmdhxGF32WUO6K9Hk7z8hDs1WLy",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "4538"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "labo_2",
+                "type": "folder",
+                "id": "1lCFCIsubVm0rhaRSmtX0cV7XtxfQuq7g",
+                "children": [
+                  {
+                    "name": "lab_2.docx",
+                    "type": "file",
+                    "id": "1MmV4MqBM4gZbh6dIsrVHH83ZF0-kpJwT",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "3155834"
+                  },
+                  {
+                    "name": "Sexo_edad_2007_Años_simples.xls",
+                    "type": "file",
+                    "id": "1sEfoay7qnCjvKESxOyHlojRMJmF1dxYX",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "15707"
+                  },
+                  {
+                    "name": "Proyecciones_2025.xlsx",
+                    "type": "file",
+                    "id": "1kM_NiCV-twohKC8liRyFE6bE2UAWIhAZ",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "16151"
+                  },
+                  {
+                    "name": "SExo_edad_2007_ajuste.xlsx",
+                    "type": "file",
+                    "id": "1rSa0-SRM0xZTOogNivGuuZfAJacAXtec",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "12856"
+                  },
+                  {
+                    "name": "Sexo_edad_2007.xls",
+                    "type": "file",
+                    "id": "1lYniU8AmkAOg8blLW7Ah4RewisPxFBZM",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "4538"
+                  },
+                  {
+                    "name": "Sexo_edad_2017.xlsx",
+                    "type": "file",
+                    "id": "1qqGQSWLxLHHbaa5N3tnNJmr3NHcwO78y",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "9170"
+                  },
+                  {
+                    "name": "Sexo_edad_2017_Años_simples.xlsx",
+                    "type": "file",
+                    "id": "1wgvIIxtlCHmzxSXxgL2EyFzoU-wKg7C2",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "13734"
+                  },
+                  {
+                    "name": "Proyecciones_2025_v2.xlsx",
+                    "type": "file",
+                    "id": "1F-H61keaq6mhFmNRZ8rDfki2R-U2HbSb",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "23857"
+                  },
+                  {
+                    "name": "Tabla_v2.xlsx",
+                    "type": "file",
+                    "id": "1jSK-Cz8cUTRJ68kVa6UEr7xD_4StBNRF",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "14080"
+                  }
+                ],
+                "total_files": 9
+              }
+            ],
+            "total_files": 28
+          }
+        ],
+        "total_files": 29
+      }
+    ],
+    "total_files": 29
+  }
+}

@@ -1,0 +1,1607 @@
+{
+  "course_id": "FSD42",
+  "course_name": "Ingeniería_de_Base_de_Datos",
+  "id": "1YDytLCoNyDd9jjYxuYvYeRHDMd5YhUla",
+  "scanned_at": "2026-12-26T08:08:02.657Z",
+  "tree": {
+    "name": "Ingeniería_de_Base_de_Datos",
+    "type": "folder",
+    "id": "1YDytLCoNyDd9jjYxuYvYeRHDMd5YhUla",
+    "children": [
+      {
+        "name": "ING._BASE_DE_DATOS",
+        "type": "folder",
+        "id": "1ElhFsJtM6t6q4lRZDslWrHjmEx-ph9HG",
+        "children": [
+          {
+            "name": "Sílabo_FSD42.pdf",
+            "type": "file",
+            "id": "1QywBGg5B4IanU4EQ1VUfrU1JakABJqoA",
+            "mimeType": "application/pdf",
+            "size": "176671"
+          },
+          {
+            "name": "MATERIAL_20-1",
+            "type": "folder",
+            "id": "1_MC1QppKaZnvj3d-c85RczPyOBh18oMG",
+            "children": [
+              {
+                "name": "MATERIAL",
+                "type": "folder",
+                "id": "1glbVk3X65i4T9MqM_-R7Gw-RqS-7k5fV",
+                "children": [
+                  {
+                    "name": "Clase_9A_FSD42.pdf",
+                    "type": "file",
+                    "id": "1z7hZo5cBp9zJMEAB4IdVq1CA7F8DPoTm",
+                    "mimeType": "application/pdf",
+                    "size": "393748"
+                  },
+                  {
+                    "name": "Clase_9B_FSD42.pdf",
+                    "type": "file",
+                    "id": "1nheqfsrRqlFBwR_BRmUQDqpxuMHQ-7tP",
+                    "mimeType": "application/pdf",
+                    "size": "534952"
+                  },
+                  {
+                    "name": "Clase_9C_FSD42.pdf",
+                    "type": "file",
+                    "id": "136yrJhYJzChGgAVdjEi41er-26tH2fvg",
+                    "mimeType": "application/pdf",
+                    "size": "388660"
+                  },
+                  {
+                    "name": "SUBCONSULTAS.pdf",
+                    "type": "file",
+                    "id": "1cjkMOqmXQTwZsBB0sLSNJ0LD1fS2TQNK",
+                    "mimeType": "application/pdf",
+                    "size": "667494"
+                  },
+                  {
+                    "name": "GUIA_PRACTICA.pdf",
+                    "type": "file",
+                    "id": "1xoCBcc3wxiYaX28M3RbZekx8SWYch52t",
+                    "mimeType": "application/pdf",
+                    "size": "1040589"
+                  },
+                  {
+                    "name": "Consultas-avanzadas-SQLServer.pdf",
+                    "type": "file",
+                    "id": "1tz_-UCN8lFRDAVCxjyMSDh5s9ukiTdxX",
+                    "mimeType": "application/pdf",
+                    "size": "388871"
+                  },
+                  {
+                    "name": "erd_sol.pdf",
+                    "type": "file",
+                    "id": "1nkqD0s8RmE3dl6asbgW4Ev1T1Q905BsB",
+                    "mimeType": "application/pdf",
+                    "size": "76075"
+                  },
+                  {
+                    "name": "Normalizacion.pdf",
+                    "type": "file",
+                    "id": "1RdNb475lJCdCEvJ8gDiKWvH540n_lvvS",
+                    "mimeType": "application/pdf",
+                    "size": "763592"
+                  },
+                  {
+                    "name": "erd.pdf",
+                    "type": "file",
+                    "id": "14bEU8rWlhvwjr1_m3P6L_OB72cIYz0-9",
+                    "mimeType": "application/pdf",
+                    "size": "27313"
+                  },
+                  {
+                    "name": "Clase_10._Base_FSD42.xls",
+                    "type": "file",
+                    "id": "1Os48ZLyMn7qfKdHhWG9rWcjNVN_Nqy9D",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "160768"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "PROF.LOAYZA",
+                "type": "folder",
+                "id": "1RBUB_rd_Gqx3c2Y6E2ZOInPavCjOwIvH",
+                "children": [
+                  {
+                    "name": "TRIGGERS_Y_SP.pdf",
+                    "type": "file",
+                    "id": "19SEYNEVWesNKGwT6UC_LTAzx5a92RFAK",
+                    "mimeType": "application/pdf",
+                    "size": "613943"
+                  },
+                  {
+                    "name": "VISTAS_Y_PROC_ALMAN.pdf",
+                    "type": "file",
+                    "id": "12eYRvDitl5P9AK6a6LuNVUnMMTDQGwyN",
+                    "mimeType": "application/pdf",
+                    "size": "472803"
+                  },
+                  {
+                    "name": "SUBCONSULTAS.pdf",
+                    "type": "file",
+                    "id": "1bM69BQ6aHsYee8rAlxEhLXjumzXlqAQZ",
+                    "mimeType": "application/pdf",
+                    "size": "667494"
+                  },
+                  {
+                    "name": "Normalizacion.pdf",
+                    "type": "file",
+                    "id": "13LUQV766fMa6PNdAVIhDUf0HYklvxYhe",
+                    "mimeType": "application/pdf",
+                    "size": "763592"
+                  },
+                  {
+                    "name": "erd.pdf",
+                    "type": "file",
+                    "id": "1ZKVqEFtFvidsSE4IkpKUP3cYhmqZytDs",
+                    "mimeType": "application/pdf",
+                    "size": "27313"
+                  },
+                  {
+                    "name": "TEMA_11",
+                    "type": "folder",
+                    "id": "19V7Zsp5iUcShMRnEQ_M51nUOgPV-ZYPm",
+                    "children": [
+                      {
+                        "name": "MULTITABLA.sql",
+                        "type": "file",
+                        "id": "1Akxi9nb8-9o5psEIZ0c7Mv7izMfmoiVQ",
+                        "mimeType": "text/x-sql",
+                        "size": "4310"
+                      },
+                      {
+                        "name": "Consultas-avanzadas-SQLServer.pdf",
+                        "type": "file",
+                        "id": "1_l1PVgttnR0fboYfzzhcqYSE3Uia4knB",
+                        "mimeType": "application/pdf",
+                        "size": "388871"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "TEMA_16",
+                    "type": "folder",
+                    "id": "1AYibPKDhle2XDXkiBjqPlp9JUX1loJ2e",
+                    "children": [
+                      {
+                        "name": "DatosEjemplo.xlsx",
+                        "type": "file",
+                        "id": "1MV_fhFQyMEo2rCAmm-5ftRALFZPdtvoC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "559348"
+                      },
+                      {
+                        "name": "EJEMPLOPP.rar",
+                        "type": "file",
+                        "id": "1q4_egaXDjBi4vuw5gx5StqIbgZD1Lrw5",
+                        "mimeType": "application/x-rar",
+                        "size": "443807"
+                      },
+                      {
+                        "name": "Ejercicio_PowerPivot.rar",
+                        "type": "file",
+                        "id": "1srXIaRxiuFTzgDB1EWgl9ZwvmKGUMPAY",
+                        "mimeType": "application/x-rar",
+                        "size": "583895"
+                      },
+                      {
+                        "name": "Ejemplo_práctico_con_Power_Pivot_en_Excel.docx",
+                        "type": "file",
+                        "id": "1e64JYQy6mxRVkTxIUo2DwKJEuleVTRxE",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "220596"
+                      },
+                      {
+                        "name": "Pasos_a_seguir.docx",
+                        "type": "file",
+                        "id": "1QGSBkAo88zxkXm7tav982FWFTRqoO_6r",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "416273"
+                      },
+                      {
+                        "name": "Ventas.xlsx",
+                        "type": "file",
+                        "id": "1cCjN07_k6dLS-FICy1ZAMxvKMJA-u6Ep",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "197897"
+                      },
+                      {
+                        "name": "Empleados_y_Ciudades.xlsx",
+                        "type": "file",
+                        "id": "1SeDlm-sGRaJHI965WTjbd-uJaGGyCfcd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "15913"
+                      },
+                      {
+                        "name": "Informe.xlsx",
+                        "type": "file",
+                        "id": "1AX7A7GMM_BaXZLRyLzFLYxW2I09qCDrO",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "6312"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "TEMA_15",
+                    "type": "folder",
+                    "id": "136qw3OJwBPA_z3HFNm2XQdVPlOSCgHBh",
+                    "children": [
+                      {
+                        "name": "clase_02-09.sql",
+                        "type": "file",
+                        "id": "1M0DQVQWZ00gjlWVAg-RmCPwBHhTKs_QM",
+                        "mimeType": "text/x-sql",
+                        "size": "2036"
+                      },
+                      {
+                        "name": "clase_01-09.sql",
+                        "type": "file",
+                        "id": "1QP0wJaoTrzbZNyB91usgbuS4-1oXjGBb",
+                        "mimeType": "text/x-sql",
+                        "size": "2664"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "TEMA_14",
+                    "type": "folder",
+                    "id": "1Er8W4sersP91VJvdQvO8YodmZJ7tyIVM",
+                    "children": [
+                      {
+                        "name": "TRIGGERS_CLASE.sql",
+                        "type": "file",
+                        "id": "1qWLkMsPW1GRk29wDCH3fiuAAISHJ2FMn",
+                        "mimeType": "text/x-sql",
+                        "size": "1300"
+                      },
+                      {
+                        "name": "TRIGGERS_Y_SP.pdf",
+                        "type": "file",
+                        "id": "1vJUsmBAaY6CA-ceb5Yz0f2on3eQoPbFB",
+                        "mimeType": "application/pdf",
+                        "size": "613943"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "TEMA_13",
+                    "type": "folder",
+                    "id": "10J4gpF6g6LS_ijiVwv3t4CHP0dkVUjF1",
+                    "children": [
+                      {
+                        "name": "CLASE_19-08.sql",
+                        "type": "file",
+                        "id": "16ULP7nwJVj2keq-EsUDZ8XLKSsTv0gnZ",
+                        "mimeType": "text/x-sql",
+                        "size": "1106"
+                      },
+                      {
+                        "name": "SUBCONSULTAS.sql",
+                        "type": "file",
+                        "id": "1HpkdE9UGtkujuCKaA2YAyRFTR0963-PB",
+                        "mimeType": "text/x-sql",
+                        "size": "2780"
+                      },
+                      {
+                        "name": "SQL_Y_EXCEL.xlsx",
+                        "type": "file",
+                        "id": "1xgVw8MJSCj9QsD3zlw1-6PAM04OYqMmq",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "143313"
+                      },
+                      {
+                        "name": "CLASE_18-08.sql",
+                        "type": "file",
+                        "id": "1SIWASp3d9VShoFP8KQLZz38CU1f_m7wY",
+                        "mimeType": "text/x-sql",
+                        "size": "995"
+                      },
+                      {
+                        "name": "VISTAS_Y_PROC_ALMAN.pdf",
+                        "type": "file",
+                        "id": "1F1y8m4LiCksFYKO6OsmGsxpEqwo_cuqf",
+                        "mimeType": "application/pdf",
+                        "size": "472803"
+                      },
+                      {
+                        "name": "SUBCONSULTAS.pdf",
+                        "type": "file",
+                        "id": "1eS2Gm-o4L3wpG6EEu9Iyr1a-hA0mU0KW",
+                        "mimeType": "application/pdf",
+                        "size": "667494"
+                      }
+                    ],
+                    "total_files": 6
+                  },
+                  {
+                    "name": "TEMA_12",
+                    "type": "folder",
+                    "id": "1AzVkjMDqHNP0Rmdtdf5Um1qRtwtnJi80",
+                    "children": [
+                      {
+                        "name": "GUIA_PRACTICA.pdf",
+                        "type": "file",
+                        "id": "1uBHPP4mese45xj_m6VEfaJfGRYp7tmQM",
+                        "mimeType": "application/pdf",
+                        "size": "1040589"
+                      },
+                      {
+                        "name": "clasepractica_sql_sol.pdf",
+                        "type": "file",
+                        "id": "1bIoxzDh40Q9ZrhkZYUI1n27qp5cHJMk2",
+                        "mimeType": "application/pdf",
+                        "size": "115485"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "semana_8",
+                    "type": "folder",
+                    "id": "199DolcHAzkfpLct6zXlBh5Kb5OAlidUR",
+                    "children": [
+                      {
+                        "name": "Guía_ejercicios_resueltos.pdf",
+                        "type": "file",
+                        "id": "1bCjxGyV2wM-YPPsaXJ2yaxcgJE1Y40r9",
+                        "mimeType": "application/pdf",
+                        "size": "1058517"
+                      },
+                      {
+                        "name": "guia-2.pdf",
+                        "type": "file",
+                        "id": "1SNDjpipnwS4p5Zng6MxntoDFzQysgozC",
+                        "mimeType": "application/pdf",
+                        "size": "968047"
+                      },
+                      {
+                        "name": "guia-1.pdf",
+                        "type": "file",
+                        "id": "1VpMxkHCqdBhWqPDt4k2HajbNPK2pDMTJ",
+                        "mimeType": "application/pdf",
+                        "size": "833850"
+                      },
+                      {
+                        "name": "TAREA_CONSULTAS.docx",
+                        "type": "file",
+                        "id": "1K489cBfzXaYof9pgS-fVa34VLKgKfeK1",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "350786"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "semana_6",
+                    "type": "folder",
+                    "id": "19zN93pJgSWCWf56Z0SO0qCtqoWZzTRMn",
+                    "children": [
+                      {
+                        "name": "~$ercicio_1_de_Normalización.docx",
+                        "type": "file",
+                        "id": "1-LZtzncZGzDWksQCfIwYjEX2Qw8NKCed",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "162"
+                      },
+                      {
+                        "name": "Normalizacion.pdf",
+                        "type": "file",
+                        "id": "1D7KsW3Qc6K0rS_Rrg7dYuWqGrC_6WI_R",
+                        "mimeType": "application/pdf",
+                        "size": "763592"
+                      },
+                      {
+                        "name": "erd_sol.pdf",
+                        "type": "file",
+                        "id": "1gAffKib0eAYQNsC1xkZQse-gnP09ZNxJ",
+                        "mimeType": "application/pdf",
+                        "size": "76075"
+                      },
+                      {
+                        "name": "GUIA_DE_REMISION_RDIMPORT.jpg",
+                        "type": "file",
+                        "id": "1h2Vc5QqTsmFUXIR75A5u8ekMKBQ6GrtT",
+                        "mimeType": "image/jpeg",
+                        "size": "172314"
+                      },
+                      {
+                        "name": "Ejercicio_4_de_Normalización.docx",
+                        "type": "file",
+                        "id": "1A6Lu_NTJ_b4ysgWMlOS-9fwr-GCLNYRC",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "50158"
+                      },
+                      {
+                        "name": "Ejercicio_3_de_Normalización.docx",
+                        "type": "file",
+                        "id": "1C9qDesBJkJxxMxU3kWVg8NHP5YDyxOlL",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "16409"
+                      },
+                      {
+                        "name": "Ejercicio_2_de_Normalización.docx",
+                        "type": "file",
+                        "id": "1CQFWwVTnUXrgbA-SQ5IqUlwbYT-3VDus",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "17012"
+                      },
+                      {
+                        "name": "Ejercicio_1_de_Normalización.docx",
+                        "type": "file",
+                        "id": "1rwfC7R0VSY0D-P6IEzcExV7lQ0dCnNHG",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "75715"
+                      },
+                      {
+                        "name": "erd.pdf",
+                        "type": "file",
+                        "id": "1WfWdFFW1d6QcEFO9D1l9DTr75J5g9pv6",
+                        "mimeType": "application/pdf",
+                        "size": "27313"
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "ERWIN_7.2.8",
+                    "type": "folder",
+                    "id": "15-xZ4ZrJn638npZBFaI2byNi5KoCM2CQ",
+                    "children": [
+                      {
+                        "name": "keygen",
+                        "type": "folder",
+                        "id": "1AWFOC0U2arbi2xo_PN81tKClYmWLhiFJ",
+                        "children": [],
+                        "total_files": 0
+                      },
+                      {
+                        "name": "ERWIN_ADICIONALES",
+                        "type": "folder",
+                        "id": "1nv91aWjKGIXq2ij4btSg9a08ixTZdLWT",
+                        "children": [],
+                        "total_files": 0
+                      },
+                      {
+                        "name": "Clave_erwin.txt",
+                        "type": "file",
+                        "id": "1AuZu8bh-rDtK9PcL19ik4t_Aec5XU0_n",
+                        "mimeType": "text/plain",
+                        "size": "98"
+                      },
+                      {
+                        "name": "keygen.rar",
+                        "type": "file",
+                        "id": "19Bp-gVtsPGb1CJcnU-x1jj6P4XhyTtBb",
+                        "mimeType": "application/x-rar",
+                        "size": "39129"
+                      },
+                      {
+                        "name": "CAEMN72pr8-b2258.exe",
+                        "type": "file",
+                        "id": "1PTiae6rPQ-f2AnY0TUhTX61DiuVxH_vA",
+                        "mimeType": "application/x-dosexec",
+                        "size": "331282863"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 43
+              },
+              {
+                "name": "PROF.SERRANO",
+                "type": "folder",
+                "id": "1XIinqQiPysX0vcdeEFPN3HlQgihqopvg",
+                "children": [
+                  {
+                    "name": "FSD42._Clase_13.pdf",
+                    "type": "file",
+                    "id": "1cf_s_pnhzTcGZJcF9NS812fHHZLnHqeJ",
+                    "mimeType": "application/pdf",
+                    "size": "334888"
+                  },
+                  {
+                    "name": "Clase_11._Base_de_datos.xlsx",
+                    "type": "file",
+                    "id": "10TCRg0Dhc7lQS7hiVQmv4pK3yZskfB_d",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "11959"
+                  },
+                  {
+                    "name": "Clase_11._FSD42.pdf",
+                    "type": "file",
+                    "id": "1eZjrFjGcJGoidkd6mVj8AAWA1zOiflBw",
+                    "mimeType": "application/pdf",
+                    "size": "401765"
+                  },
+                  {
+                    "name": "Clase_10._Base_FSD42.xls",
+                    "type": "file",
+                    "id": "1N3t10b7lgiuiBhPrrd-Kc5irWLCsMT5f",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "160768"
+                  },
+                  {
+                    "name": "Clase_10._FSD42.pdf",
+                    "type": "file",
+                    "id": "1YmRpM9NuTDa4lIXamRDwBROzyQwPdN3y",
+                    "mimeType": "application/pdf",
+                    "size": "394489"
+                  },
+                  {
+                    "name": "Clase_10A._FSD42.pdf",
+                    "type": "file",
+                    "id": "1nzeFzajGylQ322jHr33ESZc4fUj63x1A",
+                    "mimeType": "application/pdf",
+                    "size": "177646"
+                  },
+                  {
+                    "name": "Base_datos.accdb",
+                    "type": "file",
+                    "id": "16qDSmUam6KcW8jWIrL9fjXGFnwR1XN8M",
+                    "mimeType": "application/msaccess",
+                    "size": "462848"
+                  },
+                  {
+                    "name": "Clase_9C_FSD42.pdf",
+                    "type": "file",
+                    "id": "1rGb2Gz1kSMmJpD4xHPrlqptToesaQ_pt",
+                    "mimeType": "application/pdf",
+                    "size": "388660"
+                  },
+                  {
+                    "name": "Clase_9B_FSD42.pdf",
+                    "type": "file",
+                    "id": "1-ilbBJOMxqpflum3cHGZtkTyuK5KHBtU",
+                    "mimeType": "application/pdf",
+                    "size": "534952"
+                  },
+                  {
+                    "name": "Clase_9A_FSD42.pdf",
+                    "type": "file",
+                    "id": "17rXuWyR-PswxKgRkZa2MktQGm8bL-fUA",
+                    "mimeType": "application/pdf",
+                    "size": "393748"
+                  },
+                  {
+                    "name": "Base_EXCEL.xlsx",
+                    "type": "file",
+                    "id": "1QoVhIAtj6Lf0SJGFrYUrGJXi-OVn5E_5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "67479"
+                  },
+                  {
+                    "name": "Clase_7._Normalizacion.pptx",
+                    "type": "file",
+                    "id": "1iy9pn3OGgbkFC5Ff4jSy_ouF57R4q1-U",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1115582"
+                  },
+                  {
+                    "name": "Clase_6._Ejercicios.rar",
+                    "type": "file",
+                    "id": "1-9TtiXmlgGA91GySX2Hw45rXhjg8f6UJ",
+                    "mimeType": "application/x-rar",
+                    "size": "171906"
+                  },
+                  {
+                    "name": "Clase_5.pptx",
+                    "type": "file",
+                    "id": "1tKrihbFWqTeWDW8o4vetBkmAAbFjmuBr",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1124139"
+                  },
+                  {
+                    "name": "Ejercicios3.pptx",
+                    "type": "file",
+                    "id": "1Kv1s61VP6PGEIEVGXwgUlwgIwMGnlB3y",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1095380"
+                  },
+                  {
+                    "name": "Ejercicios2.docx",
+                    "type": "file",
+                    "id": "1FVn1TRi89VqH37qcwV4or4570dr4yWTa",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "25257"
+                  },
+                  {
+                    "name": "Clase_3_FSD42.pptx",
+                    "type": "file",
+                    "id": "16gL13EXZ6-qCzfcKeSQl58b7gmCXhsvU",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1053038"
+                  },
+                  {
+                    "name": "FSD42_Clase2.pptx",
+                    "type": "file",
+                    "id": "1tbbnwFVkxRkFw9GO_ZoR7a--PV44oaYy",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1075452"
+                  },
+                  {
+                    "name": "FSD_Ej1.pdf",
+                    "type": "file",
+                    "id": "1C-ULqHXUS7WywhYl0G63Z3Ut8TOZwFnQ",
+                    "mimeType": "application/pdf",
+                    "size": "172212"
+                  },
+                  {
+                    "name": "Ejercicios1.pptx",
+                    "type": "file",
+                    "id": "1UYf88mM2WXmSut43TgvGkhGasjkRcJdV",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1061142"
+                  },
+                  {
+                    "name": "Clase1.pptx",
+                    "type": "file",
+                    "id": "1IAEfSy18Ao6WI_-zb4D6NVbkJWWYmQy-",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1138711"
+                  }
+                ],
+                "total_files": 21
+              }
+            ],
+            "total_files": 74
+          },
+          {
+            "name": "Prof.SERRANO",
+            "type": "folder",
+            "id": "1Sy49zhR2_HEk7XYmKIBM-XSkgaBx4aE-",
+            "children": [
+              {
+                "name": "ejemplos",
+                "type": "folder",
+                "id": "1xLCsSmmtuCVVt8zvjGD2Jf3b0NHqbpa4",
+                "children": [
+                  {
+                    "name": "revista.erwin",
+                    "type": "file",
+                    "id": "1ecui7UuuYVNHllZdpHrIaUp1dUwQSB0r",
+                    "mimeType": "application/octet-stream",
+                    "size": "180570"
+                  },
+                  {
+                    "name": "E2.erwin",
+                    "type": "file",
+                    "id": "1XJaSrN1o5cXSZVjj5f0X0AEoilBpQzKw",
+                    "mimeType": "application/octet-stream",
+                    "size": "183778"
+                  },
+                  {
+                    "name": "E1.erwin",
+                    "type": "file",
+                    "id": "1w6RWXaEc28NtIgNFFX9kLVXt_PH1u-ZR",
+                    "mimeType": "application/octet-stream",
+                    "size": "176566"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "base_importada_sql",
+                "type": "folder",
+                "id": "1f1uAL-AVc1MEIaWNNLK1yee2ZwROyVKO",
+                "children": [
+                  {
+                    "name": "registro_import.sql",
+                    "type": "file",
+                    "id": "1BH8kUdHdQ6xjwf9d-Wb8uNvTSq9L8Uij",
+                    "mimeType": "text/x-sql",
+                    "size": "977"
+                  },
+                  {
+                    "name": "Registro.xls",
+                    "type": "file",
+                    "id": "1R57Mk5z0Hn2ni45lVI5b_SEPcwK6J_55",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "159744"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "base_de_datos_sql",
+                "type": "folder",
+                "id": "1xupr73jdoucMBXMh6h90mxzPJ1PK0GoD",
+                "children": [
+                  {
+                    "name": "creacion_base_de_datos.sql",
+                    "type": "file",
+                    "id": "1Qek9R_7pKrt8lh9HqZGKqYmv4uh8d1G3",
+                    "mimeType": "text/x-sql",
+                    "size": "579"
+                  },
+                  {
+                    "name": "crear_base_de_datos_sql.txt",
+                    "type": "file",
+                    "id": "1Rc2vExpOxLtp3FHL53kxaZ-7hm1yztPI",
+                    "mimeType": "text/plain",
+                    "size": "579"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Lab5_Lenguaje_SQL.docx",
+                "type": "file",
+                "id": "1qYzFO7dZ0Pu6FzmM2JwzFe_FuD2nyA-b",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1022742"
+              },
+              {
+                "name": "Lab5_Lenguaje_SQL_Solucion.docx",
+                "type": "file",
+                "id": "1F98quV6mg8jXEnG_J2rj1wpXskJz8uzh",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1066858"
+              },
+              {
+                "name": "Comandos_para_MODIFICAR_Tablas_en_SQL.docx",
+                "type": "file",
+                "id": "1KB3819D8XFFBcGKDR7AuieSCpT_8WBk8",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "16031"
+              },
+              {
+                "name": "Registro_EPIEST.xlsx",
+                "type": "file",
+                "id": "1mCXe8q_-v3CpkSiNkfBWk0xfHyDJBxAe",
+                "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": "27507"
+              },
+              {
+                "name": "Lab3_Normalizacion.docx",
+                "type": "file",
+                "id": "1bcnIqnWAxwkwiZAdNpNNUatB92TBYVCB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "1181776"
+              },
+              {
+                "name": "FSD42_Ejercicios1.docx",
+                "type": "file",
+                "id": "14i5TNixdg-hQ2GHZeV6SNwQrICf_BU7N",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "14039"
+              },
+              {
+                "name": "BaseDatos_EPIEST.pptx",
+                "type": "file",
+                "id": "1YdSSdYT8cOsxr6kcP4hlUUxenYsFHC9C",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1045790"
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Prof.LOAYZA",
+            "type": "folder",
+            "id": "1AVE1VboyDXn1pN7WGU4bZMlSjtiQNmwE",
+            "children": [
+              {
+                "name": "Material",
+                "type": "folder",
+                "id": "1TxMWEXqCsLBwytp8sIjds6U84DhK7ZtT",
+                "children": [
+                  {
+                    "name": "PROYECTOS-EMPRESARIALES.pdf",
+                    "type": "file",
+                    "id": "1dj_Kv-l0GV0Urc40ZCJzPC_NMUcQkHma",
+                    "mimeType": "application/pdf",
+                    "size": "3016680"
+                  },
+                  {
+                    "name": "Modelado-de-Negocios-01.pdf",
+                    "type": "file",
+                    "id": "1RUoxwGWrCyy4qE8cMy-AJU8z8Bab31W0",
+                    "mimeType": "application/pdf",
+                    "size": "3476044"
+                  },
+                  {
+                    "name": "Modelado-de-Negocios-Lab.pdf",
+                    "type": "file",
+                    "id": "1i2Fp4LEp2Xnvj0f6iEwEBQ7N8GEVY0-R",
+                    "mimeType": "application/pdf",
+                    "size": "6438951"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "base_sql_ejemplo",
+                "type": "folder",
+                "id": "1T9uGVcNPXfk6O_DaNd75yF-xjBEnSz9M",
+                "children": [
+                  {
+                    "name": "CONTROL_LOG.LDF",
+                    "type": "file",
+                    "id": "1PpUO3ZRoDmcDDgjyNIC9N57G-XDrLnS4",
+                    "mimeType": "application/octet-stream",
+                    "size": "2097152"
+                  },
+                  {
+                    "name": "CONTROL.MDF",
+                    "type": "file",
+                    "id": "1568O-CdrvGknxGhvo99atH9JX-HQxUkA",
+                    "mimeType": "application/octet-stream",
+                    "size": "5242880"
+                  },
+                  {
+                    "name": "control_inscripciones.sql",
+                    "type": "file",
+                    "id": "1TlbIly3NRqlZnhRjBmtj793QKynCKEaN",
+                    "mimeType": "text/x-sql",
+                    "size": "855"
+                  },
+                  {
+                    "name": "Prueba.mdf",
+                    "type": "file",
+                    "id": "1ciH6h6Pdsh34PVFptjDnPws9uReayOjD",
+                    "mimeType": "application/octet-stream",
+                    "size": "3145728"
+                  },
+                  {
+                    "name": "Prueba_log.ldf",
+                    "type": "file",
+                    "id": "1taWrOCZuvlsF0uRqjOKLH1Ef6Oy1t6yP",
+                    "mimeType": "application/octet-stream",
+                    "size": "1048576"
+                  },
+                  {
+                    "name": "Prueba.bak",
+                    "type": "file",
+                    "id": "1SJS6y5ILWCntAT0f_51xeTfl2OpA2BJK",
+                    "mimeType": "application/octet-stream",
+                    "size": "2249216"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "base_sql_restricciones",
+                "type": "folder",
+                "id": "1qnzYTVj91BgMW0u_zhorbOzJDoU0Us4l",
+                "children": [
+                  {
+                    "name": "Base_sql_restricciones.sql",
+                    "type": "file",
+                    "id": "1h446EyIHfoLbI4iEotYRlW0Cqu3TDXJk",
+                    "mimeType": "text/x-sql",
+                    "size": "980"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "GuiasBD",
+                "type": "folder",
+                "id": "10rH6gvtOfVGBgLHgzG4ENZbtHbv5Fg3l",
+                "children": [
+                  {
+                    "name": "Practica-Base-Northwind_unlocked.pdf",
+                    "type": "file",
+                    "id": "1Kl8peOiO21DKR9wPCk0CU6wvOMz2_UbS",
+                    "mimeType": "application/pdf",
+                    "size": "324425"
+                  },
+                  {
+                    "name": "guia-8.pdf",
+                    "type": "file",
+                    "id": "17JIzZj2f2jbYa1HuXxuVNWq20BAzgGQS",
+                    "mimeType": "application/pdf",
+                    "size": "724607"
+                  },
+                  {
+                    "name": "guia-7.pdf",
+                    "type": "file",
+                    "id": "1tLTVw4TOm9ojQ5aBgi0dXUD7_OWxEWso",
+                    "mimeType": "application/pdf",
+                    "size": "497380"
+                  },
+                  {
+                    "name": "guia-6.pdf",
+                    "type": "file",
+                    "id": "19YCu5lKtqR3blkuhU4DJdWkbYLA7zMvu",
+                    "mimeType": "application/pdf",
+                    "size": "913817"
+                  },
+                  {
+                    "name": "guia-5.pdf",
+                    "type": "file",
+                    "id": "1VK4NBNkTs3uvBYKlVMCgVMEHQ41gDheb",
+                    "mimeType": "application/pdf",
+                    "size": "808508"
+                  },
+                  {
+                    "name": "guia-4.pdf",
+                    "type": "file",
+                    "id": "1Kv8m_i30fzwt1vuJE0GFmt6LNkvQSOmF",
+                    "mimeType": "application/pdf",
+                    "size": "724203"
+                  },
+                  {
+                    "name": "guia-3.pdf",
+                    "type": "file",
+                    "id": "1RwiBPmKV5XX-MXfq1cMbIrBQPuiMmtjI",
+                    "mimeType": "application/pdf",
+                    "size": "669746"
+                  },
+                  {
+                    "name": "guia-2.pdf",
+                    "type": "file",
+                    "id": "1cRABJO39YMUqxgLVFC94zgtB6qdbgBu2",
+                    "mimeType": "application/pdf",
+                    "size": "694356"
+                  },
+                  {
+                    "name": "guia-1.pdf",
+                    "type": "file",
+                    "id": "1fgGKL6wlEq1iKGqMR0FrrmBrjHo2wPPF",
+                    "mimeType": "application/pdf",
+                    "size": "968059"
+                  },
+                  {
+                    "name": "Manual-Base-de-Datos.pdf",
+                    "type": "file",
+                    "id": "1yuwd-nIw-opY4gc8c00AsoQQneFqh4Bd",
+                    "mimeType": "application/pdf",
+                    "size": "5506222"
+                  },
+                  {
+                    "name": "InstalaBD_Northwind.sql",
+                    "type": "file",
+                    "id": "1XHnXqqUv0fvCCnRreGLJY8XFfWciO1L6",
+                    "mimeType": "text/x-sql",
+                    "size": "2070550"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "base_sql_into_update",
+                "type": "folder",
+                "id": "1osifkFbPP9VP5UjvFiKzVs_vsawYLbw7",
+                "children": [
+                  {
+                    "name": "SSSS.txt",
+                    "type": "file",
+                    "id": "1s2RFBDVlV2OFok9w8Cnufp2pMtTvCBfN",
+                    "mimeType": "text/plain",
+                    "size": "445"
+                  },
+                  {
+                    "name": "(6-11-19).sql",
+                    "type": "file",
+                    "id": "1svMPz9eZkV0VBjsoTPEE3psOdlTBDhRx",
+                    "mimeType": "text/x-sql",
+                    "size": "689"
+                  },
+                  {
+                    "name": "INTO_UPDATE.sql",
+                    "type": "file",
+                    "id": "1Bq8aHqkTGTJfB47YI7j8MIXLJMLa6iEi",
+                    "mimeType": "text/x-sql",
+                    "size": "1688"
+                  },
+                  {
+                    "name": "Northwind.bak",
+                    "type": "file",
+                    "id": "1YK8q2j2lZnzsMjA2M_9vF6-oNLxSHDTY",
+                    "mimeType": "application/octet-stream",
+                    "size": "4374528"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "ejemplos",
+                "type": "folder",
+                "id": "1lQwGlWcDF9Cw5pFkvQD3MJO_XobwYyjB",
+                "children": [
+                  {
+                    "name": "modelo_a_acces",
+                    "type": "folder",
+                    "id": "1QXjOzIe5bHyjzwkmBlE2czOq46KO5WsM",
+                    "children": [
+                      {
+                        "name": "modelo01.erwin",
+                        "type": "file",
+                        "id": "1XnNXNP4WgpJuQeuL-utytQj7J2OJhtFG",
+                        "mimeType": "application/octet-stream",
+                        "size": "182707"
+                      },
+                      {
+                        "name": "Defensa_gake.mdb",
+                        "type": "file",
+                        "id": "10NKu3oYpxZ9PSCWmIEKKtaqStNjOiWAu",
+                        "mimeType": "application/msaccess",
+                        "size": "335872"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Ejemplo.erwin",
+                    "type": "file",
+                    "id": "1Ja08eGdjX_6dVUYPsXVCdulvicxkbxJK",
+                    "mimeType": "application/octet-stream",
+                    "size": "186691"
+                  },
+                  {
+                    "name": "biblioteca_imagen.docx",
+                    "type": "file",
+                    "id": "1EDZexggfSfN0Sz7VcJ2_VjjYYvpXNqx4",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "140490"
+                  },
+                  {
+                    "name": "BIBLIOTECA.bp1",
+                    "type": "file",
+                    "id": "1c42sFCih0kobpR-WBHm0s2CoCDeHc5gz",
+                    "mimeType": "application/octet-stream",
+                    "size": "13513"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Base_Datos_Normalizacion",
+                "type": "folder",
+                "id": "1ek6ZUSiRiEfCN2J6XNLAI-NrHESMGdUn",
+                "children": [
+                  {
+                    "name": "Ejercicio_2_de_Normalización.docx",
+                    "type": "file",
+                    "id": "1SHqY7fYP4RLJip0ci5i42FuD7LDWu1Wq",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "17012"
+                  },
+                  {
+                    "name": "GUIA_DE_REMISION_RDIMPORT.jpg",
+                    "type": "file",
+                    "id": "1FDADgpjKK6lPkXmPFC3e1kpnala5JoJ2",
+                    "mimeType": "image/jpeg",
+                    "size": "172314"
+                  },
+                  {
+                    "name": "Ejercicio_1_de_Normalización.docx",
+                    "type": "file",
+                    "id": "1wSMOIlD91MqNrEawOeix4qmyLXjIbAif",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "75715"
+                  },
+                  {
+                    "name": "Ejercicio_3_de_Normalización.docx",
+                    "type": "file",
+                    "id": "1OP_HY0hEIrEqy5ATdSIcW4-xVSe3Px4N",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "16409"
+                  },
+                  {
+                    "name": "Ejercicio_4_de_Normalización.docx",
+                    "type": "file",
+                    "id": "1cYdB-BRoabHjnrIYRsodFQ34grTiASbu",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "50158"
+                  },
+                  {
+                    "name": "Normalizacion.pdf",
+                    "type": "file",
+                    "id": "1y7TlwCJ1pFGd2EOdbjcPX8Kca81GgAfD",
+                    "mimeType": "application/pdf",
+                    "size": "763592"
+                  }
+                ],
+                "total_files": 6
+              },
+              {
+                "name": "base_datos_sql",
+                "type": "folder",
+                "id": "1Fl0M94qEu4OucnGKgEl7mCxJZEgcSxBW",
+                "children": [
+                  {
+                    "name": "Bases",
+                    "type": "folder",
+                    "id": "1Vo0N3FVM9v_WwEVtzNXgwx1e4TxXvJXu",
+                    "children": [
+                      {
+                        "name": "creacion_de_bd.sql",
+                        "type": "file",
+                        "id": "1SRNWViOATrvekttuZKYse8HhulF6Cdyv",
+                        "mimeType": "text/x-sql",
+                        "size": "315"
+                      },
+                      {
+                        "name": "VENTAS.MDF",
+                        "type": "file",
+                        "id": "11fgx-wu3QH3oWg8ljT6hP5_ixWj-LYwh",
+                        "mimeType": "application/octet-stream",
+                        "size": "5242880"
+                      },
+                      {
+                        "name": "VENTAS_LOG.LDF",
+                        "type": "file",
+                        "id": "1O41j9O4JdNno4xcs24DJFmYeBVoBVSp9",
+                        "mimeType": "application/octet-stream",
+                        "size": "2097152"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "base_sql_pdf_unlocked",
+                "type": "folder",
+                "id": "1QklqH3g48Exm7JmOEDWxKNI3EQN1MLY9",
+                "children": [
+                  {
+                    "name": "base_sql_pdf_unlocked.sql",
+                    "type": "file",
+                    "id": "1FZwP6VdPo6j93b5P5XpsI4j-BEACjr8K",
+                    "mimeType": "text/x-sql",
+                    "size": "593"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Practica_SQL.pdf",
+                "type": "file",
+                "id": "1ff3pALyVa4mHNDscbMEAHfPMd1XLc-Sk",
+                "mimeType": "application/pdf",
+                "size": "187083"
+              },
+              {
+                "name": "MODELO_ENTIDAD_RELACION.pdf",
+                "type": "file",
+                "id": "1daVep1HZ7eV9BW-vVoAjY-EzjMMCaMhC",
+                "mimeType": "application/pdf",
+                "size": "634855"
+              },
+              {
+                "name": "Base-de-Datos.pdf",
+                "type": "file",
+                "id": "1qB_QA4DuRIun6eHJmoTNhTuXV1wn0aYZ",
+                "mimeType": "application/pdf",
+                "size": "5440551"
+              },
+              {
+                "name": "Ejemplos_y_Problemas_Propuestos.docx",
+                "type": "file",
+                "id": "1wlQd4aXDd9E5Rbo1iH-fGAnS7yRZc0B2",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "676911"
+              },
+              {
+                "name": "Ejercicios-Resueltos-Entidad-Relacion.pdf",
+                "type": "file",
+                "id": "1DSR5AHklaLBLRMgPk41dqetjOsWWKOkI",
+                "mimeType": "application/pdf",
+                "size": "600761"
+              },
+              {
+                "name": "Constitución_de_la_empresa_y_la_gestión_del.pptx",
+                "type": "file",
+                "id": "1we6Ou7yw3T5ddkUz1kHmyhnNgMR_dp4T",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "230704"
+              },
+              {
+                "name": "Modelamiento_de_Procesos_usando_BPMN.ppt",
+                "type": "file",
+                "id": "1YUoEa2kls_YpJ3kegbI1o2Psr2jHcuCp",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1672192"
+              },
+              {
+                "name": "Diagrama-de-Flujo-de-Datos.ppsx",
+                "type": "file",
+                "id": "1O-tGlAFtJORR39g_KygLkQ8hd3HJaUgE",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+                "size": "2280104"
+              },
+              {
+                "name": "Caso-Practico-DFD.pdf",
+                "type": "file",
+                "id": "1Qt3GxVFqT2AiL2K73HuGfIf1YR446w8Z",
+                "mimeType": "application/pdf",
+                "size": "205936"
+              },
+              {
+                "name": "InstalaBD_Northwind.sql",
+                "type": "file",
+                "id": "1jYucEuwRUhCy5MXm4pymqUBg5cF7ms9R",
+                "mimeType": "text/x-sql",
+                "size": "2070550"
+              }
+            ],
+            "total_files": 50
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1It-ljbKqeBxhIU-DH9WQs43OY6H0OFUQ",
+            "children": [
+              {
+                "name": "Final_2020-1",
+                "type": "folder",
+                "id": "1L8OLQDsuDSpePYem6ls_RkEem8Wq7r7e",
+                "children": [
+                  {
+                    "name": "CAPTURAS_DE_PANTALLA_EXAMEN_FINAL.docx",
+                    "type": "file",
+                    "id": "192ZataQvPIt28FYFru30xxc3W_a81uV5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "120013"
+                  },
+                  {
+                    "name": "EXAMEN_FINAL_BASE_DATOS.bak",
+                    "type": "file",
+                    "id": "16aQ9gIE1CllvAOSqz914C9oJ-WtuTEo4",
+                    "mimeType": "application/octet-stream",
+                    "size": "3395584"
+                  },
+                  {
+                    "name": "EXAMEN_FINAL_BASE_DE_DATOS.sql",
+                    "type": "file",
+                    "id": "1nga-9dkTSvf_pEwN7cOATJA_wRXY-RXa",
+                    "mimeType": "text/x-sql",
+                    "size": "2123"
+                  },
+                  {
+                    "name": "TALLER_MECANICO.xlsx",
+                    "type": "file",
+                    "id": "1hmoMIH5AiRcRcx3NONaAJAKwASin421E",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "14482"
+                  },
+                  {
+                    "name": "IBDEexamen-final.pdf",
+                    "type": "file",
+                    "id": "185W4wloEc8tLrNRWsl3nKNmVMeCZQpHl",
+                    "mimeType": "application/pdf",
+                    "size": "19844"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Final.pdf",
+                "type": "file",
+                "id": "1KOUSE-9vEKZ30yhMsI_6dhqB9Bjf0VZ3",
+                "mimeType": "application/pdf",
+                "size": "350424"
+              },
+              {
+                "name": "Final_19-1.pdf",
+                "type": "file",
+                "id": "1z1oUXHtgerxyloRO0CsLkw8aDvJfDDTb",
+                "mimeType": "application/pdf",
+                "size": "907568"
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1IsGugVaxcpEPNKX2QetcPhRdtw2mRAWE",
+            "children": [
+              {
+                "name": "EXAMEN_PARCIAL_DE_INGENIERIA_DE_BASE_DE_DATOS_ESTADISTICA.pdf",
+                "type": "file",
+                "id": "1F3Sfh6OBf6Jl7beJ9zFdQTl9jjRzm4TI",
+                "mimeType": "application/pdf",
+                "size": "190651"
+              },
+              {
+                "name": "Parcial_2020-1",
+                "type": "folder",
+                "id": "1uS4uDDtoRD4Df2al_Lbz0RBtywN2E5sL",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_INGENIERIA_DE_BASE_DE_DATOS_ESTADISTICA.pdf",
+                    "type": "file",
+                    "id": "1EI6LkDwIeGwZJBuxvB8vujcTfQaKpt80",
+                    "mimeType": "application/pdf",
+                    "size": "321645"
+                  },
+                  {
+                    "name": "Pregunta_2_Base_de_datos.xlsx",
+                    "type": "file",
+                    "id": "1qPm2QuozmutI53vJRosiRLIk4HcMUBg7",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "9881"
+                  },
+                  {
+                    "name": "Pregunta_1_Base_De_datos.erwin",
+                    "type": "file",
+                    "id": "1qmgeVwkSci254wIV6oeBmKw9u_CwJkrr",
+                    "mimeType": "application/octet-stream",
+                    "size": "215022"
+                  },
+                  {
+                    "name": "Pregunta_3_Base_de_Datos.docx",
+                    "type": "file",
+                    "id": "1DIvIv7ZuUPq5JOwhglMzVGHQc2w7v8q9",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "2816933"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Parcial",
+                "type": "file",
+                "id": "1ErxleQTPlN57xr8r2wYlgYPfYsf4LsjM",
+                "mimeType": "application/pdf",
+                "size": "301918"
+              },
+              {
+                "name": "Parcial_18-2",
+                "type": "file",
+                "id": "1Muiyo9TZ--qg2xNyDLcH3Bbf1MwhYc2n",
+                "mimeType": "application/pdf",
+                "size": "132640"
+              },
+              {
+                "name": "Parcial_19-1",
+                "type": "file",
+                "id": "145loiOpXuoMNbmweCQaODwFwE2ww1Y_G",
+                "mimeType": "application/pdf",
+                "size": "250687"
+              },
+              {
+                "name": "Parcial_19-2.pdf",
+                "type": "file",
+                "id": "1dQcFTj9cdM6Mw5x-pO3sB_1jA6Vd92Pk",
+                "mimeType": "application/pdf",
+                "size": "1466064"
+              }
+            ],
+            "total_files": 9
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1IrbuAE5amYwlkHp49hbaT0iHcPMUZHC3",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1CQL8UNeLrD3XwjK7A8Xa9uMPJnfSuTJA",
+                "children": [
+                  {
+                    "name": "PRACTICA03_IBDE.pdf",
+                    "type": "file",
+                    "id": "1JxejumTBZsEL3k96yF29H0C3J6zXuexP",
+                    "mimeType": "application/pdf",
+                    "size": "269580"
+                  },
+                  {
+                    "name": "PRIMERA_PRACTICA_CALIFICADA_DE_IBDE.pdf",
+                    "type": "file",
+                    "id": "1lGKtTRiSwk2HoHhmEcYrs0lkAqQvAtWK",
+                    "mimeType": "application/pdf",
+                    "size": "423210"
+                  },
+                  {
+                    "name": "SEGUNDA_PRACTICA_CALIFICADA_DE_IBDE.pdf",
+                    "type": "file",
+                    "id": "1DjHCYHSxYLyE-qU2PvnzIqZf-xsSA5Do",
+                    "mimeType": "application/pdf",
+                    "size": "146909"
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "PC_03_2020-1",
+                "type": "folder",
+                "id": "11diTvkfnFljFEIwVzNLIXw487Eh17dE1",
+                "children": [
+                  {
+                    "name": "PC_3_ADRIAN_HUACCHO_ZAPATA.sql",
+                    "type": "file",
+                    "id": "1KK3i0EalytX5vAv3x8HQPFBCtwKtJPtO",
+                    "mimeType": "text/x-sql",
+                    "size": "1632"
+                  },
+                  {
+                    "name": "PC_03_CODIGO.docx",
+                    "type": "file",
+                    "id": "1HsneRxICVDrwVQiYoFlN7cUHF1wFM4lz",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "14897"
+                  },
+                  {
+                    "name": "Base1.PC3.xls",
+                    "type": "file",
+                    "id": "1XbHlkmdTPAm0AkoOK2Mt2yHFAxzxe-ql",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "67072"
+                  },
+                  {
+                    "name": "Base2._PC3.xls",
+                    "type": "file",
+                    "id": "1-ucb4CTTg5U87x27_ShWw6FCUpispw5t",
+                    "mimeType": "application/vnd.ms-excel",
+                    "size": "37376"
+                  },
+                  {
+                    "name": "PC3._FSD42.docx",
+                    "type": "file",
+                    "id": "1FksQ_QImX_oGfnZrJs3MTn7ufqZJms2x",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "121060"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "PC_02_2020-1",
+                "type": "folder",
+                "id": "1s6jSEDivbjuMk334t2aUojbHGUK4WIz3",
+                "children": [
+                  {
+                    "name": "FSD42_PC2_2020I.docx",
+                    "type": "file",
+                    "id": "1cFJkgDtZZDenGmbVpVFragWXuy7kY9-B",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "120505"
+                  },
+                  {
+                    "name": "pregunta_2.jpg",
+                    "type": "file",
+                    "id": "1CXE_-Mkfsi1dYtDXIsmsh0jbSbNJbeKK",
+                    "mimeType": "image/jpeg",
+                    "size": "332694"
+                  },
+                  {
+                    "name": "Pregunta_1.erwin",
+                    "type": "file",
+                    "id": "1CM46niIsNwOiQP1FIudyZ3me65sPcNum",
+                    "mimeType": "application/octet-stream",
+                    "size": "182780"
+                  },
+                  {
+                    "name": "pregunta_1.jpg",
+                    "type": "file",
+                    "id": "1C4JLl1cSiqTEafUa4xQcU-7osUPnEx-U",
+                    "mimeType": "image/jpeg",
+                    "size": "280213"
+                  },
+                  {
+                    "name": "Tabla_Normalizada.xlsx",
+                    "type": "file",
+                    "id": "1KLmIJMSvZsmSymibRXBdi4XpJlMFwIPK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "32950"
+                  },
+                  {
+                    "name": "Pregunta_2.erwin",
+                    "type": "file",
+                    "id": "1fxQ7fADJ0uY-GQ1ICUcDunUmMa2IVI_b",
+                    "mimeType": "application/octet-stream",
+                    "size": "188953"
+                  },
+                  {
+                    "name": "Base_EXCEL.xlsx",
+                    "type": "file",
+                    "id": "1QNrPmeXfPk7y-U693LyyYMobgqItYu2T",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "67479"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "PC_01_2020-1",
+                "type": "folder",
+                "id": "1Dv5ps16nMXzVTnSj0EQPoWK9QKsl8Gnv",
+                "children": [
+                  {
+                    "name": "FSD42B_PC1_2020I.docx",
+                    "type": "file",
+                    "id": "1s3KwHeH995d2lHJW3Q5XNIojl_30gp5T",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "892917"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-06-29_at_6.20.45_PM.jpeg",
+                    "type": "file",
+                    "id": "10IS_1yLpt5rg_tGijeVw2ZPuVmXTUbMO",
+                    "mimeType": "image/jpeg",
+                    "size": "135582"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-06-29_at_6.14.34_PM.jpeg",
+                    "type": "file",
+                    "id": "19dvzfuTGxbAdaFu1jSXIX0WBRjzlsro9",
+                    "mimeType": "image/jpeg",
+                    "size": "139255"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-06-29_at_6.13.27_PM.jpeg",
+                    "type": "file",
+                    "id": "1d9a9ibt4K2qEIbn2IM98fvapmFYvCgI_",
+                    "mimeType": "image/jpeg",
+                    "size": "168403"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-06-29_at_6.13.15_PM.jpeg",
+                    "type": "file",
+                    "id": "1ouO9AWiHOYTgYTni9l1clCuEMwwbAo9u",
+                    "mimeType": "image/jpeg",
+                    "size": "167897"
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "2da_PC_19-2",
+                "type": "file",
+                "id": "1GVITcPQdzIgtOUtW8r_VA3Ts5pZu_ss2",
+                "mimeType": "image/jpeg",
+                "size": "1201506"
+              },
+              {
+                "name": "3ra_PC_19-2",
+                "type": "file",
+                "id": "1p35xPyl6VG7hSszpg3h2Iv3poAuuhKYl",
+                "mimeType": "image/jpeg",
+                "size": "1019801"
+              },
+              {
+                "name": "1ra_PC_19-2",
+                "type": "file",
+                "id": "1cyjBGnVLktzDoLpOLPjrUQ1tYLyBBhwl",
+                "mimeType": "image/jpeg",
+                "size": "1453614"
+              },
+              {
+                "name": "4ta_PC_18-2",
+                "type": "file",
+                "id": "1L9kYElkJHFvn7vOeQ4u1aQrxB64fkmzo",
+                "mimeType": "application/pdf",
+                "size": "49440"
+              },
+              {
+                "name": "3ra_PC_18-2",
+                "type": "file",
+                "id": "15aNzkUwu8JemRccXCFZPMvDhku8-fl2F",
+                "mimeType": "application/pdf",
+                "size": "60884"
+              },
+              {
+                "name": "2da_PC_18-2",
+                "type": "file",
+                "id": "1rHSmTnfhCkH50ka6iGR86Oj_78Rfo5QW",
+                "mimeType": "application/pdf",
+                "size": "204783"
+              }
+            ],
+            "total_files": 26
+          }
+        ],
+        "total_files": 181
+      }
+    ],
+    "total_files": 181
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "course_id": "GE001",
+  "course_name": "Geología_General",
+  "id": "1-rKPFwMVhb4ITjCNYOZ02Ab4H9PWu-ye",
+  "scanned_at": "2026-12-26T08:03:35.492Z",
+  "tree": {
+    "name": "Geología_General",
+    "type": "folder",
+    "id": "1-rKPFwMVhb4ITjCNYOZ02Ab4H9PWu-ye",
+    "children": [
+      {
+        "name": "GEOLOGIA_GENERAL",
+        "type": "folder",
+        "id": "1hGtu1TM4kjL6B_bvibbbBDZCCfr1uUKD",
+        "children": [
+          {
+            "name": "PRACTICAS",
+            "type": "folder",
+            "id": "1Gw404HXkCXoSvVVsNCC1tGi5aySJs6eI",
+            "children": [
+              {
+                "name": "MINAYA",
+                "type": "folder",
+                "id": "1qxW1UBcfHpB7WSuHMDpwoCFNdr56hmH7",
+                "children": [
+                  {
+                    "name": "4PC_2022_1.pdf",
+                    "type": "file",
+                    "id": "1lGfK878UE_x8PTWa3K6AlabzzCCrNRtK",
+                    "mimeType": "application/pdf",
+                    "size": "627297"
+                  },
+                  {
+                    "name": "PC3_2022_1.pdf",
+                    "type": "file",
+                    "id": "1juM58BVeS_bfVB8f971bW08IXV2Us4ZX",
+                    "mimeType": "application/pdf",
+                    "size": "2415623"
+                  },
+                  {
+                    "name": "segunda_practica_calificada.pdf",
+                    "type": "file",
+                    "id": "1_44qVxeIuAMVVA77MSxTVthalOtttc9v",
+                    "mimeType": "application/pdf",
+                    "size": "1821527"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "EXAMENES",
+            "type": "folder",
+            "id": "1IsGyT9eJ00B3EnG0zgAsmShk1Yv6OD7P",
+            "children": [
+              {
+                "name": "GONZALES_HIJAR",
+                "type": "folder",
+                "id": "1HbLMhw7ujVfl3KmwMEz0Ol0VEQ9FK1bU",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_GE_001_I_2022-1.pdf",
+                    "type": "file",
+                    "id": "1dSnvQMvEDkEXY69y4JmYhlpKnSRSoeL4",
+                    "mimeType": "application/pdf",
+                    "size": "65228"
+                  },
+                  {
+                    "name": "SOLUCIONARIO_DEL_EXAMEN_PARCIAL_GE_001_I_2022-1.pdf",
+                    "type": "file",
+                    "id": "15D9ZCVsAiPsBg-hBrjdwZh-a5cXXAnwE",
+                    "mimeType": "application/pdf",
+                    "size": "32951"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "CCENTE",
+                "type": "folder",
+                "id": "13_1GVCzgtmnYmMZOwR-fA5GrcO6ZriFs",
+                "children": [
+                  {
+                    "name": "SOLUCIONARIO_EXAMEN_FINAL_GEOLOGIA_GENERAL.pdf",
+                    "type": "file",
+                    "id": "1qumaJsaqYLkXGHDQT6nwHVRRPuxpJnQ8",
+                    "mimeType": "application/pdf",
+                    "size": "2122885"
+                  },
+                  {
+                    "name": "EXAMEN_FINAL_GE-001_J_2022-1(1).pdf",
+                    "type": "file",
+                    "id": "1gfUZ-wTUdIC4XuKSVavr_cKErl9xelDB",
+                    "mimeType": "application/pdf",
+                    "size": "84509"
+                  },
+                  {
+                    "name": "SOLUCIONARIO_PARCIAL.pdf",
+                    "type": "file",
+                    "id": "112voMst_6bNzTP2QxibuBDzS5sikjX2P",
+                    "mimeType": "application/pdf",
+                    "size": "779726"
+                  },
+                  {
+                    "name": "EXAMEN_PARCIAL_GEOLOGIA.pdf",
+                    "type": "file",
+                    "id": "1lXMPwK0iLlDifr4P8H7EGTNkXp0vlYqk",
+                    "mimeType": "application/pdf",
+                    "size": "329884"
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 6
+          }
+        ],
+        "total_files": 9
+      }
+    ],
+    "total_files": 9
+  }
+}

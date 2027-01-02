@@ -1,0 +1,1653 @@
+{
+  "course_id": "FSE53",
+  "course_name": "Optimización_en_Ingeniería_Estadística",
+  "id": "1_LMIb2F9PZNNYVw6RE37shlW2YkpTupa",
+  "scanned_at": "2026-12-26T08:07:50.678Z",
+  "tree": {
+    "name": "Optimización_en_Ingeniería_Estadística",
+    "type": "folder",
+    "id": "1_LMIb2F9PZNNYVw6RE37shlW2YkpTupa",
+    "children": [
+      {
+        "name": "OPTIMIZACION_EN_INGENIERIA_ESTADISTICA",
+        "type": "folder",
+        "id": "1MSs3IhUMO_b2oCOGZ5-FxjUMQTrBmBL6",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "11xmtPSSoAZNWaNHttjRgxIrgWfdkWq-T",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1HrTUvK6aDcX0R9hRTyzCuyZ1w_R7H6KT",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Silabo-Metoods_de_optimizacion_en_Estadistica.doc",
+                "type": "file",
+                "id": "19Xj769vQF41W1bmAMkyOV0cXVqcGET4h",
+                "mimeType": "application/msword",
+                "size": "109568"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "16OZ67dLaGka_8lDG-UqCrtawGYvyXsiZ",
+            "children": [
+              {
+                "name": "ES-2022-1.pdf",
+                "type": "file",
+                "id": "1v5M91LKHTBybh9VhBTe6JV9ABztF5FmO",
+                "mimeType": "application/pdf",
+                "size": "107353"
+              },
+              {
+                "name": "Sustitutorio_2020-2.pdf",
+                "type": "file",
+                "id": "1I9GKWBxww49gxqSp7cEfAwEwYxm7M5PI",
+                "mimeType": "application/pdf",
+                "size": "238154"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1nol4UbPIlgIKSmb5DJJH7wd5WCVbc9IJ",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1nRDlXO8VxrfMxA3H8HUMYWq5YGs1Q17b",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Material_de_clase",
+                "type": "folder",
+                "id": "1Z43bN_kCK6dqGkietBAcO4r8RRVeUhEF",
+                "children": [
+                  {
+                    "name": "Clase_1_de_la_semana_3.pdf",
+                    "type": "file",
+                    "id": "1OCQ3823FWChFPBS6rOuw4QiCj5dnfbA6",
+                    "mimeType": "application/pdf",
+                    "size": "123101"
+                  },
+                  {
+                    "name": "Clase_1_de_la_semana_2.pdf",
+                    "type": "file",
+                    "id": "1KPicIyd8AREFPS_-N_NeCqxD2aGo_iXa",
+                    "mimeType": "application/pdf",
+                    "size": "163306"
+                  },
+                  {
+                    "name": "Lindo",
+                    "type": "folder",
+                    "id": "1mSyxBeHGKsoMJt8KHoDh1CBJTdi80vWD",
+                    "children": [
+                      {
+                        "name": "LINDO",
+                        "type": "folder",
+                        "id": "1uxATHaMudNeGfs28PHWWzmbeE5-JiFBz",
+                        "children": [
+                          {
+                            "name": "SHELL",
+                            "type": "folder",
+                            "id": "1Z8Ug7X4pORATCZ-N182JSpEh9VinX5GA",
+                            "children": [
+                              {
+                                "name": "SHELL.C",
+                                "type": "file",
+                                "id": "184X-3nMiL8zk-VEd_bxdmRHfxWVhKDnc",
+                                "mimeType": "text/x-csrc",
+                                "size": "1957"
+                              },
+                              {
+                                "name": "SHELL.MAK",
+                                "type": "file",
+                                "id": "1lZIMvk3HpFEHpK-Ec8dlp2VQcMK_gT8p",
+                                "mimeType": "application/octet-stream",
+                                "size": "163"
+                              },
+                              {
+                                "name": "FORM1.FRM",
+                                "type": "file",
+                                "id": "1pCWL9JDJF4q8hdS7XX7pfX_Jo3Fmx9Xc",
+                                "mimeType": "application/x-maker",
+                                "size": "2717"
+                              }
+                            ],
+                            "total_files": 3
+                          },
+                          {
+                            "name": "SAMPLES",
+                            "type": "folder",
+                            "id": "1bzRuTCRlYrkGqFK4VJBRq_mSFB4miRth",
+                            "children": [
+                              {
+                                "name": "SAMPTEXT",
+                                "type": "folder",
+                                "id": "1yrbVNYuCvlXARt0uzFgqXnrNOeLsJILM",
+                                "children": [
+                                  {
+                                    "name": "CH12B.LTX",
+                                    "type": "file",
+                                    "id": "1g2-f2r3bnfmtp-bBDqtXFY7YNdemWuU7",
+                                    "mimeType": "text/x-tex",
+                                    "size": "293"
+                                  },
+                                  {
+                                    "name": "CH16A.LTX",
+                                    "type": "file",
+                                    "id": "1rH116tjGPoeukC669ZYVSnbVWGB7l5Rt",
+                                    "mimeType": "text/x-tex",
+                                    "size": "479"
+                                  },
+                                  {
+                                    "name": "CH08C.LTX",
+                                    "type": "file",
+                                    "id": "1-Hdu30CT1MAjfynZmnmHJ7oG0uks_iQ8",
+                                    "mimeType": "text/x-tex",
+                                    "size": "955"
+                                  },
+                                  {
+                                    "name": "CH05A.LTX",
+                                    "type": "file",
+                                    "id": "1CqN3vCvqwjsnmBqeUJNM_8xPNZMKyKd8",
+                                    "mimeType": "text/x-tex",
+                                    "size": "544"
+                                  },
+                                  {
+                                    "name": "CH01A.LTX",
+                                    "type": "file",
+                                    "id": "1OqbkhXvkdwyRUVRIO7RkoAIKwf-woFjE",
+                                    "mimeType": "text/x-tex",
+                                    "size": "170"
+                                  },
+                                  {
+                                    "name": "CH13A.LTX",
+                                    "type": "file",
+                                    "id": "1JgOM33aOjnKofmFhi5iuKF6jRhjCTCBq",
+                                    "mimeType": "text/x-tex",
+                                    "size": "849"
+                                  },
+                                  {
+                                    "name": "CH16B.LTX",
+                                    "type": "file",
+                                    "id": "1lwXuLSqY4-YJafQ_WrBshsdO8uPNz6RI",
+                                    "mimeType": "text/x-tex",
+                                    "size": "232"
+                                  },
+                                  {
+                                    "name": "CH09A.LTX",
+                                    "type": "file",
+                                    "id": "1LIsemK24Xt3fOa3v1_hXfR6uWWqeQmKg",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1121"
+                                  },
+                                  {
+                                    "name": "CH07I.LTX",
+                                    "type": "file",
+                                    "id": "1_KE9CvE24vqkSsmJdHIazjUpmqHdEw6k",
+                                    "mimeType": "text/x-tex",
+                                    "size": "947"
+                                  },
+                                  {
+                                    "name": "CH17E.LTX",
+                                    "type": "file",
+                                    "id": "1JcWBkwW7J2IRtA2Rybd4NnP9vCBZZsFj",
+                                    "mimeType": "text/x-tex",
+                                    "size": "532"
+                                  },
+                                  {
+                                    "name": "CH11C.LTX",
+                                    "type": "file",
+                                    "id": "1-6RO3MRfG8Wh6PxRw-dlr7yi9rTcUS9o",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1275"
+                                  },
+                                  {
+                                    "name": "CH13I.LTX",
+                                    "type": "file",
+                                    "id": "1a_8xLaZcB5RMQ2qsh1k0_CeI5nQiicHS",
+                                    "mimeType": "text/x-tex",
+                                    "size": "345"
+                                  },
+                                  {
+                                    "name": "CH06A.LTX",
+                                    "type": "file",
+                                    "id": "1PSd8IQvSZfwk0VbjNPr02wO2L0GSLbul",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1465"
+                                  },
+                                  {
+                                    "name": "CH09B.LTX",
+                                    "type": "file",
+                                    "id": "18xUDMTlIX5sn2wgYPM_zPf21nH5SQXDo",
+                                    "mimeType": "text/x-tex",
+                                    "size": "558"
+                                  },
+                                  {
+                                    "name": "CH14B.LTX",
+                                    "type": "file",
+                                    "id": "1vTsOmlfIiw9f_KkrlLYqw5pcrfpMnGcp",
+                                    "mimeType": "text/x-tex",
+                                    "size": "893"
+                                  },
+                                  {
+                                    "name": "CH15C.LTX",
+                                    "type": "file",
+                                    "id": "195JQ8wWt_k1MBEFVn5GnhbgE1PuwYo_I",
+                                    "mimeType": "text/x-tex",
+                                    "size": "282"
+                                  },
+                                  {
+                                    "name": "CH08E.LTX",
+                                    "type": "file",
+                                    "id": "132GIGhdOQVA2zeCRyQ1aadEzUU_zVeag",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1855"
+                                  },
+                                  {
+                                    "name": "README.TXT",
+                                    "type": "file",
+                                    "id": "1q_DRjwoK0KvXsUmb8lIEUrgYiQPUQiC8",
+                                    "mimeType": "text/plain",
+                                    "size": "1461"
+                                  },
+                                  {
+                                    "name": "TEST1.LTX",
+                                    "type": "file",
+                                    "id": "1BY4N8X1GnbgFSLcrLTDdfssLOFjpGXH3",
+                                    "mimeType": "text/x-tex",
+                                    "size": "845"
+                                  },
+                                  {
+                                    "name": "CH08B.LTX",
+                                    "type": "file",
+                                    "id": "1BbN1rptvT-LilyF8l7geUGwKZ7zvbnFr",
+                                    "mimeType": "text/x-tex",
+                                    "size": "818"
+                                  },
+                                  {
+                                    "name": "CH15B.LTX",
+                                    "type": "file",
+                                    "id": "1lQ7NhIpX2bhzwfUwOfjiz8nOIkGdP1AM",
+                                    "mimeType": "text/x-tex",
+                                    "size": "442"
+                                  },
+                                  {
+                                    "name": "CH10B.LTX",
+                                    "type": "file",
+                                    "id": "1TA2VNaJw3rE2sD9hYHxvj9GRvugHsPf6",
+                                    "mimeType": "text/x-tex",
+                                    "size": "3338"
+                                  },
+                                  {
+                                    "name": "CH15A.LTX",
+                                    "type": "file",
+                                    "id": "1tOuTcTb1we_gVLNakqKP-AUAyXQgHgwK",
+                                    "mimeType": "text/x-tex",
+                                    "size": "300"
+                                  },
+                                  {
+                                    "name": "CH14C.LTX",
+                                    "type": "file",
+                                    "id": "1BcUbsogieb4xBING4oDljiRTlhZO-gHA",
+                                    "mimeType": "text/x-tex",
+                                    "size": "3651"
+                                  },
+                                  {
+                                    "name": "TEST5.LTX",
+                                    "type": "file",
+                                    "id": "1ZylQF9xJIH9e5ZWg-XnLlVyCdNOfJFWb",
+                                    "mimeType": "text/x-tex",
+                                    "size": "623"
+                                  },
+                                  {
+                                    "name": "CH13H.LTX",
+                                    "type": "file",
+                                    "id": "1MH0CkkSGLOMv7DR84AprUgUgxeubIL1k",
+                                    "mimeType": "text/x-tex",
+                                    "size": "397"
+                                  },
+                                  {
+                                    "name": "CH07F.LTX",
+                                    "type": "file",
+                                    "id": "1oBa1Qh5H3l3-8suOD5RZLkqPJ4xS4xhD",
+                                    "mimeType": "text/x-tex",
+                                    "size": "465"
+                                  },
+                                  {
+                                    "name": "CH07H.LTX",
+                                    "type": "file",
+                                    "id": "1eQ2vy5K642K5l97MYRKZFPIPfTO4Rbaj",
+                                    "mimeType": "text/x-tex",
+                                    "size": "3710"
+                                  },
+                                  {
+                                    "name": "CH13C.LTX",
+                                    "type": "file",
+                                    "id": "1cAVIUti3_xqx6pHU32YFMrG-ERiDl2t9",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1358"
+                                  },
+                                  {
+                                    "name": "CH13E.LTX",
+                                    "type": "file",
+                                    "id": "169R_jozereZHjPqLUIGjjEMHBxgqtpPE",
+                                    "mimeType": "text/x-tex",
+                                    "size": "2622"
+                                  },
+                                  {
+                                    "name": "CH07G.LTX",
+                                    "type": "file",
+                                    "id": "17iGfFbRI7q3TTKHDHXgObs3SP7otoNJy",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1449"
+                                  },
+                                  {
+                                    "name": "CH07A.LTX",
+                                    "type": "file",
+                                    "id": "1qfTZiqcwZds9O9mFy8FnJC8Rln6K8o88",
+                                    "mimeType": "text/x-tex",
+                                    "size": "473"
+                                  },
+                                  {
+                                    "name": "CH08A.LTX",
+                                    "type": "file",
+                                    "id": "19zxvYFMTsNDLPfz-qWWmbj5rNQo1dYm-",
+                                    "mimeType": "text/x-tex",
+                                    "size": "503"
+                                  },
+                                  {
+                                    "name": "CH13B.LTX",
+                                    "type": "file",
+                                    "id": "18yS4PUrKGfxopybEgJVuI1dJwascj__l",
+                                    "mimeType": "text/x-tex",
+                                    "size": "983"
+                                  },
+                                  {
+                                    "name": "CH07J.LTX",
+                                    "type": "file",
+                                    "id": "1_-GTn04J24_7mBDsAMshkGd307v8LxED",
+                                    "mimeType": "text/x-tex",
+                                    "size": "2340"
+                                  },
+                                  {
+                                    "name": "CH11E.LTX",
+                                    "type": "file",
+                                    "id": "1j21j-N9QN1cayvvzUaMdDop1yCaYXkbF",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1181"
+                                  },
+                                  {
+                                    "name": "CH18A.LTX",
+                                    "type": "file",
+                                    "id": "1ICOS2vy7kXWyVSSFIAD6QHlW4eFywelx",
+                                    "mimeType": "text/x-tex",
+                                    "size": "188"
+                                  },
+                                  {
+                                    "name": "CH07D.LTX",
+                                    "type": "file",
+                                    "id": "1PflWvIU8CpNegIXBqZXayUH-15M4_Qd3",
+                                    "mimeType": "text/x-tex",
+                                    "size": "580"
+                                  },
+                                  {
+                                    "name": "CH17B.LTX",
+                                    "type": "file",
+                                    "id": "1NudHs-w6k3rVMRkX8lkCIE63pOM6CZGh",
+                                    "mimeType": "text/x-tex",
+                                    "size": "741"
+                                  },
+                                  {
+                                    "name": "TEST2.LTX",
+                                    "type": "file",
+                                    "id": "1wM0U8-npQtVGp6fshOQqBzuus-uPK2iZ",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1393"
+                                  },
+                                  {
+                                    "name": "CH17C.LTX",
+                                    "type": "file",
+                                    "id": "1z2-8kRj1bKCaE8_anNB71xCv75zxeJBB",
+                                    "mimeType": "text/x-tex",
+                                    "size": "770"
+                                  },
+                                  {
+                                    "name": "CH12A.LTX",
+                                    "type": "file",
+                                    "id": "1JZ050CbFLaMjkA_yuO17oIinxALE70Bb",
+                                    "mimeType": "text/x-tex",
+                                    "size": "355"
+                                  },
+                                  {
+                                    "name": "TEST3.LTX",
+                                    "type": "file",
+                                    "id": "1f7t9ykREdU7SumdbQwOJM8JkrdF5Erwl",
+                                    "mimeType": "text/x-tex",
+                                    "size": "698"
+                                  },
+                                  {
+                                    "name": "CH13G.LTX",
+                                    "type": "file",
+                                    "id": "1DNRG3WncI-mi5JwaG9-XO0yQpFi88dyk",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1477"
+                                  },
+                                  {
+                                    "name": "TEST4.LTX",
+                                    "type": "file",
+                                    "id": "1wg2nNrrlxioTWNDAtvZlsw65Zvet2QMX",
+                                    "mimeType": "text/x-tex",
+                                    "size": "701"
+                                  },
+                                  {
+                                    "name": "CH13F.LTX",
+                                    "type": "file",
+                                    "id": "1jMsJlskmfdEAz6jcuIJBr3ngmGSCtuCl",
+                                    "mimeType": "text/x-tex",
+                                    "size": "2762"
+                                  },
+                                  {
+                                    "name": "CH17F.LTX",
+                                    "type": "file",
+                                    "id": "1FHR38MDpEXG04WcGhSxxLxbNQtZQI9gx",
+                                    "mimeType": "text/x-tex",
+                                    "size": "450"
+                                  },
+                                  {
+                                    "name": "CH14A.LTX",
+                                    "type": "file",
+                                    "id": "1MOpT5JXaDXA7K2zgWQwTC37YAbfLzrPu",
+                                    "mimeType": "text/x-tex",
+                                    "size": "601"
+                                  },
+                                  {
+                                    "name": "CH15D.LTX",
+                                    "type": "file",
+                                    "id": "1SmUhXPSh4bN-qp-_txujyoWmdrzHC-67",
+                                    "mimeType": "text/x-tex",
+                                    "size": "358"
+                                  },
+                                  {
+                                    "name": "CH07E.LTX",
+                                    "type": "file",
+                                    "id": "1PfR0zTXnx00NuGZiGKXmTpQ5TsnqCoaR",
+                                    "mimeType": "text/x-tex",
+                                    "size": "603"
+                                  },
+                                  {
+                                    "name": "CH13D.LTX",
+                                    "type": "file",
+                                    "id": "1oOeLkyLDHWjt6JlEytgfnR8e9oPJ1brU",
+                                    "mimeType": "text/x-tex",
+                                    "size": "524"
+                                  },
+                                  {
+                                    "name": "CH08D.LTX",
+                                    "type": "file",
+                                    "id": "1ENqV1OmoinAUD5xEFvUSmxdC4jK8Mm1p",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1562"
+                                  },
+                                  {
+                                    "name": "CH17A.LTX",
+                                    "type": "file",
+                                    "id": "10jntqBsiHiuk6U-XI0iDgT2cXhnFbBGx",
+                                    "mimeType": "text/x-tex",
+                                    "size": "921"
+                                  },
+                                  {
+                                    "name": "CH07K.LTX",
+                                    "type": "file",
+                                    "id": "125kjlMCWPeOIml2WqAMdiZlLofKG_Vr0",
+                                    "mimeType": "text/x-tex",
+                                    "size": "589"
+                                  },
+                                  {
+                                    "name": "CH17G.LTX",
+                                    "type": "file",
+                                    "id": "10xXbxbvYCBQ4-TuhaWdyClNzlqlDvtQk",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1011"
+                                  },
+                                  {
+                                    "name": "CH15F.LTX",
+                                    "type": "file",
+                                    "id": "1C-ovfFL3A0oXFbxe162lNEHoU3-XGSBW",
+                                    "mimeType": "text/x-tex",
+                                    "size": "558"
+                                  },
+                                  {
+                                    "name": "CH11B.LTX",
+                                    "type": "file",
+                                    "id": "1Z__pL99kldFw4krFEUAg6PE6dsaabqWJ",
+                                    "mimeType": "text/x-tex",
+                                    "size": "778"
+                                  },
+                                  {
+                                    "name": "CH06B.LTX",
+                                    "type": "file",
+                                    "id": "1SKDwT2LT3qu86vg1vqPKL_FftZbSzrqb",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1048"
+                                  },
+                                  {
+                                    "name": "CH07C.LTX",
+                                    "type": "file",
+                                    "id": "1brBdnjdXuSxHLcuRdkQQeBt8yJNIzarC",
+                                    "mimeType": "text/x-tex",
+                                    "size": "270"
+                                  },
+                                  {
+                                    "name": "CH18B.LTX",
+                                    "type": "file",
+                                    "id": "1svLUYPOMlaxz_xQq5dT2TKePQVzaMwtw",
+                                    "mimeType": "text/x-tex",
+                                    "size": "322"
+                                  },
+                                  {
+                                    "name": "CH12C.LTX",
+                                    "type": "file",
+                                    "id": "1nhKbrq-bN2fYjNlD6llUer8-GQw6XxuE",
+                                    "mimeType": "text/x-tex",
+                                    "size": "320"
+                                  },
+                                  {
+                                    "name": "CH11A.LTX",
+                                    "type": "file",
+                                    "id": "1_dvesjHFEneGGT_yghYaTgcIfMtkaHyq",
+                                    "mimeType": "text/x-tex",
+                                    "size": "360"
+                                  },
+                                  {
+                                    "name": "CH11D.LTX",
+                                    "type": "file",
+                                    "id": "1Ie4nNqK8qubanprcpSECV0whbxJYubgK",
+                                    "mimeType": "text/x-tex",
+                                    "size": "1137"
+                                  },
+                                  {
+                                    "name": "CH14D.LTX",
+                                    "type": "file",
+                                    "id": "1qGlMDpYwSh29En412QWUVyCx0x4Z2G2X",
+                                    "mimeType": "text/x-tex",
+                                    "size": "2360"
+                                  },
+                                  {
+                                    "name": "CH05B.LTX",
+                                    "type": "file",
+                                    "id": "1a41MLK37MfTaf7f0saoEJ0Ot2MXXYgjH",
+                                    "mimeType": "text/x-tex",
+                                    "size": "592"
+                                  },
+                                  {
+                                    "name": "CH07B.LTX",
+                                    "type": "file",
+                                    "id": "1g7rh4KUTOoBbwLd89Q0kNQkgh_pPlq16",
+                                    "mimeType": "text/x-tex",
+                                    "size": "376"
+                                  },
+                                  {
+                                    "name": "CH17D.LTX",
+                                    "type": "file",
+                                    "id": "1XH4pbL649D2Wo9CVaVwCRvoDYOCjqQfN",
+                                    "mimeType": "text/x-tex",
+                                    "size": "539"
+                                  },
+                                  {
+                                    "name": "CH15E.LTX",
+                                    "type": "file",
+                                    "id": "1bwBTJkOB-OJqE90qgEn9-XpJxMR-pAEK",
+                                    "mimeType": "text/x-tex",
+                                    "size": "849"
+                                  },
+                                  {
+                                    "name": "CH10A.LTX",
+                                    "type": "file",
+                                    "id": "1fF3H-LCJoschZKXV5uAQLLrOU_TgFwUD",
+                                    "mimeType": "text/x-tex",
+                                    "size": "614"
+                                  },
+                                  {
+                                    "name": "CH14E.LTX",
+                                    "type": "file",
+                                    "id": "1NIpqP6mC-qlO1ywC0tn7Cor0Z2esbuYJ",
+                                    "mimeType": "text/x-tex",
+                                    "size": "3251"
+                                  }
+                                ],
+                                "total_files": 70
+                              },
+                              {
+                                "name": "TEST3.LTX",
+                                "type": "file",
+                                "id": "19r4ZFavw7cT3-8SuBc0rildoCAZT4Wai",
+                                "mimeType": "text/x-tex",
+                                "size": "698"
+                              },
+                              {
+                                "name": "TEST2.LTX",
+                                "type": "file",
+                                "id": "1_HCRHoIfKkFbrOn1QIBDlFj8GRtrbEEa",
+                                "mimeType": "text/x-tex",
+                                "size": "1393"
+                              },
+                              {
+                                "name": "TEST4.LTX",
+                                "type": "file",
+                                "id": "1X59HyJ9daIkh1Z0jyaWZ3NBxeGzlRUn6",
+                                "mimeType": "text/x-tex",
+                                "size": "701"
+                              },
+                              {
+                                "name": "TEST1.LTX",
+                                "type": "file",
+                                "id": "11Dvb5xACFdF4FMPrZU-s9GeV5ez4Mhwx",
+                                "mimeType": "text/x-tex",
+                                "size": "845"
+                              },
+                              {
+                                "name": "TEST5.LTX",
+                                "type": "file",
+                                "id": "1tfF9EFk-FYUBR7G2AgFnALOhCsbYsjDw",
+                                "mimeType": "text/x-tex",
+                                "size": "623"
+                              }
+                            ],
+                            "total_files": 75
+                          },
+                          {
+                            "name": "PROMOS",
+                            "type": "folder",
+                            "id": "14Jq9E5LDVAFWXclUknwx0HG6SslsTzbJ",
+                            "children": [
+                              {
+                                "name": "DEMO.DMR",
+                                "type": "file",
+                                "id": "1uwX2PMEvvIhfP4wiMNhcyDTswP0YTpdJ",
+                                "mimeType": "application/octet-stream",
+                                "size": "180769"
+                              },
+                              {
+                                "name": "DEMO.EXE",
+                                "type": "file",
+                                "id": "1SlOaO3-UnAvzFtc3409PFOhyseFee39W",
+                                "mimeType": "application/x-dosexec",
+                                "size": "169376"
+                              }
+                            ],
+                            "total_files": 2
+                          },
+                          {
+                            "name": "DLL32",
+                            "type": "folder",
+                            "id": "14lkrUOLZeRw-FK_xaDI58HTgQ4pB5VgV",
+                            "children": [
+                              {
+                                "name": "MSVC",
+                                "type": "folder",
+                                "id": "1j4fbi1FD2xYGHmtZZzfyZN7N34Srllzc",
+                                "children": [
+                                  {
+                                    "name": "RES",
+                                    "type": "folder",
+                                    "id": "1Mv2T3NCfLo3NiZTo4fOX7Y86fZAxjIGa",
+                                    "children": [
+                                      {
+                                        "name": "LNDMSVC.ICO",
+                                        "type": "file",
+                                        "id": "1nM8Ytn9rliBocwcJwY8jIyB801do2XVT",
+                                        "mimeType": "image/x-icon",
+                                        "size": "1078"
+                                      },
+                                      {
+                                        "name": "LNDMSVC.RC2",
+                                        "type": "file",
+                                        "id": "1eGMs3oHYZUTszRyaAZbCPOHPJevvFyKW",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "399"
+                                      }
+                                    ],
+                                    "total_files": 2
+                                  },
+                                  {
+                                    "name": "DEBUG",
+                                    "type": "folder",
+                                    "id": "19eKPLXwS9HTFfPZV2LKQWHWRXDjcZIvM",
+                                    "children": [
+                                      {
+                                        "name": "LNDMSVC.PDB",
+                                        "type": "file",
+                                        "id": "1NgpBE3L9_pn_Ee79ZnPMpZPjYDBx_3DI",
+                                        "mimeType": "application/vnd.palm",
+                                        "size": "254976"
+                                      },
+                                      {
+                                        "name": "VC50.IDB",
+                                        "type": "file",
+                                        "id": "1nu36jyZ6L3lb6XXosZqni1tGibzOPYPu",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "164864"
+                                      },
+                                      {
+                                        "name": "LNDMSVC.ILK",
+                                        "type": "file",
+                                        "id": "1nZo-l32UURqtZT0ZabttYKwzO7XVGkXr",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "117740"
+                                      },
+                                      {
+                                        "name": "LNDMSVC.EXE",
+                                        "type": "file",
+                                        "id": "1JpVUEPQSR8SH9Wnw9UszWnC-xfjmaTqo",
+                                        "mimeType": "application/x-dosexec",
+                                        "size": "28160"
+                                      },
+                                      {
+                                        "name": "LNDMSVCD.OBJ",
+                                        "type": "file",
+                                        "id": "1XtwwyGeW-2uqxmXq6ngU3xiQasqoE255",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "19576"
+                                      },
+                                      {
+                                        "name": "LNDMSVC.OBJ",
+                                        "type": "file",
+                                        "id": "1Yne8Jv0Bjp16jJwhYUdczO8xiriVAPdL",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "9972"
+                                      },
+                                      {
+                                        "name": "STDAFX.OBJ",
+                                        "type": "file",
+                                        "id": "1a_wK3cjgkInmAE-dKBwb-fKHiit5GSeL",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "75636"
+                                      },
+                                      {
+                                        "name": "VC50.PDB",
+                                        "type": "file",
+                                        "id": "1aGFit-240jwNk4owiA9nUmxrQCVqm-zz",
+                                        "mimeType": "application/vnd.palm",
+                                        "size": "241664"
+                                      },
+                                      {
+                                        "name": "LNDMSVC.RES",
+                                        "type": "file",
+                                        "id": "1WNWpliwN9ltOwLuyG6w4SNvUVP5PLISL",
+                                        "mimeType": "application/octet-stream",
+                                        "size": "2840"
+                                      }
+                                    ],
+                                    "total_files": 9
+                                  },
+                                  {
+                                    "name": "LNDMSVC.OPT",
+                                    "type": "file",
+                                    "id": "1w7_qUJGHC_xK-cCerWyV8PojnxbIR1BU",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "48640"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.NCB",
+                                    "type": "file",
+                                    "id": "1KlVawkSRnJMMnphZiogWtNCDZl68loIL",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "66560"
+                                  },
+                                  {
+                                    "name": "LINDO.OUT",
+                                    "type": "file",
+                                    "id": "1lcKixaH1ulMmdVBr1VT4WfbLI-hamtLI",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "71"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.PLG",
+                                    "type": "file",
+                                    "id": "10hLT6z4qZcTLpVxUq5h-Ony3-zfwJoVv",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "2197"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.DSP",
+                                    "type": "file",
+                                    "id": "1TBHfhQrHPBEbY8Qmmfiw7mWdq8hXvfq6",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "4200"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.CLW",
+                                    "type": "file",
+                                    "id": "1lharAD5l3oFZ8SOV37apTD5ZoSO7kn8P",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "1332"
+                                  },
+                                  {
+                                    "name": "LNDDLL32.LIB",
+                                    "type": "file",
+                                    "id": "14fFD9HSvSbhof9BWAgegp-Qw1YO2Z2-y",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "34384"
+                                  },
+                                  {
+                                    "name": "README.TXT",
+                                    "type": "file",
+                                    "id": "1nvLBoAJnmnxAxQfzgT9QffSJnEvaXPSF",
+                                    "mimeType": "text/plain",
+                                    "size": "3370"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.CPP",
+                                    "type": "file",
+                                    "id": "1Suc6ThoONrwxhxJuYrrQ1kD_NykhIv7M",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "2075"
+                                  },
+                                  {
+                                    "name": "LNDMSVCD.CPP",
+                                    "type": "file",
+                                    "id": "1sHqLNR4QjhPoisII7x8OmDFP6tlSazYj",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "6533"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.H",
+                                    "type": "file",
+                                    "id": "1XkwDBv_jFzrE5kDtLZxOKxW-dlbQMj5p",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "1343"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.RC",
+                                    "type": "file",
+                                    "id": "14ySPNtag29tPj1xckiqLGa7flcnR78Jj",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "5519"
+                                  },
+                                  {
+                                    "name": "LINDMSVC.H",
+                                    "type": "file",
+                                    "id": "1_l6qZn3HIcsSP9DKMaDAnJlsRejmX3Bu",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "4582"
+                                  },
+                                  {
+                                    "name": "STDAFX.H",
+                                    "type": "file",
+                                    "id": "1rtWc4GqWP1x5KcufUE78ugzRhhiYz0YL",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "987"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.DSW",
+                                    "type": "file",
+                                    "id": "1tWeoINGGJDD9T4dCTSO9Lw9ji-1t7Z36",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "537"
+                                  },
+                                  {
+                                    "name": "LNDMSVCD.H",
+                                    "type": "file",
+                                    "id": "1p4sT-6lncvBRLLWVM9cBVBsKNzmCrnsD",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "1407"
+                                  },
+                                  {
+                                    "name": "LNDMSVC.APS",
+                                    "type": "file",
+                                    "id": "1GTjww_Vo-afGPnFAh5VByXnvqkH2B3Pg",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "20676"
+                                  },
+                                  {
+                                    "name": "STDAFX.CPP",
+                                    "type": "file",
+                                    "id": "1Ee6gJPSKPo74hT1p6FyrNV2i_Hz-kbks",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "205"
+                                  },
+                                  {
+                                    "name": "LNDDLL32.EXP",
+                                    "type": "file",
+                                    "id": "1y1WSraSoaliqPbt6KkJkNewf8W93eKNU",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "4842"
+                                  },
+                                  {
+                                    "name": "RESOURCE.H",
+                                    "type": "file",
+                                    "id": "1JN1ENjYnGG_-zBRmkiTYrTQ-xgzAMSY3",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "823"
+                                  }
+                                ],
+                                "total_files": 31
+                              },
+                              {
+                                "name": "MSVB",
+                                "type": "folder",
+                                "id": "1cK9vvFoTxhAAkmvYigFTPGvykRY59YCr",
+                                "children": [
+                                  {
+                                    "name": "LNDMSVB.VBP",
+                                    "type": "file",
+                                    "id": "1wqYHvmTXHYfhvWlEE58ZLgISdGsQ8DU0",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "593"
+                                  },
+                                  {
+                                    "name": "LNDDECL.TXT",
+                                    "type": "file",
+                                    "id": "1V0UjNdrT3VZjGJ-A--Vk4xErtAULwphj",
+                                    "mimeType": "text/plain",
+                                    "size": "5970"
+                                  },
+                                  {
+                                    "name": "LNDMSVB.VBW",
+                                    "type": "file",
+                                    "id": "1eQGUQWRslD4SMerHi-V9EF6Yk3K-pgIu",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "49"
+                                  },
+                                  {
+                                    "name": "LNDMSVB.FRM",
+                                    "type": "file",
+                                    "id": "11bD4_1fHDp3r-grLJbtStxvZQRzMlR7q",
+                                    "mimeType": "application/x-maker",
+                                    "size": "8803"
+                                  }
+                                ],
+                                "total_files": 4
+                              },
+                              {
+                                "name": "MSFORT",
+                                "type": "folder",
+                                "id": "1h8_CDBr3psfzCOhU5itMiIeQDti7sM07",
+                                "children": [
+                                  {
+                                    "name": "README.BAK",
+                                    "type": "file",
+                                    "id": "1y8xe9HOHeemq-6h8p5eh2IFzu6HKJHnf",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "1559"
+                                  },
+                                  {
+                                    "name": "LINDOPS.FOR",
+                                    "type": "file",
+                                    "id": "1dusjUL4kWBJplvScxa3MHFSaRY60VL2r",
+                                    "mimeType": "application/octet-stream",
+                                    "size": "2119"
+                                  },
+                                  {
+                                    "name": "README.TXT",
+                                    "type": "file",
+                                    "id": "17GOHaingQT4WglMJeUG08gJy219EHqiG",
+                                    "mimeType": "text/plain",
+                                    "size": "1558"
+                                  },
+                                  {
+                                    "name": "LNDPSINT.H",
+                                    "type": "file",
+                                    "id": "1y1OV2G2ybYSBz9AOETsmuxpIy-5cc1LH",
+                                    "mimeType": "text/x-chdr",
+                                    "size": "12294"
+                                  }
+                                ],
+                                "total_files": 4
+                              },
+                              {
+                                "name": "LNDDLL32.DLL",
+                                "type": "file",
+                                "id": "10XkkgGCsTaVFOYjrC2bqR6pNh7tyEanx",
+                                "mimeType": "application/x-msdos-program",
+                                "size": "1532928"
+                              },
+                              {
+                                "name": "LINDHDRS.H",
+                                "type": "file",
+                                "id": "1kjLK4GBgcGnFYbezq_DaZDIeqvDWYm4_",
+                                "mimeType": "text/x-chdr",
+                                "size": "2989"
+                              },
+                              {
+                                "name": "NEWIP.C",
+                                "type": "file",
+                                "id": "1p-0cs8cUHBmAl7kaRqHf4qXfiqBYFRac",
+                                "mimeType": "text/x-csrc",
+                                "size": "1008"
+                              },
+                              {
+                                "name": "WATSUP.C",
+                                "type": "file",
+                                "id": "1wvl5SfINWVTFM_jc-h1IA1hBwr52l3vt",
+                                "mimeType": "text/x-csrc",
+                                "size": "1033"
+                              },
+                              {
+                                "name": "NEWIP.DLL",
+                                "type": "file",
+                                "id": "1oYFaFR1EJog2nkzpng7VgtjK-oXL1T4r",
+                                "mimeType": "application/x-dosexec",
+                                "size": "29184"
+                              },
+                              {
+                                "name": "WATSUP.DLL",
+                                "type": "file",
+                                "id": "16DanIISpe78LbQLul21rh5iTIp4rnZkj",
+                                "mimeType": "application/x-dosexec",
+                                "size": "29184"
+                              },
+                              {
+                                "name": "LNDDLL32.DEF",
+                                "type": "file",
+                                "id": "1CTTnwVdSK_WYDFDExVjGc6oYYadNU4rm",
+                                "mimeType": "application/octet-stream",
+                                "size": "798"
+                              }
+                            ],
+                            "total_files": 46
+                          },
+                          {
+                            "name": "LICENSE.LIC",
+                            "type": "file",
+                            "id": "1SSNopKZ6trhu9o_CeQkuibyfFoU9dLwv",
+                            "mimeType": "application/octet-stream",
+                            "size": "85"
+                          },
+                          {
+                            "name": "install.log",
+                            "type": "file",
+                            "id": "1OSXmigmc8FNSzXNk-W_SaAungKlrciB6",
+                            "mimeType": "text/plain",
+                            "size": "12575"
+                          },
+                          {
+                            "name": "~2020.tmp",
+                            "type": "file",
+                            "id": "1bGa5ZSKWsAt7gxDjBRH5e3EFSmqlq0Sz",
+                            "mimeType": "application/octet-stream",
+                            "size": "12400"
+                          },
+                          {
+                            "name": "Lindow32.exe",
+                            "type": "file",
+                            "id": "1L73rTEZskE-fncDFQxtmV-JfefNqdLap",
+                            "mimeType": "application/x-dosexec",
+                            "size": "1560064"
+                          },
+                          {
+                            "name": "LINDO.HLP",
+                            "type": "file",
+                            "id": "1xrepq56RwGFvw5zl-XsUCXRBK2H8e8Os",
+                            "mimeType": "application/octet-stream",
+                            "size": "3559784"
+                          },
+                          {
+                            "name": "GSWDLL16.DLL",
+                            "type": "file",
+                            "id": "1ipIIAos7thoT0-VBfzUIShUfQlhO7MQg",
+                            "mimeType": "application/x-dosexec",
+                            "size": "50352"
+                          },
+                          {
+                            "name": "GSW16.EXE",
+                            "type": "file",
+                            "id": "1w5qw_z9M1Q4qe3b1kpM73hFoBKqeGTne",
+                            "mimeType": "application/x-dosexec",
+                            "size": "399984"
+                          },
+                          {
+                            "name": "GSWDLL.DLL",
+                            "type": "file",
+                            "id": "1NFxo3ISv3f-d7h93q__a4HQwlTHTcvrq",
+                            "mimeType": "application/x-dosexec",
+                            "size": "34828"
+                          },
+                          {
+                            "name": "MSDNTB.DLL",
+                            "type": "file",
+                            "id": "1NOcttIkGdF9_ceAnj0r2CApb_ImaJeep",
+                            "mimeType": "application/x-dosexec",
+                            "size": "37040"
+                          },
+                          {
+                            "name": "RELEASE.TXT",
+                            "type": "file",
+                            "id": "13dIyVzGaFjog4yR81Gdonmov7HLvVNEk",
+                            "mimeType": "text/plain",
+                            "size": "1315"
+                          },
+                          {
+                            "name": "HLP256.DLL",
+                            "type": "file",
+                            "id": "1eJbIb6Qd9j2TJnIJGDy63xeod54BeZtX",
+                            "mimeType": "application/x-dosexec",
+                            "size": "73856"
+                          },
+                          {
+                            "name": "LINDO.EXE",
+                            "type": "file",
+                            "id": "1d_8E4O_WAumnZk-VVLlr-2m9VcO_I_Ef",
+                            "mimeType": "application/x-dosexec",
+                            "size": "1811270"
+                          },
+                          {
+                            "name": "LDBX3.BMP",
+                            "type": "file",
+                            "id": "197i8NIiN3ZQKlYBDc8S6uoBh5dWI0tgY",
+                            "mimeType": "image/bmp",
+                            "size": "134326"
+                          },
+                          {
+                            "name": "HEADER.BMP",
+                            "type": "file",
+                            "id": "1Z6fDgUb3gzy3hwm5et_ymwmuhecb-aZW",
+                            "mimeType": "image/bmp",
+                            "size": "7294"
+                          },
+                          {
+                            "name": "UNSTALL.EXE",
+                            "type": "file",
+                            "id": "1mvfOtasoQ_-amWAlOQvIipbGi6GNBcdu",
+                            "mimeType": "application/x-dosexec",
+                            "size": "62896"
+                          },
+                          {
+                            "name": "GSWAG16.DLL",
+                            "type": "file",
+                            "id": "1gqSeRFXZUguKAf05wk51aRVqZfL4qlkf",
+                            "mimeType": "application/x-dosexec",
+                            "size": "174592"
+                          },
+                          {
+                            "name": "GSWLINK2.DLL",
+                            "type": "file",
+                            "id": "1v27dz5ygv1DCxRI69bueEGKA04wDLlVI",
+                            "mimeType": "application/x-dosexec",
+                            "size": "7680"
+                          },
+                          {
+                            "name": "LOGOBACK.BMP",
+                            "type": "file",
+                            "id": "1EeC0mHiPRzDo_GR5xdJe_vw5uHklGffQ",
+                            "mimeType": "image/bmp",
+                            "size": "15958"
+                          }
+                        ],
+                        "total_files": 144
+                      },
+                      {
+                        "name": "optimizacion-dianmica-cerda-20-210.pdf",
+                        "type": "file",
+                        "id": "15zmmRZfFW2vPuUnGhkc622Q7Wr19eGZb",
+                        "mimeType": "application/pdf",
+                        "size": "9489133"
+                      },
+                      {
+                        "name": "Opti_problemas_.docx",
+                        "type": "file",
+                        "id": "12zsek5W8Zpg2LMnHui-QIU_xO23cP_nd",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "16543"
+                      },
+                      {
+                        "name": "dualidad.pdf",
+                        "type": "file",
+                        "id": "1J66WnRjnTGwUf9y0B3C2RgqVrHc0fDFu",
+                        "mimeType": "application/pdf",
+                        "size": "118561"
+                      },
+                      {
+                        "name": "tc3001-08-intro-sensibilidad.pdf",
+                        "type": "file",
+                        "id": "1qqh-K1pgIUz5Sygf6UbARlwNj1jo3SJF",
+                        "mimeType": "application/pdf",
+                        "size": "382250"
+                      },
+                      {
+                        "name": "reporte_semanal.pdf",
+                        "type": "file",
+                        "id": "1O14RqmUWWGA310Rs49Tvc-WPsiDh7-Ff",
+                        "mimeType": "application/pdf",
+                        "size": "797311"
+                      },
+                      {
+                        "name": "LINOPT.pdf",
+                        "type": "file",
+                        "id": "1zPmAV72LqbRy_pVudhtc_dpRs8-T2pMd",
+                        "mimeType": "application/pdf",
+                        "size": "379939"
+                      },
+                      {
+                        "name": "DUALIDAD_EN_PROGRAMACIÓN_LINEAL_CON_LINDO.pdf",
+                        "type": "file",
+                        "id": "1A4vg7Ka2iw_LUO0x6NNkknGX3P79KvV7",
+                        "mimeType": "application/pdf",
+                        "size": "215798"
+                      },
+                      {
+                        "name": "ExplicacionResultadosLINDO.pdf",
+                        "type": "file",
+                        "id": "1s6d_Ddx2QdpRG27wSD0QjWCOhIXJK8E-",
+                        "mimeType": "application/pdf",
+                        "size": "46154"
+                      },
+                      {
+                        "name": "decisiones_bajo_condiciones_de_riesgo_abet_tema.pdf",
+                        "type": "file",
+                        "id": "1KrssWaR5Smnn6uR_veHAUPDTJT_AHHm7",
+                        "mimeType": "application/pdf",
+                        "size": "1402281"
+                      },
+                      {
+                        "name": "lindo_p.pdf",
+                        "type": "file",
+                        "id": "1gv-WvQbyICq2kvtPy-3yo1d9VABLq8ks",
+                        "mimeType": "application/pdf",
+                        "size": "849500"
+                      },
+                      {
+                        "name": "manual-lindo.pdf",
+                        "type": "file",
+                        "id": "15WKswv9TkQ-Z4DwE_ipZfiqYJ9SObVUQ",
+                        "mimeType": "application/pdf",
+                        "size": "77032"
+                      },
+                      {
+                        "name": "Igor_Griva,_Stephen_G._Nash,_Ariela_Sofer_-_Linear_and_nonlinear_optimization-Society_for_Industrial_and_Applied_Mathematics_(2009).pdf",
+                        "type": "file",
+                        "id": "1DlQEKVDgGEmg4yaCNUBXa5_q67nw6Q6I",
+                        "mimeType": "application/pdf",
+                        "size": "3513797"
+                      },
+                      {
+                        "name": "Temas_de_matematica_para_economia.pdf",
+                        "type": "file",
+                        "id": "1mqmdSfgRi_TGJP6dO92oW_TU6L4sxloZ",
+                        "mimeType": "application/pdf",
+                        "size": "1013928"
+                      }
+                    ],
+                    "total_files": 157
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_(5).pdf",
+                    "type": "file",
+                    "id": "1QOGKCMY0VSZenxw7nrUpW7Ps-4S88ZW4",
+                    "mimeType": "application/pdf",
+                    "size": "1549230"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_sobre_dualidad.pdf",
+                    "type": "file",
+                    "id": "1U0RVVgMHNIJhY63wCULnmwc3TeY1GJQU",
+                    "mimeType": "application/pdf",
+                    "size": "695124"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_(4).pdf",
+                    "type": "file",
+                    "id": "1vzX4Y-FBsEgsa6O4IPMB2IXGy3nlBjIK",
+                    "mimeType": "application/pdf",
+                    "size": "972906"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_(3).pdf",
+                    "type": "file",
+                    "id": "1EI_mIr0ogvPwuHASXe37cM4Ry28jOZUF",
+                    "mimeType": "application/pdf",
+                    "size": "781399"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_(1).pdf",
+                    "type": "file",
+                    "id": "1nhIymIXwg8YFwth1HJjpkjd60ARoSyrE",
+                    "mimeType": "application/pdf",
+                    "size": "1536907"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_(2).pdf",
+                    "type": "file",
+                    "id": "1nwESWUZil69weIMbRvc3xu9ITgmRKy5h",
+                    "mimeType": "application/pdf",
+                    "size": "778810"
+                  },
+                  {
+                    "name": "Lista_de_ejercicios_para_el_examen_final.pdf",
+                    "type": "file",
+                    "id": "101_M60tYebGv8nRgMD8yJqbHJ-ePZPgR",
+                    "mimeType": "application/pdf",
+                    "size": "4255483"
+                  },
+                  {
+                    "name": "Clase_Practica.jpg",
+                    "type": "file",
+                    "id": "15lGED3ECeRkjBZPjgStiT9QgbxWAFxLo",
+                    "mimeType": "image/jpeg",
+                    "size": "1120673"
+                  }
+                ],
+                "total_files": 167
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "1I3-6LVHoNLF6fiXZRC4Xfa8FxKYcEZTH",
+                "children": [
+                  {
+                    "name": "DUALIDAD_EN_PROGRAMACIÓN_LINEAL_CON_LINDO.pdf",
+                    "type": "file",
+                    "id": "11_qGY0kgaBvgLVjLnOth2h5-LW2ctCTs",
+                    "mimeType": "application/pdf",
+                    "size": "220829"
+                  },
+                  {
+                    "name": "geometriaweb.pdf",
+                    "type": "file",
+                    "id": "18F9NWdrA8EEHR7I8BHk7LAFWUb4CVAsS",
+                    "mimeType": "application/pdf",
+                    "size": "269178"
+                  },
+                  {
+                    "name": "Formulacion_de_modelos_de_optimizacion.pdf",
+                    "type": "file",
+                    "id": "1d0eGWl0OwAp2mpSFEf_3phbS9fcy7YNs",
+                    "mimeType": "application/pdf",
+                    "size": "63546"
+                  },
+                  {
+                    "name": "manual-lindo.pdf",
+                    "type": "file",
+                    "id": "1CwkG31I6Ip1KzGry2xy0BmKndkX7cD0G",
+                    "mimeType": "application/pdf",
+                    "size": "77032"
+                  },
+                  {
+                    "name": "Edwin_K._P._Chong,_Stanislaw_H._Zak_-_An_Introduction_to_Optimization-Wiley_(2013).pdf",
+                    "type": "file",
+                    "id": "1zB3Bv7XvZL-D8k020NuII8fNrVnFyY7d",
+                    "mimeType": "application/pdf",
+                    "size": "20769177"
+                  },
+                  {
+                    "name": "Matthew_O._Jackson,_Andrew_McLennan_-_Foundations_in_Microeconomic_Theory_A_Volume_in_Honor_of_Hugo_F._Sonnenschein-Springer_(2008).pdf",
+                    "type": "file",
+                    "id": "1sOsqkhrioxJ33aiMwnxwkYtEw6y54dM1",
+                    "mimeType": "application/pdf",
+                    "size": "29242687"
+                  },
+                  {
+                    "name": "(Wiley-Interscience_series_in_discrete_mathematics_and_optimization)_Edwin_K._P._Chong,_Stanislaw_H._Zak_-_An_introduction_to_optimization-Wiley_(2001).pdf",
+                    "type": "file",
+                    "id": "1rNtdqFZgfH7XuG97wHO09IzEXARkV2Zx",
+                    "mimeType": "application/pdf",
+                    "size": "19483883"
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 174
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "13wZS-QWw4nH6JVVUbzEbatqmM8UzL7CE",
+            "children": [
+              {
+                "name": "Examen_Final_221_-_Enunciados.pdf",
+                "type": "file",
+                "id": "1M-ucbDOH1Uth_v5B45TCb84eZGXk6b-f",
+                "mimeType": "application/pdf",
+                "size": "107767"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1YS-NQ_7plbR6LS-CP05D1W373lPenzmJ",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Final_2020-2.pdf",
+                "type": "file",
+                "id": "165S1wlAf2LGV5bhJ94JH1yzmN7fAQ0Nm",
+                "mimeType": "application/pdf",
+                "size": "202358"
+              },
+              {
+                "name": "Final_2020-1",
+                "type": "file",
+                "id": "17rKF6rLd_mBk0g1-7ihEk201yoeibg1j",
+                "mimeType": "application/pdf",
+                "size": "36362"
+              },
+              {
+                "name": "Final.pdf",
+                "type": "file",
+                "id": "1-w7PbF2uPlx3QisHpK2YxCnPfWtaVatO",
+                "mimeType": "application/pdf",
+                "size": "787464"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "11ymH6VOd9UJMoQ3p4Z6mFIN-gqVnpqbB",
+            "children": [
+              {
+                "name": "Examen_Parcial_221_-_Enunciados.pdf",
+                "type": "file",
+                "id": "1RU6PfJfyyiiE3BI5UyixP4OFff9PTiXi",
+                "mimeType": "application/pdf",
+                "size": "200375"
+              },
+              {
+                "name": "Parcial_2021-2.pdf",
+                "type": "file",
+                "id": "1ioFBydN2a3KByRFS0Do8djU1nNrH6mf5",
+                "mimeType": "application/pdf",
+                "size": "105375"
+              },
+              {
+                "name": "Parcial_2020-2",
+                "type": "file",
+                "id": "13s8Tj8cb7iNytOM5BABn-sZaDvvQH-dI",
+                "mimeType": "application/pdf",
+                "size": "43492"
+              },
+              {
+                "name": "Parcial",
+                "type": "file",
+                "id": "12XRuIFfzOdSjMmbIi737f9HZ4kYvrMWH",
+                "mimeType": "application/pdf",
+                "size": "895429"
+              },
+              {
+                "name": "Parcial",
+                "type": "file",
+                "id": "1lLGiU-oGeXRIrsNJJpFrW2P0eA1XPNpq",
+                "mimeType": "application/pdf",
+                "size": "892277"
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "PC'S",
+            "type": "folder",
+            "id": "1clv9eeztc_kf8BQkRBwz0niJrV78MAJ8",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1R09st1O1-j8UeYxHji_hf4YerdLGpQe-",
+                "children": [
+                  {
+                    "name": "PC1_221_-_Enunciados.pdf",
+                    "type": "file",
+                    "id": "192P8wKm5GaNle-oncyGukkJRUfUBdO-2",
+                    "mimeType": "application/pdf",
+                    "size": "195452"
+                  },
+                  {
+                    "name": "PC3_221_-_Enunciados.pdf",
+                    "type": "file",
+                    "id": "1aet4eao0CeNYMf6sZDagz7rfUkBYJrYk",
+                    "mimeType": "application/pdf",
+                    "size": "238304"
+                  },
+                  {
+                    "name": "2022-1_PC4.pdf",
+                    "type": "file",
+                    "id": "1o9NAvjoWFm_NicKpLtXBOn-JJ6RNaPSK",
+                    "mimeType": "application/pdf",
+                    "size": "319958"
+                  },
+                  {
+                    "name": "PC2_221_-_Enunciados.pdf",
+                    "type": "file",
+                    "id": "1-PLmMBQFeNVjxj-ElER9t4hr9hvnbxor",
+                    "mimeType": "application/pdf",
+                    "size": "188532"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "PC4_2021-2.pdf",
+                "type": "file",
+                "id": "1C1E9GxjPh_F1htqgmvYJBZvu2wNrNqSK",
+                "mimeType": "application/pdf",
+                "size": "25763"
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1el9x9Grk8nhzsnWAHwoEr4d3aWxgmPlI",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "PC4_2020-2.pdf",
+                "type": "file",
+                "id": "1ttmAWhNrvn8n8hhas0O5sMTmVW_uRB_N",
+                "mimeType": "application/pdf",
+                "size": "133591"
+              },
+              {
+                "name": "PC2_2020-2.pdf",
+                "type": "file",
+                "id": "11rbBWYvtF-2bUOHJnawXDGxP2ab_iZPp",
+                "mimeType": "application/pdf",
+                "size": "39014"
+              },
+              {
+                "name": "PC1_2020-2.pdf",
+                "type": "file",
+                "id": "1GdhB5GpEGTfWoJBJLp1RGfxilaqfRava",
+                "mimeType": "application/pdf",
+                "size": "23815"
+              },
+              {
+                "name": "PC2_2020-1",
+                "type": "file",
+                "id": "1imCFYhlpo2oLSMqZ-4aQLZehFVs2W18Q",
+                "mimeType": "application/pdf",
+                "size": "76244"
+              },
+              {
+                "name": "PC1_2020-1",
+                "type": "file",
+                "id": "15EkMC36N7z9NFLrGBeZNNfE-QE5Jc-Cd",
+                "mimeType": "application/pdf",
+                "size": "33405"
+              },
+              {
+                "name": "PC4_2020-1",
+                "type": "file",
+                "id": "18hNgHqZQH_FQqDn1cZLu-EZsDzAWq8Rw",
+                "mimeType": "application/pdf",
+                "size": "29709"
+              },
+              {
+                "name": "PC1.pdf",
+                "type": "file",
+                "id": "1LydqqkvT9A9nnuBid2kegJYIopl4IqET",
+                "mimeType": "application/pdf",
+                "size": "995534"
+              },
+              {
+                "name": "PC4.pdf",
+                "type": "file",
+                "id": "11dE_Et2T9XuQPVnDx3aPXbkPoq-CGK3x",
+                "mimeType": "application/pdf",
+                "size": "1249197"
+              },
+              {
+                "name": "PC1.jpg",
+                "type": "file",
+                "id": "1w5SEwfH9J7xoxXLy1E68xPqU7Y-Yh_6o",
+                "mimeType": "image/jpeg",
+                "size": "1151981"
+              },
+              {
+                "name": "PC1.jpg",
+                "type": "file",
+                "id": "1ZQpnmFnWMXOA_JNCvWfs0HsVYPIoumyO",
+                "mimeType": "image/jpeg",
+                "size": "1028407"
+              },
+              {
+                "name": "PC1.pdf",
+                "type": "file",
+                "id": "1ekvaA-JC8HWy-i8b08aEq66mDrOLICJY",
+                "mimeType": "application/pdf",
+                "size": "924416"
+              },
+              {
+                "name": "PC3_2020-1",
+                "type": "file",
+                "id": "1xI4jj_-P9vvs8fZg8dYs2PWtp8dii70Q",
+                "mimeType": "application/pdf",
+                "size": "48539"
+              },
+              {
+                "name": "PC2.pdf",
+                "type": "file",
+                "id": "1lyW3_vGonpMgRaDkjGRDJ0ReUDiqqc_m",
+                "mimeType": "application/pdf",
+                "size": "151288"
+              },
+              {
+                "name": "Pueba_de_entrada.doc",
+                "type": "file",
+                "id": "1Za9C6CrlV6T0oGJG3tCcyXdRY0MPGwbR",
+                "mimeType": "application/msword",
+                "size": "74240"
+              }
+            ],
+            "total_files": 19
+          }
+        ],
+        "total_files": 205
+      }
+    ],
+    "total_files": 205
+  }
+}

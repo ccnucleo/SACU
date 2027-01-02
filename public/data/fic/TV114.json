@@ -1,0 +1,44 @@
+{
+  "course_id": "TV114",
+  "course_name": "Topografía_II",
+  "id": "1RK1PimGeWulEZUZ5uJ3lA1vTYqF6LzID",
+  "scanned_at": "2026-12-26T08:03:36.041Z",
+  "tree": {
+    "name": "Topografía_II",
+    "type": "folder",
+    "id": "1RK1PimGeWulEZUZ5uJ3lA1vTYqF6LzID",
+    "children": [
+      {
+        "name": "TOPOGRAFIA_II",
+        "type": "folder",
+        "id": "181-y2XmE42jHm-DWAu_fydyV-uZ6EKll",
+        "children": [
+          {
+            "name": "URIBE",
+            "type": "folder",
+            "id": "1TFFBC1OVrgY8OvJUGnQDczNJJs1XI9XQ",
+            "children": [
+              {
+                "name": "UNI_2022_I-tv114_J_E.final_SOL.pdf",
+                "type": "file",
+                "id": "1RZ-6iNyZAosHCpu_aosAjOX46CllEGQ0",
+                "mimeType": "application/pdf",
+                "size": "388488"
+              },
+              {
+                "name": "SOLUCION_TOPOGRAFIA_II.pdf",
+                "type": "file",
+                "id": "14vXL0rK6qmtE47JYmJmL-PPYQbeTWkPK",
+                "mimeType": "application/pdf",
+                "size": "162882"
+              }
+            ],
+            "total_files": 2
+          }
+        ],
+        "total_files": 2
+      }
+    ],
+    "total_files": 2
+  }
+}

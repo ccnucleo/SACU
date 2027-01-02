@@ -1,0 +1,547 @@
+{
+  "course_id": "FEE61",
+  "course_name": "Macroeconomía_Dinámica",
+  "id": "1m6WE24tlC3jJdvJvrKBqXXHhDtm0laBs",
+  "scanned_at": "2026-12-26T08:09:35.409Z",
+  "tree": {
+    "name": "Macroeconomía_Dinámica",
+    "type": "folder",
+    "id": "1m6WE24tlC3jJdvJvrKBqXXHhDtm0laBs",
+    "children": [
+      {
+        "name": "Macroeconomía_Dinamica",
+        "type": "folder",
+        "id": "1j3jzVe0SxSKZYj9vHweY8-tjBKGCmt_5",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1alfl5kR3r3kM0qziDI8HyiqesPC-a24B",
+            "children": [
+              {
+                "name": "Prof._Olivares",
+                "type": "folder",
+                "id": "1UedCl_M1yyjmuXegHRzq-zujXZ6tNlM9",
+                "children": [
+                  {
+                    "name": "Modelo_Diamond.pdf",
+                    "type": "file",
+                    "id": "1taer_zMeiZ7FmiqzsAKK9jItu27g3Pjf",
+                    "mimeType": "application/pdf",
+                    "size": "869608"
+                  },
+                  {
+                    "name": "Crecimiento_Económico.pdf",
+                    "type": "file",
+                    "id": "1AXnIXU7WROWxISfxBzOymfRAmmq_FJdM",
+                    "mimeType": "application/pdf",
+                    "size": "2090686"
+                  },
+                  {
+                    "name": "Modelo_DSGE_-_Taylor_(13-08-20).pdf",
+                    "type": "file",
+                    "id": "1lwAZsy1q5NywUw9kpmBQfAU2WfIvklrv",
+                    "mimeType": "application/pdf",
+                    "size": "790425"
+                  },
+                  {
+                    "name": "Introducción_DSGE_(08-08-20).pdf",
+                    "type": "file",
+                    "id": "1nIrjQ9YKAlv1plAGGJStD42yGPdZYoCr",
+                    "mimeType": "application/pdf",
+                    "size": "1431481"
+                  },
+                  {
+                    "name": "Modelo_DSGE_-_Fischer_(08-08-20).pdf",
+                    "type": "file",
+                    "id": "1xGXsvWqcrgAxgzjAQY6sYev2uVWrCH9g",
+                    "mimeType": "application/pdf",
+                    "size": "558474"
+                  },
+                  {
+                    "name": "Ciclos_Económicos_Reales_-_NK.pdf",
+                    "type": "file",
+                    "id": "1nw_wyiZQpGidp8iIb61Sv56NDCJvBRqS",
+                    "mimeType": "application/pdf",
+                    "size": "1178758"
+                  },
+                  {
+                    "name": "Modelo_RBC.pdf",
+                    "type": "file",
+                    "id": "16HOCn70nDA5037EQ5flvjsO1Y92V-bA8",
+                    "mimeType": "application/pdf",
+                    "size": "658286"
+                  },
+                  {
+                    "name": "Solución_general_-_Modelo_RBC.pdf",
+                    "type": "file",
+                    "id": "1EfPjdo32lZuZjthR863lIiCvzJXdLBCt",
+                    "mimeType": "application/pdf",
+                    "size": "1375907"
+                  },
+                  {
+                    "name": "Macroec_Dinamica_Hamilton_Galindo.pdf",
+                    "type": "file",
+                    "id": "1CQQU1_LqPlcNqKodKOAj5zyTBt87ZzgT",
+                    "mimeType": "application/pdf",
+                    "size": "6317777"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "Prof._Huaman",
+                "type": "folder",
+                "id": "1ESoiqOtYat5xHON933bKGJyTKoUQOzP2",
+                "children": [
+                  {
+                    "name": "TEORÍA-PPT",
+                    "type": "folder",
+                    "id": "1MgKigb4AJ_qpvU8HcQth_Bp7IS8KadB2",
+                    "children": [
+                      {
+                        "name": "3.2._MACRODINÁMICA_MODELO_DE_RAMSEY_(complementario).pdf",
+                        "type": "file",
+                        "id": "1zGB9mBE9RNEDv9ycSZmRbSOi7OlW2YXF",
+                        "mimeType": "application/pdf",
+                        "size": "8827816"
+                      },
+                      {
+                        "name": "7._CICLOS_ECONÓMICOS_REALES_(CER)_(2).pdf",
+                        "type": "file",
+                        "id": "1cnqGUYf5_Yc0ZUUUt_q_FKqcCrBjqrGc",
+                        "mimeType": "application/pdf",
+                        "size": "1116045"
+                      },
+                      {
+                        "name": "6._NUEVA_TEORÍA_DEL_CRECIMIENTO_(2).pdf",
+                        "type": "file",
+                        "id": "1oPyIhsyzIJwa8PtL-vrC1kMbD8GJf5kC",
+                        "mimeType": "application/pdf",
+                        "size": "1744327"
+                      },
+                      {
+                        "name": "8._EL_CONSUMO_(2).pdf",
+                        "type": "file",
+                        "id": "1HFkXLjyZqgp4hREcfooNIC9ihhMQRUeK",
+                        "mimeType": "application/pdf",
+                        "size": "1592054"
+                      },
+                      {
+                        "name": "5._MODELO_I_+_D_(1).pdf",
+                        "type": "file",
+                        "id": "1TpBkWlTe-LH7JpVcgj_5WDDUcA-c2Mlz",
+                        "mimeType": "application/pdf",
+                        "size": "1598765"
+                      },
+                      {
+                        "name": "4._MACRODINÁMICA_MODELO_DE_DIAMOND_v1_(3).pdf",
+                        "type": "file",
+                        "id": "17kcpjFeLF1P4Moi9M6Mf6SaY4OZmH8aN",
+                        "mimeType": "application/pdf",
+                        "size": "186089"
+                      },
+                      {
+                        "name": "3.1._MACRODINÁMICA_MODELO_DE_RAMSEY_v2.pdf",
+                        "type": "file",
+                        "id": "1gI2AyqO-P48Gu7F2pOOZy6w1_Ebd-xnq",
+                        "mimeType": "application/pdf",
+                        "size": "497520"
+                      },
+                      {
+                        "name": "2._MACRODINÁMICA_MODELO_DE_SOLOW.pdf",
+                        "type": "file",
+                        "id": "1b9J8AEC8lBviQGkyMp6Kt-jDwu8pty0c",
+                        "mimeType": "application/pdf",
+                        "size": "624902"
+                      },
+                      {
+                        "name": "1._MACRODINÁMICA_INTRODUCCIÓN.pdf",
+                        "type": "file",
+                        "id": "1lbJ5v1BhOIQfQ53HRm-9puFEBQCgjE4A",
+                        "mimeType": "application/pdf",
+                        "size": "283242"
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "FINAL.pdf",
+                    "type": "file",
+                    "id": "1gC1x5x1EMmwYs1ada0nuoJlmmpbbDJBD",
+                    "mimeType": "application/pdf",
+                    "size": "121969"
+                  },
+                  {
+                    "name": "PC3.pdf",
+                    "type": "file",
+                    "id": "19SF8f59NkRz8gQBkyFVEueVhZeMIGXcz",
+                    "mimeType": "application/pdf",
+                    "size": "127071"
+                  },
+                  {
+                    "name": "PARCIAL.pdf",
+                    "type": "file",
+                    "id": "117BeXIkTMykf9eWR7bKDEhlP9KhzftyT",
+                    "mimeType": "application/pdf",
+                    "size": "242712"
+                  },
+                  {
+                    "name": "PC2.pdf",
+                    "type": "file",
+                    "id": "13kDmXx15zPweaYi2cyfmIJRjwODrPG9G",
+                    "mimeType": "application/pdf",
+                    "size": "250582"
+                  },
+                  {
+                    "name": "PC1.pdf",
+                    "type": "file",
+                    "id": "1kJ0TbzhowMAPasC4Rl4BgDakws22WJXP",
+                    "mimeType": "application/pdf",
+                    "size": "251236"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "Ejercicios",
+                "type": "folder",
+                "id": "1Xz9cK3mSC2zR1AgIhmwzJuJZC6MhEhAe",
+                "children": [
+                  {
+                    "name": "IMG-20190718-WA0074.jpg",
+                    "type": "file",
+                    "id": "1Y3G8BSGbda5hOl7FDs1fGz4dgTfS9fk_",
+                    "mimeType": "image/jpeg",
+                    "size": "67760"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 24
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1xfbSeWZdaYdxtS81vaRo_69TIiUrlZt0",
+            "children": [
+              {
+                "name": "Silabo_Macroeconomia_Dinámica_Gregorio.pdf",
+                "type": "file",
+                "id": "1WrTIu6v-aOI_XTh8H9fmZ5JtVA27oypv",
+                "mimeType": "application/pdf",
+                "size": "1083504"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1z3H06EzxcKx7L60qzi2Rkuzn9L2aV9gq",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "116PiCuKwfDJTtIicJZnLS6hnBFzgddpT",
+                "children": [
+                  {
+                    "name": "Prof._Olivares",
+                    "type": "folder",
+                    "id": "1rApbub9o27_135-rYS800SNa9wyT6MHl",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PRACTICAS_MACRODINAMICA_OLIVARES.pdf",
+                        "type": "file",
+                        "id": "1zKhC9PloeEmBcuSdwQE4dmgSxUG6qUIm",
+                        "mimeType": "application/pdf",
+                        "size": "366191"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1cyHlZGcUCe73mbkpVL6K_GOxS9iVd-x6",
+                "children": [
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1Gm8vUWQ4z3IwOHdqqs7IO-gosfNG8dJY",
+                    "children": [
+                      {
+                        "name": "3raPC_21-2.pdf",
+                        "type": "file",
+                        "id": "1yh-zdOJHsM8zIEzuf5ZI9FXt6IILxRse",
+                        "mimeType": "application/pdf",
+                        "size": "245812"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "1mbvFluEw6L4-qgquMbZ_hWdLe1g21ZfS",
+                        "mimeType": "application/pdf",
+                        "size": "579898"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1n-phn6B08eDxt5grHuz2ugayoOIRetGf",
+                "children": [
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1mSnOcLhLiewqltd_tbEyVKv3lNVFk3Pd",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "1aCH3QU0q7UHjGnZndPGzFq4a09n1j8ee",
+                        "mimeType": "application/pdf",
+                        "size": "298746"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Olivares",
+                    "type": "folder",
+                    "id": "1GQdiHKZBu__JHuMFHm91j7aA7x-hr5O8",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MACRODINAMICA_OLIVARES.pdf",
+                        "type": "file",
+                        "id": "1CnEk-LgDwhvMZ4ZaGfiYL-d1f5-GpAMS",
+                        "mimeType": "application/pdf",
+                        "size": "917174"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1d2su-zsY3cCGPn8AeIfQfQ4oH-LtKITf",
+                "children": [
+                  {
+                    "name": "Prof._Olivares",
+                    "type": "folder",
+                    "id": "1RLDLA67SP5FT6GsEY7nx8VaYfDrMfR3K",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MACRODINAMICA_OLIVARES.pdf",
+                        "type": "file",
+                        "id": "1XpQosouSyCltgTkrpsElTh159hmsj9LX",
+                        "mimeType": "application/pdf",
+                        "size": "330693"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1QndB3LaC4VOXtg6Xo2Lu8RHD6mNP9-cR",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MACRODINAMICA_HUAMAN",
+                        "type": "file",
+                        "id": "1NMJjD4MzB5n2FPcQi4u8PQ0yvcECbaeT2LQfDfQ0m7M",
+                        "mimeType": "application/vnd.google-apps.document",
+                        "size": "2570386"
+                      },
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "1vOEuapGANk9lEvd-cS62Zshfl928YaGg",
+                        "mimeType": "application/pdf",
+                        "size": "2425715"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1KyZ2o2p8Zeo2Z93VWS0qlgizpo3ENP54",
+            "children": [
+              {
+                "name": "macroeconomia-avanzada-romer-3-ed.pdf",
+                "type": "file",
+                "id": "1xfe8RVwLo4BNaEmCD_kFqmpBNyRs29hV",
+                "mimeType": "application/pdf",
+                "size": "41639523"
+              },
+              {
+                "name": "Solucionario_Romer_(ingles).pdf",
+                "type": "file",
+                "id": "1g3Doy8BP1nO_gxcupx7nKYAUhWMjeLEM",
+                "mimeType": "application/pdf",
+                "size": "17835369"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1i7L6XSqRW5v5jv9F0hesRTRdMBqNfbId",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1eTF89WrOWe0qiAdOwvvYH_JDjMYGN7fu",
+                "children": [
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1AgiiL0rL3Nev06-UL2b1_bL_JdZGNu5l",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "14QfXHJTc_tzSBxL4RVh5zXkYxct4Shcs",
+                        "mimeType": "application/pdf",
+                        "size": "761339"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1N6uYCQJVVVPHjqeVSfbkPzmyMrc7f1aO",
+                "children": [
+                  {
+                    "name": "Prof._Olivares",
+                    "type": "folder",
+                    "id": "1iYjQ9WGoK7DfIqZlgVn1M2BCyHO-YL3n",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MACRODINAMICA_OLIVARES.pdf",
+                        "type": "file",
+                        "id": "1ypIUPT-nTKlPKnlVFrCk0pQHr5HUpN1D",
+                        "mimeType": "application/pdf",
+                        "size": "589664"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1LAaex8cndLv8OZrFIwh8DS3OT6ZFARHL",
+                    "children": [
+                      {
+                        "name": "EX._PARCIAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1vEljM_5Xhqr_Perm3aEUFKyaCQeoPDXL",
+                        "mimeType": "application/pdf",
+                        "size": "303062"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "1aub-gxpdEj3eJ1sm7VYBuHH4XsfyBMWA",
+                        "mimeType": "application/pdf",
+                        "size": "563387"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "16ng_hLGlY6OOdbR4Cu7zMYOCDQjzX0Xc",
+                "children": [
+                  {
+                    "name": "Prof._Gregorio",
+                    "type": "folder",
+                    "id": "16aS8r2Bd5AlrBk_8uEe-_-bFFw9dwyYR",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MACRODINAMICA_GREGORIO.pdf",
+                        "type": "file",
+                        "id": "1GNmV9OmTws8bl4yUa2e0tuD-hKHDIci_",
+                        "mimeType": "application/pdf",
+                        "size": "293349"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Huaman",
+                    "type": "folder",
+                    "id": "1iFF4qkLqUBSM3gFpwPXj0sDox5N60_3r",
+                    "children": [
+                      {
+                        "name": "EX._FINAL_21-2.pdf",
+                        "type": "file",
+                        "id": "1KTbte-nOqFmpO3OXTQkYM1gvdEQva1Z9",
+                        "mimeType": "application/pdf",
+                        "size": "119761"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_MACRODINAMICA_HUAMAN.pdf",
+                        "type": "file",
+                        "id": "1BMSAyedWolDHVVAfvZzCDSyedjvdvRQG",
+                        "mimeType": "application/pdf",
+                        "size": "480950"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Olivares",
+                    "type": "folder",
+                    "id": "10yZ4ccW0cOwRJq4iNS_-mit8yrAjFDkt",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MACRODINAMICA_OLIVARES.pdf",
+                        "type": "file",
+                        "id": "1pAqe7SS-4L7Lh-QeV9LSXxEtlH3CPhWU",
+                        "mimeType": "application/pdf",
+                        "size": "806004"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 4
+              }
+            ],
+            "total_files": 8
+          }
+        ],
+        "total_files": 43
+      }
+    ],
+    "total_files": 43
+  }
+}

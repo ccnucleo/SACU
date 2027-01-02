@@ -1,0 +1,982 @@
+{
+  "course_id": "BMA03",
+  "course_name": "Álgebra_Lineal",
+  "id": "1CQxtYFz4SEEKiAnJW8y6Lh2ZjJKUypcb",
+  "scanned_at": "2026-12-26T08:15:00.765Z",
+  "tree": {
+    "name": "Álgebra_Lineal",
+    "type": "folder",
+    "id": "1CQxtYFz4SEEKiAnJW8y6Lh2ZjJKUypcb",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1E1eUNtgqWIrS0h8HoBXmtjNNUlKacZof",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1S07W8kqEwOIhhgxAud6_3BzJXqtQo9Yo",
+            "children": [
+              {
+                "name": "Susti_19-2.jpeg",
+                "type": "file",
+                "id": "1g4aBiG_XwqXLA398v2mGYGbZVJz2kSEy",
+                "mimeType": "image/jpeg",
+                "size": "100527"
+              },
+              {
+                "name": "Susti_18-2.pdf",
+                "type": "file",
+                "id": "1DYMSae9bMwvFCkMF9koR1L_oTxYMk_Vr",
+                "mimeType": "application/pdf",
+                "size": "906703"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "SILABO_A.LINEAL.pdf",
+            "type": "file",
+            "id": "1Q_OnrcMut4kahvvppTFOxhIbigb_ZK32",
+            "mimeType": "application/pdf",
+            "size": "908942"
+          },
+          {
+            "name": "PRAC.DIRIGIDAS",
+            "type": "folder",
+            "id": "1Phv1MY8SXOBac79Ipx7VZMyXk3Rj7gXV",
+            "children": [
+              {
+                "name": "1ra_Dirigida_18-2_.pdf",
+                "type": "file",
+                "id": "1O277Aw6eQKclpn6J5_eJY40Fp1Hf9EfD",
+                "mimeType": "application/pdf",
+                "size": "679122"
+              },
+              {
+                "name": "1ra_Dirigida_18-2_Villalobos.pdf",
+                "type": "file",
+                "id": "1LD5IOlLqaeO-bs8kxYwBxZehu5lNdFYB",
+                "mimeType": "application/pdf",
+                "size": "1518194"
+              },
+              {
+                "name": "dirigida(18-2).pdf",
+                "type": "file",
+                "id": "1QElUWsZNqAPOiK_SkO_S77nPIBRWeR4E",
+                "mimeType": "application/pdf",
+                "size": "729113"
+              },
+              {
+                "name": "Lineal_Dirigida.pdf",
+                "type": "file",
+                "id": "1Pz2lLjo-Xh5cvZywUSrjXR4d9YSuDUGY",
+                "mimeType": "application/pdf",
+                "size": "576880"
+              },
+              {
+                "name": "Dirigida.pdf",
+                "type": "file",
+                "id": "1PukNVpc-4yyRjw26IjRyLnNBjT0mEPm2",
+                "mimeType": "application/pdf",
+                "size": "723021"
+              },
+              {
+                "name": "A.lineal_(dirigid).pdf",
+                "type": "file",
+                "id": "1PlV-IqULzWRzhJntDivb9mUxXr8HyndS",
+                "mimeType": "application/pdf",
+                "size": "752288"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1GJVU3hrrsqlRtX0OYyinGrvAy4vFrBTv",
+            "children": [
+              {
+                "name": "EX._FINAL_21-2.pdf",
+                "type": "file",
+                "id": "1xbAy7FrYQo8dizMv5AlUtR7WSwZJCN14",
+                "mimeType": "application/pdf",
+                "size": "481871"
+              },
+              {
+                "name": "Final_19-2.jpeg",
+                "type": "file",
+                "id": "171Egk-lruXT0F2hecd6nGEZSRXmgV9US",
+                "mimeType": "image/jpeg",
+                "size": "179566"
+              },
+              {
+                "name": "Final_18-2_Villalobos",
+                "type": "file",
+                "id": "1h6nR5CskuSaZAFRJT0e3LyidgrdoRTEL",
+                "mimeType": "image/jpeg",
+                "size": "2889789"
+              },
+              {
+                "name": "Final_18-2.pdf",
+                "type": "file",
+                "id": "1_C8Kj0aIh3cEyjMklmWk7kbyvYqq5VvX",
+                "mimeType": "application/pdf",
+                "size": "680748"
+              },
+              {
+                "name": "Final_19-1.jpg",
+                "type": "file",
+                "id": "1QkVx1K-J35aKchbh94jmcNaO8ewlXnoq",
+                "mimeType": "image/jpeg",
+                "size": "359294"
+              },
+              {
+                "name": "Final_15-1.png",
+                "type": "file",
+                "id": "1TUravGXEu3qTD4IyprCf6VhBv_QTbuwo",
+                "mimeType": "image/png",
+                "size": "504091"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1G5cO1AhekfXCq_PLGUJ4Z1HpEOIHXfDO",
+            "children": [
+              {
+                "name": "EP-A-AL-LIN-SOLUCIONARIO.pdf",
+                "type": "file",
+                "id": "1aNkgk5_s6UHCN9GE0IxYNVpu7Q71lYVD",
+                "mimeType": "application/pdf",
+                "size": "103688"
+              },
+              {
+                "name": "Parcial_19-2.jpeg",
+                "type": "file",
+                "id": "1wXBIjOvH3yS4DdZXuFszamoxZG9JCQEQ",
+                "mimeType": "image/jpeg",
+                "size": "144807"
+              },
+              {
+                "name": "Parcial_18-2.pdf",
+                "type": "file",
+                "id": "1lqSIh6Vd99KePTR260uZJ7MV1ONtsnku",
+                "mimeType": "application/pdf",
+                "size": "498590"
+              },
+              {
+                "name": "Parcial_19-1",
+                "type": "file",
+                "id": "1BZErlVGa2-SponBKPrJD45jGDoz3uOeK",
+                "mimeType": "image/jpeg",
+                "size": "2911419"
+              },
+              {
+                "name": "Parcial_17-2",
+                "type": "file",
+                "id": "10myGBeOowJLldNGraePCV9BJVZX8bDHh",
+                "mimeType": "application/pdf",
+                "size": "59442"
+              },
+              {
+                "name": "Parcial_15-1",
+                "type": "file",
+                "id": "1YhGVz3qV1wE9Ek3RXVnpCewRk1FERl7u",
+                "mimeType": "image/png",
+                "size": "436544"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1FvOnn_FxuCDJDqnWvf2xH0q75MRpRnfB",
+            "children": [
+              {
+                "name": "PC5",
+                "type": "folder",
+                "id": "17q_5HD8jHR0rdgSDQFOdrngz3VvUtkKc",
+                "children": [
+                  {
+                    "name": "PC5_(18-2)_-_Página_1.jpg",
+                    "type": "file",
+                    "id": "1OlWYnrv9ozsdsmb05Q6_FoFWAsHHnnOp",
+                    "mimeType": "image/jpeg",
+                    "size": "233673"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "PC4",
+                "type": "folder",
+                "id": "1S4VWBX2nlzJ_e5C_hsP1Lo9_7PeKgg-B",
+                "children": [
+                  {
+                    "name": "4taPC_21-2.pdf",
+                    "type": "file",
+                    "id": "12BblrcINfIAj3ibcmUYkBtwyVGODEofH",
+                    "mimeType": "application/pdf",
+                    "size": "68117"
+                  },
+                  {
+                    "name": "4ta_PC_19-2.jpeg",
+                    "type": "file",
+                    "id": "1XJYuFB3IMpYPDuRCGoIrWCo4FzIkepAd",
+                    "mimeType": "image/jpeg",
+                    "size": "134521"
+                  },
+                  {
+                    "name": "4ta_PC_16-1.jpeg",
+                    "type": "file",
+                    "id": "1ONpZLw-qxhCiK1_6u-uqiADzJb_aNViB",
+                    "mimeType": "image/jpeg",
+                    "size": "117493"
+                  },
+                  {
+                    "name": "4ta_PC_16-2",
+                    "type": "file",
+                    "id": "19dclJyR7DCxgUn0BJHfPgiohZkXE7ubY",
+                    "mimeType": "application/pdf",
+                    "size": "68072"
+                  },
+                  {
+                    "name": "4ta_PC_19-1",
+                    "type": "file",
+                    "id": "1w-rA1yoMOKyc-ohFu7wFpY4VlzHw6E0N",
+                    "mimeType": "image/jpeg",
+                    "size": "2894031"
+                  },
+                  {
+                    "name": "4ta_PC_18-1.pdf",
+                    "type": "file",
+                    "id": "1PiYZQL54PyqZ2AoQz3gl4CbaGL32lRe1",
+                    "mimeType": "application/pdf",
+                    "size": "735306"
+                  },
+                  {
+                    "name": "4ta_PC_17-2",
+                    "type": "file",
+                    "id": "1QFpbMTrgJtJtWmcrStHun-VexoE_DJFI",
+                    "mimeType": "image/jpeg",
+                    "size": "2761249"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "PC3",
+                "type": "folder",
+                "id": "1Y5FHxHexpyRXU8h5KkCJSW-uDf5o_8jv",
+                "children": [
+                  {
+                    "name": "3raPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1zu0w6nB03ZjV8z_lRSRiBZIz1DK2gBD2",
+                    "mimeType": "application/pdf",
+                    "size": "501210"
+                  },
+                  {
+                    "name": "PC3_ALG_LINEAL-B_(1).pdf",
+                    "type": "file",
+                    "id": "1clDpD9menoB1sue4E3TlRLiyoF5UmjZy",
+                    "mimeType": "application/pdf",
+                    "size": "100454"
+                  },
+                  {
+                    "name": "3ra_PC_19-2.jpeg",
+                    "type": "file",
+                    "id": "1seNHrhNmyUqcPCeZqIOvUxhBk0YsEWpX",
+                    "mimeType": "image/jpeg",
+                    "size": "153683"
+                  },
+                  {
+                    "name": "3ra_PC_19-1",
+                    "type": "file",
+                    "id": "1Che1AvBNke5gA_9QGKyluUzJH6XtxgYl",
+                    "mimeType": "image/jpeg",
+                    "size": "2831727"
+                  },
+                  {
+                    "name": "3era_PC_18-2",
+                    "type": "file",
+                    "id": "1QD6OjS0KQKr39_gsFJc0V5DUmFpetAr-",
+                    "mimeType": "image/jpeg",
+                    "size": "307350"
+                  },
+                  {
+                    "name": "3ra_PC_18-1",
+                    "type": "file",
+                    "id": "1ciciMKVVq3f-lIrf9Jpx-QGLlHm21p-S",
+                    "mimeType": "image/jpeg",
+                    "size": "877246"
+                  },
+                  {
+                    "name": "3ra_PC_16-2",
+                    "type": "file",
+                    "id": "1KABAH8g4ZbjQYS2Emhh61d-aRK-sEgbc",
+                    "mimeType": "image/jpeg",
+                    "size": "56552"
+                  },
+                  {
+                    "name": "3ra_PC_16-1",
+                    "type": "file",
+                    "id": "1JTotNLaGK39a-kQOBiPutO2oRTnVijmT",
+                    "mimeType": "image/jpeg",
+                    "size": "137723"
+                  },
+                  {
+                    "name": "3ra_PC_15-2",
+                    "type": "file",
+                    "id": "1cTwByHB6blpaoUcXEdlo3M78-rpN9V0w",
+                    "mimeType": "image/jpeg",
+                    "size": "81155"
+                  },
+                  {
+                    "name": "3ra_PC_15-1",
+                    "type": "file",
+                    "id": "1Bd8C6vRYXqYm8V0EYw4E_a71qwhSgGic",
+                    "mimeType": "image/jpeg",
+                    "size": "59312"
+                  },
+                  {
+                    "name": "3ra_PC_13-1",
+                    "type": "file",
+                    "id": "1s-tXRMzIb7EFsKPj96FGQ-o97HfAB4f3",
+                    "mimeType": "image/jpeg",
+                    "size": "57800"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "PC2",
+                "type": "folder",
+                "id": "14nTRvdKRa2leSEHzT5ILQ9AKrxgG9_ic",
+                "children": [
+                  {
+                    "name": "2daPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1WydiLU35J1qQVasWB7NvXSXvTmFXM_7z",
+                    "mimeType": "application/pdf",
+                    "size": "1164383"
+                  },
+                  {
+                    "name": "PC2-ALG-LINEAL-2020-1.pdf",
+                    "type": "file",
+                    "id": "1FVXk8CvzRPeJ0k55vdgXBLAo2DihFxEj",
+                    "mimeType": "application/pdf",
+                    "size": "733096"
+                  },
+                  {
+                    "name": "2da_PC_19-2.jpeg",
+                    "type": "file",
+                    "id": "1bbrkosSfA4inTe4VsNqpSBMq0z8ijrOM",
+                    "mimeType": "image/jpeg",
+                    "size": "116834"
+                  },
+                  {
+                    "name": "2da_PC_19-1.jpg",
+                    "type": "file",
+                    "id": "1zfLQjeUd25dVLHbpnDzMl7uObrvu7AqA",
+                    "mimeType": "image/jpeg",
+                    "size": "1156440"
+                  },
+                  {
+                    "name": "2da_PC_17-2",
+                    "type": "file",
+                    "id": "14nUaVm1r8gd_fvoPDYWgcWHv3CtdgjWd",
+                    "mimeType": "application/pdf",
+                    "size": "52646"
+                  },
+                  {
+                    "name": "2da_PC_17-1",
+                    "type": "file",
+                    "id": "1FrIFjxIbz7zCnE_K1kEMmt8gQXY8o3qz",
+                    "mimeType": "application/pdf",
+                    "size": "75188"
+                  },
+                  {
+                    "name": "2da_PC_16-2",
+                    "type": "file",
+                    "id": "125Nd8D-vPoc6OaPR0NftADQSqIxPxKWl",
+                    "mimeType": "application/pdf",
+                    "size": "62878"
+                  },
+                  {
+                    "name": "2da_PC_15-1",
+                    "type": "file",
+                    "id": "1JNKKujHLO9FWxsJC3U2C4bFKHl3Iu5s2",
+                    "mimeType": "application/pdf",
+                    "size": "49463"
+                  },
+                  {
+                    "name": "2da_PC_18-1",
+                    "type": "file",
+                    "id": "1zTFc0QIMsb3jprV75nkwzRJVqeDFqGEs",
+                    "mimeType": "application/pdf",
+                    "size": "361969"
+                  }
+                ],
+                "total_files": 9
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1OLv75wqhim7NOwMQs_y2fBWQ17dMMIsx",
+                "children": [
+                  {
+                    "name": "1raPC_21-2.pdf",
+                    "type": "file",
+                    "id": "1A0_ncx5-HA4mdQgBPpAoIQsE_S1A3M2e",
+                    "mimeType": "application/pdf",
+                    "size": "92586"
+                  },
+                  {
+                    "name": "PC1-ALG-LIN.pdf",
+                    "type": "file",
+                    "id": "1XT6FfRogdUPARx612hIHR5NjiGx9skfQ",
+                    "mimeType": "application/pdf",
+                    "size": "71618"
+                  },
+                  {
+                    "name": "1ra_PC_19-2.jpeg",
+                    "type": "file",
+                    "id": "1sXUvXVvRdzQuvR8MKaX0NX0gwjorqczG",
+                    "mimeType": "image/jpeg",
+                    "size": "91304"
+                  },
+                  {
+                    "name": "1ra_PC_19-1_Villalobos.jpg",
+                    "type": "file",
+                    "id": "1gLN9EYwO1yVlm0DuZOlB-MuKkqzHGt8B",
+                    "mimeType": "image/jpeg",
+                    "size": "2945406"
+                  },
+                  {
+                    "name": "1ra_PC_18-2",
+                    "type": "file",
+                    "id": "1LD4LehceODvrjmW8w6aQirSlkOpkN0N_",
+                    "mimeType": "image/jpeg",
+                    "size": "2731135"
+                  },
+                  {
+                    "name": "1ra_PC_17-1",
+                    "type": "file",
+                    "id": "14GS1DIBJM98AmYAyoaCfgKTnVn7cKt3r",
+                    "mimeType": "application/pdf",
+                    "size": "59121"
+                  },
+                  {
+                    "name": "1ra_PC_16-2",
+                    "type": "file",
+                    "id": "1SdVLnuTn4E0OdhMaV3jUrrRWNw_2IzF4",
+                    "mimeType": "application/pdf",
+                    "size": "55012"
+                  },
+                  {
+                    "name": "1ra_PC_16-1",
+                    "type": "file",
+                    "id": "1ASWkP5Wsro-kYi84tGtoIPpOB-z4zPVa",
+                    "mimeType": "application/pdf",
+                    "size": "55666"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 36
+          }
+        ],
+        "total_files": 57
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1cAATimfHfdfIN-scYWlAPQmDXnpJaanG",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1wPNK-bgMe2Kkxgrnkp-iQ31XsjeOCIXp",
+            "children": [
+              {
+                "name": "Prof._Mejia",
+                "type": "folder",
+                "id": "1nl_hzskWMO9uNMvmH4sv2pE0cZXKTiJ9",
+                "children": [
+                  {
+                    "name": "21-1",
+                    "type": "folder",
+                    "id": "13nfSS7ZeN6x6blQPJww3wR76kfxIFXvo",
+                    "children": [
+                      {
+                        "name": "9_TRABAJO_FINAL2021-1_(4).pdf",
+                        "type": "file",
+                        "id": "1rldp8K-HN6h0H9gx6RCu2GiL3qX9pa4j",
+                        "mimeType": "application/pdf",
+                        "size": "517799"
+                      },
+                      {
+                        "name": "8_PRACTICA_DIRIGIDA_ESPACIOS_VECTORIALES.pdf",
+                        "type": "file",
+                        "id": "1gWCSv6aCKO1UdYPfo8xfse-DsuXcVq7S",
+                        "mimeType": "application/pdf",
+                        "size": "514124"
+                      },
+                      {
+                        "name": "7_TRABAJO_DE_RECTAS_Y_PLANOS_2021.pdf",
+                        "type": "file",
+                        "id": "1cX_5xFrEYlSt8ebMHR3xCbtD3XZgjsPK",
+                        "mimeType": "application/pdf",
+                        "size": "590312"
+                      },
+                      {
+                        "name": "6_PROBLEMAS_VECTORES_2021_(2).pdf",
+                        "type": "file",
+                        "id": "1ebr-eq_KNcFjzhGyYZ9ZEYwhIN00gtFg",
+                        "mimeType": "application/pdf",
+                        "size": "445058"
+                      },
+                      {
+                        "name": "TRABAJO_5.pdf",
+                        "type": "file",
+                        "id": "1CLC_pBEHZ_n-zTa9Q-M3HGcJuCLYLPoS",
+                        "mimeType": "application/pdf",
+                        "size": "334854"
+                      },
+                      {
+                        "name": "TRABAJO_4.pdf",
+                        "type": "file",
+                        "id": "1Ql6PjeYZhSr54wiSZurMxLmwehPLd23x",
+                        "mimeType": "application/pdf",
+                        "size": "458291"
+                      },
+                      {
+                        "name": "TRABAJO_3.pdf",
+                        "type": "file",
+                        "id": "1mPeMXqYaTKanxIuICg74Xojq7pn64JQm",
+                        "mimeType": "application/pdf",
+                        "size": "572179"
+                      },
+                      {
+                        "name": "TRABAJO_2.pdf",
+                        "type": "file",
+                        "id": "1mMlWAP-pf65tllHjmOZ_A-FWQQrP_TPW",
+                        "mimeType": "application/pdf",
+                        "size": "282188"
+                      },
+                      {
+                        "name": "TRABAJO_1.pdf",
+                        "type": "file",
+                        "id": "1SI9YecD-icaBliNS8PsVJxIAJZjIHque",
+                        "mimeType": "application/pdf",
+                        "size": "473572"
+                      }
+                    ],
+                    "total_files": 9
+                  },
+                  {
+                    "name": "PRACTICA_DIRIGIDA_NRECTAS_Y_PLANOS.pdf",
+                    "type": "file",
+                    "id": "1uB3fHBfVSbZ1mlMuDsdfxNbyGwAX9--W",
+                    "mimeType": "application/pdf",
+                    "size": "363460"
+                  },
+                  {
+                    "name": "conicas_UNI.pdf",
+                    "type": "file",
+                    "id": "17m7Y49MNr56oigauH21iCEhWQ96FmjSi",
+                    "mimeType": "application/pdf",
+                    "size": "2860155"
+                  },
+                  {
+                    "name": "RECTAS_PROBLEMAS_2020_(1).pdf",
+                    "type": "file",
+                    "id": "1GP1bakcFiXUJ3SNLOVBstw5YhCmmY1gv",
+                    "mimeType": "application/pdf",
+                    "size": "66446"
+                  },
+                  {
+                    "name": "RECTAS_Y_PLANOS_2020.pdf",
+                    "type": "file",
+                    "id": "1DcBGHUCNCSq7EwNffVxLdDLqPss30IX0",
+                    "mimeType": "application/pdf",
+                    "size": "1848434"
+                  },
+                  {
+                    "name": "RECTAS_Y_PLANOS_EN_R2.pdf",
+                    "type": "file",
+                    "id": "1petNAPxTPniFAD2gsk6Pk7YpFa8cK_We",
+                    "mimeType": "application/pdf",
+                    "size": "479915"
+                  },
+                  {
+                    "name": "VECTORES_PRO_COM_090320.pdf",
+                    "type": "file",
+                    "id": "1Rexzj8vSoKGWljnJQLZgmRm8829MNUAP",
+                    "mimeType": "application/pdf",
+                    "size": "1781481"
+                  },
+                  {
+                    "name": "Esp_vect_ejer_soluc.pdf",
+                    "type": "file",
+                    "id": "1P8HaoqSV5v6NmMlduv8XVr-z32liZQ9_",
+                    "mimeType": "application/pdf",
+                    "size": "203327"
+                  },
+                  {
+                    "name": "espacio_euclideano2020.pdf",
+                    "type": "file",
+                    "id": "1Z85cXChwkOT2CW7hRgwHftyo4xImbH2p",
+                    "mimeType": "application/pdf",
+                    "size": "2982980"
+                  },
+                  {
+                    "name": "REGRESIONLINEAL2020.pdf",
+                    "type": "file",
+                    "id": "1k7-qlWM-35YWEnY1xmVZ8srysgY0OraA",
+                    "mimeType": "application/pdf",
+                    "size": "2826884"
+                  },
+                  {
+                    "name": "clase_090720.pdf",
+                    "type": "file",
+                    "id": "1NDahSUNa8T-dl2-J4KyRIMVYeKFJnUJx",
+                    "mimeType": "application/pdf",
+                    "size": "630333"
+                  },
+                  {
+                    "name": "CUADERNO_DE_EJERCICIOS_DEALGEBRA_(1).pdf",
+                    "type": "file",
+                    "id": "1J_lim1tCL_PnCVOhyLoKRK8I2WCCCGWk",
+                    "mimeType": "application/pdf",
+                    "size": "4871303"
+                  },
+                  {
+                    "name": "CLASE_060720.pdf",
+                    "type": "file",
+                    "id": "1hDeha8TsVAwqXbgJpjHeSruHmSjeKPYy",
+                    "mimeType": "application/pdf",
+                    "size": "539320"
+                  },
+                  {
+                    "name": "CLASE_250620_DETERMINANTES.pdf",
+                    "type": "file",
+                    "id": "1IrzdTGR11okMPtEMZwstsyzHqvOXtXPu",
+                    "mimeType": "application/pdf",
+                    "size": "1245102"
+                  },
+                  {
+                    "name": "matrices_III.pdf",
+                    "type": "file",
+                    "id": "18CmgV6k9sedHDCiga6gsKP3S4epRD-JL",
+                    "mimeType": "application/pdf",
+                    "size": "731560"
+                  },
+                  {
+                    "name": "matrices_II_(1).pdf",
+                    "type": "file",
+                    "id": "1lmvKtt72R_3CsyDHiOPt7y3CMG1OhVMt",
+                    "mimeType": "application/pdf",
+                    "size": "817360"
+                  },
+                  {
+                    "name": "matrices_I.pdf",
+                    "type": "file",
+                    "id": "1SheYyIBqOyev3rGMsJkODsSXbuhLHIUj",
+                    "mimeType": "application/pdf",
+                    "size": "2580026"
+                  }
+                ],
+                "total_files": 25
+              }
+            ],
+            "total_files": 25
+          },
+          {
+            "name": "Examenes",
+            "type": "folder",
+            "id": "1UPcw6g2FWO0kuVHLeaywaq2ZMS0SFRdA",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1yV220Mrv7qT0owdqymr_E8cDo6jaL2_m",
+                "children": [
+                  {
+                    "name": "SUSTITUTORIO_2021-1.pdf",
+                    "type": "file",
+                    "id": "1_oVNbajVbI8km75_-Att5kSlbMA7t0gW",
+                    "mimeType": "application/pdf",
+                    "size": "97410"
+                  },
+                  {
+                    "name": "EXAMEN_SUSTITUTORIO_ALGEBRA_LINEAL_MEJIA.pdf",
+                    "type": "file",
+                    "id": "1-0aUjeIBc-ewKmmQQXNZrJgnqMcrOOmd",
+                    "mimeType": "application/pdf",
+                    "size": "9335798"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Final",
+                "type": "folder",
+                "id": "1eF3ZZzbYt3Q5s91oKCDb4243smgxa49A",
+                "children": [
+                  {
+                    "name": "Prof._Mejia",
+                    "type": "folder",
+                    "id": "1PG6KM_3axndIHfjNwYA8cAikBoywka0s",
+                    "children": [
+                      {
+                        "name": "EXAMEN_FINAL_DE_ALGEBRA_LINEAL_2022-1_(2).pdf",
+                        "type": "file",
+                        "id": "1uIO0GmUJ48lY8mAUKoshQhsaukV7mMce",
+                        "mimeType": "application/pdf",
+                        "size": "289122"
+                      },
+                      {
+                        "name": "EXAMEN_FINAL_DE_ALGEBRA_LINEAL_2021-1_(1).pdf",
+                        "type": "file",
+                        "id": "11URxHZc4xmCZkBlL3q0_WboNAUlnR_1Z",
+                        "mimeType": "application/pdf",
+                        "size": "97115"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_ALGEBRA_LINEAL_MEJIA.pdf",
+                        "type": "file",
+                        "id": "1BHme3WArWTgXbxsseVQ4m7YCg-TNmr00",
+                        "mimeType": "application/pdf",
+                        "size": "6998589"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "Parcial",
+                "type": "folder",
+                "id": "11f82ImLf1zEdQJy-CRcBRmCw-o9JP8cs",
+                "children": [
+                  {
+                    "name": "EXAMEN_PARCIAL_2022-1_(1).pdf",
+                    "type": "file",
+                    "id": "1uP1EFlYSdm__761eZsFpyoINW_pbLssX",
+                    "mimeType": "application/pdf",
+                    "size": "601169"
+                  },
+                  {
+                    "name": "1EXAMEN_PARCIAL_2021-1_(1).pdf",
+                    "type": "file",
+                    "id": "1HDE_CE6OoMIGFiQbNtE7mayykA66-jcP",
+                    "mimeType": "application/pdf",
+                    "size": "178551"
+                  },
+                  {
+                    "name": "EXAMENES_PARCIALES_ALGEBRA_LINEAL_MEJIA.pdf",
+                    "type": "file",
+                    "id": "13RA51PUUVVQ5dAWn0EQe0lEhu6f1zhWA",
+                    "mimeType": "application/pdf",
+                    "size": "3444056"
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 8
+          },
+          {
+            "name": "Practicas",
+            "type": "folder",
+            "id": "1lTdLHHFxDopQxynwTfuN5V2RRwBDBBTq",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1XsPMPJAs8omKCB7sPbwmLhvwM7ELKn0u",
+                "children": [
+                  {
+                    "name": "Prof._Mejia",
+                    "type": "folder",
+                    "id": "1qAeKigEGbOBesZp0VjHk_u_ZHWJbUmon",
+                    "children": [
+                      {
+                        "name": "4º_PRACTICA_CALIFICADA_2022-1_(1).pdf",
+                        "type": "file",
+                        "id": "1f236bl6JxzaszxLbDbfSrC_mdUCKp_zC",
+                        "mimeType": "application/pdf",
+                        "size": "168671"
+                      },
+                      {
+                        "name": "4º_PRACTICA_CALIFICADA2021-1_(1).pdf",
+                        "type": "file",
+                        "id": "12bf2jczFdz7kP-shixJ4qI_XTZ4hhiNg",
+                        "mimeType": "application/pdf",
+                        "size": "89585"
+                      },
+                      {
+                        "name": "CUARTAS_PCS_ALGEBRA_LINEAL_MEJÍA.pdf",
+                        "type": "file",
+                        "id": "16Q2CvhVD285c0dcKRR0jbWgdPf1D8q7Q",
+                        "mimeType": "application/pdf",
+                        "size": "18067287"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1twPf5Nl67e9Fo4qoxa5Sx0KUGNCrWJaV",
+                "children": [
+                  {
+                    "name": "Prof._Mejia",
+                    "type": "folder",
+                    "id": "1ZP1MEFVd1t9-BNO3PeXG1Sq7oEgaUk1b",
+                    "children": [
+                      {
+                        "name": "3ra_PRACTICA_CALIFICADA2022-1.pdf",
+                        "type": "file",
+                        "id": "1NzHQMMT8VtquDnMCHrFoFHFWw2J0Psqo",
+                        "mimeType": "application/pdf",
+                        "size": "314921"
+                      },
+                      {
+                        "name": "3º_PC_álgebra_lioneal_2021_(1).pdf",
+                        "type": "file",
+                        "id": "16QiuBvIl1wdkF9zkwRPaxZyBE-OMHUr2",
+                        "mimeType": "application/pdf",
+                        "size": "86533"
+                      },
+                      {
+                        "name": "TERCERAS_PCS_ÁLGEBRA_LINEAL_MEJIA.pdf",
+                        "type": "file",
+                        "id": "1KxjVKLWgDa0wm8uJYy5hx5qkVMmY2xk9",
+                        "mimeType": "application/pdf",
+                        "size": "22219525"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1WhGVo7qXoSh_4wE5XlPWO1Cm_D73PgXc",
+                "children": [
+                  {
+                    "name": "Prof._Mejia",
+                    "type": "folder",
+                    "id": "122gQ9ya8nQdaWj29Uwicw5EfVUblQPMX",
+                    "children": [
+                      {
+                        "name": "2ª_PRACTICA_CALIFICADA2021-1_(1).pdf",
+                        "type": "file",
+                        "id": "15XquuP4zvZBpmjjWMAT46M8fsRpdhceZ",
+                        "mimeType": "application/pdf",
+                        "size": "127658"
+                      },
+                      {
+                        "name": "SEGUNDAS_PC_ÁLGEBRA_LINEAL_MEJIA.pdf",
+                        "type": "file",
+                        "id": "13HXMiY2S1-t_os9W0u1LcQqALDdmYK80",
+                        "mimeType": "application/pdf",
+                        "size": "9072606"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "1era_PC",
+                "type": "folder",
+                "id": "1EQqlvk9TiyJnjk7f2lxGtFCKyJc1D2DZ",
+                "children": [
+                  {
+                    "name": "Prof._Mejia",
+                    "type": "folder",
+                    "id": "1jazrL9miDPh74M5toQA0ct5rnZWTX3N3",
+                    "children": [
+                      {
+                        "name": "1ra_PRACTICA_CALIFICADA2022-1.pdf",
+                        "type": "file",
+                        "id": "1x5DvUMDPNea_m5Hw9deIhkIrGsZSWnKL",
+                        "mimeType": "application/pdf",
+                        "size": "297756"
+                      },
+                      {
+                        "name": "1º_PRACTICA_CALIFICADA_2021-1.pdf",
+                        "type": "file",
+                        "id": "1j5--WmRG2ulbkQHHcOyNGGGcOcX6jtW4",
+                        "mimeType": "application/pdf",
+                        "size": "208833"
+                      },
+                      {
+                        "name": "PRIMERAS_PCS_ALGEBRA_LINEAL_MEJIA.pdf",
+                        "type": "file",
+                        "id": "1NIrutfFuPTwiNf261HLRfQ2ENeNsSvTk",
+                        "mimeType": "application/pdf",
+                        "size": "7391563"
+                      }
+                    ],
+                    "total_files": 3
+                  }
+                ],
+                "total_files": 3
+              }
+            ],
+            "total_files": 11
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "14RV31ItKbsugLNtlOIu_5jAxiUA2qhtB",
+            "children": [
+              {
+                "name": "Introduccion_al_Algebra_Lineal-Howard_Anton.pdf",
+                "type": "file",
+                "id": "1KIC0ZKNDvR_B7M16Y2flSxpkFB6-qki9",
+                "mimeType": "application/pdf",
+                "size": "46115420"
+              },
+              {
+                "name": "Algebra_Lineal-7ma_edicion-stanley_l-grossman.pdf",
+                "type": "file",
+                "id": "1Vp6TPPpcOoSMPw2n0LLLRK8Vr9l-JUHr",
+                "mimeType": "application/pdf",
+                "size": "23242087"
+              },
+              {
+                "name": "ALGEBRA_LINEAL_MOISES_LAZARO.pdf",
+                "type": "file",
+                "id": "1IzDETkUjMGuVa3AbTQr2E4IA71Y0seLw",
+                "mimeType": "application/pdf",
+                "size": "17745241"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 47
+      }
+    ],
+    "total_files": 104
+  }
+}

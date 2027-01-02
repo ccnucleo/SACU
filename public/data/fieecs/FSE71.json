@@ -1,0 +1,884 @@
+{
+  "course_id": "FSE71",
+  "course_name": "Análisis_de_Series_de_Tiempo",
+  "id": "1sptVA5erJFi-3A2pz7_Rudm6oNl-9NbZ",
+  "scanned_at": "2026-12-26T08:11:42.521Z",
+  "tree": {
+    "name": "Análisis_de_Series_de_Tiempo",
+    "type": "folder",
+    "id": "1sptVA5erJFi-3A2pz7_Rudm6oNl-9NbZ",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "1B2oVGYsywNj23m5l4ju_7WvQwUGZuw4E",
+        "children": [
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1FPwMPx515Kdmt4uSimMwXHCfmg5eTPKP",
+            "children": [
+              {
+                "name": "FORO_10I_ST.docx",
+                "type": "file",
+                "id": "1nM4S8U3TDtmbwVvHuvuB67FdvReSKRWu",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "38457"
+              },
+              {
+                "name": "FORO_9I_Identificando_un_Proceso_MA.docx",
+                "type": "file",
+                "id": "19yGJjPoA0jvoDO6eCEtuzIhXPdIciOmp",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "35419"
+              },
+              {
+                "name": "FORO_8I_Identificando_un_Proceso_AR.docx",
+                "type": "file",
+                "id": "1KhaPmDQBBN0e6AHhPVIyALqKZzLHldTR",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "34796"
+              },
+              {
+                "name": "FORO_4I-ST.pdf",
+                "type": "file",
+                "id": "1oCx9tKgBViNlB9jl4JoFj3jZLrjGFq1D",
+                "mimeType": "application/pdf",
+                "size": "128611"
+              },
+              {
+                "name": "Foro_2-ST_-Grupal.PNG",
+                "type": "file",
+                "id": "1SdJCiweqVFtyRcZ7lMuJkOZL9WFonx30",
+                "mimeType": "image/png",
+                "size": "58620"
+              },
+              {
+                "name": "Foro_2-ST-Individual.PNG",
+                "type": "file",
+                "id": "1wo5eVw0TVTih9Wb6FQXyN_lUX2mc8fUj",
+                "mimeType": "image/png",
+                "size": "50411"
+              },
+              {
+                "name": "Foro_1-ST_-Grupal.PNG",
+                "type": "file",
+                "id": "1YESeOkF6SKib3Eo10fMtRmCtrfOtz8GV",
+                "mimeType": "image/png",
+                "size": "19832"
+              },
+              {
+                "name": "Foro_1-ST-Individual.PNG",
+                "type": "file",
+                "id": "1tz3Ky9ekqvXoSIIwcT1fIlzVK0hfhD6h",
+                "mimeType": "image/png",
+                "size": "7089"
+              },
+              {
+                "name": "1ra_PC_19-3.pdf",
+                "type": "file",
+                "id": "17dftmLNbyp196ucW_GXQDUSxR8Kpi4n6",
+                "mimeType": "application/pdf",
+                "size": "208977"
+              },
+              {
+                "name": "2da_PC.jpeg",
+                "type": "file",
+                "id": "1CV6VYlpSR04FwKyOAO9GhzMiDHLUIaRl",
+                "mimeType": "image/jpeg",
+                "size": "194761"
+              },
+              {
+                "name": "1ra_PC_19-1.jpeg",
+                "type": "file",
+                "id": "1_HDyVszc95udD7HtS6gadz7ba4WjfVAV",
+                "mimeType": "image/jpeg",
+                "size": "155012"
+              },
+              {
+                "name": "1ra_PC_18-2.jpeg",
+                "type": "file",
+                "id": "1m5VHz5Mh86lioCKCRAQM5YjxC33fB3aN",
+                "mimeType": "image/jpeg",
+                "size": "149922"
+              },
+              {
+                "name": "1ra_PC.jpeg",
+                "type": "file",
+                "id": "15CINdoGtmtl6wrM2lky9JJsJy-NzFM4I",
+                "mimeType": "image/jpeg",
+                "size": "136972"
+              },
+              {
+                "name": "2da_PC_18-1.jpeg",
+                "type": "file",
+                "id": "1rqTSiH4zmsUe5Gn1xXqLH2-U1Hd5IEW6",
+                "mimeType": "image/jpeg",
+                "size": "98618"
+              },
+              {
+                "name": "2da_PC_18-2.jpeg",
+                "type": "file",
+                "id": "17dPlPHqonPgqqtl_A4Ci3__QjMDXTiWS",
+                "mimeType": "image/jpeg",
+                "size": "120036"
+              },
+              {
+                "name": "2da_PC_19-3.jpg",
+                "type": "file",
+                "id": "10LA-oKrTBf7IhY_0VIC_vCEBuBMJDyLf",
+                "mimeType": "image/jpeg",
+                "size": "1955934"
+              },
+              {
+                "name": "Prueba_de_Entrada_19-1.jpeg",
+                "type": "file",
+                "id": "1OrkJ8yQZ_RHRyPkw49po0NHdVlXRu9i2",
+                "mimeType": "image/jpeg",
+                "size": "136406"
+              }
+            ],
+            "total_files": 17
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1abWQWJ7z3sYVuAAVQZHTFLaPNSY1EenZ",
+            "children": [
+              {
+                "name": "Teoría",
+                "type": "folder",
+                "id": "1_KagXfJred9EDD_Y1fDrxj5cJigsdXLN",
+                "children": [
+                  {
+                    "name": "TS03C.pdf",
+                    "type": "file",
+                    "id": "1xbr8gZ_qc3JUWPCfWrUVJFMXjhlnRmL9",
+                    "mimeType": "application/pdf",
+                    "size": "1482696"
+                  },
+                  {
+                    "name": "TS04A.pdf",
+                    "type": "file",
+                    "id": "1TZHxK-YyeAbb_8vJ4hW50lIAbXc5VCYy",
+                    "mimeType": "application/pdf",
+                    "size": "1037072"
+                  },
+                  {
+                    "name": "TS03B.pdf",
+                    "type": "file",
+                    "id": "1mHjdLdr27retSMWPSPsFA44JRouJ3lzc",
+                    "mimeType": "application/pdf",
+                    "size": "1527549"
+                  },
+                  {
+                    "name": "TS03A.pdf",
+                    "type": "file",
+                    "id": "1nBF_9lpVFzwmVQrAuqbsl2sPAqcONCuA",
+                    "mimeType": "application/pdf",
+                    "size": "1139345"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Códigos",
+                "type": "folder",
+                "id": "19lpwMA2YdkNc670dbSENQUKZGsSw6LoS",
+                "children": [
+                  {
+                    "name": "codigos_clase",
+                    "type": "folder",
+                    "id": "1FlDOhudRGg-ckI_1CH101F1FjWj6v_86",
+                    "children": [
+                      {
+                        "name": "text.txt",
+                        "type": "file",
+                        "id": "1B5R1y0-hqceoaG5bG7RetccS20F-bFiG",
+                        "mimeType": "text/plain",
+                        "size": "162"
+                      },
+                      {
+                        "name": "exportcafe3_(1).csv",
+                        "type": "file",
+                        "id": "1XnanLyRDeoLBA-LbmyOPiTS5CKERhXJX",
+                        "mimeType": "text/csv",
+                        "size": "6792"
+                      },
+                      {
+                        "name": "SEDirEstacional-HWinters.R",
+                        "type": "file",
+                        "id": "1xp-mz0-JpEd01bAGAwyzzrOKzVuxYLAE",
+                        "mimeType": "application/octet-stream",
+                        "size": "4353"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "MMovil",
+                    "type": "folder",
+                    "id": "1cUIvkVrdZxhAw1db6xMHAsUCfuPgOpnU",
+                    "children": [
+                      {
+                        "name": ".Rhistory",
+                        "type": "file",
+                        "id": "10ZOSKYUKT3iPHxoPMTTExiy9JRpLzPU7",
+                        "mimeType": "application/octet-stream",
+                        "size": "5812"
+                      },
+                      {
+                        "name": "MeMoviles.R",
+                        "type": "file",
+                        "id": "1m2auCaKUkfkEjP7a83qKBVgba6Yb1Gob",
+                        "mimeType": "application/octet-stream",
+                        "size": "2934"
+                      },
+                      {
+                        "name": "aji.csv",
+                        "type": "file",
+                        "id": "1cXANKrY7YF0b4V194bC_dTyYqmfMMD50",
+                        "mimeType": "text/csv",
+                        "size": "1199"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "MODEARI",
+                    "type": "folder",
+                    "id": "1CYXwYtWXa83rMybRgwFxu7ms_3kVl4UC",
+                    "children": [
+                      {
+                        "name": ".Rhistory",
+                        "type": "file",
+                        "id": "1ChznwA1x0PYc_iskIZIKEqWQJ-AnaljG",
+                        "mimeType": "application/octet-stream",
+                        "size": "0"
+                      },
+                      {
+                        "name": "ModelARIMA1.R",
+                        "type": "file",
+                        "id": "1o8jiiGvTloze69aPPQHNB7qL2AUPTbsp",
+                        "mimeType": "application/octet-stream",
+                        "size": "3669"
+                      },
+                      {
+                        "name": "ajocafe.csv",
+                        "type": "file",
+                        "id": "1pr0jDDYN8_tfq_W61se9IHcegdgbCzWD",
+                        "mimeType": "text/csv",
+                        "size": "2020"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "MMovil.RData",
+                    "type": "file",
+                    "id": "1Cx_rMxgcebbbWXtQ9QGwwCqZAVlOwWM7",
+                    "mimeType": "application/x-gzip",
+                    "size": "7479"
+                  }
+                ],
+                "total_files": 10
+              },
+              {
+                "name": "Apuntes_de_clase",
+                "type": "folder",
+                "id": "1gYEk2u7iQhanjRO6eVTHH3uEYqIjAPV_",
+                "children": [
+                  {
+                    "name": "IMG_20200428_085132.jpg",
+                    "type": "file",
+                    "id": "1d787ph2-PE-6o9dx-6tr6qQKgiGpKSgI",
+                    "mimeType": "image/jpeg",
+                    "size": "1816034"
+                  },
+                  {
+                    "name": "IMG_20200428_085105.jpg",
+                    "type": "file",
+                    "id": "1yXXmnIeQ0ZbYM5aIxuCz8Xi5DQre-RnY",
+                    "mimeType": "image/jpeg",
+                    "size": "1850083"
+                  },
+                  {
+                    "name": "IMG_20200428_085115.jpg",
+                    "type": "file",
+                    "id": "185sepMLangNHyRZtbrDx0vcDIu6xIwHh",
+                    "mimeType": "image/jpeg",
+                    "size": "1689406"
+                  },
+                  {
+                    "name": "IMG_20200428_085118.jpg",
+                    "type": "file",
+                    "id": "1mmgtj6Qg15NnvOiigszblbbBOhQ9cPIi",
+                    "mimeType": "image/jpeg",
+                    "size": "1863723"
+                  },
+                  {
+                    "name": "IMG_20200428_085123.jpg",
+                    "type": "file",
+                    "id": "1DOnNE8D_k3hZAZV4Vnhey7cGAL-ksDDw",
+                    "mimeType": "image/jpeg",
+                    "size": "1730589"
+                  },
+                  {
+                    "name": "IMG_20200428_085137.jpg",
+                    "type": "file",
+                    "id": "194fXLyoTlGnhwBn4pAkLqKVQ5NGB9wlR",
+                    "mimeType": "image/jpeg",
+                    "size": "1919140"
+                  },
+                  {
+                    "name": "IMG_20200428_085044.jpg",
+                    "type": "file",
+                    "id": "1JuuzyMap6faDc0dcqDVytFOLVWTCt8hf",
+                    "mimeType": "image/jpeg",
+                    "size": "1878991"
+                  },
+                  {
+                    "name": "IMG_20200428_085127.jpg",
+                    "type": "file",
+                    "id": "1qiU4-SRluOWAMrPiM4kjWPwto1rRH9af",
+                    "mimeType": "image/jpeg",
+                    "size": "1842385"
+                  },
+                  {
+                    "name": "IMG_20200428_085036.jpg",
+                    "type": "file",
+                    "id": "1j-yrLb9S94GA8RFve-mwue8NJVzpMqIM",
+                    "mimeType": "image/jpeg",
+                    "size": "1885035"
+                  },
+                  {
+                    "name": "IMG_20200428_085100.jpg",
+                    "type": "file",
+                    "id": "1wuDH39gGKHePAkgd3u8Ts4roBVYCmvBQ",
+                    "mimeType": "image/jpeg",
+                    "size": "2042553"
+                  },
+                  {
+                    "name": "IMG_20200428_085052.jpg",
+                    "type": "file",
+                    "id": "13gqZQCxG9yfB9KWTVgVevUBpxAcPSDGy",
+                    "mimeType": "image/jpeg",
+                    "size": "1786539"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.38_PM.jpeg",
+                    "type": "file",
+                    "id": "10hgmKCUloH6ZfFvbjzz0ISIT61ZYk5uC",
+                    "mimeType": "image/jpeg",
+                    "size": "100519"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.37_PM_(3).jpeg",
+                    "type": "file",
+                    "id": "1f3fdlWWgjP6MdJmKRF5jDfxm9oeM7AAq",
+                    "mimeType": "image/jpeg",
+                    "size": "115691"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.37_PM_(2).jpeg",
+                    "type": "file",
+                    "id": "1XMGneyOwTiGBpUt2sTA043ryjFeM7MSn",
+                    "mimeType": "image/jpeg",
+                    "size": "129155"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.37_PM_(1).jpeg",
+                    "type": "file",
+                    "id": "1sjaHGWDq_812ZHAHJk98zvsu_sQEzoqs",
+                    "mimeType": "image/jpeg",
+                    "size": "106879"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.37_PM.jpeg",
+                    "type": "file",
+                    "id": "1eNbeb7euI1pOlaDwGw6gPy_ghBgbjHGd",
+                    "mimeType": "image/jpeg",
+                    "size": "117476"
+                  },
+                  {
+                    "name": "WhatsApp_Image_2020-01-23_at_6.01.36_PM_(2).jpeg",
+                    "type": "file",
+                    "id": "1rXP_dVerPECTCbWW7V0IZEco1zIKh8yU",
+                    "mimeType": "image/jpeg",
+                    "size": "111675"
+                  }
+                ],
+                "total_files": 17
+              }
+            ],
+            "total_files": 31
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1opggzSoWeZkdP2cXFOKn8KgcBMfzBsa9",
+            "children": [
+              {
+                "name": "FINAL-ST.docx",
+                "type": "file",
+                "id": "1jfiVqTz5w4WBl-SmMIfySsukvSGdkv97",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "222694"
+              },
+              {
+                "name": "finall_ST.PNG",
+                "type": "file",
+                "id": "1qhAhWnydFHLY5ftOPP6BXmiSC_kCjBIU",
+                "mimeType": "image/png",
+                "size": "55060"
+              },
+              {
+                "name": "Final_18-2_B.jpeg",
+                "type": "file",
+                "id": "1YjQzZv4D_b1QbBbpxNcNWIVONAveinQl",
+                "mimeType": "image/jpeg",
+                "size": "137674"
+              },
+              {
+                "name": "Final_18-2.jpeg",
+                "type": "file",
+                "id": "1tM2F2vm4RlbfrKk82bbx-Z-PP59_GdIV",
+                "mimeType": "image/jpeg",
+                "size": "179483"
+              },
+              {
+                "name": "Final_19-1.jpeg",
+                "type": "file",
+                "id": "1ixC9qCjnkO7h_L3aC55dPE91lQ-qxzxu",
+                "mimeType": "image/jpeg",
+                "size": "173553"
+              },
+              {
+                "name": "Final_19-3.jpg",
+                "type": "file",
+                "id": "1QuILddAHreh2YeTG6r7ysGxA7EV-iJfO",
+                "mimeType": "image/jpeg",
+                "size": "2196093"
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "1MeDyTg6-e-jsJA9YuZ04_rbxE1TS-yXq",
+            "children": [
+              {
+                "name": "Copia_de_Examen_SimuladoA_PARA_PARCIAL.docx",
+                "type": "file",
+                "id": "1ebBWYvpmZvFh5jFEwxgPvmkuB1NHBphB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55019"
+              },
+              {
+                "name": "EParcial_FSM81.docx",
+                "type": "file",
+                "id": "1iR8sLIqxkMuAhkLux7fNSRzVZhTTvBvs",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "42172"
+              },
+              {
+                "name": "Parcial_18-2.jpeg",
+                "type": "file",
+                "id": "1Z4-mq5r2ZXmh2fmxfBg6MHJdmzTVvUCn",
+                "mimeType": "image/jpeg",
+                "size": "149889"
+              },
+              {
+                "name": "Parcial_19-1.jpeg",
+                "type": "file",
+                "id": "1k-lQ1N7xH1m44clKF1nHG4ZIrNmMD2YC",
+                "mimeType": "image/jpeg",
+                "size": "177610"
+              },
+              {
+                "name": "Parcial_19-3.jpg",
+                "type": "file",
+                "id": "1blXwl4JvNFfrYBgwPugPCh5DmaCKkXdJ",
+                "mimeType": "image/jpeg",
+                "size": "2190224"
+              }
+            ],
+            "total_files": 5
+          }
+        ],
+        "total_files": 59
+      },
+      {
+        "name": "Ing_Economica",
+        "type": "folder",
+        "id": "1QFd2KEeyswcvENTIvBZuGtQFuoBNOujg",
+        "children": [
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "1YtDxzaGjOtiFDuVGvFH4Q54oRGFNz3jv",
+            "children": [
+              {
+                "name": "Sílabo.pdf",
+                "type": "file",
+                "id": "1NpVOjIr6UPU5Jx5EgzvZCdKvvXOxUmBI",
+                "mimeType": "application/pdf",
+                "size": "111619"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1jCinJZjujyQV2pWcukYf-3JZPw_B51Mq",
+            "children": [
+              {
+                "name": "Prof._Caparo",
+                "type": "folder",
+                "id": "1z_kqU5auNulooEjqsbyVQfhvioSW8Z95",
+                "children": [
+                  {
+                    "name": "Robert_(2017)_Time_Series_Analysis_and_its_Applications_with_R_Examples.pdf",
+                    "type": "file",
+                    "id": "1YFiv0oGmG84GW03vnwuxlh6jkHXRJ_8Y",
+                    "mimeType": "application/pdf",
+                    "size": "10260617"
+                  },
+                  {
+                    "name": "Søren_(2011)_Time_Series_Analysis_and_Forecasting_by_Example.pdf",
+                    "type": "file",
+                    "id": "1wZkRDzpL5egp33jU7FrrlkZOFqcoy68b",
+                    "mimeType": "application/pdf",
+                    "size": "13362056"
+                  },
+                  {
+                    "name": "ARIMA_ejercicios_-_solucion.pdf",
+                    "type": "file",
+                    "id": "1ToT_lfpnVSoQEmRwEiGnb2e6-oa9nrLg",
+                    "mimeType": "application/pdf",
+                    "size": "140898"
+                  },
+                  {
+                    "name": "Análisis_de_Series_de_Tiempo_2020-1_(1).pdf",
+                    "type": "file",
+                    "id": "11tExn6K6HM4njWY5tdWyRyw_5pS8WtdL",
+                    "mimeType": "application/pdf",
+                    "size": "2788898"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "Prof._Cerda",
+                "type": "folder",
+                "id": "181YK5Teitbg-e2JwovdiKULzGEHrcgAD",
+                "children": [
+                  {
+                    "name": "Primer_control_de_Series_de_Tiempo_Fernando_Lévano.pdf",
+                    "type": "file",
+                    "id": "14SCsha-iRLJ8uBqnyEoNJYWXbIzTMHRI",
+                    "mimeType": "application/pdf",
+                    "size": "257841"
+                  },
+                  {
+                    "name": "Clase_7_de_Sep.pdf",
+                    "type": "file",
+                    "id": "1uP2tg8VXalB3xpfhMXsjmBRShjcZYgdE",
+                    "mimeType": "application/pdf",
+                    "size": "752880"
+                  },
+                  {
+                    "name": "6._VAR-COINTEGRACION.pdf",
+                    "type": "file",
+                    "id": "1YheUARmiiueF_R98sM0S1HNtzSsvN-Sr",
+                    "mimeType": "application/pdf",
+                    "size": "2480257"
+                  },
+                  {
+                    "name": "5._ARCH-GARCH.pdf",
+                    "type": "file",
+                    "id": "1GGzIWGNt8qBRm81a3aJ3wVGcWXYRkGeD",
+                    "mimeType": "application/pdf",
+                    "size": "3306012"
+                  },
+                  {
+                    "name": "4._Sarima.pdf",
+                    "type": "file",
+                    "id": "15zjeAbosw73atsAuZMzTv2IrNkP_gO9j",
+                    "mimeType": "application/pdf",
+                    "size": "891230"
+                  },
+                  {
+                    "name": "3._Modelos_con_Tendencia.pdf",
+                    "type": "file",
+                    "id": "1IZvuj0klvtHaWLsKLywYE3WKLuGOnGQu",
+                    "mimeType": "application/pdf",
+                    "size": "2691528"
+                  },
+                  {
+                    "name": "2._Procesos_Estacionarios.pdf",
+                    "type": "file",
+                    "id": "1-6uJkEsgDjObFcAvyszVO5B4QKI5PnbL",
+                    "mimeType": "application/pdf",
+                    "size": "2825309"
+                  },
+                  {
+                    "name": "1._Conceptos_Preliminares.pdf",
+                    "type": "file",
+                    "id": "10v-dgMT0dtb-Oy7okEoJOU5vn3lNvlsh",
+                    "mimeType": "application/pdf",
+                    "size": "2716320"
+                  },
+                  {
+                    "name": "VAR.pdf",
+                    "type": "file",
+                    "id": "1k6cUPQ3j2iezob58UwgiDoSY5eiSrPbV",
+                    "mimeType": "application/pdf",
+                    "size": "815130"
+                  },
+                  {
+                    "name": "Cap4_Trend.pdf",
+                    "type": "file",
+                    "id": "1y0NmUdhJl5_GYd4JZlB0AcPpRTLwxOok",
+                    "mimeType": "application/pdf",
+                    "size": "653999"
+                  },
+                  {
+                    "name": "Cap2_Arima.pdf",
+                    "type": "file",
+                    "id": "1qyKS_wRhdCdiy-bHOVKag2Hnbg1iEQbQ",
+                    "mimeType": "application/pdf",
+                    "size": "2225453"
+                  }
+                ],
+                "total_files": 11
+              }
+            ],
+            "total_files": 15
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "18psKv8kr0CpY9sSPVnGr_znZ3mlaiaKq",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1etHeoHh0NgEH4hdj9ni9NTfxmM7BRIEZ",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1u9eS1sD4kAd8Xp_fvfGjF7IbU7rNLPWD",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Examen_parcial",
+                "type": "folder",
+                "id": "1ghYNCamijYzkMIOtTjl6Kc8vtkj3SMXA",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1zi1RdtiOqbzyVRqImfPC1JEkdla6XyDs",
+                    "children": [
+                      {
+                        "name": "20-1PARCIAL.xlsx",
+                        "type": "file",
+                        "id": "1ygIf0CGCpuhZ-9FT1d_kDfsZeUlnZLbm",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "10744"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_SERIES_CERDA.pdf",
+                        "type": "file",
+                        "id": "1JvF2ukGYhssa9WpICFltCICD2mtCVxGU",
+                        "mimeType": "application/pdf",
+                        "size": "505198"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1lw7R335Zi9q3grME7J-PBbK54_Fbomoh",
+            "children": [
+              {
+                "name": "Prueba_de_Entrada",
+                "type": "folder",
+                "id": "1YkKqKFZBMNecxvkfJjfDY4SfkL7wUeG2",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1dq9i4Jl9gXwEglE9p-2iE32dES-DL9K9",
+                    "children": [],
+                    "total_files": 0
+                  }
+                ],
+                "total_files": 0
+              },
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1PsS8vZ6OAow-s4BDUyZmlDyr4UlSQRHM",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1dGRfYs9S7bZniNby3o-y4t-TklszmACo",
+                    "children": [
+                      {
+                        "name": "CUARTAS_PRACTICAS_SERIES_CERDA.pdf",
+                        "type": "file",
+                        "id": "1lV9d6iYyo6aerN1VCUXR8I1X5LNMRE4p",
+                        "mimeType": "application/pdf",
+                        "size": "660363"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1yMrf0N8jxDJTpCsX2fbJHWk0UIcswoHN",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1k8xoia3dbqs3lp2WLEIccuYew9nIw8l-",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_SERIES_CERDA.pdf",
+                        "type": "file",
+                        "id": "1WXhycit0kOwK__DoKJYXczMm9jdSsFD_",
+                        "mimeType": "application/pdf",
+                        "size": "148053"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1gPmUCWV0cKS0NsUaO76HdXsn3rqjCxvV",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "16Pttzj-yVUfGYJWl9RlurUlkcWnLEqtF",
+                    "children": [
+                      {
+                        "name": "PC2_20-1.xlsx",
+                        "type": "file",
+                        "id": "18BPTjAPIUCAMjeRelKF-qaCavXyD3OIN",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "19256"
+                      },
+                      {
+                        "name": "CODIGOR_20-1.R",
+                        "type": "file",
+                        "id": "1sUoei2HNLMzrURX7IN1ZBuMomzK-dHj0",
+                        "mimeType": "application/octet-stream",
+                        "size": "8422"
+                      },
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_SERIES_CERDA.pdf",
+                        "type": "file",
+                        "id": "1CfPaeb7egQb2YXPwa_9-JeTzC4t8KPEb",
+                        "mimeType": "application/pdf",
+                        "size": "1256845"
+                      },
+                      {
+                        "name": "Datos_20-1.xls",
+                        "type": "file",
+                        "id": "19jK4nJW4IV-nFy5ganKDqcSoLpKw99xy",
+                        "mimeType": "application/vnd.ms-excel",
+                        "size": "123904"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1QD5zjQR3qO3fdEBsN8Kzf6PL2xaryBLn",
+                "children": [
+                  {
+                    "name": "Prof._Cerda",
+                    "type": "folder",
+                    "id": "1unaX1-4ef8sDzezF65ppJLRvxJda-Iaq",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_SERIES_CERDA.pdf",
+                        "type": "file",
+                        "id": "1SMftqM0wObxFHq412YlrwGNuGXGMO5Eq",
+                        "mimeType": "application/pdf",
+                        "size": "1482392"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 7
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "1CnB_O9Ic8uT7F0Vf0x3WGTW90ONi0blB",
+            "children": [
+              {
+                "name": "TSAY_-_Analysis_of_Financial_Time_Series_(2010).pdf",
+                "type": "file",
+                "id": "1ltBKowYEnHtCdjI0FqxvRMyAmDBdHi7l",
+                "mimeType": "application/pdf",
+                "size": "8511313"
+              },
+              {
+                "name": "Applied_Econometrics_Time_Series_4th_edi.pdf",
+                "type": "file",
+                "id": "1LxAGOTaW0CGHg3mGj6gR9EZXBlqo4vcG",
+                "mimeType": "application/pdf",
+                "size": "7184333"
+              },
+              {
+                "name": "libro_de_paul_castillo_(1).pdf",
+                "type": "file",
+                "id": "17EMUVhORnTPDvypVSEwjxqSAqxL99z58",
+                "mimeType": "application/pdf",
+                "size": "3137163"
+              }
+            ],
+            "total_files": 3
+          }
+        ],
+        "total_files": 28
+      }
+    ],
+    "total_files": 87
+  }
+}

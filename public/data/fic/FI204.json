@@ -1,0 +1,603 @@
+{
+  "course_id": "FI204",
+  "course_name": "Física_II",
+  "id": "1y5ETeFDdUwYKPmBrbzUtxduUXcotY5UZ",
+  "scanned_at": "2026-12-26T08:03:49.400Z",
+  "tree": {
+    "name": "Física_II",
+    "type": "folder",
+    "id": "1y5ETeFDdUwYKPmBrbzUtxduUXcotY5UZ",
+    "children": [
+      {
+        "name": "FÍSICA_II",
+        "type": "folder",
+        "id": "1IIv5V5Z7QBbvnb3WJXf2Y2qTaYsVMsRc",
+        "children": [
+          {
+            "name": "FÍSICA_II",
+            "type": "folder",
+            "id": "1FMmvH3F_CITGDoBpa46rEUlZO3cNBXX4",
+            "children": [
+              {
+                "name": "Labs",
+                "type": "folder",
+                "id": "1twlKJMLZfEIjZIrcK1apKJ0O3Uqy8uWi",
+                "children": [
+                  {
+                    "name": "L3",
+                    "type": "folder",
+                    "id": "1slmukDwoeJH30wU_V14laj0JJIFQDQXo",
+                    "children": [
+                      {
+                        "name": "Datos_Lab3.xlsx",
+                        "type": "file",
+                        "id": "1IMjO9FnYkZRIR3fxSm2Be8Aj2nwu3900",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "26506"
+                      },
+                      {
+                        "name": "Laboratorio_N°3_Física_II_-_Mendoza_Zambrano,_Angel_-_2022-1.docx",
+                        "type": "file",
+                        "id": "1aqppeim8WMcYRzqkVQTnKVgpKEgrrUeW",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "187532"
+                      },
+                      {
+                        "name": "Laboratorio_N°3_FI204I_2022-1_-_Mendoza_Zambrano,_Angel.pdf",
+                        "type": "file",
+                        "id": "1QSDBgX4waroQsVcgH_LTBH5EtIDe_0Zl",
+                        "mimeType": "application/pdf",
+                        "size": "485288"
+                      },
+                      {
+                        "name": "Lab3.png",
+                        "type": "file",
+                        "id": "1mmUoL9VLj_RqGRu3JHcvtZxT-8kNZN-Z",
+                        "mimeType": "image/png",
+                        "size": "116905"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "L4",
+                    "type": "folder",
+                    "id": "1kFvr91XRWTqkd-KzOwKK-NciIwpw--2M",
+                    "children": [
+                      {
+                        "name": "Laboratorio_N°4_Física_II_-_Mendoza_Zambrano,_Angel_-_2022-1.pdf",
+                        "type": "file",
+                        "id": "1oSKgJ6Eu5Abg0c6xpq98E9CHbuJuEXlJ",
+                        "mimeType": "application/pdf",
+                        "size": "472534"
+                      },
+                      {
+                        "name": "Datos_Circuito_RLC.xlsx",
+                        "type": "file",
+                        "id": "1sOjzZlehdDOwTYR6vjKND0L44jLeu2Rk",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "24597"
+                      },
+                      {
+                        "name": "Laboratorio_N°4_Física_II_-_Mendoza_Zambrano,_Angel_-_2022-1.docx",
+                        "type": "file",
+                        "id": "1QLTaNWO_KgzE_ydBjx0zUUEjMqKdOmAY",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                        "size": "150776"
+                      },
+                      {
+                        "name": "ejemplo_rlc.ewb",
+                        "type": "file",
+                        "id": "1W_6NJxWimUOmGY-Y00bBybLRtbqDsGYQ",
+                        "mimeType": "application/octet-stream",
+                        "size": "11170"
+                      }
+                    ],
+                    "total_files": 4
+                  }
+                ],
+                "total_files": 8
+              },
+              {
+                "name": "Clases",
+                "type": "folder",
+                "id": "1yGudliRgzRzCgvdFpRaE1OxikKbYQzPB",
+                "children": [
+                  {
+                    "name": "Semana_2",
+                    "type": "folder",
+                    "id": "12anQ3SHnTTmPp1nkFBJifalMBeAy0Jt_",
+                    "children": [
+                      {
+                        "name": "SEMANA-2-MAS-Amortiguado-FIC.pptx",
+                        "type": "file",
+                        "id": "1_w5sHh41xEMcq5RucxSJ0ZkaZ-VyUhNc",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "2462406"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Semana_1",
+                    "type": "folder",
+                    "id": "1dkA7jY2emVUni4FpUIn75LJ4a572FO-O",
+                    "children": [
+                      {
+                        "name": "SEMANA-1-MAS-FIC-UNI.pptx",
+                        "type": "file",
+                        "id": "1k2ItGFOA1dphlKEujzHggYTRdojoyfiD",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "3895879"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Semana_5",
+                    "type": "folder",
+                    "id": "1G_bdN1d0RsAQj9uWg5iVRwfzwBvKAsZA",
+                    "children": [
+                      {
+                        "name": "Ondas_en_Barras.pdf",
+                        "type": "file",
+                        "id": "1IRDVStgl-y4Bzn5GWqy_6W9Yv9MNiYov",
+                        "mimeType": "application/pdf",
+                        "size": "297727"
+                      },
+                      {
+                        "name": "Ondas_y_energía.pdf",
+                        "type": "file",
+                        "id": "19TjaElwnHHUyQ23fgcuYiO9A6VuX9O3s",
+                        "mimeType": "application/pdf",
+                        "size": "87064"
+                      },
+                      {
+                        "name": "Energía_Ondas.pptx",
+                        "type": "file",
+                        "id": "1atJAiKzkifuZbtg4qT7XOPnPv780Cmm6",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                        "size": "559940"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Semana_3",
+                    "type": "folder",
+                    "id": "1yBaE0xYuNiWNQaH4SYOEzDZtncV7juPo",
+                    "children": [
+                      {
+                        "name": "Movimiento_Armonico_forzado.pdf",
+                        "type": "file",
+                        "id": "1WVhYWEwmfkU1q-sjG0giY898FpvsYAnh",
+                        "mimeType": "application/pdf",
+                        "size": "810706"
+                      },
+                      {
+                        "name": "Forzado.pdf",
+                        "type": "file",
+                        "id": "15t_nC26boM1ndZQMlrmXkAYTeS6YnwVS",
+                        "mimeType": "application/pdf",
+                        "size": "586616"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "Libros",
+                "type": "folder",
+                "id": "14IUHRqUnH1VDb9Oy5llMDsyoR5oIyAjc",
+                "children": [
+                  {
+                    "name": "Tipler",
+                    "type": "folder",
+                    "id": "10wy2Mx7NRQiyEF8XASK4IvdqgmbIWje4",
+                    "children": [
+                      {
+                        "name": "FISICA_TIPLER_LIBRO_ED5",
+                        "type": "folder",
+                        "id": "1585toA5TVrBpDAjiJZhvsf1wfWApuOyW",
+                        "children": [],
+                        "total_files": 0
+                      }
+                    ],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "Optaciano",
+                    "type": "folder",
+                    "id": "1axVbexjlYPEo9xBSslxj67QGbBeG6pCl",
+                    "children": [
+                      {
+                        "name": "CHAPTER_VIII._F_III._FUERZA_MAGNETICA_Y_CAMPO_MAGNETICO.pdf",
+                        "type": "file",
+                        "id": "1f4dbDEgLk232LAaS9fYsetn80ctlp_rn",
+                        "mimeType": "application/pdf",
+                        "size": "5609506"
+                      },
+                      {
+                        "name": "CHAPTER_VII._F_III._CIRCUITOS_DE_CORRIENTE_CONTINUA_(Reparado).pdf",
+                        "type": "file",
+                        "id": "1g-P16-tZ3c6yswj4WDPQ6g6UCcPjlpoY",
+                        "mimeType": "application/pdf",
+                        "size": "5290885"
+                      },
+                      {
+                        "name": "CHAPTER_VI._F_III._CORRIENTE,_RESISTENCIA_Y_FEM.pdf",
+                        "type": "file",
+                        "id": "1sjSahxeFQ8gO6OnF_JdvTHY1vICmDw9d",
+                        "mimeType": "application/pdf",
+                        "size": "2705456"
+                      },
+                      {
+                        "name": "CAPITULO_I_-_Interacción_Eléctrica_(1).pdf",
+                        "type": "file",
+                        "id": "11Si4KagV9zSBoBr0JIqUkyx905vtHd44",
+                        "mimeType": "application/pdf",
+                        "size": "2022630"
+                      },
+                      {
+                        "name": "CAPITULO_V._CONDENSADORES_Y_DIELECTRICOS.pdf",
+                        "type": "file",
+                        "id": "1cxioADUJ_HIbei0UJTs72En0OYKWvZhG",
+                        "mimeType": "application/pdf",
+                        "size": "3411155"
+                      },
+                      {
+                        "name": "CAPITULO_IV._ENERGIA_Y_POTENCIAL_ELECTRICO.pdf",
+                        "type": "file",
+                        "id": "1KxNDKx2ftHBKvBheOaVfwAX-8wHZHt_X",
+                        "mimeType": "application/pdf",
+                        "size": "2877325"
+                      },
+                      {
+                        "name": "CAPITULO_III._LEY_DE_GAUSS_OPTA.pdf",
+                        "type": "file",
+                        "id": "1UWSHbzY3zNIXYirBTtstn2oiPEgWRihq",
+                        "mimeType": "application/pdf",
+                        "size": "2648493"
+                      },
+                      {
+                        "name": "CAPITULO_II._CAMPO_ELECTRICO_(1).pdf",
+                        "type": "file",
+                        "id": "1CAkaJKwFVs3-tKBeYZWPi9_blTJRRT8B",
+                        "mimeType": "application/pdf",
+                        "size": "2360186"
+                      }
+                    ],
+                    "total_files": 8
+                  },
+                  {
+                    "name": "ES_Física_2_2020-1_-_Solución.pdf",
+                    "type": "file",
+                    "id": "1xX0usRqnn_NX1vSR5kg7KrwqbeHMyMWe",
+                    "mimeType": "application/pdf",
+                    "size": "509891"
+                  },
+                  {
+                    "name": "Resumen_MAS,_MAA.pdf",
+                    "type": "file",
+                    "id": "1bFfFvua7mlErEj5yVkQeNNshjtVy_989",
+                    "mimeType": "application/pdf",
+                    "size": "665557"
+                  },
+                  {
+                    "name": "Vibraciones_Mecánicas_(Schaum)_-_William_W._Seto_-_1ed.pdf",
+                    "type": "file",
+                    "id": "1dkcIDLJyO1QGAOz3qhV2EhqzLUIVuMVA",
+                    "mimeType": "application/pdf",
+                    "size": "18088742"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "Melchor",
+                "type": "folder",
+                "id": "1hETxHQWVAloho3J80PfN8gnsU3qG52eH",
+                "children": [
+                  {
+                    "name": "CLASES_MELCHOR",
+                    "type": "folder",
+                    "id": "15uKtY2XHkJ_iZbxCV977v5n8bDs702t1",
+                    "children": [],
+                    "total_files": 0
+                  },
+                  {
+                    "name": "CLASE-8-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1H6xPp-sXFQl4zXAjE9_jzUWIzoO8mHAl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "619129"
+                  },
+                  {
+                    "name": "CLASE-4-FI204MN-SEMI1.pptx",
+                    "type": "file",
+                    "id": "1gLGwNKiZaeIFrx8EpizAo4afVicipeBR",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "467760"
+                  },
+                  {
+                    "name": "CLASE-7-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1y5fQfdoB4hcupy2TtmfDrfMgwXfEuaxl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "853201"
+                  },
+                  {
+                    "name": "CLASE-3-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1mPKrhK5Sfu5vD3V6YfEDmhFwRiImKdFf",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "768532"
+                  },
+                  {
+                    "name": "CLASE-2-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1E6xDSPKOTL8uKndzXDIw2gBVWs9vslkK",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "425229"
+                  },
+                  {
+                    "name": "(1)DICTADOFISICAII-2020II(1).pptx",
+                    "type": "file",
+                    "id": "12HU2iR3XVZ8cs6SM7caPmCxWYbkvKnfF",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "297414"
+                  },
+                  {
+                    "name": "CLASE-32-FI204MN-SEMI11.pptx",
+                    "type": "file",
+                    "id": "1g5a7743IYbRJp3xnsBBtQsLJG8-mTbLC",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "351672"
+                  },
+                  {
+                    "name": "CLASE31-FI204MN-SEMI10.pptx",
+                    "type": "file",
+                    "id": "1V7YcpZua31xEhKGtiaNW2EIkE0GNGF93",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "462631"
+                  },
+                  {
+                    "name": "CLASE30-FI204MN-SEMI9.pptx",
+                    "type": "file",
+                    "id": "1g14CZbjsCM6rGZ_OiSOxrjauZr7kv6fX",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "482857"
+                  },
+                  {
+                    "name": "CLASE29-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1fbbGXJQ8Kxl0nUpoYFM8y721BEEUaHgh",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1170734"
+                  },
+                  {
+                    "name": "CLASE28-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1pisLPqHlq3xNBONpTW-7-5KsUxMq6MAH",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "1077188"
+                  },
+                  {
+                    "name": "CLASE27-FI204MN.pptx",
+                    "type": "file",
+                    "id": "17-g2yppS4HLLxoBEPf-Gwn3OW80OLPlt",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "798157"
+                  },
+                  {
+                    "name": "CLASE26-FI204MN.pptx",
+                    "type": "file",
+                    "id": "17aSCwwkOl_izDrn6UhFvK0RYlpy8Q-qA",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "752417"
+                  },
+                  {
+                    "name": "PROPIEDAD_CONDENSADOR.docx",
+                    "type": "file",
+                    "id": "1LyjpeNQPiX7QPcTczcnUe3wd73WfUoEN",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "83591"
+                  },
+                  {
+                    "name": "CLASE25-FI204MN-SEMI8.pptx",
+                    "type": "file",
+                    "id": "1PyAjAWXvE4rj2GLkkJ34_L1lhYpFprbE",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "662912"
+                  },
+                  {
+                    "name": "CLASE24-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1y3DRAy8B8dosQZcgG_D5I2Y_c5pVQBwP",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "874843"
+                  },
+                  {
+                    "name": "CLASE23-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1Dywn4AF7hpvVTe9IoEKhynZGuMjZPJ3h",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "922181"
+                  },
+                  {
+                    "name": "CLASE22-FI204MN.pptx",
+                    "type": "file",
+                    "id": "13WTtWatdzhMBxuQm8lEcvuO3dMhJmh8X",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "686562"
+                  },
+                  {
+                    "name": "CLASE21-FI204MN-SEMI7.pptx",
+                    "type": "file",
+                    "id": "16r439Dh1rmuj692tC04MTQhE7Eb602z5",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "753917"
+                  },
+                  {
+                    "name": "CLASE19-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1LF0Gt8cFUsFJ4iIrro4Z2qFZJO_Kkj3x",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "362054"
+                  },
+                  {
+                    "name": "CLASE20-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1J7ZQB4XMFr78h_nKR5gGQ8a9PcfuFiu6",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "653427"
+                  },
+                  {
+                    "name": "CLASE18-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1lx9NI-fgfXm0RkMceZc1jHpPRoITInsY",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "577626"
+                  },
+                  {
+                    "name": "CLASE17-FI204MN.pptx",
+                    "type": "file",
+                    "id": "140BJws1kuSvCbDqfEjHsHoAu3-8lzfwE",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "573087"
+                  },
+                  {
+                    "name": "CLASE-16-FI204MN-SEMI6.pptx",
+                    "type": "file",
+                    "id": "1kX_YvHjgPuJaFOG2I5tlbaY3ay-A-Sym",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "585934"
+                  },
+                  {
+                    "name": "CLASE-15--FI204MN-SEMI5.pptx",
+                    "type": "file",
+                    "id": "1khb8AfBR9GnnN2S5ExaJn0n5bQZGIvA7",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "513973"
+                  },
+                  {
+                    "name": "CLASE-14-FI204MN-SEMI4.pptx",
+                    "type": "file",
+                    "id": "1CVWAOOli08dAuNlaHnUquKpKlDunsv1W",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "740102"
+                  },
+                  {
+                    "name": "CLASE-13-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1U0WQHf9WhUqFmzcxSO6_fPqtPImk9ozl",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "732880"
+                  },
+                  {
+                    "name": "CLASE-12-FI204MN.pptx",
+                    "type": "file",
+                    "id": "10u7h1rQdHdgR8YzFQmyX9BDKLf_p0169",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "880665"
+                  },
+                  {
+                    "name": "CLASE-11-FI204MN-SEMI3.pptx",
+                    "type": "file",
+                    "id": "1lPuVY5N1lyXLfomI2MuGL94TkSmXZ7sg",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "617916"
+                  },
+                  {
+                    "name": "CLASE-10-FI2O4MN.pptx",
+                    "type": "file",
+                    "id": "1jIwsw_hB9HM807fv_EiC6mUcCdLy4iDk",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "601991"
+                  },
+                  {
+                    "name": "CLASE-9-FI204MN.pptx",
+                    "type": "file",
+                    "id": "1oR7WidzZJM09uBbC_JFagztjoSAp-IAM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "495899"
+                  },
+                  {
+                    "name": "CLASE-6-FI204MN.pptx",
+                    "type": "file",
+                    "id": "16qJL6IiLvUrZrpqkqd9cCEiCBU7CmU4m",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "737071"
+                  },
+                  {
+                    "name": "CLASE-5-FI204MN-SEMI2.pptx",
+                    "type": "file",
+                    "id": "1v-by2b0wRnT402aajz1HSmGfzx5Hkj6B",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "525774"
+                  }
+                ],
+                "total_files": 33
+              },
+              {
+                "name": "PC1",
+                "type": "folder",
+                "id": "1cbr5Po9AbC6r9MfJ-o0PM3LmB90x0Ubv",
+                "children": [
+                  {
+                    "name": "PC1_Física_2_2022-1.pdf",
+                    "type": "file",
+                    "id": "17PgbcU3zEc2J7zIuxbfhsP5hQUan5ccX",
+                    "mimeType": "application/pdf",
+                    "size": "226478"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "SÍLABO_FISICA_II_2022-1.pdf",
+                "type": "file",
+                "id": "1f42HVfWOcA1K4KE4b_7Yahmjpj_9ZYQy",
+                "mimeType": "application/pdf",
+                "size": "145083"
+              },
+              {
+                "name": "Problemas_Propuestos_y_Resueltos_de_Electromagnetismo_RChi.pdf",
+                "type": "file",
+                "id": "1OXTKnAriRa5uprdVtE-tg4K0V2TPbo1z",
+                "mimeType": "application/pdf",
+                "size": "8284438"
+              },
+              {
+                "name": "Fuerza_electrica.pptx",
+                "type": "file",
+                "id": "1tWTnAVPXJhqYRLyKijvOzLwhDgPiyBEy",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "1179235"
+              },
+              {
+                "name": "Definición_Aisladores.docx",
+                "type": "file",
+                "id": "1zmiT8oGRCtt5OCGBVS76hOMpHHjb9SjN",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "366535"
+              },
+              {
+                "name": "CRONOGRAMA_DE_ACTIVIDADES_CURSO_FISICA_II_2022_-_1.pdf",
+                "type": "file",
+                "id": "1ubiKobUIqvHDhsNJqWRF6a_-OJRu3Uug",
+                "mimeType": "application/pdf",
+                "size": "204371"
+              }
+            ],
+            "total_files": 65
+          }
+        ],
+        "total_files": 65
+      }
+    ],
+    "total_files": 65
+  }
+}

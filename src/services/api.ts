@@ -16,6 +16,20 @@ export const MOCK_FACULTIES: Faculty[] = [
     name: 'Facultad de Ciencias',
     courses: ['Física I', 'Sistemas Digitales', 'Análisis Complejo', 'Base de Datos', 'Cálculo Diferencial'],
     description: 'Física, Ingeniería Física, Matemática, Química y Ciencia de la Computación.'
+  },
+  {
+    id: 'fic',
+    abbr: 'FIC',
+    name: 'Facultad de Ingeniería Civil',
+    courses: ['Estática', 'Resistencia de Materiales I', 'Mecánica de Suelos I', 'Concreto Armado I', 'Física II'],
+    description: 'Ingeniería Civil: Estructuras, Geotecnia, Hidráulica, Construcción y Vialidad.'
+  },
+  {
+    id: 'fieecs',
+    abbr: 'FIEECS',
+    name: 'Facultad de Ingeniería Económica, Estadística y Cs. Sociales',
+    courses: ['Microeconomía I', 'Macroeconomía I', 'Econometría I', 'Estadística I', 'Inferencia Estadística'],
+    description: 'Ingeniería Económica e Ingeniería Estadística.'
   }
 ]
 

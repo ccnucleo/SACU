@@ -1,0 +1,910 @@
+{
+  "course_id": "FEE51",
+  "course_name": "Microeconomía_III",
+  "id": "1PhTxP7-HRYGrwVXkDCFRvSaFe0aEsOAy",
+  "scanned_at": "2026-12-26T08:09:59.748Z",
+  "tree": {
+    "name": "Microeconomía_III",
+    "type": "folder",
+    "id": "1PhTxP7-HRYGrwVXkDCFRvSaFe0aEsOAy",
+    "children": [
+      {
+        "name": "Microeconomía_3",
+        "type": "folder",
+        "id": "1LqR4qMIq3cNZo-vAyGbzeY7b4M-Wixoe",
+        "children": [
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1jbBk0Ng8DR4ySQyAOODfmcUMxK3P2Gib",
+            "children": [
+              {
+                "name": "Prof._Cabezas",
+                "type": "folder",
+                "id": "1-OetPxvz2-mmyYksh2Mq4DcGtJIvXZcj",
+                "children": [
+                  {
+                    "name": "Eficiencia_en_la_Producción.pptx",
+                    "type": "file",
+                    "id": "1u9uv7MIDPveKjJPvPTj3_wbAAOnHvwHM",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "603282"
+                  },
+                  {
+                    "name": "6._PP_en_infraestruc._y_SSPP.pdf",
+                    "type": "file",
+                    "id": "1vBCFiypUxBaS6KOWtkRoF7dCsCwABkWe",
+                    "mimeType": "application/pdf",
+                    "size": "2577184"
+                  },
+                  {
+                    "name": "5._Economía_del_comportamiento.pdf",
+                    "type": "file",
+                    "id": "1HsjJIDLkkt09eQ0TofyFprR5U9FEwsES",
+                    "mimeType": "application/pdf",
+                    "size": "1630022"
+                  },
+                  {
+                    "name": "4._Metodos_de_regulación_tarifaria_2.pdf",
+                    "type": "file",
+                    "id": "1_35lsLoRjf4PFABUnR3gopHTd5R-dWyW",
+                    "mimeType": "application/pdf",
+                    "size": "708474"
+                  },
+                  {
+                    "name": "3._Metodos_de_regulación_tarifaria.pdf",
+                    "type": "file",
+                    "id": "1MkC-1x_qpmO8rrOdg6rFtgZZSoXcW6lI",
+                    "mimeType": "application/pdf",
+                    "size": "692846"
+                  },
+                  {
+                    "name": "2._Teoria_económica_de_la_regulacion.pdf",
+                    "type": "file",
+                    "id": "1VvBXG7-1UFfmDpQ3ngAdqvmuDASSyP4T",
+                    "mimeType": "application/pdf",
+                    "size": "366071"
+                  },
+                  {
+                    "name": "1._Monopolio_Natural.pdf",
+                    "type": "file",
+                    "id": "1idDzvWagRoG4dRWWPOAmVj3oMk07D1q5",
+                    "mimeType": "application/pdf",
+                    "size": "1822266"
+                  },
+                  {
+                    "name": "3._Externalidades_y_bienes_públicos_2.pdf",
+                    "type": "file",
+                    "id": "1gTuoDOogc2ZhUpW7hb_9hLJ7cIzEpmQ-",
+                    "mimeType": "application/pdf",
+                    "size": "468486"
+                  },
+                  {
+                    "name": "2._Externalidades_y_bienes_públicos_1.pdf",
+                    "type": "file",
+                    "id": "1GwEWumE4hj8WGBTmv-tMoJ12_CMo9a8-",
+                    "mimeType": "application/pdf",
+                    "size": "1966932"
+                  },
+                  {
+                    "name": "1._Bienes_Públicos_y_Privados_suminstrados_por_el_Estado.pdf",
+                    "type": "file",
+                    "id": "1QnziAPJSGk-yCSwfW0n1RyPf_Gn5YcL1",
+                    "mimeType": "application/pdf",
+                    "size": "1238350"
+                  },
+                  {
+                    "name": "La_Ley_de_Walras.pdf",
+                    "type": "file",
+                    "id": "1MpdhReqCjyWRMV7Twi1PkOD7TGmVUN7I",
+                    "mimeType": "application/pdf",
+                    "size": "448339"
+                  },
+                  {
+                    "name": "Equilibrio_Competitivo.pdf",
+                    "type": "file",
+                    "id": "1PaJUN-8NY45ND-ISVxO9z2b07r9lpGkD",
+                    "mimeType": "application/pdf",
+                    "size": "678032"
+                  },
+                  {
+                    "name": "Eficiencia_en_intercambio.pdf",
+                    "type": "file",
+                    "id": "1rsMYILFzFoUnM-APMf6nLBTKRSxih7Sw",
+                    "mimeType": "application/pdf",
+                    "size": "924281"
+                  },
+                  {
+                    "name": "Equilibrio_General.pdf",
+                    "type": "file",
+                    "id": "1iDt0hWJp-f4Twi0QkdEGeMK3Itpnavi6",
+                    "mimeType": "application/pdf",
+                    "size": "237588"
+                  }
+                ],
+                "total_files": 14
+              },
+              {
+                "name": "Prof._Arévalo",
+                "type": "folder",
+                "id": "13u9eTHo8SgYvCzAbf9uuq5L4K9hASouD",
+                "children": [
+                  {
+                    "name": "Externalidades.pdf",
+                    "type": "file",
+                    "id": "1zrtL3n4yv6bvN_HnjWJkwE4uDc0haNEv",
+                    "mimeType": "application/pdf",
+                    "size": "1466651"
+                  },
+                  {
+                    "name": "1.pdf",
+                    "type": "file",
+                    "id": "10pPgIUwCb1q3F3TYuJwSAb2xUdcDQW2v",
+                    "mimeType": "application/pdf",
+                    "size": "293848"
+                  },
+                  {
+                    "name": "Externalidad.pdf",
+                    "type": "file",
+                    "id": "1mwaMY4OF3P7QwCSCPRobZE9oHq7vW5M3",
+                    "mimeType": "application/pdf",
+                    "size": "354493"
+                  },
+                  {
+                    "name": "2.pdf",
+                    "type": "file",
+                    "id": "16gpblRB5rLR8H7V9w6S0DcWGeNoKqhIa",
+                    "mimeType": "application/pdf",
+                    "size": "183109"
+                  },
+                  {
+                    "name": "EGC-analiticamente.pdf",
+                    "type": "file",
+                    "id": "1X_6PFCKR1XkCrvnYKasydxIMLCDBqPll",
+                    "mimeType": "application/pdf",
+                    "size": "175892"
+                  },
+                  {
+                    "name": "Factor_Externo_EGC.pdf",
+                    "type": "file",
+                    "id": "1y3T8l7_fZpGknx80CLBHKuUfkTTsKOne",
+                    "mimeType": "application/pdf",
+                    "size": "233008"
+                  },
+                  {
+                    "name": "Asignacion_Optimo_de_Pareto.pdf",
+                    "type": "file",
+                    "id": "13BHaql0-S40HNsEyaKICIdbDSKYcAD3V",
+                    "mimeType": "application/pdf",
+                    "size": "47696"
+                  },
+                  {
+                    "name": "Trabajo_de_Investigación.pdf",
+                    "type": "file",
+                    "id": "1AUQ7IEXiM0HMN-qSkutDG9YZKNJkPo5A",
+                    "mimeType": "application/pdf",
+                    "size": "242768"
+                  },
+                  {
+                    "name": "MicroIII-EGC-Parte(d).pdf",
+                    "type": "file",
+                    "id": "1fizWMfqn5CslFhKM8yCm_tv8hRp2Cre7",
+                    "mimeType": "application/pdf",
+                    "size": "252380"
+                  },
+                  {
+                    "name": "Factor_Externo_Optimo_Pareto.pdf",
+                    "type": "file",
+                    "id": "1Atr_tk5W6I8B8JqGc3g3i21h-S7XzU9L",
+                    "mimeType": "application/pdf",
+                    "size": "148231"
+                  },
+                  {
+                    "name": "Optimo_de_Pareto.pdf",
+                    "type": "file",
+                    "id": "1NYlFl0ppUfvnqiBTvMMEcMOKBEoYmV2O",
+                    "mimeType": "application/pdf",
+                    "size": "135162"
+                  },
+                  {
+                    "name": "Grafica_del_EGC.pdf",
+                    "type": "file",
+                    "id": "1t-PjQ35zJbVlObjzCeOActmurU82vapf",
+                    "mimeType": "application/pdf",
+                    "size": "34172"
+                  },
+                  {
+                    "name": "Solucion_Optimo_de_Pareto.pdf",
+                    "type": "file",
+                    "id": "1LTwb4yciNwFB9mq3b81gsY3wf8kKj8ry",
+                    "mimeType": "application/pdf",
+                    "size": "167652"
+                  },
+                  {
+                    "name": "Bienes_Publicos.pdf",
+                    "type": "file",
+                    "id": "13zx_xAjZQ_nYm9p7xFNj_SUOBHlXmO34",
+                    "mimeType": "application/pdf",
+                    "size": "818694"
+                  },
+                  {
+                    "name": "Fusión.pdf",
+                    "type": "file",
+                    "id": "1lBrI8mTXOUIZ6Th3f6t27CmTPk_oBrPU",
+                    "mimeType": "application/pdf",
+                    "size": "177125"
+                  },
+                  {
+                    "name": "Vector_solución.pdf",
+                    "type": "file",
+                    "id": "1TKDs_otAktCpZfwZ9uNDrq_bBqhOcyaq",
+                    "mimeType": "application/pdf",
+                    "size": "44235"
+                  },
+                  {
+                    "name": "Impuesto.pdf",
+                    "type": "file",
+                    "id": "1n0DIz3xro_WgdUdKLnOKP-TrsuuriXUz",
+                    "mimeType": "application/pdf",
+                    "size": "540392"
+                  },
+                  {
+                    "name": "2_(2).pdf",
+                    "type": "file",
+                    "id": "1NejrvcifT4Rr0ol3nkYe3UbkSIKoUq2s",
+                    "mimeType": "application/pdf",
+                    "size": "110484"
+                  },
+                  {
+                    "name": "4.pdf",
+                    "type": "file",
+                    "id": "177dh6VYPdUI1q-24TmDb_liyEQdPelt4",
+                    "mimeType": "application/pdf",
+                    "size": "196532"
+                  },
+                  {
+                    "name": "3.pdf",
+                    "type": "file",
+                    "id": "1QlATB29kZr4O3GqVbWZEmyQaGm7lJpa7",
+                    "mimeType": "application/pdf",
+                    "size": "118487"
+                  },
+                  {
+                    "name": "Ejercicio_Información_Asimétrica.pdf",
+                    "type": "file",
+                    "id": "12fBpe8IfaBEd-tOrU0sCJVVkNyb8y0i5",
+                    "mimeType": "application/pdf",
+                    "size": "492012"
+                  },
+                  {
+                    "name": "Concepto_de_incertidumbre.pdf",
+                    "type": "file",
+                    "id": "1w-2pZ-0Q0W_VniN7Ce8F4DidmivgdRxg",
+                    "mimeType": "application/pdf",
+                    "size": "1020297"
+                  },
+                  {
+                    "name": "Información_Asimétrica.pdf",
+                    "type": "file",
+                    "id": "1vvpKXN8XYQp3LBSXRsk8XWBYZLefMl_C",
+                    "mimeType": "application/pdf",
+                    "size": "1514008"
+                  },
+                  {
+                    "name": "INCERTIDUMBRE.pdf",
+                    "type": "file",
+                    "id": "1yrLfanfO2q9r5VIZznphETfA5-7NSecN",
+                    "mimeType": "application/pdf",
+                    "size": "2272321"
+                  },
+                  {
+                    "name": "Teorema_de_Coase_modificado.pdf",
+                    "type": "file",
+                    "id": "10tTVELpKVHGKbiBqto38rRHAUhemyETW",
+                    "mimeType": "application/pdf",
+                    "size": "1894804"
+                  },
+                  {
+                    "name": "MicroIII-EGC-Parte(d)_(1).pdf",
+                    "type": "file",
+                    "id": "1yZ7AWNe9AuAX0fk-JjEehFDgUdQ3vMEa",
+                    "mimeType": "application/pdf",
+                    "size": "252380"
+                  },
+                  {
+                    "name": "MicroIII-ResumenEGC.pdf",
+                    "type": "file",
+                    "id": "14FagBFdfBMC_avEmjkx4JHE5zwk5OPkG",
+                    "mimeType": "application/pdf",
+                    "size": "105230"
+                  },
+                  {
+                    "name": "MicroIII-Grafico.pdf",
+                    "type": "file",
+                    "id": "1jHVgAxMtyJ-jy54tVaEzl9gewZKXONNL",
+                    "mimeType": "application/pdf",
+                    "size": "27442"
+                  },
+                  {
+                    "name": "MicroIII-EGC-Solucion.pdf",
+                    "type": "file",
+                    "id": "1epOcoBFc9BowaL431oz8pdAq55WlAFke",
+                    "mimeType": "application/pdf",
+                    "size": "160410"
+                  },
+                  {
+                    "name": "Ecuaciones_del_Equilibrio_General_II.pdf",
+                    "type": "file",
+                    "id": "1n-EoPNhOmCxpEdEccMCubKNLdDMS8BIo",
+                    "mimeType": "application/pdf",
+                    "size": "1194270"
+                  },
+                  {
+                    "name": "1_(2).pdf",
+                    "type": "file",
+                    "id": "19smw2mCSrlRFlLnnqRSn7v06hIL88Pwa",
+                    "mimeType": "application/pdf",
+                    "size": "79603"
+                  },
+                  {
+                    "name": "Teorema_del_bienestar.pdf",
+                    "type": "file",
+                    "id": "1VUBGLfHcHLbGX0Ygxb5khsybVZKnTiFP",
+                    "mimeType": "application/pdf",
+                    "size": "94063"
+                  },
+                  {
+                    "name": "Ej2-iii).pdf",
+                    "type": "file",
+                    "id": "1JmxdMcZWHUsV2x8d6DS-TByQKoXUqdVf",
+                    "mimeType": "application/pdf",
+                    "size": "236214"
+                  },
+                  {
+                    "name": "EJ2-i),ii).pdf",
+                    "type": "file",
+                    "id": "15pZV_YksH1S-FQgphu4sg23TiA9dA73K",
+                    "mimeType": "application/pdf",
+                    "size": "148253"
+                  },
+                  {
+                    "name": "Eficiencia_en_la_Producción.pdf",
+                    "type": "file",
+                    "id": "1qP-ft03kqgT4MBiJjnQ-Mu5dzmIQ6mjh",
+                    "mimeType": "application/pdf",
+                    "size": "227550"
+                  },
+                  {
+                    "name": "Ejercicio_1_-_iv.pdf",
+                    "type": "file",
+                    "id": "1o-T4nGJQQz8r2fAuN-9ehF15AMwT2zvW",
+                    "mimeType": "application/pdf",
+                    "size": "166366"
+                  },
+                  {
+                    "name": "Solución_Ejercicio_1_-_iii.pdf",
+                    "type": "file",
+                    "id": "1xGgoy4474U7j0X9NxKvjcWDXrY6vzxVu",
+                    "mimeType": "application/pdf",
+                    "size": "437322"
+                  },
+                  {
+                    "name": "Ejercicio_1.pdf",
+                    "type": "file",
+                    "id": "1pH2eiF9Hklslyf_3zHwoWXjVUqA4Nto6",
+                    "mimeType": "application/pdf",
+                    "size": "159493"
+                  },
+                  {
+                    "name": "Las_Ecuaciones_del_Equilibrio_General-I.pdf",
+                    "type": "file",
+                    "id": "1WV1LNR-aUV3bTZ24_ZNO-N9GEJ4VgKBW",
+                    "mimeType": "application/pdf",
+                    "size": "1048379"
+                  },
+                  {
+                    "name": "CLASE_1.pdf",
+                    "type": "file",
+                    "id": "13y2A1YG7c6Mvrxv8qi4eaq9h6HaAkKph",
+                    "mimeType": "application/pdf",
+                    "size": "900484"
+                  },
+                  {
+                    "name": "PDF_Sílabo_del_curso.pdf",
+                    "type": "file",
+                    "id": "1ZstP7I_yLN18gsM7yBJxMcyv-8FASOzF",
+                    "mimeType": "application/pdf",
+                    "size": "467997"
+                  },
+                  {
+                    "name": "Ejercicios_resueltos_tema_3_Micro_OCW_2013.pdf",
+                    "type": "file",
+                    "id": "1LZW8oa1l94_Eq6Mi73jyZYjHRxP8-JLE",
+                    "mimeType": "application/pdf",
+                    "size": "507506"
+                  },
+                  {
+                    "name": "La_economía_de_la_información.docx",
+                    "type": "file",
+                    "id": "1OOEicnHgUY4pPUK-008LuttOzwZQoifD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "23249"
+                  },
+                  {
+                    "name": "6._cap05-Incertidumbre.pps",
+                    "type": "file",
+                    "id": "1fTkPAdc_IsKx6fvGoWxCud9rPsvA3WJ2",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "920064"
+                  },
+                  {
+                    "name": "Premio_Nobel_2001.pdf",
+                    "type": "file",
+                    "id": "12dpW3dObot0Vf9spb2bfmQ4nugpwUDmn",
+                    "mimeType": "application/pdf",
+                    "size": "135674"
+                  },
+                  {
+                    "name": "5._Información_Asimétrica.pptx",
+                    "type": "file",
+                    "id": "1uO-r5FbGLYjgm-RsE2rk-5nN_FzThiXD",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "4066218"
+                  },
+                  {
+                    "name": "4._Bienes_Publicos.pdf",
+                    "type": "file",
+                    "id": "1O0L6xX7oHWgnu0UeySDeugkLgoTs8ySN",
+                    "mimeType": "application/pdf",
+                    "size": "818694"
+                  },
+                  {
+                    "name": "3._Cap_18-Externalidades_y_Bienes_Publicos.pps.ppt",
+                    "type": "file",
+                    "id": "15YNt8mY39BFzD-qq4kAmtXf0XlCgE4E9",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "2018816"
+                  },
+                  {
+                    "name": "2.LA_EFICIENCIA_EN_LA_PRODUCCIÓN.pdf",
+                    "type": "file",
+                    "id": "1iXabyKNHtB1vSYzNc5u2xy8WJVbD_lhn",
+                    "mimeType": "application/pdf",
+                    "size": "227550"
+                  },
+                  {
+                    "name": "1.EQUILIBRIO_GENERAL_Y_BIENESTAR-II.pdf",
+                    "type": "file",
+                    "id": "1ll57UOsZikNVhUTwgyB0BoU-DWcggbs0",
+                    "mimeType": "application/pdf",
+                    "size": "900484"
+                  }
+                ],
+                "total_files": 50
+              }
+            ],
+            "total_files": 64
+          },
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1RKIaupqowsBHoqNMdAdgrUPdkDxVwTrA",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1d_quD_ciIHWudt4eUPkynfWjceKcM5s_",
+                "children": [
+                  {
+                    "name": "Trabajo_Final",
+                    "type": "folder",
+                    "id": "17LxEdOs8L-tOyuJ5Pj3qA79vDXQi0T-H",
+                    "children": [
+                      {
+                        "name": "Cuarta_pc_2020-2",
+                        "type": "file",
+                        "id": "1N2CztDdupGJfVO0KsDMlMLQIQy_7gg84",
+                        "mimeType": "application/pdf",
+                        "size": "122918"
+                      },
+                      {
+                        "name": "Trabajo_4ta_pc.pdf",
+                        "type": "file",
+                        "id": "1jID91tEpd9WR8WWM-8n-xn4cUxRzRxII",
+                        "mimeType": "application/pdf",
+                        "size": "266758"
+                      },
+                      {
+                        "name": "nota_incertidumbre_e_informacion.pdf",
+                        "type": "file",
+                        "id": "1MRIG4Ge57D63YU-ffJmFtlsIn00PF3wc",
+                        "mimeType": "application/pdf",
+                        "size": "291040"
+                      },
+                      {
+                        "name": "Informacion_Asimetrica.pdf",
+                        "type": "file",
+                        "id": "1SmvR3cBdeCJfj2d4zYFiAt_JxQwmS0mK",
+                        "mimeType": "application/pdf",
+                        "size": "79726"
+                      },
+                      {
+                        "name": "Screening_I_Handout.pdf",
+                        "type": "file",
+                        "id": "13XiDhHKH3UpxoR1Ldfc6nC5CPd_GpNIT",
+                        "mimeType": "application/pdf",
+                        "size": "195391"
+                      }
+                    ],
+                    "total_files": 5
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "3ra_PC",
+                "type": "folder",
+                "id": "1WJM7CeDbpfgILeojqOg6eEn_aKJNYhty",
+                "children": [
+                  {
+                    "name": "Prof._Cabezas",
+                    "type": "folder",
+                    "id": "1iNB3sA1fazUfJYW0aZ0OuqxS0pZ3jEiC",
+                    "children": [
+                      {
+                        "name": "Práctica_3-2022-I_(1).pdf",
+                        "type": "file",
+                        "id": "1I9OrwPiEKR9WmK4IgMckNf6e_IzSZMII",
+                        "mimeType": "application/pdf",
+                        "size": "122871"
+                      },
+                      {
+                        "name": "TERCERAS_PRACTICAS_MICROECONOMIA3_CABEZAS.pdf",
+                        "type": "file",
+                        "id": "1cb5Yd744KvYWvGaEfAM6opEOGKP7AZxh",
+                        "mimeType": "application/pdf",
+                        "size": "105981"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Arevalo",
+                    "type": "folder",
+                    "id": "1XdQvZvZJnnnr4rCaGzCQghNNcDwsaF1m",
+                    "children": [
+                      {
+                        "name": "TERCERAS_PRACTICAS_MICROECONOMIA3_AREVALO.pdf",
+                        "type": "file",
+                        "id": "1A7pnZTKoThryQ_DPRGR4FULRC33YecLO",
+                        "mimeType": "application/pdf",
+                        "size": "686499"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1wFFnEmNQHXYPF_9gbte4lXbaYegMJGSS",
+                "children": [
+                  {
+                    "name": "Prof._Cabezas",
+                    "type": "folder",
+                    "id": "10EmppBpXXC8mr6AJHsJJjHlYALMS1kGI",
+                    "children": [
+                      {
+                        "name": "Práctica_N°_2-2022-I.pdf",
+                        "type": "file",
+                        "id": "1BceSmu7mDxBnjcPXIdWSJcZH0RNbkneD",
+                        "mimeType": "application/pdf",
+                        "size": "111259"
+                      },
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MICROECONOMIA3_CABEZAS.pdf",
+                        "type": "file",
+                        "id": "1HuHZ2iJcTtaXM4UjqBGypSsZP2DwRHH8",
+                        "mimeType": "application/pdf",
+                        "size": "55376"
+                      }
+                    ],
+                    "total_files": 2
+                  },
+                  {
+                    "name": "Prof._Arevalo",
+                    "type": "folder",
+                    "id": "1c7YYxi-Kjefg6STF7HKUZavFrf7B-RYk",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MICROECONOMIA3_AREVALO.pdf",
+                        "type": "file",
+                        "id": "1y1Q3u2nPdi41KHoLM7LGFVdJM-Isfmph",
+                        "mimeType": "application/pdf",
+                        "size": "1192898"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 3
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1KfeuFzSeW-r6M9ubCR9LQCp6KXyq_Q8J",
+                "children": [
+                  {
+                    "name": "Prof._Cabezas",
+                    "type": "folder",
+                    "id": "1gO66TNV9QOJvVsGld2V5wTYbFjXpWwzF",
+                    "children": [
+                      {
+                        "name": "Práctica_1-2022-I-Micro3.pdf",
+                        "type": "file",
+                        "id": "1I0HFEmcYHvrB5qVsxs0yu7rJy6S6z61V",
+                        "mimeType": "application/pdf",
+                        "size": "83909"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Arevalo",
+                    "type": "folder",
+                    "id": "18uuYBTScQq6TFFXniL-6cKYi4eR7xYBq",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PCS_MICRO3_AREVALO.pdf",
+                        "type": "file",
+                        "id": "1lIFVu1k8dHrikerkrSrTJO-f1ESKwghY",
+                        "mimeType": "application/pdf",
+                        "size": "1861849"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 13
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "1WRmH_xJt4Iugwz5eH8MQ6sy861Wpb3kC",
+            "children": [
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1J_so9B6k-xfLGaJi0aSySMnNdO4tJH-o",
+                "children": [
+                  {
+                    "name": "Ex.Sustitutorio-2022-I-Micro3.pdf",
+                    "type": "file",
+                    "id": "1cgZgpUEM9fWiIWdkB4hR3LHeI4l8L7AU",
+                    "mimeType": "application/pdf",
+                    "size": "60127"
+                  },
+                  {
+                    "name": "EXamen_Sustitutorio_M3.pdf",
+                    "type": "file",
+                    "id": "1mizhhGDo981ARxgwsEhvJuR9IP1JTpK_",
+                    "mimeType": "application/pdf",
+                    "size": "129780"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1VX9jvHO0LYcuV5Edn2UR2xqRTS65B_BZ",
+                "children": [
+                  {
+                    "name": "Prof._Cabezas",
+                    "type": "folder",
+                    "id": "1ViD33Lb7N6-PjZB79fASUg2_0DUf2NuA",
+                    "children": [
+                      {
+                        "name": "Ex.Parcial-2022-I-Micro3.pdf",
+                        "type": "file",
+                        "id": "1kST2bAeXk7Ie-_-mZUg-iESdhavEFQZq",
+                        "mimeType": "application/pdf",
+                        "size": "112359"
+                      },
+                      {
+                        "name": "Ex.Parcial_21-2.pdf",
+                        "type": "file",
+                        "id": "1ROX8lf-Z-SVzSJd8NrOuAN-V-OTbdklN",
+                        "mimeType": "application/pdf",
+                        "size": "113795"
+                      },
+                      {
+                        "name": "EXAMENES_PARCIALES_MICROECONOMIA3_CABEZAS.pdf",
+                        "type": "file",
+                        "id": "1FErZ1L_57Plkrm-7yzDRTFfmHUAfIgrT",
+                        "mimeType": "application/pdf",
+                        "size": "226988"
+                      }
+                    ],
+                    "total_files": 3
+                  },
+                  {
+                    "name": "Prof._Landeo",
+                    "type": "folder",
+                    "id": "10hVMGQYo6BhW3Y3O97ijY9HHa1GP6ixg",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MICRO3_LANDEO.pdf",
+                        "type": "file",
+                        "id": "1g93KbXJvce3bG_G233jH0SyYJ2gVPc0q",
+                        "mimeType": "application/pdf",
+                        "size": "2586773"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Arevalo",
+                    "type": "folder",
+                    "id": "1D1zh_VH4Fg051gFVnUhkEvyOH2Sz0Fqe",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MICROECONOMIA3_AREVALO.pdf",
+                        "type": "file",
+                        "id": "1UnKsimL1-D5TOUt3Ab7O5UjvCR0r5gv6",
+                        "mimeType": "application/pdf",
+                        "size": "3341466"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 5
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1Zh0jD_EhswcZ_9YX8hF7OlGUy1gpeMQb",
+                "children": [
+                  {
+                    "name": "Prof._Cabezas",
+                    "type": "folder",
+                    "id": "14GLUXxvK39B2ddy75gWyE_vgiHU9tctT",
+                    "children": [
+                      {
+                        "name": "Ex.Final-2022-I-Micro3.pdf",
+                        "type": "file",
+                        "id": "1BjzhNcl0DAHkps4nuXSBbcy-3w1JhweZ",
+                        "mimeType": "application/pdf",
+                        "size": "66808"
+                      },
+                      {
+                        "name": "Ex.Final_21-2.pdf",
+                        "type": "file",
+                        "id": "1QzmN0xJXxaSRpBwonIfZ7ydwMR8fYBuv",
+                        "mimeType": "application/pdf",
+                        "size": "111314"
+                      },
+                      {
+                        "name": "Ex.Final-2020-II-Micro3.pdf",
+                        "type": "file",
+                        "id": "1bSR4cwGll_F-CM7dzKAz-ljEh76sMMJ-",
+                        "mimeType": "application/pdf",
+                        "size": "108576"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_MICROECONOMIA3_CABEZAS.pdf",
+                        "type": "file",
+                        "id": "1E0iPkvER076aXU0C9Kn6AP_8fGERY-5M",
+                        "mimeType": "application/pdf",
+                        "size": "55629"
+                      }
+                    ],
+                    "total_files": 4
+                  },
+                  {
+                    "name": "Prof._Landeo",
+                    "type": "folder",
+                    "id": "1DNm-CY64SFyf0txiiZE7787Vk9wvnJf_",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MICROECONOMIA3_LANDEO.pdf",
+                        "type": "file",
+                        "id": "19_40dVfSK_QAxbFERtwORlWtUcQ0ypke",
+                        "mimeType": "application/pdf",
+                        "size": "2563167"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Arevalo",
+                    "type": "folder",
+                    "id": "1bH5EILFkBOpsXQi7myfdbGpyRNHfClcb",
+                    "children": [
+                      {
+                        "name": "Final_2020-2",
+                        "type": "file",
+                        "id": "1lC_x07Mnlhm_OeIExO0vhmr9p20XtgpA",
+                        "mimeType": "application/pdf",
+                        "size": "122918"
+                      },
+                      {
+                        "name": "EXAMENES_FINALES_MICROECONOMIA3_AREVALO.pdf",
+                        "type": "file",
+                        "id": "1BdgelLfirQjKT1NrC4yuwPhM-h1tmynN",
+                        "mimeType": "application/pdf",
+                        "size": "3273508"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 7
+              }
+            ],
+            "total_files": 14
+          },
+          {
+            "name": "Sílabo",
+            "type": "folder",
+            "id": "1Ja6NPecCYqavFkRq4WDlNd3rT1bBFB0H",
+            "children": [
+              {
+                "name": "PDF_Sílabo_del_curso.pdf",
+                "type": "file",
+                "id": "1PRFobehOyc0I78iYC1LhdAtCdmmK_E_C",
+                "mimeType": "application/pdf",
+                "size": "467997"
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "Libros",
+            "type": "folder",
+            "id": "124DQX7VId6UXik37dpBB1tpXRcDEl-Ks",
+            "children": [
+              {
+                "name": "microeconomia_-_pyndick.pdf",
+                "type": "file",
+                "id": "1GZDQxbnfhb-6zgR9-u4m_g8ZwRP9azYH",
+                "mimeType": "application/pdf",
+                "size": "19515154"
+              },
+              {
+                "name": "Libro_NICHOLSON_micro_3.pdf",
+                "type": "file",
+                "id": "15Vul_PLYpD0Swy01-UKd-nOzGqBgSvH6",
+                "mimeType": "application/pdf",
+                "size": "4373165"
+              },
+              {
+                "name": "analisis-microeconomico-3-edicion-hal-r-varian.pdf",
+                "type": "file",
+                "id": "129AocIueFxXRllJUYc35n9kdDXt8nqCp",
+                "mimeType": "application/pdf",
+                "size": "29696719"
+              },
+              {
+                "name": "amparo-carrasco-microeconomia-intermedia.pdf",
+                "type": "file",
+                "id": "1ihqvj2TFoIP0fAP4BMP0CqDAC5X9OIEJ",
+                "mimeType": "application/pdf",
+                "size": "31701809"
+              }
+            ],
+            "total_files": 4
+          }
+        ],
+        "total_files": 96
+      }
+    ],
+    "total_files": 96
+  }
+}

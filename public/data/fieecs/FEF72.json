@@ -1,0 +1,617 @@
+{
+  "course_id": "FEF72",
+  "course_name": "Formulación_y_Evaluación_de_Proyectos",
+  "id": "19sitBBJ-le2gy2-1o2vu-iINZ3gUrBpY",
+  "scanned_at": "2026-12-26T08:11:33.493Z",
+  "tree": {
+    "name": "Formulación_y_Evaluación_de_Proyectos",
+    "type": "folder",
+    "id": "19sitBBJ-le2gy2-1o2vu-iINZ3gUrBpY",
+    "children": [
+      {
+        "name": "Ing_Estadistica",
+        "type": "folder",
+        "id": "12BQDxmT2SA3szPOrohamKujBFmGPDfEO",
+        "children": [
+          {
+            "name": "SUSTITUTORIOS",
+            "type": "folder",
+            "id": "1Qh1lp5jn6YQp4n2HPJh8EErF6apDzuVk",
+            "children": [
+              {
+                "name": "Examen_Parcial_2510_(1).docx",
+                "type": "file",
+                "id": "1lAcFmFAhg9MwzHcYGiwWCHWaBf44gTLc",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "60561"
+              },
+              {
+                "name": "Sustitutorio_2020-2.docx",
+                "type": "file",
+                "id": "1skDfO6-UKKBpLhQ1R7EeYHomx7F82xHl",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54753"
+              },
+              {
+                "name": "Sustitutorio_2020-1.docx",
+                "type": "file",
+                "id": "1V8IfKhNwTN2enHqtuN7uXwrB5T7p3bd3",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55190"
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "FINALES",
+            "type": "folder",
+            "id": "1-KexY6CDfCYU7pE8Lc-v-Utb0AGZSuJm",
+            "children": [
+              {
+                "name": "Examen_Final_2507.pdf",
+                "type": "file",
+                "id": "1bSUJEivt5pdQNtaGcC6J95IoUQFbwDAA",
+                "mimeType": "application/pdf",
+                "size": "117457"
+              },
+              {
+                "name": "Final.docx",
+                "type": "file",
+                "id": "13JKi8EP6XmoV9IPqzEE8kOPHlsupGjHr",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53777"
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "PARCIALES",
+            "type": "folder",
+            "id": "129OPYn5-j0ZvJw-sLUKxQEd4mIEgSRNT",
+            "children": [
+              {
+                "name": "EP_Formulacion.pdf",
+                "type": "file",
+                "id": "1PaERXtPf05uruEPlUfqyzlnkCV4bjZuP",
+                "mimeType": "application/pdf",
+                "size": "53736"
+              },
+              {
+                "name": "Examen_Parcial_2510_(1).docx",
+                "type": "file",
+                "id": "142m_XBzd2Q0tRD8-w0W7a4RDRuw4y_gn",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "60561"
+              },
+              {
+                "name": "Parcial_2020-2_Practica.docx",
+                "type": "file",
+                "id": "1X72XhsdnYolEbivpvAHT3puHVCFfV_4j",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "55157"
+              },
+              {
+                "name": "Parcial_2020-2_Teoría_.docx",
+                "type": "file",
+                "id": "1N7yv3Qls8ulPa6elH53k6m-5iIiGmAYH",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54038"
+              }
+            ],
+            "total_files": 4
+          },
+          {
+            "name": "PC'S",
+            "type": "folder",
+            "id": "1eHevNVA7TcBjf24YvE_R9yyYr2SiojqE",
+            "children": [
+              {
+                "name": "22-1",
+                "type": "folder",
+                "id": "1wb0GWlPn5wkXnvIFMCf1StePAAxWpPod",
+                "children": [
+                  {
+                    "name": "4ta_pc_1307_(1).xlsx",
+                    "type": "file",
+                    "id": "1DQebZwMJHgEUUPUKMzhJbODvYwOv1j7_",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "size": "11039"
+                  },
+                  {
+                    "name": "1era_PC_FE.pdf",
+                    "type": "file",
+                    "id": "1KRSp-ZKyS80dGXi4TsnDMZAZzikXbZ40",
+                    "mimeType": "application/pdf",
+                    "size": "59803"
+                  },
+                  {
+                    "name": "3ra_PC_FE.pdf",
+                    "type": "file",
+                    "id": "1RcneZTwDO5A6dYhAvbmhYqZTOH0xBL58",
+                    "mimeType": "application/pdf",
+                    "size": "104045"
+                  },
+                  {
+                    "name": "2da_PC_FE.pdf",
+                    "type": "file",
+                    "id": "1PUGp9mTPOa86T1NNwyOPQK3omf2LL4su",
+                    "mimeType": "application/pdf",
+                    "size": "43869"
+                  }
+                ],
+                "total_files": 4
+              },
+              {
+                "name": "1ra_PC_2209_(1).docx",
+                "type": "file",
+                "id": "1iZl0gQTbpEyEAhEqZPSIqp4mUtzJ5dKT",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53853"
+              },
+              {
+                "name": "2da_PC_1310_(1).docx",
+                "type": "file",
+                "id": "1jpoFSMEHIzxVNjN_q97gbvuDbKY2DNpZ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53421"
+              },
+              {
+                "name": "3ra_PC_2411_(1).docx",
+                "type": "file",
+                "id": "1AnJz85ZJi9k0R4MVJahsSwZCtloSbuAG",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54116"
+              },
+              {
+                "name": "4ta_PC_1407_(1).docx",
+                "type": "file",
+                "id": "1LaIMb5DnRWMFJ6l4TMUQ78b1-uYin5oj",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "873889"
+              },
+              {
+                "name": "PC4_2020-2.docx",
+                "type": "file",
+                "id": "1XxUf2QvK-XSBjpebHupfvUoSsnYBbc20",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "51981"
+              },
+              {
+                "name": "PC4",
+                "type": "file",
+                "id": "1s9zMqdxJdpnAW0MK5JVJLHnEFXlLiL5Y",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52935"
+              },
+              {
+                "name": "PC3_2020-2docx",
+                "type": "file",
+                "id": "1nF3mAleQexBVbWRdk0nQhOecLxzDa-m3",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "51652"
+              },
+              {
+                "name": "PC2_2020-2.docx",
+                "type": "file",
+                "id": "10JTYx3WvLelEkLYGIL_yHjtWYUPvBtfQ",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52703"
+              },
+              {
+                "name": "PC2",
+                "type": "file",
+                "id": "1kZqa4zEkYQr_3Jy-u-V-JYHmVmUl8ZAo",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "52235"
+              },
+              {
+                "name": "PC1_2020-2.docx",
+                "type": "file",
+                "id": "1s3CEiNgO3hR3CZwFmlnhbt7v5zuYbZqh",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "53246"
+              },
+              {
+                "name": "PC1_2020-1.docx",
+                "type": "file",
+                "id": "1lLGhU0mL1QANoheeIg6t_7hEXBjXEI04",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "54126"
+              },
+              {
+                "name": "PC1",
+                "type": "file",
+                "id": "1DANosIhMp2hZZJM6iNgXy8257XdjHe8P",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "26284"
+              },
+              {
+                "name": "PC2_2020-1.docx",
+                "type": "file",
+                "id": "1U4jX4QtBzArVw_MAEtg-M96M45s1WVpT",
+                "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": "57292"
+              }
+            ],
+            "total_files": 17
+          },
+          {
+            "name": "MATERIAL_DE_CLASE",
+            "type": "folder",
+            "id": "1ldfeoyXYui2GMbs-mMEzIuHgjTqO9_Xi",
+            "children": [
+              {
+                "name": "Caso_Camu_Camu.pptx",
+                "type": "file",
+                "id": "1t4amgDC7XH2TSW1j4F2E8ZpYKOAjW3HF",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "5830055"
+              },
+              {
+                "name": "Caso_Practico.pptx",
+                "type": "file",
+                "id": "15R8hUO8IlYodR5l8n90NlQLuoEyn_bBB",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "4908071"
+              },
+              {
+                "name": "EDUCACION_3_Poblacion.ppt",
+                "type": "file",
+                "id": "1n6z3e-LH7Ylt0qtq5rkT_B7pTCOKsJmh",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "316416"
+              },
+              {
+                "name": "Clase_11.pptx",
+                "type": "file",
+                "id": "1X0xMBI8yxtngENiQSaCu3for-5CvpUjj",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "4763624"
+              },
+              {
+                "name": "Capitulo_1._Introducción_a_Formulación_y_Evaluación_de_Proyectos.pdf",
+                "type": "file",
+                "id": "18KAIvuU895mKnJzzFw5UFKFS56w9KBQE",
+                "mimeType": "application/pdf",
+                "size": "11049403"
+              },
+              {
+                "name": "EvaluacionF.ppt",
+                "type": "file",
+                "id": "1U00CEIMuH_hwYb5GOXqFyKzJ_IM5oAkW",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1335808"
+              },
+              {
+                "name": "Formulación.pptx",
+                "type": "file",
+                "id": "18FnKH7Il5uPOA_dROgnCz5C2srgzVaDx",
+                "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size": "488505"
+              },
+              {
+                "name": "Clase_1.ppt",
+                "type": "file",
+                "id": "1MT14Hme65DTbI6BWqrIqoUlZ_1HTQ0oL",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1054720"
+              },
+              {
+                "name": "Clase_2.ppt",
+                "type": "file",
+                "id": "1cwISb1T7pldwMz1q-rCZuAS7piUpQsSI",
+                "mimeType": "application/vnd.ms-powerpoint",
+                "size": "1032192"
+              }
+            ],
+            "total_files": 9
+          }
+        ],
+        "total_files": 35
+      },
+      {
+        "name": "Ing_Economica_Diseno_y_Formulacion",
+        "type": "folder",
+        "id": "1JkcwR0AcEiIBcTO5ofRZ7CqbTK5b8SLE",
+        "children": [
+          {
+            "name": "Teoria",
+            "type": "folder",
+            "id": "1YZLdSiA-QmmJXzZ2hnZTdj4guiYxXpRi",
+            "children": [
+              {
+                "name": "Prof._Sanchez",
+                "type": "folder",
+                "id": "1WbsciyEScXqr6pkGmEGAOk-Tr2riWqlW",
+                "children": [
+                  {
+                    "name": "8..pdf",
+                    "type": "file",
+                    "id": "1L9H_u05HLSPNShaARIWOwAs6jwbFiq1N",
+                    "mimeType": "application/pdf",
+                    "size": "1066741"
+                  },
+                  {
+                    "name": "7..ppt",
+                    "type": "file",
+                    "id": "1ADMnamat6e0YLBOY3xBxBH8NM5RkcdhL",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "245248"
+                  },
+                  {
+                    "name": "6..ppt",
+                    "type": "file",
+                    "id": "1DtPReKwwoqpIJr5_SgtJvafAnR8M3p4m",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "608768"
+                  },
+                  {
+                    "name": "5..ppt",
+                    "type": "file",
+                    "id": "1NzTAgSf0YBaRDV7ZVne4IAGGJkBKycE7",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "462848"
+                  },
+                  {
+                    "name": "4..pdf",
+                    "type": "file",
+                    "id": "1CDL9A6PfOBOZEhKhdVWivby0WmIqnryR",
+                    "mimeType": "application/pdf",
+                    "size": "2089780"
+                  },
+                  {
+                    "name": "3._III_PARTE.ppt",
+                    "type": "file",
+                    "id": "1drCC7li9udHOUNo3YjRv-WcYm45sz3vN",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "8580096"
+                  },
+                  {
+                    "name": "3._IV_PARTE.ppt",
+                    "type": "file",
+                    "id": "1csuFmhgCHHmPo9ytY2oFtkw9_WyJOj8V",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3860480"
+                  },
+                  {
+                    "name": "3._II_PARTE.ppt",
+                    "type": "file",
+                    "id": "1wAttf66hTgQoK-nQp7dc5CXqUYxiJRJR",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3126272"
+                  },
+                  {
+                    "name": "3._I_PARTE.ppt",
+                    "type": "file",
+                    "id": "1ful24K0ru4xPdlxvR8OvzI5BcAZmmnGs",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3034624"
+                  },
+                  {
+                    "name": "2..ppt",
+                    "type": "file",
+                    "id": "114amAx2oSFi9pKt36ky35OzXj4Wxsv1c",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3020800"
+                  },
+                  {
+                    "name": "1..ppt",
+                    "type": "file",
+                    "id": "11Xmvke_CpFHPX9WmsH64WqKb9j4v7c3q",
+                    "mimeType": "application/vnd.ms-powerpoint",
+                    "size": "3763200"
+                  }
+                ],
+                "total_files": 11
+              },
+              {
+                "name": "Prof._Javier_Sicchar",
+                "type": "folder",
+                "id": "1tV_xxpE8KNggv24MKGPK3YnthDhfoytE",
+                "children": [
+                  {
+                    "name": "2._Aspectos_preparatorios_y_TdeR_Sesión_3.pptx",
+                    "type": "file",
+                    "id": "1aBkJRMiHUSyvwGmKlpkUmGKGPihWJcOg",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "124525"
+                  },
+                  {
+                    "name": "8._Evaluación_Económica_Financiera.pdf",
+                    "type": "file",
+                    "id": "1NmqRvvBkHf41G2S7AtORfoAmTwiy6tdW",
+                    "mimeType": "application/pdf",
+                    "size": "3317254"
+                  },
+                  {
+                    "name": "7._Estudio_Técnico_Diseño_y_Formulación_de_Proyectos.pdf",
+                    "type": "file",
+                    "id": "1PhWbnTTkMJ0cJvRLNsO25b30Fz5JL4vX",
+                    "mimeType": "application/pdf",
+                    "size": "2369811"
+                  },
+                  {
+                    "name": "6._Balance_O_y_D_Precios_Estrategia_de_Comercialización,_PV_y_Co_PY.pdf",
+                    "type": "file",
+                    "id": "1mCUR-RAnp5XQgii90gELKmogknsLJjCm",
+                    "mimeType": "application/pdf",
+                    "size": "1185386"
+                  },
+                  {
+                    "name": "5._DEMANDA.pdf",
+                    "type": "file",
+                    "id": "1_rQR0wRC5cTzPyBvLw4j7cdxihFX9hM2",
+                    "mimeType": "application/pdf",
+                    "size": "4353092"
+                  },
+                  {
+                    "name": "4._Formulación_Oferta_Sesión_6_y_7_pptx.pptx",
+                    "type": "file",
+                    "id": "1fbEXjsdPP8ymKbnjMQSKKEnVUSadkNXr",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "size": "539195"
+                  },
+                  {
+                    "name": "3._Formulación_Entorno_Macroec,_y_Área_de_Inf._Sesión_4_y_5.pdf",
+                    "type": "file",
+                    "id": "1Qj9xYL2YB519wcwv_Ee8p99_MyV4QiQI",
+                    "mimeType": "application/pdf",
+                    "size": "1413534"
+                  },
+                  {
+                    "name": "1._Planificación_y_Proyectos_Sesión_1_y_2_ppt.pdf",
+                    "type": "file",
+                    "id": "1t_q366tOglBt0jGbvj_UB565vmQjy4ue",
+                    "mimeType": "application/pdf",
+                    "size": "2737643"
+                  }
+                ],
+                "total_files": 8
+              }
+            ],
+            "total_files": 19
+          },
+          {
+            "name": "Examenes",
+            "type": "folder",
+            "id": "1dY5x_9i_mAlAlMVWMnEZfY2iej3FYDLv",
+            "children": [
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1wv1JET4Ft-mxoc0XS7mt1cFtSv3k7__Y",
+                "children": [
+                  {
+                    "name": "Prof._Sanchez",
+                    "type": "folder",
+                    "id": "1jouzaOouVlmBdRyCAkSLlWyMWJEEuuTl",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_DISEÑO_SANCHEZ.pdf",
+                        "type": "file",
+                        "id": "1Q6UWRRIiAI-AwXmjEJQRFu99BqLw8wcu",
+                        "mimeType": "application/pdf",
+                        "size": "85508"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1g30trpIidiCu86N1RSBho_5u2Iz-c7fM",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_DISEÑO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1f6jgeX9EytAPC-q_TuLn_dGdGLSnIKlT",
+                        "mimeType": "application/pdf",
+                        "size": "4512021"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "11ZWkDtoKUzA0fkNTQyNxyQ5tzwuWwWam",
+                "children": [
+                  {
+                    "name": "Prof._Sanchez",
+                    "type": "folder",
+                    "id": "1ZPK35TCHQam_NOQiQM8iOIWhBTwqtYmY",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_DISEÑO_SANCHEZ.pdf",
+                        "type": "file",
+                        "id": "1CsRcc-G0FNcnvUMSHVzxrbIzH-OJZDti",
+                        "mimeType": "application/pdf",
+                        "size": "126219"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1T56CdNK7hZXhTmC1gEF7v8z2Dky9YPvW",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_DISEÑO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1Xylh8d5NN7Sd3vKbsBjl_0L2M6HEABw9",
+                        "mimeType": "application/pdf",
+                        "size": "5670001"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Sustitutorio",
+                "type": "folder",
+                "id": "1OQkPcr4tLrBezUUjRdk028o8sDTk1z7Q",
+                "children": [
+                  {
+                    "name": "Prof._Sicchar",
+                    "type": "folder",
+                    "id": "1tJwXLt6w05cECgaEvpWWwha1m72q12kV",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_DISEÑO_SICCHAR.pdf",
+                        "type": "file",
+                        "id": "1LR4W31OfzfGIqRGj9wYS15lbQdCluZz3",
+                        "mimeType": "application/pdf",
+                        "size": "4434596"
+                      }
+                    ],
+                    "total_files": 1
+                  },
+                  {
+                    "name": "Prof._Sanchez",
+                    "type": "folder",
+                    "id": "1ag2ZK20BxWJtW7egJmqvvw62RL4uWlOa",
+                    "children": [
+                      {
+                        "name": "EXAMENES_SUSTITUTORIOS_DISEÑO_SANCHEZ.pdf",
+                        "type": "file",
+                        "id": "1L7u-1aVomS2BupqrJqQO3Pgf4T0-bPQg",
+                        "mimeType": "application/pdf",
+                        "size": "28066"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 6
+          },
+          {
+            "name": "Silabo",
+            "type": "folder",
+            "id": "10vwQL5W-TUJhfUmt1z5E7Jj9-61LHupu",
+            "children": [
+              {
+                "name": "SILABUS-DISEÑO.pdf",
+                "type": "file",
+                "id": "1n7Z1OW1886yTAkD5AWCJgIM9NL4kEKqD",
+                "mimeType": "application/pdf",
+                "size": "644133"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 26
+      }
+    ],
+    "total_files": 61
+  }
+}

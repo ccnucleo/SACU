@@ -1,0 +1,357 @@
+{
+  "total_courses": 50,
+  "total_files": 489,
+  "scanned_at": "2026-12-26T08:03:56.307Z",
+  "courses": [
+    {
+      "course_id": "AHD23",
+      "course_name": "Legislación",
+      "id": "1H26uYtqdsswr8n_WG8GGQ0wdLmstWhug",
+      "scanned_at": "2026-12-26T08:03:06.813Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "AHD65",
+      "course_name": "Constitución_y_Derechos_Humanos",
+      "id": "1ci679LWNoWrgvMGkUvFXFi7mPauZ6pe6",
+      "scanned_at": "2026-12-26T08:03:07.093Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "BEG01",
+      "course_name": "Economía_General",
+      "id": "1se3-bxitkTHImUVRSFKsy9jqSNpZMczh",
+      "scanned_at": "2026-12-26T08:03:45.350Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "BFI01",
+      "course_name": "Física_I",
+      "id": "1pFLUlrn8OQR9HMqmN4S_64z5mybHR3UC",
+      "scanned_at": "2026-12-26T08:03:56.038Z",
+      "total_files": 4
+    },
+    {
+      "course_id": "BIC01",
+      "course_name": "Introducción_a_la_Computación",
+      "id": "1x2DDtzZCFNMI7j_p0YRLYH5Jpiwbpafp",
+      "scanned_at": "2026-12-26T08:03:42.981Z",
+      "total_files": 3
+    },
+    {
+      "course_id": "BMA01",
+      "course_name": "Cálculo_Diferencial",
+      "id": "1FU5o--P-qBGBveJDWLhWcz0bfKZehWKd",
+      "scanned_at": "2026-12-26T08:03:56.290Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "BMA02",
+      "course_name": "Cálculo_Integral",
+      "id": "1CsTUSTduJdRkeEGlCyxjYqYaAYfnY8sm",
+      "scanned_at": "2026-12-26T08:03:55.285Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "BMA03",
+      "course_name": "Álgebra_Lineal",
+      "id": "17W5T11_OyyLFNDMm9fFgYIr4_hRSdPYp",
+      "scanned_at": "2026-12-26T08:03:50.494Z",
+      "total_files": 2
+    },
+    {
+      "course_id": "BQU01",
+      "course_name": "Química_I",
+      "id": "1e3031TUBmgWXTitCpu0fwMlOlQGQcXt3",
+      "scanned_at": "2026-12-26T08:03:55.795Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "BRN01",
+      "course_name": "Realidad_Nacional,_Constitución_y_Derechos_Humanos",
+      "id": "1ZHHakUQllA7MrxZpim2sz0WSCETmJGiu",
+      "scanned_at": "2026-12-26T08:03:22.223Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "CB101",
+      "course_name": "Dibujo_de_Ingeniería_I",
+      "id": "1xRfFHVCNn55vUpQfq8932qcwJ8OLGicY",
+      "scanned_at": "2026-12-26T08:03:55.545Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "CB121",
+      "course_name": "Dibujo_de_Ingeniería_II",
+      "id": "1JwE-fKcY2tysilUBDG2D59_-zayNYAYA",
+      "scanned_at": "2026-12-26T08:03:44.742Z",
+      "total_files": 17
+    },
+    {
+      "course_id": "CB311",
+      "course_name": "Matemática_III",
+      "id": "11ZZ-y8MRBjcmI5TfBBHxiX3KZ11ajlhL",
+      "scanned_at": "2026-12-26T08:03:40.721Z",
+      "total_files": 10
+    },
+    {
+      "course_id": "CB411",
+      "course_name": "Matemática_IV",
+      "id": "1U8ai6OoKskGqurF7CcCT4GGYrZFcoksZ",
+      "scanned_at": "2026-12-26T08:03:33.298Z",
+      "total_files": 2
+    },
+    {
+      "course_id": "CO421",
+      "course_name": "Tecnología_de_la_Construcción_I",
+      "id": "1-ZJkbpUxoJFtkTWKTR0KkK6YIVmU_8dG",
+      "scanned_at": "2026-12-26T08:03:33.883Z",
+      "total_files": 3
+    },
+    {
+      "course_id": "CO621",
+      "course_name": "Tecnología_de_la_Construcción_II",
+      "id": "1d9mlCYYgRY8zWkQTixJY1eATXicHIHyP",
+      "scanned_at": "2026-12-26T08:03:23.148Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "CO721",
+      "course_name": "Gestión_Integrada_en_la_Construcción_I",
+      "id": "14WcCtcZ5ijBr-9hKM8KJRiSAbXiJbPMQ",
+      "scanned_at": "2026-12-26T08:03:19.317Z",
+      "total_files": 9
+    },
+    {
+      "course_id": "CO722",
+      "course_name": "Evaluación_de_Impacto_Ambiental",
+      "id": "1OCXI7UwD_PfUCm4-l6x_Y8utrwWImWXD",
+      "scanned_at": "2026-12-26T08:03:17.887Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "CO823",
+      "course_name": "Instalaciones_Sanitarias_y_Eléctricas",
+      "id": "1ij_W4m50rxnElP1hPv1YLuIRlx-eR8md",
+      "scanned_at": "2026-12-26T08:03:15.483Z",
+      "total_files": 6
+    },
+    {
+      "course_id": "CO922",
+      "course_name": "Gestión_Empresarial_en_la_Construcción",
+      "id": "1xKdjAa8kiGXnnLjaqk9iqd-Q1wUXuNMD",
+      "scanned_at": "2026-12-26T08:03:07.716Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "EC111",
+      "course_name": "Estática",
+      "id": "1oY_Ln9VwyjPFkKUcL2wzaI6sDQpRggGN",
+      "scanned_at": "2026-12-26T08:03:39.535Z",
+      "total_files": 30
+    },
+    {
+      "course_id": "EC114",
+      "course_name": "Dinámica",
+      "id": "1bisomMFXC3UN_kzA8qfJLTjHLARyLtvl",
+      "scanned_at": "2026-12-26T08:03:33.605Z",
+      "total_files": 2
+    },
+    {
+      "course_id": "EC211",
+      "course_name": "Análisis_Estructural_I",
+      "id": "1YocGuDVZC8ofM3WPKvw63JAKOk2yoOX1",
+      "scanned_at": "2026-12-26T08:03:27.586Z",
+      "total_files": 13
+    },
+    {
+      "course_id": "EC323",
+      "course_name": "Puentes_y_Obras_de_Arte",
+      "id": "1o4G3VmOmORcBt9EBqp-2MY7xXPjfqR8X",
+      "scanned_at": "2026-12-26T08:02:52.592Z",
+      "total_files": 12
+    },
+    {
+      "course_id": "EC511",
+      "course_name": "Mecánica_de_Suelos_I",
+      "id": "10VAI9gCJWovXCq7zPaanBtr1aMK5WSd1",
+      "scanned_at": "2026-12-26T08:03:30.459Z",
+      "total_files": 20
+    },
+    {
+      "course_id": "EC513",
+      "course_name": "Mecánica_de_Suelos_II",
+      "id": "1rJTi2HIu_8l-lg3a-CFnu1ByLgyoQsbp",
+      "scanned_at": "2026-12-26T08:03:24.123Z",
+      "total_files": 9
+    },
+    {
+      "course_id": "EC521",
+      "course_name": "Mecánica_de_Suelos_Aplicada",
+      "id": "1WbgZppx3WVCYPRLOLtgm5sc1px_ywgLl",
+      "scanned_at": "2026-12-26T08:02:56.337Z",
+      "total_files": 43
+    },
+    {
+      "course_id": "EC611",
+      "course_name": "Tecnología_de_los_Materiales",
+      "id": "1x4cQmRr5dIRKYKWoCoxPyUE0JREiTxdT",
+      "scanned_at": "2026-12-26T08:03:37.116Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "EC612",
+      "course_name": "Tecnología_del_Concreto_I",
+      "id": "1tmHyRR3ytCz91ukK3FeQC9Fuq4Og39kQ",
+      "scanned_at": "2026-12-26T08:03:32.994Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "ES531",
+      "course_name": "Resistencia_de_Materiales_I",
+      "id": "1coRYGUD5djSXs622PA1nLRDaKgthrxsA",
+      "scanned_at": "2026-12-26T08:03:32.255Z",
+      "total_files": 11
+    },
+    {
+      "course_id": "ES731",
+      "course_name": "Concreto_Armado_I",
+      "id": "1AvcsNRUXsrX5NxdYZgCbRxe9nGbXwqLo",
+      "scanned_at": "2026-12-26T08:03:21.987Z",
+      "total_files": 57
+    },
+    {
+      "course_id": "ES831",
+      "course_name": "Ingeniería_Sismorresistente",
+      "id": "12qO7Q_hrjQcW7jaHmuM7y4KEnicNkox4",
+      "scanned_at": "2026-12-26T08:03:13.817Z",
+      "total_files": 17
+    },
+    {
+      "course_id": "ES832",
+      "course_name": "Diseño_en_Acero_y_Madera",
+      "id": "1ciaAbjefHl9pjq8NweHw5DG1l-gGrpwu",
+      "scanned_at": "2026-12-26T08:03:12.211Z",
+      "total_files": 25
+    },
+    {
+      "course_id": "ES931",
+      "course_name": "Albañilería,_Adobe_y_Madera",
+      "id": "1MCCGtnCtzOdIU-qjpk1fX6OvmuYTrga8",
+      "scanned_at": "2026-12-26T08:03:11.402Z",
+      "total_files": 1
+    },
+    {
+      "course_id": "FI204",
+      "course_name": "Física_II",
+      "id": "1y5ETeFDdUwYKPmBrbzUtxduUXcotY5UZ",
+      "scanned_at": "2026-12-26T08:03:49.400Z",
+      "total_files": 65
+    },
+    {
+      "course_id": "GE001",
+      "course_name": "Geología_General",
+      "id": "1-rKPFwMVhb4ITjCNYOZ02Ab4H9PWu-ye",
+      "scanned_at": "2026-12-26T08:03:35.492Z",
+      "total_files": 9
+    },
+    {
+      "course_id": "GE831",
+      "course_name": "Geología_Aplicada",
+      "id": "1AZed45jRa1JWoLvfSq_zJ515ow0NbIq6",
+      "scanned_at": "2026-12-26T08:03:16.122Z",
+      "total_files": 5
+    },
+    {
+      "course_id": "HH113",
+      "course_name": "Hidrología_General",
+      "id": "1gyiG4Pjd0_z_jOu9EEf_zOgR6s1ORGHb",
+      "scanned_at": "2026-12-26T08:03:18.712Z",
+      "total_files": 7
+    },
+    {
+      "course_id": "HH223",
+      "course_name": "Mecánica_de_Fluidos_I",
+      "id": "1HHgbfs-amGr5yjr0xErkqsK1iG3jvZNK",
+      "scanned_at": "2026-12-26T08:03:29.284Z",
+      "total_files": 11
+    },
+    {
+      "course_id": "HH224",
+      "course_name": "Mecánica_de_Fluidos_II",
+      "id": "1B6cjO4uJYiyrGCHzkVl5G8h1NYEVwtRN",
+      "scanned_at": "2026-12-26T08:03:25.110Z",
+      "total_files": 12
+    },
+    {
+      "course_id": "HH333",
+      "course_name": "Recursos_Hidráulicos",
+      "id": "1XnMTy9x6EavizwplsoxbyA8amSgZoMUW",
+      "scanned_at": "2026-12-26T08:03:14.809Z",
+      "total_files": 11
+    },
+    {
+      "course_id": "HH413",
+      "course_name": "Irrigación",
+      "id": "1m7P-KCnGXFj5G70OnIMFeN2gdm7NGNAI",
+      "scanned_at": "2026-12-26T08:03:06.537Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "MA195",
+      "course_name": "Métodos_Numéricos",
+      "id": "17898ZBPdK1mGo8pK_wxHUo4xYQqMxopW",
+      "scanned_at": "2026-12-26T08:03:31.265Z",
+      "total_files": 3
+    },
+    {
+      "course_id": "SA253",
+      "course_name": "Abastecimiento_de_Agua_y_Alcantarillado",
+      "id": "1rQSS6ZLuFw4anHTVmTxyCi3EhlMz9b8l",
+      "scanned_at": "2026-12-26T08:03:10.674Z",
+      "total_files": 15
+    },
+    {
+      "course_id": "TE981",
+      "course_name": "Seminario_de_Tesis",
+      "id": "18Cuf7HoXDvEICvYXoyYk4w8an7WyQpGr",
+      "scanned_at": "2026-12-26T08:03:07.415Z",
+      "total_files": 0
+    },
+    {
+      "course_id": "TV113",
+      "course_name": "Topografía_I",
+      "id": "1CVGsaIgPN1BcUMYi11m9w1A0Vybo8-rs",
+      "scanned_at": "2026-12-26T08:03:42.036Z",
+      "total_files": 8
+    },
+    {
+      "course_id": "TV114",
+      "course_name": "Topografía_II",
+      "id": "1RK1PimGeWulEZUZ5uJ3lA1vTYqF6LzID",
+      "scanned_at": "2026-12-26T08:03:36.041Z",
+      "total_files": 2
+    },
+    {
+      "course_id": "TV561",
+      "course_name": "Geodesia_Satelital",
+      "id": "1hOokkBKUmKWo3sdKMfRnNkxGVuOiytxk",
+      "scanned_at": "2026-12-26T08:03:28.380Z",
+      "total_files": 8
+    },
+    {
+      "course_id": "TV661",
+      "course_name": "Ingeniería_de_Transportes",
+      "id": "14x2X2UXnjMSqOGGkCv7ln2eifREaq2o-",
+      "scanned_at": "2026-12-26T08:03:26.594Z",
+      "total_files": 17
+    },
+    {
+      "course_id": "TV761",
+      "course_name": "Diseño_Vial",
+      "id": "11SWrjLCOftWPCqVX2iMHWu5Ei6etjSsa",
+      "scanned_at": "2026-12-26T08:03:17.420Z",
+      "total_files": 10
+    }
+  ]
+}

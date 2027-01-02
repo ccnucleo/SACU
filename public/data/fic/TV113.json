@@ -1,0 +1,134 @@
+{
+  "course_id": "TV113",
+  "course_name": "Topografía_I",
+  "id": "1CVGsaIgPN1BcUMYi11m9w1A0Vybo8-rs",
+  "scanned_at": "2026-12-26T08:03:42.036Z",
+  "tree": {
+    "name": "Topografía_I",
+    "type": "folder",
+    "id": "1CVGsaIgPN1BcUMYi11m9w1A0Vybo8-rs",
+    "children": [
+      {
+        "name": "TOPOGRAFÍA_I",
+        "type": "folder",
+        "id": "1QYxN6lOZHJi7FdyckS8lv2LEp4jVKdmD",
+        "children": [
+          {
+            "name": "CRUZADO",
+            "type": "folder",
+            "id": "1wvBVedJolp4DEi3X2zC3-dsvPlvVXt9D",
+            "children": [
+              {
+                "name": "EXAMEN_FINAL",
+                "type": "folder",
+                "id": "1p3M_C8aTmEMUGuw4fKSo6EhgbpSvW1oY",
+                "children": [
+                  {
+                    "name": "EXAMEN_FINAL.pdf",
+                    "type": "file",
+                    "id": "1hnRI-B1DzDjcAPD6fzWovGq3qrqS1pc0",
+                    "mimeType": "application/pdf",
+                    "size": "194311"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EXAMEN_PARCIAL",
+                "type": "folder",
+                "id": "1ee0lNjW3VyYnNHv7CjE14qA5SnO5Gc1V",
+                "children": [
+                  {
+                    "name": "EXA_PARCIAL_TOPO_I_2022_1_(TEMA).pdf",
+                    "type": "file",
+                    "id": "1FrRkKdBlconxcPAWmsSHwMGmcg076MMW",
+                    "mimeType": "application/pdf",
+                    "size": "119479"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "EXAMEN_SUSTITUTORIO",
+                "type": "folder",
+                "id": "1-v6I78mOPrMbYC1JkABk8gMAzA0myx-3",
+                "children": [
+                  {
+                    "name": "EXAMEN_SUSTITUTORIO_TOPO_(TEMA)_22_1.pdf",
+                    "type": "file",
+                    "id": "1DWgLth10Ksl7TVDpsW5ODTLuW1tWwJ-8",
+                    "mimeType": "application/pdf",
+                    "size": "267078"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 3
+          },
+          {
+            "name": "URIBE",
+            "type": "folder",
+            "id": "1LtIzNUbamBMGfRjjMQRehKJ_wrjMm9Dc",
+            "children": [
+              {
+                "name": "Prácticas",
+                "type": "folder",
+                "id": "10GWbjizB_1bpUKd0NUojQ2jgcZaIAdev",
+                "children": [
+                  {
+                    "name": "PC2_TV113-I_2022-1.pdf",
+                    "type": "file",
+                    "id": "1l3NrqorGXrMGkqxh3ZsI-jp0llympMi4",
+                    "mimeType": "application/pdf",
+                    "size": "361112"
+                  },
+                  {
+                    "name": "PC1_TV113-I_2022-1.pdf",
+                    "type": "file",
+                    "id": "1WGyUdRYPSPr6otSdeMHMBsWl5YydeFbD",
+                    "mimeType": "application/pdf",
+                    "size": "225962"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Exámenes",
+                "type": "folder",
+                "id": "1dJjLLAnDzz_BBQ2gnHNVEfa9FdMeft0C",
+                "children": [
+                  {
+                    "name": "EF_TV113I_22-1_(solucionario).docx",
+                    "type": "file",
+                    "id": "1l9Vgzd_vXxNVizVPEKyMjHUADr7vvP_T",
+                    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    "size": "352223"
+                  },
+                  {
+                    "name": "Examen_Final_TV113I_2022-1.pdf",
+                    "type": "file",
+                    "id": "1sA0ECrsWKHXZ5rCumFgR5rsq4Z6sncwo",
+                    "mimeType": "application/pdf",
+                    "size": "264927"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "SILABO_DE_TOPOGRAFIA_I_CICLO_2022-1_TEORIA_Y_PRACTICAS_VIRTUALES.pdf",
+                "type": "file",
+                "id": "1oIZ8AYkZDVEPD3LPDfuXlfWv3wUJKMCa",
+                "mimeType": "application/pdf",
+                "size": "468592"
+              }
+            ],
+            "total_files": 5
+          }
+        ],
+        "total_files": 8
+      }
+    ],
+    "total_files": 8
+  }
+}

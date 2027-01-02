@@ -1,0 +1,342 @@
+{
+  "course_id": "BDT01",
+  "course_name": "Dibujo_Técnico",
+  "id": "1SKK5G6sfnnF5iaFtPcnVdVbqEUuKlRTG",
+  "scanned_at": "2026-12-26T08:08:25.447Z",
+  "tree": {
+    "name": "Dibujo_Técnico",
+    "type": "folder",
+    "id": "1SKK5G6sfnnF5iaFtPcnVdVbqEUuKlRTG",
+    "children": [
+      {
+        "name": "DIBUJO_TÉCNICO",
+        "type": "folder",
+        "id": "1E6TT5qrkknFmsCjQNae1YU47z1PxvHiq",
+        "children": [
+          {
+            "name": "SILABO",
+            "type": "folder",
+            "id": "1l_qpQxk1iEmrMPyuIunUaN_wSulUur8i",
+            "children": [
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1vHIeXfdnDXSc_ZQXMoD6Y7YfwRI4-3hh",
+                "children": [
+                  {
+                    "name": "Sílabus_Dibujo_Técnico.pdf",
+                    "type": "file",
+                    "id": "18rJRvngstEgKwn_BNCscO6e7ErLoV394",
+                    "mimeType": "application/pdf",
+                    "size": "825959"
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 1
+          },
+          {
+            "name": "MATERIAL_EXTRA",
+            "type": "folder",
+            "id": "1EmwJ4vTPREmip_BVt7lAu2j0po_5OPpm",
+            "children": [
+              {
+                "name": "21-2",
+                "type": "folder",
+                "id": "1Eg40iqwbyhI9C3Sff384gcuZ0sd1yZnG",
+                "children": [
+                  {
+                    "name": "L07.pdf",
+                    "type": "file",
+                    "id": "12GyZRUE2tkRF-uAgU5Byeak8WWfUqYm3",
+                    "mimeType": "application/pdf",
+                    "size": "829968"
+                  },
+                  {
+                    "name": "L08.pdf",
+                    "type": "file",
+                    "id": "1FYgWzG32YXp441is3nVcvrCspna9-U-U",
+                    "mimeType": "application/pdf",
+                    "size": "878853"
+                  },
+                  {
+                    "name": "L05.pdf",
+                    "type": "file",
+                    "id": "1IM3kxTfnOY_C_XmFpHt6AiBROXZjO7Yi",
+                    "mimeType": "application/pdf",
+                    "size": "15364"
+                  },
+                  {
+                    "name": "L06.pdf",
+                    "type": "file",
+                    "id": "18Oo3iQJZ-fBV9RR3QJGtSBJjVuw7L-UI",
+                    "mimeType": "application/pdf",
+                    "size": "440296"
+                  },
+                  {
+                    "name": "L03.pdf",
+                    "type": "file",
+                    "id": "1_j9nUc2XEDIZpnBwMNyDB72i5BihHCF5",
+                    "mimeType": "application/pdf",
+                    "size": "543894"
+                  },
+                  {
+                    "name": "L04.pdf",
+                    "type": "file",
+                    "id": "17CFLX_pHr5W4KpOX6mpTg1ZgjkCRy-td",
+                    "mimeType": "application/pdf",
+                    "size": "15364"
+                  },
+                  {
+                    "name": "L01.pdf",
+                    "type": "file",
+                    "id": "1rf0x9Q_I2LdlKngQhLtYSNVp0PiwTJJW",
+                    "mimeType": "application/pdf",
+                    "size": "322443"
+                  }
+                ],
+                "total_files": 7
+              },
+              {
+                "name": "21-1",
+                "type": "folder",
+                "id": "1WBIhTP5qDFB07aOUvK1IHbKJRAHvgdwg",
+                "children": [
+                  {
+                    "name": "LAMINA_8_-_Enunciados.pdf",
+                    "type": "file",
+                    "id": "1KwhT_Pv1Zyhsq_NFE0K48tMpt1ewMHru",
+                    "mimeType": "application/pdf",
+                    "size": "593605"
+                  },
+                  {
+                    "name": "LAMINA_1_-_prob._2.png",
+                    "type": "file",
+                    "id": "1wd5Uz1nMt9c_j52_k0GYVjPSLQtzcQ4E",
+                    "mimeType": "image/png",
+                    "size": "13622"
+                  },
+                  {
+                    "name": "LAMINA_3_-_prob._1.pdf",
+                    "type": "file",
+                    "id": "1T1xTSpvGAsvcsbneqfyyodg0XL2LdkEi",
+                    "mimeType": "application/pdf",
+                    "size": "91072"
+                  },
+                  {
+                    "name": "LAMINA_7_-_prob_1.PNG",
+                    "type": "file",
+                    "id": "1ce__anLC-2fZq4B5r9sx8J6d6UIIDipM",
+                    "mimeType": "image/png",
+                    "size": "88553"
+                  },
+                  {
+                    "name": "LAMINA_7_-_prob_2.PNG",
+                    "type": "file",
+                    "id": "1KJ8rtkJeFgj_B365z58-SaXbGqY5sp7J",
+                    "mimeType": "image/png",
+                    "size": "85712"
+                  },
+                  {
+                    "name": "Comunicacion_Grafica.pdf",
+                    "type": "file",
+                    "id": "1BslKL5ggq4UsynwWPjSmYOvyCOJhYAKX",
+                    "mimeType": "application/pdf",
+                    "size": "2836812"
+                  },
+                  {
+                    "name": "Proyecciones_II.pdf",
+                    "type": "file",
+                    "id": "1BlCaz5Jx-XunHfqe5CxRLsJ6ix8lg1LV",
+                    "mimeType": "application/pdf",
+                    "size": "2514089"
+                  },
+                  {
+                    "name": "Ejercicios_-_LIneas_y_polilineas.pdf",
+                    "type": "file",
+                    "id": "1xwCTgZ0w8oLvUV4SbqKUv07oW4b_vnS1",
+                    "mimeType": "application/pdf",
+                    "size": "1135163"
+                  },
+                  {
+                    "name": "LAMINA_2_-_2021.pdf",
+                    "type": "file",
+                    "id": "1x54NYeGhQEvXk2A1PtETVAG7EvlCtw98",
+                    "mimeType": "application/pdf",
+                    "size": "470740"
+                  },
+                  {
+                    "name": "Ejercicios_-_Construcciones_Geometricas_II.pdf",
+                    "type": "file",
+                    "id": "12gbPYY4bIIcIjXtu6DnHGoinmtBT0P_S",
+                    "mimeType": "application/pdf",
+                    "size": "1226935"
+                  },
+                  {
+                    "name": "Lectura_de_planos.pdf",
+                    "type": "file",
+                    "id": "1UpFTaUQejal1foSf4ZbNPgz5-GL2rKoT",
+                    "mimeType": "application/pdf",
+                    "size": "386536"
+                  },
+                  {
+                    "name": "Prueba_de_entrada_2021.pdf",
+                    "type": "file",
+                    "id": "1IgWEgIsWZ5MM9015spNSCBwXeXw6Pjg0",
+                    "mimeType": "application/pdf",
+                    "size": "188638"
+                  },
+                  {
+                    "name": "LAMINA_3_-_prob._2.pdf",
+                    "type": "file",
+                    "id": "1aBfsNbrYnvqiaQNt_e4nP-st3VL5FPLc",
+                    "mimeType": "application/pdf",
+                    "size": "93505"
+                  },
+                  {
+                    "name": "LAMINA_1_-_prob_1.jpg",
+                    "type": "file",
+                    "id": "1XxPfsJoa8Hp0h8-1Imb0LMtR0u1r-6iJ",
+                    "mimeType": "image/jpeg",
+                    "size": "72986"
+                  },
+                  {
+                    "name": "LAMINA_5_-_prob_1.PNG",
+                    "type": "file",
+                    "id": "1cfTdnfzpiu3VqNf3ouXZXOcQvdgeS2Kb",
+                    "mimeType": "image/png",
+                    "size": "917241"
+                  },
+                  {
+                    "name": "Ejercicios_-_Proyeccion_Isometrica.pdf",
+                    "type": "file",
+                    "id": "1azNcQjWMCg9O44AbNks7r0mDXUA4jRg7",
+                    "mimeType": "application/pdf",
+                    "size": "4444533"
+                  },
+                  {
+                    "name": "Cortes_y_Secciones.pdf",
+                    "type": "file",
+                    "id": "1ck-SxI8ReSWX3BPrMYdouB2G6anXkYpa",
+                    "mimeType": "application/pdf",
+                    "size": "4567021"
+                  },
+                  {
+                    "name": "Ejercicios_III_-_Construcciones_y_Acotacion.pdf",
+                    "type": "file",
+                    "id": "1KCe0MgAel1WG59uYH8RZybRYDWDKKMTX",
+                    "mimeType": "application/pdf",
+                    "size": "378918"
+                  },
+                  {
+                    "name": "Ejercicios_I_-_Construcciones_y_Acotacion.pdf",
+                    "type": "file",
+                    "id": "1h87ezWlZj_EISavnTfit8P3ZxAlxa4Vk",
+                    "mimeType": "application/pdf",
+                    "size": "283632"
+                  },
+                  {
+                    "name": "LAMINA_5_-_prob_2.PNG",
+                    "type": "file",
+                    "id": "1PKj7z8odXPrMHoON4-BkkZJCsW7D0Ekx",
+                    "mimeType": "image/png",
+                    "size": "110593"
+                  },
+                  {
+                    "name": "Ejercicios_II_-_Construcciones_y_Acotacion.pdf",
+                    "type": "file",
+                    "id": "1BTkcrfc7e62PFN6pAsUtxXj5cob__G60",
+                    "mimeType": "application/pdf",
+                    "size": "332122"
+                  },
+                  {
+                    "name": "LAMINA_6_-_prob_2.PNG",
+                    "type": "file",
+                    "id": "1bG17y7ATDTsLck2DJeDXnSspgEDw2dK6",
+                    "mimeType": "image/png",
+                    "size": "905102"
+                  },
+                  {
+                    "name": "Principios_de_acotacion.pdf",
+                    "type": "file",
+                    "id": "1XsBr08GWyhPn7TOE1aCGZe965LZwABA4",
+                    "mimeType": "application/pdf",
+                    "size": "3625011"
+                  },
+                  {
+                    "name": "LAMINA_4_-_prob_2.pdf",
+                    "type": "file",
+                    "id": "16Al6JZH4iYKpWo_q0FC3KCwaMYlXPHO6",
+                    "mimeType": "application/pdf",
+                    "size": "95094"
+                  },
+                  {
+                    "name": "LAMINA_6_-_prob_1.PNG",
+                    "type": "file",
+                    "id": "1lwH1U31fcjwsU5Z1YN0ArpdSyUoPmjze",
+                    "mimeType": "image/png",
+                    "size": "922044"
+                  },
+                  {
+                    "name": "Laminas,_lineas_y_escalas.pdf",
+                    "type": "file",
+                    "id": "1Nx35JZz4d1DJEZQqpNfkbObVpqyYGvcG",
+                    "mimeType": "application/pdf",
+                    "size": "1821323"
+                  },
+                  {
+                    "name": "Proyecciones_I.pdf",
+                    "type": "file",
+                    "id": "11MLQ9kKKMbJfTy_aZ3ywgtJZjpSUC5JH",
+                    "mimeType": "application/pdf",
+                    "size": "4640715"
+                  },
+                  {
+                    "name": "Construcciones_geometricas_2.pdf",
+                    "type": "file",
+                    "id": "1aCLdCRShufrd4NEw9hbJF75AByP8BSAy",
+                    "mimeType": "application/pdf",
+                    "size": "2210047"
+                  },
+                  {
+                    "name": "LAMINA_4_-_prob_1.pdf",
+                    "type": "file",
+                    "id": "1VaX0cNoxQHCWdC_6IAMBteL_TBcI3N4Q",
+                    "mimeType": "application/pdf",
+                    "size": "107789"
+                  },
+                  {
+                    "name": "Construcciones_geometricas.pdf",
+                    "type": "file",
+                    "id": "1EyJ0KKbi3692fEMiDN0oTfw_pyqNddq7",
+                    "mimeType": "application/pdf",
+                    "size": "2038597"
+                  },
+                  {
+                    "name": "Alfabeto_de_lineas.pdf",
+                    "type": "file",
+                    "id": "13lkvkpApYR61J9nrqO4sLspY-dGjTaKJ",
+                    "mimeType": "application/pdf",
+                    "size": "3664490"
+                  }
+                ],
+                "total_files": 31
+              }
+            ],
+            "total_files": 38
+          },
+          {
+            "name": "PC's",
+            "type": "folder",
+            "id": "1GeZzhK-uI7n2E1zRuNBNx10mZg0aJEqu",
+            "children": [],
+            "total_files": 0
+          }
+        ],
+        "total_files": 39
+      }
+    ],
+    "total_files": 39
+  }
+}

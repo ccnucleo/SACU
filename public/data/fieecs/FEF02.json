@@ -1,0 +1,504 @@
+{
+  "course_id": "FEF02",
+  "course_name": "Mercado_de_Capitales",
+  "id": "1_uWDPf0yCEhE-xmKrSM3RdYW3R_0X3kU",
+  "scanned_at": "2026-12-26T08:08:41.570Z",
+  "tree": {
+    "name": "Mercado_de_Capitales",
+    "type": "folder",
+    "id": "1_uWDPf0yCEhE-xmKrSM3RdYW3R_0X3kU",
+    "children": [
+      {
+        "name": "Mercado_de_Capitales",
+        "type": "folder",
+        "id": "1r0JqbWWTYUHUpvuqzw2-_sx72wcnuK3V",
+        "children": [
+          {
+            "name": "Prácticas",
+            "type": "folder",
+            "id": "1AefVGn4AGfRwCe3p_U9-Fa4H6vigW-P8",
+            "children": [
+              {
+                "name": "4ta_PC",
+                "type": "folder",
+                "id": "1zqIrQLtRGyjzWt-kKKEg8bPzaAuR5-hl",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "3era_PC",
+                "type": "folder",
+                "id": "1Kl_kByiToWZ44tDHY-ANzWXyzF9NmBom",
+                "children": [
+                  {
+                    "name": "TERCERAS_PRACTICAS_MERCADO_CAPITALES_GARCIA.pdf",
+                    "type": "file",
+                    "id": "1w9lBjlNnCFAcatSLmEj-5nzrXoxVhQyD",
+                    "mimeType": "application/pdf",
+                    "size": "319221"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "2da_PC",
+                "type": "folder",
+                "id": "1PdzHDWZxEKfts8XdkXGZCQBlcnx1dZ1I",
+                "children": [
+                  {
+                    "name": "Prof._Garcia",
+                    "type": "folder",
+                    "id": "1px3nETtSqMnVbjrQ8SFdrY-FWrgFDbQU",
+                    "children": [
+                      {
+                        "name": "SEGUNDAS_PRACTICAS_MERCADO_CAPITALES_GARCIA.pdf",
+                        "type": "file",
+                        "id": "1YcGdS_QIYSI8K9JFN7HA4Io9fmDeLbJj",
+                        "mimeType": "application/pdf",
+                        "size": "1491179"
+                      },
+                      {
+                        "name": "SOLUCION-20-1.xlsx",
+                        "type": "file",
+                        "id": "1_tak6bRKckEiv7_vK_jsrmS-TduEsCEQ",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "148400"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "1ra_PC",
+                "type": "folder",
+                "id": "1an9cl0tdL0Cy3DMeeYyv3L5aFX19m1q7",
+                "children": [
+                  {
+                    "name": "Prof._Garcia",
+                    "type": "folder",
+                    "id": "1PV7dhQXHXDg3S7FsY1c9ou7ZNM-9AX74",
+                    "children": [
+                      {
+                        "name": "PRIMERAS_PRACTICAS_MERCADO_CAPITALES_GARCIA.pdf",
+                        "type": "file",
+                        "id": "1zZS-ZW2Hdlf2WrLc8K1ehdxxEYS3sKDs",
+                        "mimeType": "application/pdf",
+                        "size": "1205639"
+                      },
+                      {
+                        "name": "SOLUCION-20-1.xlsx",
+                        "type": "file",
+                        "id": "1vAXhxa9ezwGWfHKdGzLxkLBAbxBKH3Up",
+                        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        "size": "148400"
+                      }
+                    ],
+                    "total_files": 2
+                  }
+                ],
+                "total_files": 2
+              }
+            ],
+            "total_files": 5
+          },
+          {
+            "name": "Exámenes",
+            "type": "folder",
+            "id": "163k5geoAKBtjMeSwCEwbpWvvxslX85s8",
+            "children": [
+              {
+                "name": "Examen_Final",
+                "type": "folder",
+                "id": "1u2GE221Ku_WhFKgBPm80RmwImynjagS8",
+                "children": [
+                  {
+                    "name": "Prof._Garcia",
+                    "type": "folder",
+                    "id": "1vpamKsL64cOLPstPjTt6j0lGhvez-8xa",
+                    "children": [
+                      {
+                        "name": "EXAMENES_FINALES_MERCADO_CAPITALES_GARCIA.pdf",
+                        "type": "file",
+                        "id": "1Tm3I4LNLL77wkQPOzUC5Y3sSAieUOs_W",
+                        "mimeType": "application/pdf",
+                        "size": "894323"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Examen_Parcial",
+                "type": "folder",
+                "id": "1EVkwjnYXkJTTXKNeRl70h5M1ZL4XderY",
+                "children": [
+                  {
+                    "name": "Prof._Garcia",
+                    "type": "folder",
+                    "id": "1rMKJWZrQ0Nm5DPeWqRUTr3Nf22785_pY",
+                    "children": [
+                      {
+                        "name": "EXAMENES_PARCIALES_MERCADO_CAPITALES_GARCIA.pdf",
+                        "type": "file",
+                        "id": "1yBxOo8KHk9xyF9QyGh0Evet0e6M5_eVI",
+                        "mimeType": "application/pdf",
+                        "size": "2329482"
+                      }
+                    ],
+                    "total_files": 1
+                  }
+                ],
+                "total_files": 1
+              }
+            ],
+            "total_files": 2
+          },
+          {
+            "name": "Teoría",
+            "type": "folder",
+            "id": "1PYig8on3PlEUPBqisN2hyPTCNuIBts2h",
+            "children": [
+              {
+                "name": "ppts",
+                "type": "folder",
+                "id": "1g6ojBLgp8yFyS5-MqXALTILK2JDnoSyo",
+                "children": [
+                  {
+                    "name": "Clase_12_-_Pánicos_Bursátiles.pdf",
+                    "type": "file",
+                    "id": "1KlcfB2FP8kTxfEqyXXjj6oE8bELSN4aL",
+                    "mimeType": "application/pdf",
+                    "size": "1306795"
+                  },
+                  {
+                    "name": "Clase_11_-_Paraísos_Fiscales.pdf",
+                    "type": "file",
+                    "id": "1Wso4_8RiJMXdvtJPMbKNNF9TuJpYGcUq",
+                    "mimeType": "application/pdf",
+                    "size": "577610"
+                  },
+                  {
+                    "name": "Clase_10_-_Mecanismos_de_Inversión_Financiera.pdf",
+                    "type": "file",
+                    "id": "17V8JrZEkZ3vikhhTumW9AhPuZFw0k-3p",
+                    "mimeType": "application/pdf",
+                    "size": "917796"
+                  },
+                  {
+                    "name": "Clase_9_-_Derivados_Financieros.pdf",
+                    "type": "file",
+                    "id": "1kJwdGZ_JP2RqpAP5XaUl1RhfISekwqZp",
+                    "mimeType": "application/pdf",
+                    "size": "408192"
+                  },
+                  {
+                    "name": "Clase_8_-_Análisis_Técnico.pdf",
+                    "type": "file",
+                    "id": "1suMo7716X9L4h1oFzpDvevCibMedKo3j",
+                    "mimeType": "application/pdf",
+                    "size": "1028143"
+                  },
+                  {
+                    "name": "Clase_7_-_Análisis_Fundamental.pdf",
+                    "type": "file",
+                    "id": "1lM9OfuVkYmcpGBJ31_9LOuz8B32iBfNL",
+                    "mimeType": "application/pdf",
+                    "size": "683656"
+                  },
+                  {
+                    "name": "Clase_6_-_Mercado_de_renta_variable.pdf",
+                    "type": "file",
+                    "id": "1pC901f-ZUJesAIGptyRbkFJm_cHoEEzz",
+                    "mimeType": "application/pdf",
+                    "size": "3230786"
+                  },
+                  {
+                    "name": "Clase_5_-_Mercado_de_renta_fija_II.pdf",
+                    "type": "file",
+                    "id": "1K6Pq6JjPdovww3KuUJKx9-NTNrPrBtNb",
+                    "mimeType": "application/pdf",
+                    "size": "999409"
+                  },
+                  {
+                    "name": "Clase_4_-_Mercado_de_renta_fija.pdf",
+                    "type": "file",
+                    "id": "1EW4oXatWVwE9MMcb9gWvFUq-qCYnuZmN",
+                    "mimeType": "application/pdf",
+                    "size": "1329932"
+                  },
+                  {
+                    "name": "Clase_3_-_Mercado_de_dinero_II.pdf",
+                    "type": "file",
+                    "id": "1CPLmAiZDb-byNeC3vDOZyvM7qajrylfw",
+                    "mimeType": "application/pdf",
+                    "size": "1056214"
+                  },
+                  {
+                    "name": "Clase_2_-_Mercado_de_dinero.pdf",
+                    "type": "file",
+                    "id": "1d51eHpS8HdxxONWqZetY22poBoeTd_7m",
+                    "mimeType": "application/pdf",
+                    "size": "1042627"
+                  },
+                  {
+                    "name": "Clase_1_-_Introducción_a_los_mercados_financieros.pdf",
+                    "type": "file",
+                    "id": "1b50v6978i6Wb-swfc7xB7rWgOqVPelM4",
+                    "mimeType": "application/pdf",
+                    "size": "1331761"
+                  }
+                ],
+                "total_files": 12
+              },
+              {
+                "name": "Lecturas",
+                "type": "folder",
+                "id": "1608yTYLSaAAEFj3sfiRbogMXc2-eKhja",
+                "children": [
+                  {
+                    "name": "Lectura_15_-_Fondos_Mutuos_agosto_2020.pdf",
+                    "type": "file",
+                    "id": "1CmRc_g8-ICsH7fD-UIwM4WTt_aStT8yO",
+                    "mimeType": "application/pdf",
+                    "size": "991163"
+                  },
+                  {
+                    "name": "Lectura_14_-_Los_fondos_buitres_en_Argentina.pdf",
+                    "type": "file",
+                    "id": "1Ew-Oy9ApIOh6EjabPvV3rm0DhePN1B3s",
+                    "mimeType": "application/pdf",
+                    "size": "179449"
+                  },
+                  {
+                    "name": "Lectura_13_-_Valuacion_de_Acciones_SGG_2020.pdf",
+                    "type": "file",
+                    "id": "1KxhC1-p0N9tgDn5p-kwb-DwONryGfuSA",
+                    "mimeType": "application/pdf",
+                    "size": "428840"
+                  },
+                  {
+                    "name": "Lectura_12_-_Bonos_Verdes_Peru-BVL.pdf",
+                    "type": "file",
+                    "id": "1pfc0autyRYdQ77Xs8b0SaFXVIGYZmqmS",
+                    "mimeType": "application/pdf",
+                    "size": "5220672"
+                  },
+                  {
+                    "name": "Lectura_11_-_Bonos_Sociales-BVL.pdf",
+                    "type": "file",
+                    "id": "1BnL5INIclOQpvmXYEkJRzUyYFl96FMOQ",
+                    "mimeType": "application/pdf",
+                    "size": "1141744"
+                  },
+                  {
+                    "name": "Lectura_10_-_Valuacion_de_BONOS_2020.pdf",
+                    "type": "file",
+                    "id": "1TUPgwxcQqjh7VKcrhxUqVr8AGc_C7QY6",
+                    "mimeType": "application/pdf",
+                    "size": "377306"
+                  },
+                  {
+                    "name": "Lectura_9_-_REACTIVA_PERU_Nota-informativa-2020-06-11.pdf",
+                    "type": "file",
+                    "id": "1Oe_nK9RrnEWYDpD8DDUR8iBAHaGSgndk",
+                    "mimeType": "application/pdf",
+                    "size": "186079"
+                  },
+                  {
+                    "name": "Lectura_8_-_DEPOSITOS_OVERNIGHT_Circular-035-2010-BCRP.pdf",
+                    "type": "file",
+                    "id": "1Yg_o7kRL9GBJ0-1y6gZQmYyBPYaV8liG",
+                    "mimeType": "application/pdf",
+                    "size": "25714"
+                  },
+                  {
+                    "name": "Lectura_5_-_Circular_BCRP_sobre_CD.pdf",
+                    "type": "file",
+                    "id": "1fLPXycLEJ4SNVFoIidJbwqXUBDTN5h41",
+                    "mimeType": "application/pdf",
+                    "size": "212221"
+                  },
+                  {
+                    "name": "Lectura_7_ACCIONES_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "1WE8NpEmyLk9XRVBkBkwNgAaSQWLw3Fj6",
+                    "mimeType": "application/pdf",
+                    "size": "357520"
+                  },
+                  {
+                    "name": "Lectura_6_Bonos_a_100_años.pdf",
+                    "type": "file",
+                    "id": "1FPgExJXgPgS4LGdoHuwveK57SOc4IJn7",
+                    "mimeType": "application/pdf",
+                    "size": "37539"
+                  },
+                  {
+                    "name": "Lectura_4_Emisiones_bonos_soberanos.pdf",
+                    "type": "file",
+                    "id": "1NKmNVt5lUqNJ6-AzT5SsAimARb5VMcrR",
+                    "mimeType": "application/pdf",
+                    "size": "994004"
+                  },
+                  {
+                    "name": "Lectura_2_Circular_BCRP_sobre_CD.pdf",
+                    "type": "file",
+                    "id": "1qKeIHVyNf6KCwCZTyCzeEZ8NJPGq2v-z",
+                    "mimeType": "application/pdf",
+                    "size": "228547"
+                  },
+                  {
+                    "name": "Lectura_3_OPP_Chavin-Papeles_Comerciales_MAV_27.03.2019.pdf",
+                    "type": "file",
+                    "id": "1QqhcdINDXbfMQRU2F7Ux5jGXIaV1yS4d",
+                    "mimeType": "application/pdf",
+                    "size": "57971"
+                  },
+                  {
+                    "name": "Lectura_1_Sesiones_de_Negociacion_BVL.pdf",
+                    "type": "file",
+                    "id": "1R9qNYtIv0wZuwlwVKC5yVgISsJfBKrod",
+                    "mimeType": "application/pdf",
+                    "size": "638508"
+                  }
+                ],
+                "total_files": 15
+              },
+              {
+                "name": "Ejercicios_de_bonos.pdf",
+                "type": "file",
+                "id": "1KiQyeuOPxmpPcAyEFIo0bxrPgEQbpve_",
+                "mimeType": "application/pdf",
+                "size": "2011885"
+              },
+              {
+                "name": "Formulas.pdf",
+                "type": "file",
+                "id": "1lZZrwspbm-AMZN1ha3OykEz_Exc1IxAb",
+                "mimeType": "application/pdf",
+                "size": "1191825"
+              },
+              {
+                "name": "Clase_2",
+                "type": "folder",
+                "id": "1Rkh3ua_V7OZV9CMrKFrfKZDq3DswLH0S",
+                "children": [
+                  {
+                    "name": "Semanas_2-3_Mdo_Kles_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "1GV1r1D1P8e_TRZ_Or3eMoyMRI6_W-eDb",
+                    "mimeType": "application/pdf",
+                    "size": "852944"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Clase_6",
+                "type": "folder",
+                "id": "1CVXrh120ubkGZwWFx_EUIERZl41vUWq-",
+                "children": [
+                  {
+                    "name": "Semana_7_Mdo_Kles_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "1QspQLDYVSABr5IZg89W8i6CPIJkPHO5Z",
+                    "mimeType": "application/pdf",
+                    "size": "755266"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Clase_5",
+                "type": "folder",
+                "id": "1eg162cFUZipQdbncBelP_iTRTbd4u7EN",
+                "children": [
+                  {
+                    "name": "Semana_5_y_6_Mdo_Kles_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "153EQ0ipJiPCiWK_IRA7thAZAgfwVFS6S",
+                    "mimeType": "application/pdf",
+                    "size": "891020"
+                  },
+                  {
+                    "name": "Lectura_5_Emisiones_bonos_globales_.pdf",
+                    "type": "file",
+                    "id": "1f6CuoSdV-7CAtMBLGOLo7RulDXE81Ubu",
+                    "mimeType": "application/pdf",
+                    "size": "171499"
+                  }
+                ],
+                "total_files": 2
+              },
+              {
+                "name": "Clase_1",
+                "type": "folder",
+                "id": "1QQgccA6oQQVxKk8EHTpohJ4P_6znIcUm",
+                "children": [
+                  {
+                    "name": "Semana_1_Mdo_Kles_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "1G14t9vJ_sAOcFNfMM000W92oKQaKjezd",
+                    "mimeType": "application/pdf",
+                    "size": "816518"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Clase_4",
+                "type": "folder",
+                "id": "1IKDGzRwx-Wot3Qy987BYgtvGfHRvZeqY",
+                "children": [],
+                "total_files": 0
+              },
+              {
+                "name": "Clase_3",
+                "type": "folder",
+                "id": "1faPwfhPfEy5t3_-E2ExMcZIpZ5tHOl-4",
+                "children": [
+                  {
+                    "name": "Semana_4_Mdo_Kles_SGG_UNI_2019.pdf",
+                    "type": "file",
+                    "id": "1vdV4Pbq-4IOpXPanJKRxDKwnXcO6yOJq",
+                    "mimeType": "application/pdf",
+                    "size": "1572958"
+                  }
+                ],
+                "total_files": 1
+              },
+              {
+                "name": "Derivados_(BCRP).pdf",
+                "type": "file",
+                "id": "1JQ9_BOPKmvBcuEYk162JK_vVP6PXqbLQ",
+                "mimeType": "application/pdf",
+                "size": "588205"
+              }
+            ],
+            "total_files": 36
+          },
+          {
+            "name": "Sílabo",
+            "type": "folder",
+            "id": "1-jSsqnciFYx-ojb2UCD-3EuL9ARXS8VY",
+            "children": [
+              {
+                "name": "SILABO_MERCADO_CAPITALES_GARCIA.pdf",
+                "type": "file",
+                "id": "1KhUg34sgbx3FqFMFXtWSAmDuNG7txwJ9",
+                "mimeType": "application/pdf",
+                "size": "249417"
+              }
+            ],
+            "total_files": 1
+          }
+        ],
+        "total_files": 44
+      }
+    ],
+    "total_files": 44
+  }
+}
